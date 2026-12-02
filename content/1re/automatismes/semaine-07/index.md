@@ -19,7 +19,13 @@ L'équation $8x+56=0$ a pour solution $x=-7$.
 
 Le tableau de signe du produit $(-4x+24)(8x+56)$ est :
 
-<img src="corr_c14-2_1.svg" alt="Graphique" style="display:block;margin:1rem auto;max-width:400px">
+{{< tableau >}}
+x : -\infty -7 6 +\infty
+-4x+24 : + | + 0 -
+8x+56 : - 0 + | +
+(-4x+24)(8x+56) : - 0 + 0 -
+{{< /tableau >}}
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="02" >}}
@@ -30,6 +36,7 @@ On considère une fonction $f$ dont la représentation graphique $\mathscr{C}$ e
 Lire l'image de $-3$ par $f$.
 ---CORR---
 Les images se lisent sur l'axe des ordonnées et les antécédents sur l'axe des abscisses.
+<img src="corrige-q02.svg" alt="Lecture de l'image de -3" style="display:block;margin:1rem auto;width:100%;max-width:404px">
 
 Ainsi, on peut dire que :
 
@@ -123,7 +130,14 @@ Dresser le tableau de signes de $f$.
 L'équation $5x-20=0$ a pour solution $x=4$.<br>
 L'équation $-5x+5=0$ a pour solution $x=1$.<br>
 Le tableau de signe du produit $(5x-20)(-5x+5)$ est : <br>
-<img src="corr_c14_2_devoir.svg" alt="Correction" style="display:block;margin:0.8rem auto;max-width:480px">
+
+{{< tableau >}}
+x : -\infty 1 4 +\infty
+5x-20 : - | - 0 +
+-5x+5 : + 0 - | -
+(5x-20)(-5x+5) : - 0 + 0 -
+{{< /tableau >}}
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="02" >}}
@@ -134,6 +148,7 @@ On considère une fonction $f$ dont la représentation graphique $\mathscr{C}$ e
 Lire un antécédent de $3$ par $f$.
 ---CORR---
 Les images se lisent sur l'axe des ordonnées et les antécédents sur l'axe des abscisses.<br>
+<img src="corrige-q02-devoir.svg" alt="Droite y = 3 et antécédent de 3" style="display:block;margin:1rem auto;width:100%;max-width:404px">
 Ainsi, on peut dire que :<br>
 $\bullet$ $3$ est l'image de $-5$,<br>
 $\bullet$ un antécédent de $3$ est $-5$, <br>

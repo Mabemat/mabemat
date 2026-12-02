@@ -21,7 +21,10 @@ Puis on élève le résultat au carré : $\boldsymbol{(4x)^2}$.
 {{< auto1-exo numero="02" >}}
 Une fonction affine $f$, de coefficient directeur $3$, a le tableau de signes ci-dessous.
 
-<img src="graphe_c14_3.svg" alt="Tableau de signes" style="display:block;margin:1rem auto;max-width:360px">
+{{< tableau >}}
+x : -\infty 1 +\infty
+f(x) : - 0 +
+{{< /tableau >}}
 
 Donner l'expression de $f(x)$.
 ---CORR---
@@ -57,7 +60,14 @@ La fonction $g$ s'annule en $-4$ et la fonction $h$ s'annule en $3$.
 
 Quand la droite est en-dessous de l'axe des abscisses, la fonction est négative et quand elle est au-dessus, la fonction est positive.
 
-On en déduit le tableau de signes de leur produit :<img src="graphe_f05_1_corr.svg" alt="Graphe" style="display:block;margin:1rem auto;max-width:360px">
+On en déduit le tableau de signes de leur produit :
+{{< tableau >}}
+x : -\infty -4 3 +\infty
+g(x) : - 0 + | +
+h(x) : + | + 0 -
+f(x) : - 0 + 0 -
+{{< /tableau >}}
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="05" >}}
@@ -68,8 +78,9 @@ On donne la représentation graphique d'une fonction $f$.
 Combien de solutions l'équation $f(x)=3$ admet-elle ?
 ---CORR---
 Le nombre de solutions de l'équation $f(x)=3$ est le nombre d'antécédents de $3$ par la fonction $f$.
+<img src="corrige-q05.svg" alt="Droite y = 3 et points d'intersection" style="display:block;margin:1rem auto;width:100%;max-width:404px">
 
-Puisque la droite d'équation $y = 3$ (droite hrizontale) coupe $3$ fois la courbe, on en déduit que l'équation $f(x)=3$ admet $\boldsymbol{3}$ **solutions**.
+Puisque la droite d'équation $y = 3$ (droite horizontale) coupe $3$ fois la courbe, on en déduit que l'équation $f(x)=3$ admet $\boldsymbol{3}$ **solutions**.
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="06" >}}
@@ -104,7 +115,10 @@ On obtient : $x + 2x + x^2 = \boldsymbol{3x + x^2}$.
 {{< auto1-exo numero="02" >}}
 Une fonction affine $f$, de coefficient directeur $1$, a le tableau de signes ci-dessous.
 
-<img src="graphe_c14_3_devoir.svg" alt="Tableau de signes" style="display:block;margin:1rem auto;max-width:360px">
+{{< tableau >}}
+x : -\infty 2 +\infty
+f(x) : - 0 +
+{{< /tableau >}}
 
 Donner l'expression de $f(x)$.
 ---CORR---
@@ -133,7 +147,14 @@ Dresser le tableau de signes de la fonction $f$ définie sur $\mathbb{R}$ par $f
 La fonction $g$ s'annule en $-1$ et la fonction $h$ s'annule en $2$.<br>
 Quand la droite est en-dessous de l'axe des abscisses, la fonction est négative et quand elle est au-dessus, la fonction est positive.<br>
 On en déduit le tableau de signes de leur produit :
-<img src="corr_f05_1_devoir.svg" alt="Correction" style="display:block;margin:0.8rem auto;max-width:480px">
+
+{{< tableau >}}
+x : -\infty -1 2 +\infty
+g(x) : + 0 - | -
+h(x) : - | - 0 +
+f(x) : - 0 + 0 -
+{{< /tableau >}}
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="05" >}}
@@ -144,7 +165,8 @@ On donne la représentation graphique d'une fonction $f$.
 Combien de solutions l'équation $f(x)=2$ admet-elle ?
 ---CORR---
 Le nombre de solutions de  l'équation $f(x)=2$ est le nombre d'antécédents de  $2$ par la fonction $f$.<br>
-Puisque la droite d'équation $y = 2$ (droite hrizontale) coupe $1$ fois la courbe, on en déduit que l'équation  $f(x)=2$ admet $\boldsymbol{1}$ solution..
+<img src="corrige-q05-devoir.svg" alt="Droite y = 2 et points d'intersection" style="display:block;margin:1rem auto;width:100%;max-width:404px">
+Puisque la droite d'équation $y = 2$ (droite horizontale) coupe $1$ fois la courbe, on en déduit que l'équation  $f(x)=2$ admet $\boldsymbol{1}$ solution..
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="06" >}}

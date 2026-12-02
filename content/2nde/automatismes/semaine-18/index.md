@@ -71,15 +71,15 @@ Le repère se lit toujours dans le même ordre : d'abord l'abscisse, sur l'axe h
 
 $$\sqrt{32}-\sqrt{8}$$
 ---CORR---
-On extrait le plus grand carré parfait de chaque racine :
+On extrait le plus grand carré parfait de chaque racine ($\textcolor{#D36740}{16}$ pour $32$, $\textcolor{#5E9B4B}{4}$ pour $8$), dans le même calcul :
 
-$$\begin{aligned}\sqrt{32} &= \sqrt{16\times 2} \\
-&= 4\sqrt{2} \\  \sqrt{8} &= \sqrt{4\times 2} \\
-&= 2\sqrt{2}\end{aligned}$$
+$$\begin{aligned}
+\sqrt{32}-\sqrt{8} &= \sqrt{\textcolor{#D36740}{16}\times 2}-\sqrt{\textcolor{#5E9B4B}{4}\times 2} \\
+&= \textcolor{#D36740}{4}\sqrt{2}-\textcolor{#5E9B4B}{2}\sqrt{2} \\
+&= \textcolor{#4A5D7A}{2\sqrt{2}}
+\end{aligned}$$
 
-Les deux termes ont la même partie irrationnelle :
-
-$$4\sqrt{2}-2\sqrt{2}={\color{#4A5D7A}2\sqrt{2}}$$
+Les deux termes ont la même partie irrationnelle $\sqrt{2}$ : on peut les soustraire comme des termes semblables.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
@@ -190,15 +190,15 @@ Le repère se lit toujours dans le même ordre : d'abord l'abscisse, sur l'axe h
 
 $$\sqrt{45}-\sqrt{20}$$
 ---CORR---
-On extrait le plus grand carré parfait de chaque racine :
+On extrait le plus grand carré parfait de chaque racine ($\textcolor{#D36740}{9}$ pour $45$, $\textcolor{#5E9B4B}{4}$ pour $20$), dans le même calcul :
 
-$$\begin{aligned}\sqrt{45} &= \sqrt{9\times 5} \\
-&= 3\sqrt{5} \\  \sqrt{20} &= \sqrt{4\times 5} \\
-&= 2\sqrt{5}\end{aligned}$$
+$$\begin{aligned}
+\sqrt{45}-\sqrt{20} &= \sqrt{\textcolor{#D36740}{9}\times 5}-\sqrt{\textcolor{#5E9B4B}{4}\times 5} \\
+&= \textcolor{#D36740}{3}\sqrt{5}-\textcolor{#5E9B4B}{2}\sqrt{5} \\
+&= \textcolor{#4A5D7A}{\sqrt{5}}
+\end{aligned}$$
 
-Les deux termes ont la même partie irrationnelle :
-
-$$3\sqrt{5}-2\sqrt{5}={\color{#4A5D7A}\sqrt{5}}$$
+Les deux termes ont la même partie irrationnelle $\sqrt{5}$ : on peut les soustraire comme des termes semblables.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}

@@ -10,18 +10,15 @@ weight: 24
 {{< auto2-exo numero="01" >}}
 Décomposer $180$ en produit de facteurs premiers.
 ---CORR---
-On divise successivement par les nombres premiers, en commençant par le plus petit :
+On divise successivement par les nombres premiers, en commençant par le plus petit. À chaque ligne, on décompose le dernier facteur (en orange) :
 
 $$\begin{aligned}
-180 &= 2\times 90 \\
-90 &= 2\times 45 \\
-45 &= 3\times 15 \\
-15 &= 3\times 5
+180 &= 2\times\textcolor{#D36740}{90} \\
+&= 2\times 2\times\textcolor{#D36740}{45} \\
+&= 2\times 2\times 3\times\textcolor{#D36740}{15} \\
+&= 2\times 2\times 3\times 3\times 5 \\
+&= \textcolor{#4A5D7A}{2^2\times 3^2\times 5}
 \end{aligned}$$
-
-En regroupant :
-
-$$180={\color{#4A5D7A}2^2\times 3^2\times 5}$$
 
 Vérification : $4\times 9\times 5=180$.
 {{< /auto2-exo >}}
@@ -89,17 +86,15 @@ Le nombre de maisons T2 est :
 <span><strong>D.</strong> $900$</span>
 </div>
 ---CORR---
-On procède en deux étapes. Nombre de maisons :
+On prend d'abord $\textcolor{#D36740}{20\,\%}$ des logements (les maisons), puis $\textcolor{#5E9B4B}{60\,\%}$ de ces maisons. Attention : les $60\,\%$ portent sur les **maisons**, pas sur l'ensemble des logements. On enchaîne les deux coefficients dans le même calcul :
 
-$$0{,}20\times 1\,500=300$$
+$$\begin{aligned}
+N &= 1\,500\times\textcolor{#D36740}{0{,}20}\times\textcolor{#5E9B4B}{0{,}60} \\
+&= 300\times\textcolor{#5E9B4B}{0{,}60} \\
+&= \textcolor{#4A5D7A}{180}
+\end{aligned}$$
 
-Attention : les $60\,\%$ portent sur les **maisons**, pas sur l'ensemble des logements. On applique donc ce pourcentage à $300$ :
-
-$$0{,}60\times 300={\color{#4A5D7A}180}$$
-
-On peut aussi enchaîner les deux coefficients : $1\,500\times 0{,}20\times 0{,}60=180$.
-
-La réponse A s'arrête à la première étape.
+Il y a $300$ maisons, dont $\textcolor{#4A5D7A}{180}$ sont des T2. La réponse A s'arrête à la première étape.
 
 <span class="rep">Réponse : B</span>
 {{< /auto2-exo >}}
@@ -116,23 +111,14 @@ La proportion d'électeurs ayant voté pour D est :
 <span><strong>D.</strong> $25\,\%$</span>
 </div>
 ---CORR---
-On convertit tout en écriture décimale pour pouvoir additionner :
+La somme des quatre proportions vaut $1$, puisque chaque électeur a voté pour exactement un candidat. La part de D est donc ce qui reste quand on retire les parts de A, B et C, converties en écriture décimale (en orange) :
 
 $$\begin{aligned}
-\dfrac{1}{4} &= 0{,}25 \\
-30\,\% &= 0{,}30 \\
-\dfrac{1}{5} &= 0{,}20
-\end{aligned}$$
-
-La somme des quatre proportions vaut $1$, puisque chaque électeur a voté pour exactement un candidat :
-
-$$0{,}25+0{,}30+0{,}20=0{,}75$$
-
-D'où :
-
-$$\begin{aligned}
-1-0{,}75 &= 0{,}25 \\
-&= {\color{#4A5D7A}25\,\%}
+p_D &= 1-\left(\textcolor{#D36740}{\dfrac{1}{4}}+\textcolor{#D36740}{30\,\%}+\textcolor{#D36740}{\dfrac{1}{5}}\right) \\
+&= 1-\left(\textcolor{#D36740}{0{,}25}+\textcolor{#D36740}{0{,}30}+\textcolor{#D36740}{0{,}20}\right) \\
+&= 1-0{,}75 \\
+&= 0{,}25 \\
+&= \textcolor{#4A5D7A}{25\,\%}
 \end{aligned}$$
 
 <span class="rep">Réponse : D</span>
@@ -145,18 +131,15 @@ $$\begin{aligned}
 {{< auto2-exo numero="01" >}}
 Décomposer $252$ en produit de facteurs premiers.
 ---CORR---
-On divise successivement par les nombres premiers, en commençant par le plus petit :
+On divise successivement par les nombres premiers, en commençant par le plus petit. À chaque ligne, on décompose le dernier facteur (en orange) :
 
 $$\begin{aligned}
-252 &= 2\times 126 \\
-126 &= 2\times 63 \\
-63 &= 3\times 21 \\
-21 &= 3\times 7
+252 &= 2\times\textcolor{#D36740}{126} \\
+&= 2\times 2\times\textcolor{#D36740}{63} \\
+&= 2\times 2\times 3\times\textcolor{#D36740}{21} \\
+&= 2\times 2\times 3\times 3\times 7 \\
+&= \textcolor{#4A5D7A}{2^2\times 3^2\times 7}
 \end{aligned}$$
-
-En regroupant :
-
-$$252={\color{#4A5D7A}2^2\times 3^2\times 7}$$
 
 Vérification : $4\times 9\times 7=252$.
 {{< /auto2-exo >}}
@@ -228,17 +211,15 @@ Le nombre de maisons T2 est :
 <span><strong>D.</strong> $100$</span>
 </div>
 ---CORR---
-On procède en deux étapes. Nombre de maisons :
+On prend d'abord $\textcolor{#D36740}{40\,\%}$ des logements (les maisons), puis $\textcolor{#5E9B4B}{25\,\%}$ de ces maisons. Attention : les $25\,\%$ portent sur les **maisons**, pas sur l'ensemble des logements. On enchaîne les deux coefficients dans le même calcul :
 
-$$0{,}40\times 2\,500=1\,000$$
+$$\begin{aligned}
+N &= 2\,500\times\textcolor{#D36740}{0{,}40}\times\textcolor{#5E9B4B}{0{,}25} \\
+&= 1\,000\times\textcolor{#5E9B4B}{0{,}25} \\
+&= \textcolor{#4A5D7A}{250}
+\end{aligned}$$
 
-Attention : les $25\,\%$ portent sur les **maisons**, pas sur l'ensemble des logements. On applique donc ce pourcentage à $1\,000$ :
-
-$$0{,}25\times 1\,000={\color{#4A5D7A}250}$$
-
-On peut aussi enchaîner les deux coefficients : $2\,500\times 0{,}40\times 0{,}25=250$.
-
-La réponse B s'arrête à la première étape.
+Il y a $1\,000$ maisons, dont $\textcolor{#4A5D7A}{250}$ sont des T2. La réponse B s'arrête à la première étape.
 
 <span class="rep">Réponse : A</span>
 {{< /auto2-exo >}}
@@ -255,23 +236,14 @@ La proportion d'électeurs ayant voté pour D est :
 <span><strong>D.</strong> $30\,\%$</span>
 </div>
 ---CORR---
-On convertit tout en écriture décimale pour pouvoir additionner :
+La somme des quatre proportions vaut $1$, puisque chaque électeur a voté pour exactement un candidat. La part de D est donc ce qui reste quand on retire les parts de A, B et C, converties en écriture décimale (en orange) :
 
 $$\begin{aligned}
-\dfrac{1}{5} &= 0{,}20 \\
-35\,\% &= 0{,}35 \\
-\dfrac{1}{4} &= 0{,}25
-\end{aligned}$$
-
-La somme des quatre proportions vaut $1$, puisque chaque électeur a voté pour exactement un candidat :
-
-$$0{,}20+0{,}35+0{,}25=0{,}80$$
-
-D'où :
-
-$$\begin{aligned}
-1-0{,}80 &= 0{,}20 \\
-&= {\color{#4A5D7A}20\,\%}
+p_D &= 1-\left(\textcolor{#D36740}{\dfrac{1}{5}}+\textcolor{#D36740}{35\,\%}+\textcolor{#D36740}{\dfrac{1}{4}}\right) \\
+&= 1-\left(\textcolor{#D36740}{0{,}20}+\textcolor{#D36740}{0{,}35}+\textcolor{#D36740}{0{,}25}\right) \\
+&= 1-0{,}80 \\
+&= 0{,}20 \\
+&= \textcolor{#4A5D7A}{20\,\%}
 \end{aligned}$$
 
 <span class="rep">Réponse : C</span>

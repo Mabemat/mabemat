@@ -12,20 +12,17 @@ weight: 17
 
 $$A=\sqrt{50}+\sqrt{18}$$
 ---CORR---
-On cherche dans chaque nombre sous la racine le plus grand carré parfait qui le divise.
-
-$$\begin{aligned}50 &= 25\times 2 \\  \text{donc}\quad \sqrt{50} &= \sqrt{25}\times\sqrt{2} \\
-&= 5\sqrt{2}\end{aligned}$$
-
-$$\begin{aligned}18 &= 9\times 2 \\  \text{donc}\quad \sqrt{18} &= \sqrt{9}\times\sqrt{2} \\
-&= 3\sqrt{2}\end{aligned}$$
-
-Les deux termes ont maintenant la même partie irrationnelle $\sqrt{2}$ : on peut les additionner comme des termes semblables.
+On cherche dans chaque nombre sous la racine le plus grand carré parfait qui le divise ($\textcolor{#D36740}{25}$ pour $50$, $\textcolor{#5E9B4B}{9}$ pour $18$). On fait apparaître ces carrés dans le même calcul :
 
 $$\begin{aligned}
-A &= 5\sqrt{2}+3\sqrt{2} \\
-&= {\color{#4A5D7A}8\sqrt{2}}
+A &= \sqrt{50}+\sqrt{18} \\
+&= \sqrt{\textcolor{#D36740}{25}\times 2}+\sqrt{\textcolor{#5E9B4B}{9}\times 2} \\
+&= \sqrt{\textcolor{#D36740}{25}}\times\sqrt{2}+\sqrt{\textcolor{#5E9B4B}{9}}\times\sqrt{2} \\
+&= \textcolor{#D36740}{5}\sqrt{2}+\textcolor{#5E9B4B}{3}\sqrt{2} \\
+&= \textcolor{#4A5D7A}{8\sqrt{2}}
 \end{aligned}$$
+
+Les deux termes ont la même partie irrationnelle $\sqrt{2}$ : on peut les additionner comme des termes semblables.
 
 Attention : $\sqrt{50}+\sqrt{18}$ n'est **pas** égal à $\sqrt{68}$. La racine d'une somme n'est pas la somme des racines.
 {{< /auto2-exo >}}
@@ -132,20 +129,17 @@ L'ordonnée à l'origine $7$ ne joue aucun rôle : elle déplace la droite vers 
 
 $$A=\sqrt{75}+\sqrt{27}$$
 ---CORR---
-On cherche dans chaque nombre sous la racine le plus grand carré parfait qui le divise.
-
-$$\begin{aligned}75 &= 25\times 3 \\  \text{donc}\quad \sqrt{75} &= \sqrt{25}\times\sqrt{3} \\
-&= 5\sqrt{3}\end{aligned}$$
-
-$$\begin{aligned}27 &= 9\times 3 \\  \text{donc}\quad \sqrt{27} &= \sqrt{9}\times\sqrt{3} \\
-&= 3\sqrt{3}\end{aligned}$$
-
-Les deux termes ont maintenant la même partie irrationnelle $\sqrt{3}$ : on peut les additionner comme des termes semblables.
+On cherche dans chaque nombre sous la racine le plus grand carré parfait qui le divise ($\textcolor{#D36740}{25}$ pour $75$, $\textcolor{#5E9B4B}{9}$ pour $27$). On fait apparaître ces carrés dans le même calcul :
 
 $$\begin{aligned}
-A &= 5\sqrt{3}+3\sqrt{3} \\
-&= {\color{#4A5D7A}8\sqrt{3}}
+A &= \sqrt{75}+\sqrt{27} \\
+&= \sqrt{\textcolor{#D36740}{25}\times 3}+\sqrt{\textcolor{#5E9B4B}{9}\times 3} \\
+&= \sqrt{\textcolor{#D36740}{25}}\times\sqrt{3}+\sqrt{\textcolor{#5E9B4B}{9}}\times\sqrt{3} \\
+&= \textcolor{#D36740}{5}\sqrt{3}+\textcolor{#5E9B4B}{3}\sqrt{3} \\
+&= \textcolor{#4A5D7A}{8\sqrt{3}}
 \end{aligned}$$
+
+Les deux termes ont la même partie irrationnelle $\sqrt{3}$ : on peut les additionner comme des termes semblables.
 
 Attention : $\sqrt{75}+\sqrt{27}$ n'est **pas** égal à $\sqrt{102}$. La racine d'une somme n'est pas la somme des racines.
 {{< /auto2-exo >}}

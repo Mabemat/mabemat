@@ -59,24 +59,20 @@ Le point $I(1\,;\,3)$ est le milieu du segment $[AB]$, avec $A(-2\,;\,5)$.
 
 Déterminer les coordonnées de $B$.
 ---CORR---
-On part de la formule du milieu et on la retourne. Pour les abscisses :
+On part de la formule du milieu, on la retourne pour isoler la coordonnée de $B$, puis on remplace par les valeurs, dans le même calcul. Les abscisses sont en orange, les ordonnées en vert :
 
 $$\begin{aligned}
 \dfrac{x_A+x_B}{2} &= x_I \\
-x_A+x_B &= 2x_I \\
-x_B &= 2x_I-x_A
-\end{aligned}$$
-
-On applique aux deux coordonnées :
-
-$$\begin{aligned}
-x_B &= 2\times 1-(-2) \\
-&= 4 \\
-y_B &= 2\times 3-5 \\
+x_B &= 2\textcolor{#D36740}{x_I}-\textcolor{#D36740}{x_A} \\
+&= 2\times\textcolor{#D36740}{1}-(\textcolor{#D36740}{-2}) \\
+&= 4 \\[6pt]
+\dfrac{y_A+y_B}{2} &= y_I \\
+y_B &= 2\textcolor{#5E9B4B}{y_I}-\textcolor{#5E9B4B}{y_A} \\
+&= 2\times\textcolor{#5E9B4B}{3}-\textcolor{#5E9B4B}{5} \\
 &= 1
 \end{aligned}$$
 
-$$B\ {\color{#4A5D7A}(4\,;\,1)}$$
+$$B\ \textcolor{#4A5D7A}{(4\,;\,1)}$$
 
 Vérification : le milieu de $[AB]$ a pour abscisse $\dfrac{-2+4}{2}=1$ et pour ordonnée $\dfrac{5+1}{2}=3$.
 {{< /auto2-exo >}}
@@ -201,24 +197,20 @@ Le point $I(-2\,;\,1)$ est le milieu du segment $[AB]$, avec $A(3\,;\,-4)$.
 
 Déterminer les coordonnées de $B$.
 ---CORR---
-On part de la formule du milieu et on la retourne. Pour les abscisses :
+On part de la formule du milieu, on la retourne pour isoler la coordonnée de $B$, puis on remplace par les valeurs, dans le même calcul. Les abscisses sont en orange, les ordonnées en vert :
 
 $$\begin{aligned}
 \dfrac{x_A+x_B}{2} &= x_I \\
-x_A+x_B &= 2x_I \\
-x_B &= 2x_I-x_A
-\end{aligned}$$
-
-On applique aux deux coordonnées :
-
-$$\begin{aligned}
-x_B &= 2\times(-2)-3 \\
-&= -7 \\
-y_B &= 2\times 1-(-4) \\
+x_B &= 2\textcolor{#D36740}{x_I}-\textcolor{#D36740}{x_A} \\
+&= 2\times(\textcolor{#D36740}{-2})-\textcolor{#D36740}{3} \\
+&= -7 \\[6pt]
+\dfrac{y_A+y_B}{2} &= y_I \\
+y_B &= 2\textcolor{#5E9B4B}{y_I}-\textcolor{#5E9B4B}{y_A} \\
+&= 2\times\textcolor{#5E9B4B}{1}-(\textcolor{#5E9B4B}{-4}) \\
 &= 6
 \end{aligned}$$
 
-$$B\ {\color{#4A5D7A}(-7\,;\,6)}$$
+$$B\ \textcolor{#4A5D7A}{(-7\,;\,6)}$$
 
 Vérification : le milieu de $[AB]$ a pour abscisse $\dfrac{3+(-7)}{2}=-2$ et pour ordonnée $\dfrac{-4+6}{2}=1$.
 {{< /auto2-exo >}}

@@ -82,30 +82,17 @@ On donne l'arbre de probabilités ci-dessous.
 
 On sait que $P(A\cap C)=\dfrac{6}{25}$. Calculer $P_A(\overline{C})$.
 ---CORR---
-
-On déduit de l'arbre :
-
-$$\begin{aligned}
-P(A) &= 1-P(\overline{A}) \\
-&= 1-\dfrac{2}{5} \\
-&= \dfrac{3}{5}
-\end{aligned}$$
-
-Avec $P(A \cap C)=\dfrac{6}{25}$, on calcule :
-
-$$\begin{aligned}
-P_A(C) &= \dfrac{P(A \cap C)}{P(A)} \\
-&= \dfrac{\dfrac{6}{25}}{\dfrac{3}{5}} \\
-&= \dfrac{6}{25}\times\dfrac{5}{3} \\
-&= \dfrac{2}{5}
-\end{aligned}$$
-
-On obtient alors :
+On utilise $P_A(\overline{C})=1-P_A(C)$, avec $P_A(C)=\dfrac{P(A\cap C)}{P(A)}$. La probabilité $\textcolor{#D36740}{P(A)}$ se lit sur l'arbre à partir de $P(\overline{A})=\dfrac{2}{5}$. Tout tient dans le même calcul :
 
 $$\begin{aligned}
 P_A(\overline{C}) &= 1-P_A(C) \\
+&= 1-\dfrac{P(A\cap C)}{\textcolor{#D36740}{P(A)}} \\
+&= 1-\dfrac{\dfrac{6}{25}}{\textcolor{#D36740}{1-\dfrac{2}{5}}} \\
+&= 1-\dfrac{\dfrac{6}{25}}{\textcolor{#D36740}{\dfrac{3}{5}}} \\
+&= 1-\dfrac{6}{25}\times\dfrac{5}{3} \\
+&= 1-\dfrac{\textcolor{#5E9B4B}{15}\times 2}{\textcolor{#5E9B4B}{15}\times 5} \\
 &= 1-\dfrac{2}{5} \\
-&= \dfrac{3}{5}
+&= \boldsymbol{\dfrac{3}{5}}
 \end{aligned}$$
 {{< /auto1-exo >}}
 
@@ -194,34 +181,18 @@ On donne l'arbre de probabilités ci-dessous.
 
 On sait que $P(A\cap C)=\dfrac{21}{50}$. Calculer $P_A(\overline{C})$.
 ---CORR---
-On déduit de l'énoncé<br>
+On utilise $P_A(\overline{C})=1-P_A(C)$, avec $P_A(C)=\dfrac{P(A\cap C)}{P(A)}$. La probabilité $\textcolor{#D36740}{P(A)}$ se lit sur l'arbre à partir de $P(\overline{A})=\dfrac{2}{5}$. Tout tient dans le même calcul :
 
-$$
-\begin{aligned}
-P(A)&=1-P(\overline{A})\\
-&=1-\dfrac{2}{5}\\
-&=\dfrac{3}{5}.\end{aligned}
-$$
-
-Avec la donnée de $P(A \cap C)=\dfrac{21}{50}$ dans l'énoncé, on peut alors calculer : <br>
-
-$$
-\begin{aligned}
-P_A(C)&=\dfrac{P(A \cap C)}{P(A)}\\
-&=\dfrac{ \dfrac{21}{50}}{ \dfrac{3}{5}} \\
-&=\dfrac{21}{50} \times \dfrac{5}{3} \\
-&= \dfrac{7}{10}.
-\end{aligned}
-$$
-
-On sait alors que <br>
-
-$$
-\begin{aligned}
-P_A(\overline{C})&=1-P_A(C)\\
-&=1-\dfrac{7}{10}\\
-&=\dfrac{3}{10} .\end{aligned}
-$$
+$$\begin{aligned}
+P_A(\overline{C}) &= 1-P_A(C) \\
+&= 1-\dfrac{P(A\cap C)}{\textcolor{#D36740}{P(A)}} \\
+&= 1-\dfrac{\dfrac{21}{50}}{\textcolor{#D36740}{1-\dfrac{2}{5}}} \\
+&= 1-\dfrac{\dfrac{21}{50}}{\textcolor{#D36740}{\dfrac{3}{5}}} \\
+&= 1-\dfrac{21}{50}\times\dfrac{5}{3} \\
+&= 1-\dfrac{\textcolor{#5E9B4B}{15}\times 7}{\textcolor{#5E9B4B}{15}\times 10} \\
+&= 1-\dfrac{7}{10} \\
+&= \boldsymbol{\dfrac{3}{10}}
+\end{aligned}$$
 {{< /auto1-exo >}}
 
 </div>

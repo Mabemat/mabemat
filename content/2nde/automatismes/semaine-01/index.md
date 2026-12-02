@@ -39,14 +39,15 @@ Calculer :
 
 $$A=-3\times\Bigl((-2)^3+5\times(-2)\Bigr)$$
 ---CORR---
-On calcule d'abord ce qui est entre parenthèses, en respectant les priorités (la puissance avant la multiplication) :
+On calcule d'abord ce qui est entre parenthèses, en respectant les priorités (la puissance avant la multiplication). On garde tout dans le même calcul, en repérant en couleur la puissance et le produit :
 
-$$\begin{aligned}(-2)^3 &= (-2)\times(-2)\times(-2) \\
-&= -8 \\ \text{et}\quad 5\times(-2) &= -10\end{aligned}$$
-
-Donc :
-
-$$\begin{aligned}A &= -3\times\bigl(-8+(-10)\bigr) \\ &= -3\times(-18) \\ &= {\color{#4A5D7A}54}\end{aligned}$$
+$$\begin{aligned}
+A &= -3\times\Bigl(\textcolor{#D36740}{(-2)^3}+\textcolor{#5E9B4B}{5\times(-2)}\Bigr) \\
+&= -3\times\Bigl(\textcolor{#D36740}{(-2)\times(-2)\times(-2)}+\textcolor{#5E9B4B}{5\times(-2)}\Bigr) \\
+&= -3\times\bigl(\textcolor{#D36740}{-8}+(\textcolor{#5E9B4B}{-10})\bigr) \\
+&= -3\times(-18) \\
+&= \textcolor{#4A5D7A}{54}
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
@@ -56,19 +57,18 @@ Parmi les garçons, $\dfrac{1}{3}$ étudient l'allemand.
 
 Combien de garçons étudient l'allemand ?
 ---CORR---
-Nombre de filles :
+Le nombre de garçons est l'effectif total moins le nombre de filles, qui représentent $\dfrac{2}{5}$ des $30$ élèves. On prend ensuite $\dfrac{1}{3}$ de ces garçons. Tout tient dans un seul calcul, le nombre de filles est repéré en orange :
 
 $$\begin{aligned}
-\dfrac{2}{5}\times 30 &= \dfrac{2\times 30}{5} \\
-&= \dfrac{60}{5} \\
-&= 12
+N &= \dfrac{1}{3}\times\left(30-\textcolor{#D36740}{\dfrac{2}{5}\times 30}\right) \\
+&= \dfrac{1}{3}\times\left(30-\textcolor{#D36740}{\dfrac{2\times 30}{5}}\right) \\
+&= \dfrac{1}{3}\times\left(30-\textcolor{#D36740}{\dfrac{60}{5}}\right) \\
+&= \dfrac{1}{3}\times(30-\textcolor{#D36740}{12}) \\
+&= \dfrac{1}{3}\times 18 \\
+&= \textcolor{#4A5D7A}{6}
 \end{aligned}$$
 
-Il y a donc $30-12=18$ garçons dans la classe.
-
-Parmi eux, $\dfrac{1}{3}$ étudient l'allemand :
-
-$$\dfrac{1}{3}\times 18={\color{#4A5D7A}6}\ \text{garçons.}$$
+Il y a $12$ filles, donc $18$ garçons, dont $\textcolor{#4A5D7A}{6}$ étudient l'allemand.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
@@ -83,13 +83,10 @@ On considère $A=\dfrac{43}{1\,000}+\dfrac{351}{100}$. On a :
 ---CORR---
 On écrit chaque fraction sous forme décimale. Diviser par $1\,000$ décale la virgule de trois rangs, diviser par $100$ la décale de deux rangs :
 
-$$\dfrac{43}{1\,000}=0{,}043 \qquad\text{et}\qquad \dfrac{351}{100}=3{,}51$$
-
-Donc :
-
 $$\begin{aligned}
-A &= 0{,}043+3{,}51 \\
-&= {\color{#4A5D7A}3{,}553}
+A &= \textcolor{#D36740}{\dfrac{43}{1\,000}}+\textcolor{#5E9B4B}{\dfrac{351}{100}} \\
+&= \textcolor{#D36740}{0{,}043}+\textcolor{#5E9B4B}{3{,}51} \\
+&= \textcolor{#4A5D7A}{3{,}553}
 \end{aligned}$$
 
 <span class="rep">Réponse : A</span>
@@ -154,17 +151,14 @@ Calculer :
 
 $$A=-4\times\Bigl((-3)^2+7\times(-3)\Bigr)$$
 ---CORR---
-On calcule d'abord ce qui est entre parenthèses, en respectant les priorités (la puissance avant la multiplication) :
-
-$$\begin{aligned}(-3)^2 &= (-3)\times(-3) \\
-&= 9 \\ \text{et}\quad 7\times(-3) &= -21\end{aligned}$$
-
-Donc :
+On calcule d'abord ce qui est entre parenthèses, en respectant les priorités (la puissance avant la multiplication). On garde tout dans le même calcul, en repérant en couleur la puissance et le produit :
 
 $$\begin{aligned}
-A &= -4\times\bigl(9+(-21)\bigr) \\
+A &= -4\times\Bigl(\textcolor{#D36740}{(-3)^2}+\textcolor{#5E9B4B}{7\times(-3)}\Bigr) \\
+&= -4\times\Bigl(\textcolor{#D36740}{(-3)\times(-3)}+\textcolor{#5E9B4B}{7\times(-3)}\Bigr) \\
+&= -4\times\bigl(\textcolor{#D36740}{9}+(\textcolor{#5E9B4B}{-21})\bigr) \\
 &= -4\times(-12) \\
-&= {\color{#4A5D7A}48}
+&= \textcolor{#4A5D7A}{48}
 \end{aligned}$$
 {{< /auto2-exo >}}
 
@@ -175,19 +169,18 @@ Parmi les garçons, $\dfrac{1}{4}$ étudient l'allemand.
 
 Combien de garçons étudient l'allemand ?
 ---CORR---
-Nombre de filles :
+Le nombre de garçons est l'effectif total moins le nombre de filles, qui représentent $\dfrac{3}{7}$ des $28$ élèves. On prend ensuite $\dfrac{1}{4}$ de ces garçons. Tout tient dans un seul calcul, le nombre de filles est repéré en orange :
 
 $$\begin{aligned}
-\dfrac{3}{7}\times 28 &= \dfrac{3\times 28}{7} \\
-&= \dfrac{84}{7} \\
-&= 12
+N &= \dfrac{1}{4}\times\left(28-\textcolor{#D36740}{\dfrac{3}{7}\times 28}\right) \\
+&= \dfrac{1}{4}\times\left(28-\textcolor{#D36740}{\dfrac{3\times 28}{7}}\right) \\
+&= \dfrac{1}{4}\times\left(28-\textcolor{#D36740}{\dfrac{84}{7}}\right) \\
+&= \dfrac{1}{4}\times(28-\textcolor{#D36740}{12}) \\
+&= \dfrac{1}{4}\times 16 \\
+&= \textcolor{#4A5D7A}{4}
 \end{aligned}$$
 
-Il y a donc $28-12=16$ garçons dans la classe.
-
-Parmi eux, $\dfrac{1}{4}$ étudient l'allemand :
-
-$$\dfrac{1}{4}\times 16={\color{#4A5D7A}4}\ \text{garçons.}$$
+Il y a $12$ filles, donc $16$ garçons, dont $\textcolor{#4A5D7A}{4}$ étudient l'allemand.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
@@ -202,13 +195,10 @@ On considère $A=\dfrac{57}{1\,000}+\dfrac{264}{100}$. On a :
 ---CORR---
 On écrit chaque fraction sous forme décimale. Diviser par $1\,000$ décale la virgule de trois rangs, diviser par $100$ la décale de deux rangs :
 
-$$\dfrac{57}{1\,000}=0{,}057 \qquad\text{et}\qquad \dfrac{264}{100}=2{,}64$$
-
-Donc :
-
 $$\begin{aligned}
-A &= 0{,}057+2{,}64 \\
-&= {\color{#4A5D7A}2{,}697}
+A &= \textcolor{#D36740}{\dfrac{57}{1\,000}}+\textcolor{#5E9B4B}{\dfrac{264}{100}} \\
+&= \textcolor{#D36740}{0{,}057}+\textcolor{#5E9B4B}{2{,}64} \\
+&= \textcolor{#4A5D7A}{2{,}697}
 \end{aligned}$$
 
 <span class="rep">Réponse : B</span>

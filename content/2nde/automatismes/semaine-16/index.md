@@ -12,33 +12,18 @@ weight: 16
 
 $$A=\dfrac{2^{7}\times 2^{-3}}{2^{-2}}$$
 ---CORR---
-On utilise deux règles : pour un produit de puissances de même base, on additionne les exposants ; pour un quotient, on les soustrait.
-
-Au numérateur :
+On utilise deux règles : pour un produit de puissances de même base, on additionne les exposants (en orange) ; pour un quotient, on les soustrait (en vert).
 
 $$\begin{aligned}
-2^{7}\times 2^{-3} &= 2^{7+(-3)} \\
-&= 2^{4}
+A &= \dfrac{2^{7}\times 2^{-3}}{2^{-2}} \\
+&= \dfrac{2^{\textcolor{#D36740}{7+(-3)}}}{2^{-2}} \\
+&= \dfrac{2^{4}}{2^{-2}} \\
+&= 2^{\textcolor{#5E9B4B}{4-(-2)}} \\
+&= 2^{\textcolor{#5E9B4B}{4+2}} \\
+&= \textcolor{#4A5D7A}{2^{6}}
 \end{aligned}$$
 
-Puis le quotient :
-
-$$\begin{aligned}
-A &= \dfrac{2^{4}}{2^{-2}} \\
-&= 2^{4-(-2)} \\
-&= 2^{4+2} \\
-&= {\color{#4A5D7A}2^{6}}
-\end{aligned}$$
-
-Attention à la double soustraction :
-
-$$\begin{aligned}
-4-(-2) &= 4+2 \\
-&= 6
-\end{aligned}$$
-
-On peut vérifier : $2^6=64$.
-
+Attention à la double soustraction : $4-(-2)=4+2$. On peut vérifier : $2^6=64$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
@@ -77,26 +62,15 @@ Calculer et donner le résultat en écriture scientifique :
 
 $$B=\dfrac{6\times 10^{5}\times 4\times 10^{-8}}{3\times 10^{-2}}$$
 ---CORR---
-On sépare les nombres et les puissances de dix.
-
-Pour les nombres :
+On regroupe les nombres (en orange) et les puissances de dix (en vert), puis on calcule les deux parties dans le même calcul :
 
 $$\begin{aligned}
-\dfrac{6\times 4}{3} &= \dfrac{24}{3} \\
-&= 8
+B &= \textcolor{#D36740}{\dfrac{6\times 4}{3}}\times\textcolor{#5E9B4B}{\dfrac{10^{5}\times 10^{-8}}{10^{-2}}} \\
+&= \textcolor{#D36740}{\dfrac{24}{3}}\times\textcolor{#5E9B4B}{\dfrac{10^{5+(-8)}}{10^{-2}}} \\
+&= \textcolor{#D36740}{8}\times\textcolor{#5E9B4B}{\dfrac{10^{-3}}{10^{-2}}} \\
+&= \textcolor{#D36740}{8}\times\textcolor{#5E9B4B}{10^{-3-(-2)}} \\
+&= \textcolor{#4A5D7A}{8\times 10^{-1}}
 \end{aligned}$$
-
-Pour les puissances de dix :
-
-$$\begin{aligned}
-\dfrac{10^{5}\times 10^{-8}}{10^{-2}} &= \dfrac{10^{-3}}{10^{-2}} \\
-&= 10^{-3-(-2)} \\
-&= 10^{-1}
-\end{aligned}$$
-
-D'où :
-
-$$B={\color{#4A5D7A}8\times 10^{-1}}$$
 
 Le nombre $8$ vérifie bien $1\leqslant 8<10$ : c'est donc l'écriture scientifique. On peut vérifier : $B=0{,}8$.
 {{< /auto2-exo >}}
@@ -115,9 +89,10 @@ x &= 3
 
 Le coefficient directeur $5$ est positif, donc $f$ est croissante : négative avant sa racine, positive après.
 
-| $x$ | $-\infty$ | | $3$ | | $+\infty$ |
-|---|---|---|---|---|---|
-| signe de $f(x)$ | | $-$ | $0$ | $+$ | |
+{{< tableau >}}
+x : -\infty 3 +\infty
+f(x) : - 0 +
+{{< /tableau >}}
 
 $$\begin{aligned}{\color{#4A5D7A}f(x)<0} &\ {\color{#4A5D7A}\text{sur}\ \left]-\infty\,;\,3\right[} \\ {\color{#4A5D7A}f(x)>0} &\ {\color{#4A5D7A}\text{sur}\ \left]3\,;\,+\infty\right[}\end{aligned}$$
 {{< /auto2-exo >}}
@@ -132,22 +107,16 @@ On considère le nombre $N=\dfrac{10^{6}}{5^{3}}$. On a :
 <span><strong>D.</strong> $N=8\times 10^{3}$</span>
 </div>
 ---CORR---
-On décompose $10$ en produit de facteurs premiers pour faire apparaître le $5$ du dénominateur :
+On décompose $10=\textcolor{#D36740}{2}\times\textcolor{#5E9B4B}{5}$ pour faire apparaître le $\textcolor{#5E9B4B}{5}$ du dénominateur, on simplifie, puis on regroupe $\textcolor{#D36740}{2^3}$ avec $\textcolor{#5E9B4B}{5^3}$ pour reformer une puissance de dix :
 
 $$\begin{aligned}
-10^{6} &= (2\times 5)^{6} \\
-&= 2^{6}\times 5^{6}
-\end{aligned}$$
-
-On simplifie. On regroupe ensuite $2^3$ avec $5^3$ pour reformer une puissance de dix :
-
-$$\begin{aligned}
-N &= \dfrac{2^{6}\times 5^{6}}{5^{3}} \\
-&= 2^{6}\times 5^{6-3} \\
-&= 2^{6}\times 5^{3} \\
-&= 2^{3}\times 2^{3}\times 5^{3} \\
-&= 8\times(2\times 5)^{3} \\
-&= {\color{#4A5D7A}8\times 10^{3}}
+N &= \dfrac{10^{6}}{5^{3}} \\
+&= \dfrac{(\textcolor{#D36740}{2}\times\textcolor{#5E9B4B}{5})^{6}}{\textcolor{#5E9B4B}{5}^{3}} \\
+&= \dfrac{\textcolor{#D36740}{2^{6}}\times\textcolor{#5E9B4B}{5^{6}}}{\textcolor{#5E9B4B}{5^{3}}} \\
+&= \textcolor{#D36740}{2^{6}}\times\textcolor{#5E9B4B}{5^{6-3}} \\
+&= \textcolor{#D36740}{2^{3}}\times\textcolor{#D36740}{2^{3}}\times\textcolor{#5E9B4B}{5^{3}} \\
+&= 8\times(\textcolor{#D36740}{2}\times\textcolor{#5E9B4B}{5})^{3} \\
+&= \textcolor{#4A5D7A}{8\times 10^{3}}
 \end{aligned}$$
 
 On peut vérifier : $\dfrac{1\,000\,000}{125}=8\,000$.
@@ -185,33 +154,18 @@ La réponse A donne la hausse seule ($15\,\%$ de $40$), sans l'ajouter au prix d
 
 $$A=\dfrac{3^{8}\times 3^{-5}}{3^{-1}}$$
 ---CORR---
-On utilise deux règles : pour un produit de puissances de même base, on additionne les exposants ; pour un quotient, on les soustrait.
-
-Au numérateur :
+On utilise deux règles : pour un produit de puissances de même base, on additionne les exposants (en orange) ; pour un quotient, on les soustrait (en vert).
 
 $$\begin{aligned}
-3^{8}\times 3^{-5} &= 3^{8+(-5)} \\
-&= 3^{3}
+A &= \dfrac{3^{8}\times 3^{-5}}{3^{-1}} \\
+&= \dfrac{3^{\textcolor{#D36740}{8+(-5)}}}{3^{-1}} \\
+&= \dfrac{3^{3}}{3^{-1}} \\
+&= 3^{\textcolor{#5E9B4B}{3-(-1)}} \\
+&= 3^{\textcolor{#5E9B4B}{3+1}} \\
+&= \textcolor{#4A5D7A}{3^{4}}
 \end{aligned}$$
 
-Puis le quotient :
-
-$$\begin{aligned}
-A &= \dfrac{3^{3}}{3^{-1}} \\
-&= 3^{3-(-1)} \\
-&= 3^{3+1} \\
-&= {\color{#4A5D7A}3^{4}}
-\end{aligned}$$
-
-Attention à la double soustraction :
-
-$$\begin{aligned}
-3-(-1) &= 3+1 \\
-&= 4
-\end{aligned}$$
-
-On peut vérifier : $3^4=81$.
-
+Attention à la double soustraction : $3-(-1)=3+1$. On peut vérifier : $3^4=81$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
@@ -250,26 +204,15 @@ Calculer et donner le résultat en écriture scientifique :
 
 $$B=\dfrac{8\times 10^{7}\times 3\times 10^{-9}}{4\times 10^{-3}}$$
 ---CORR---
-On sépare les nombres et les puissances de dix.
-
-Pour les nombres :
+On regroupe les nombres (en orange) et les puissances de dix (en vert), puis on calcule les deux parties dans le même calcul :
 
 $$\begin{aligned}
-\dfrac{8\times 3}{4} &= \dfrac{24}{4} \\
-&= 6
+B &= \textcolor{#D36740}{\dfrac{8\times 3}{4}}\times\textcolor{#5E9B4B}{\dfrac{10^{7}\times 10^{-9}}{10^{-3}}} \\
+&= \textcolor{#D36740}{\dfrac{24}{4}}\times\textcolor{#5E9B4B}{\dfrac{10^{7+(-9)}}{10^{-3}}} \\
+&= \textcolor{#D36740}{6}\times\textcolor{#5E9B4B}{\dfrac{10^{-2}}{10^{-3}}} \\
+&= \textcolor{#D36740}{6}\times\textcolor{#5E9B4B}{10^{-2-(-3)}} \\
+&= \textcolor{#4A5D7A}{6\times 10^{1}}
 \end{aligned}$$
-
-Pour les puissances de dix :
-
-$$\begin{aligned}
-\dfrac{10^{7}\times 10^{-9}}{10^{-3}} &= \dfrac{10^{-2}}{10^{-3}} \\
-&= 10^{-2-(-3)} \\
-&= 10^{1}
-\end{aligned}$$
-
-D'où :
-
-$$B={\color{#4A5D7A}6\times 10^{1}}$$
 
 Le nombre $6$ vérifie bien $1\leqslant 6<10$ : c'est donc l'écriture scientifique. On peut vérifier : $B=60$.
 {{< /auto2-exo >}}
@@ -288,9 +231,10 @@ x &= 4
 
 Le coefficient directeur $6$ est positif, donc $f$ est croissante : négative avant sa racine, positive après.
 
-| $x$ | $-\infty$ | | $4$ | | $+\infty$ |
-|---|---|---|---|---|---|
-| signe de $f(x)$ | | $-$ | $0$ | $+$ | |
+{{< tableau >}}
+x : -\infty 4 +\infty
+f(x) : - 0 +
+{{< /tableau >}}
 
 $$\begin{aligned}{\color{#4A5D7A}f(x)<0} &\ {\color{#4A5D7A}\text{sur}\ \left]-\infty\,;\,4\right[} \\ {\color{#4A5D7A}f(x)>0} &\ {\color{#4A5D7A}\text{sur}\ \left]4\,;\,+\infty\right[}\end{aligned}$$
 {{< /auto2-exo >}}
@@ -305,21 +249,16 @@ On considère le nombre $N=\dfrac{10^{5}}{2^{3}}$. On a :
 <span><strong>D.</strong> $N=\dfrac{1}{2^{2}}$</span>
 </div>
 ---CORR---
-On décompose $10$ en produit de facteurs premiers pour faire apparaître le $2$ du dénominateur :
+On décompose $10=\textcolor{#D36740}{2}\times\textcolor{#5E9B4B}{5}$ pour faire apparaître le $\textcolor{#D36740}{2}$ du dénominateur, on simplifie, puis on écrit le résultat en écriture scientifique :
 
 $$\begin{aligned}
-10^{5} &= (2\times 5)^{5} \\
-&= 2^{5}\times 5^{5}
-\end{aligned}$$
-
-On simplifie, puis on écrit le résultat en écriture scientifique :
-
-$$\begin{aligned}
-N &= \dfrac{2^{5}\times 5^{5}}{2^{3}} \\
-&= 2^{5-3}\times 5^{5} \\
+N &= \dfrac{10^{5}}{2^{3}} \\
+&= \dfrac{(\textcolor{#D36740}{2}\times\textcolor{#5E9B4B}{5})^{5}}{\textcolor{#D36740}{2}^{3}} \\
+&= \dfrac{\textcolor{#D36740}{2^{5}}\times\textcolor{#5E9B4B}{5^{5}}}{\textcolor{#D36740}{2^{3}}} \\
+&= \textcolor{#D36740}{2^{5-3}}\times\textcolor{#5E9B4B}{5^{5}} \\
 &= 4\times 3\,125 \\
 &= 12\,500 \\
-&= {\color{#4A5D7A}1{,}25\times 10^{4}}
+&= \textcolor{#4A5D7A}{1{,}25\times 10^{4}}
 \end{aligned}$$
 
 La réponse C est le résultat divisé par mille : l'ordre de grandeur ne colle pas.

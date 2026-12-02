@@ -41,7 +41,11 @@ La fonction est croissante puis décroissante.
 
 Elle atteint un maximum en $x=1$.
 
-<img src="graphe_f05_2_corr.svg" alt="Graphe" style="display:block;margin:1rem auto;max-width:360px">
+{{< tableau >}}
+x : -3 1 6
+f(x) : -3 / 2 \ -2
+{{< /tableau >}}
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="04" >}}
@@ -51,7 +55,6 @@ Calculer l'image de $-\dfrac{3}{5}$ par $f$.
 ---CORR---
 On remplace $x$ par $-\dfrac{3}{5}$ dans l'expression de $f$ :
 
-
 $$\begin{aligned}
 f\left(-\dfrac{3}{5}\right)&=-2\times \left(-\dfrac{3}{5}\right)^2-4\times \left(-\dfrac{3}{5}\right)-1\\
 &=-2\times\dfrac{9}{25}+\dfrac{12}{5}-1\\
@@ -59,7 +62,6 @@ f\left(-\dfrac{3}{5}\right)&=-2\times \left(-\dfrac{3}{5}\right)^2-4\times \left
 &=\dfrac{-18+60-25}{25}\\
 &=\dfrac{17}{25}
 \end{aligned}$$
-
 
 L'image de $-\dfrac{3}{5}$ par la fonction $f$ est : $\boldsymbol{\dfrac{17}{25}}$.
 {{< /auto1-exo >}}
@@ -120,7 +122,12 @@ Dresser le tableau de variations de $f$.
 La fonction $f$ est définie sur $[-5\,;\,4]$.<br>
 La fonction est décroissante puis croissante.<br>
 Elle atteint un minimum en $x=-1$.<br>
-<img src="corr_f05_2_devoir.svg" alt="Correction" style="display:block;margin:0.8rem auto;max-width:480px">
+
+{{< tableau >}}
+x : -5 -1 4
+f(x) : 3 \ -2 / 2
+{{< /tableau >}}
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="04" >}}

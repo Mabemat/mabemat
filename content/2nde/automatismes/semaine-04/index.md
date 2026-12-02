@@ -36,19 +36,15 @@ Factoriser :
 
 $$B=9x^2-30x+25$$
 ---CORR---
-Trois termes, dont deux sont des carrés : on cherche l'identité remarquable $a^2-2ab+b^2=(a-b)^2$.
+Trois termes, dont deux sont des carrés : on cherche l'identité remarquable $a^2-2ab+b^2=(a-b)^2$, avec $\textcolor{#D36740}{a=3x}$ et $\textcolor{#5E9B4B}{b=5}$. On fait apparaître les carrés et le double produit dans le même calcul :
 
-On écrit les carrés :
+$$\begin{aligned}
+B &= 9x^2-30x+25 \\
+&= {\textcolor{#D36740}{(3x)}}^2-2\times\textcolor{#D36740}{3x}\times\textcolor{#5E9B4B}{5}+{\textcolor{#5E9B4B}{5}}^2 \\
+&= \textcolor{#4A5D7A}{(3x-5)^2}
+\end{aligned}$$
 
-$$9x^2=(3x)^2 \qquad\text{et}\qquad 25=5^2$$
-
-On vérifie le double produit :
-
-$$2\times 3x\times 5=30x$$
-
-C'est bien le terme du milieu, au signe près. Donc, avec $a=3x$ et $b=5$ :
-
-$$B={\color{#4A5D7A}(3x-5)^2}$$
+Le double produit $2\times 3x\times 5=30x$ est bien le terme du milieu, au signe près.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
@@ -56,19 +52,14 @@ Soit $x$ un réel non nul. Écrire sous la forme d'un seul quotient :
 
 $$C=\dfrac{3}{x}+\dfrac{x-2}{2x}$$
 ---CORR---
-Le dénominateur commun est $2x$. On transforme la première fraction :
+Le dénominateur commun est $2x$. On transforme la première fraction (en orange) puis on additionne les numérateurs, dans le même calcul :
 
 $$\begin{aligned}
-\dfrac{3}{x} &= \dfrac{3{\color{#4A5D7A}\boldsymbol{\times 2}}}{x{\color{#4A5D7A}\boldsymbol{\times 2}}} \\
-&= \dfrac{6}{2x}
-\end{aligned}$$
-
-On additionne les deux numérateurs :
-
-$$\begin{aligned}
-C &= \dfrac{6}{2x}+\dfrac{x-2}{2x} \\
-&= \dfrac{6+x-2}{2x} \\
-&= {\color{#4A5D7A}\dfrac{x+4}{2x}}
+C &= \textcolor{#D36740}{\dfrac{3}{x}}+\dfrac{x-2}{2x} \\
+&= \textcolor{#D36740}{\dfrac{3\times 2}{x\times 2}}+\dfrac{x-2}{2x} \\
+&= \textcolor{#D36740}{\dfrac{6}{2x}}+\dfrac{x-2}{2x} \\
+&= \dfrac{\textcolor{#D36740}{6}+x-2}{2x} \\
+&= \textcolor{#4A5D7A}{\dfrac{x+4}{2x}}
 \end{aligned}$$
 {{< /auto2-exo >}}
 
@@ -98,16 +89,13 @@ Une simplification de $6x-\dfrac{x}{6}$ est :
 <span><strong>D.</strong> $\dfrac{5}{6}x$</span>
 </div>
 ---CORR---
-Les deux termes contiennent $x$ : il s'agit d'une soustraction de fractions de dénominateur $6$.
-
-$$6x=\dfrac{36x}{6}$$
-
-Donc :
+Les deux termes contiennent $x$ : il s'agit d'une soustraction de fractions de dénominateur $6$. On écrit $\textcolor{#D36740}{6x}$ sur $6$ dans le même calcul :
 
 $$\begin{aligned}
-6x-\dfrac{x}{6} &= \dfrac{36x}{6}-\dfrac{x}{6} \\
-&= \dfrac{36x-x}{6} \\
-&= {\color{#4A5D7A}\dfrac{35}{6}x}
+6x-\dfrac{x}{6} &= \textcolor{#D36740}{\dfrac{6x\times 6}{6}}-\dfrac{x}{6} \\
+&= \textcolor{#D36740}{\dfrac{36x}{6}}-\dfrac{x}{6} \\
+&= \dfrac{\textcolor{#D36740}{36x}-x}{6} \\
+&= \textcolor{#4A5D7A}{\dfrac{35}{6}x}
 \end{aligned}$$
 
 <span class="rep">Réponse : C</span>
@@ -123,13 +111,15 @@ On donne la relation $7a+4y=3$. On cherche à isoler $a$. On a :
 <span><strong>D.</strong> $a=\dfrac{3-4y}{7}$</span>
 </div>
 ---CORR---
-On isole d'abord le terme contenant $a$, en retranchant $4y$ dans chaque membre :
+On isole d'abord le terme contenant $a$, en retranchant $4y$ dans chaque membre, puis on divise chaque membre par $7$ :
 
-$$7a=3-4y$$
+$$\begin{aligned}
+7a+4y &= 3 \\
+7a &= 3-4y \\
+a &= \textcolor{#4A5D7A}{\dfrac{3-4y}{7}}
+\end{aligned}$$
 
-On divise ensuite chaque membre par $7$. Attention : c'est **tout** le membre de droite qui est divisé par $7$, d'où la barre de fraction qui englobe les deux termes.
-
-$$a={\color{#4A5D7A}\dfrac{3-4y}{7}}$$
+Attention : c'est **tout** le membre de droite qui est divisé par $7$, d'où la barre de fraction qui englobe les deux termes.
 
 <span class="rep">Réponse : D</span>
 {{< /auto2-exo >}}
@@ -167,19 +157,15 @@ Factoriser :
 
 $$B=4x^2+28x+49$$
 ---CORR---
-Trois termes, dont deux sont des carrés : on cherche l'identité remarquable $a^2+2ab+b^2=(a+b)^2$.
+Trois termes, dont deux sont des carrés : on cherche l'identité remarquable $a^2+2ab+b^2=(a+b)^2$, avec $\textcolor{#D36740}{a=2x}$ et $\textcolor{#5E9B4B}{b=7}$. On fait apparaître les carrés et le double produit dans le même calcul :
 
-On écrit les carrés :
+$$\begin{aligned}
+B &= 4x^2+28x+49 \\
+&= {\textcolor{#D36740}{(2x)}}^2+2\times\textcolor{#D36740}{2x}\times\textcolor{#5E9B4B}{7}+{\textcolor{#5E9B4B}{7}}^2 \\
+&= \textcolor{#4A5D7A}{(2x+7)^2}
+\end{aligned}$$
 
-$$4x^2=(2x)^2 \qquad\text{et}\qquad 49=7^2$$
-
-On vérifie le double produit :
-
-$$2\times 2x\times 7=28x$$
-
-C'est bien le terme du milieu. Donc, avec $a=2x$ et $b=7$ :
-
-$$B={\color{#4A5D7A}(2x+7)^2}$$
+Le double produit $2\times 2x\times 7=28x$ est bien le terme du milieu.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
@@ -187,19 +173,14 @@ Soit $x$ un réel non nul. Écrire sous la forme d'un seul quotient :
 
 $$C=\dfrac{5}{x}+\dfrac{x+3}{3x}$$
 ---CORR---
-Le dénominateur commun est $3x$. On transforme la première fraction :
+Le dénominateur commun est $3x$. On transforme la première fraction (en orange) puis on additionne les numérateurs, dans le même calcul :
 
 $$\begin{aligned}
-\dfrac{5}{x} &= \dfrac{5{\color{#4A5D7A}\boldsymbol{\times 3}}}{x{\color{#4A5D7A}\boldsymbol{\times 3}}} \\
-&= \dfrac{15}{3x}
-\end{aligned}$$
-
-On additionne les deux numérateurs :
-
-$$\begin{aligned}
-C &= \dfrac{15}{3x}+\dfrac{x+3}{3x} \\
-&= \dfrac{15+x+3}{3x} \\
-&= {\color{#4A5D7A}\dfrac{x+18}{3x}}
+C &= \textcolor{#D36740}{\dfrac{5}{x}}+\dfrac{x+3}{3x} \\
+&= \textcolor{#D36740}{\dfrac{5\times 3}{x\times 3}}+\dfrac{x+3}{3x} \\
+&= \textcolor{#D36740}{\dfrac{15}{3x}}+\dfrac{x+3}{3x} \\
+&= \dfrac{\textcolor{#D36740}{15}+x+3}{3x} \\
+&= \textcolor{#4A5D7A}{\dfrac{x+18}{3x}}
 \end{aligned}$$
 {{< /auto2-exo >}}
 
@@ -229,13 +210,14 @@ Une simplification de $10x-\dfrac{x}{10}$ est :
 <span><strong>D.</strong> $-\dfrac{99}{10}x$</span>
 </div>
 ---CORR---
-Les deux termes contiennent $x$ : il s'agit d'une soustraction de fractions de dénominateur $10$.
+Les deux termes contiennent $x$ : il s'agit d'une soustraction de fractions de dénominateur $10$. On écrit $\textcolor{#D36740}{10x}$ sur $10$ dans le même calcul :
 
-$$10x=\dfrac{100x}{10}$$
-
-Donc :
-
-$$\begin{aligned}10x-\dfrac{x}{10} &= \dfrac{100x}{10}-\dfrac{x}{10} \\ &= \dfrac{100x-x}{10} \\ &= {\color{#4A5D7A}\dfrac{99}{10}x}\end{aligned}$$
+$$\begin{aligned}
+10x-\dfrac{x}{10} &= \textcolor{#D36740}{\dfrac{10x\times 10}{10}}-\dfrac{x}{10} \\
+&= \textcolor{#D36740}{\dfrac{100x}{10}}-\dfrac{x}{10} \\
+&= \dfrac{\textcolor{#D36740}{100x}-x}{10} \\
+&= \textcolor{#4A5D7A}{\dfrac{99}{10}x}
+\end{aligned}$$
 
 <span class="rep">Réponse : A</span>
 {{< /auto2-exo >}}
@@ -250,13 +232,15 @@ On donne la relation $5x-3c=2$. On cherche à isoler $x$. On a :
 <span><strong>D.</strong> $x=2+3c$</span>
 </div>
 ---CORR---
-On isole d'abord le terme contenant $x$, en ajoutant $3c$ dans chaque membre :
+On isole d'abord le terme contenant $x$, en ajoutant $3c$ dans chaque membre, puis on divise chaque membre par $5$ :
 
-$$5x=2+3c$$
+$$\begin{aligned}
+5x-3c &= 2 \\
+5x &= 2+3c \\
+x &= \textcolor{#4A5D7A}{\dfrac{2+3c}{5}}
+\end{aligned}$$
 
-On divise ensuite chaque membre par $5$. Attention : c'est **tout** le membre de droite qui est divisé par $5$, d'où la barre de fraction qui englobe les deux termes.
-
-$$x={\color{#4A5D7A}\dfrac{2+3c}{5}}$$
+Attention : c'est **tout** le membre de droite qui est divisé par $5$, d'où la barre de fraction qui englobe les deux termes.
 
 <span class="rep">Réponse : B</span>
 {{< /auto2-exo >}}

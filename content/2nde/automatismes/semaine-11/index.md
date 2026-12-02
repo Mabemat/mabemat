@@ -16,6 +16,8 @@ Lire graphiquement $f(-3)$ et $f(2)$.
 ---CORR---
 Pour lire une image, on part de la valeur sur l'axe des abscisses, on monte (ou on descend) jusqu'à la courbe, puis on lit la hauteur sur l'axe des ordonnées.
 
+<img src="/mabemat/images/automatismes/2nde/s11-q01-corr.svg" alt="Lecture des images de -3 et de 2" style="display:block;margin:1rem auto;width:100%;max-width:420px;">
+
 Pour $x=-3$, la courbe passe par le point $(-3\,;\,0)$ :
 
 $$f(-3)={\color{#4A5D7A}0}$$
@@ -28,7 +30,9 @@ $$f(2)={\color{#4A5D7A}2}$$
 {{< auto2-exo numero="02" >}}
 Avec la courbe de la question précédente, résoudre graphiquement l'équation $f(x)=2$.
 ---CORR---
-Résoudre $f(x)=2$, c'est chercher tous les points de la courbe situés à la hauteur $2$. On trace donc mentalement la droite horizontale d'équation $y=2$ et on repère ses points d'intersection avec la courbe.
+Résoudre $f(x)=2$, c'est chercher tous les points de la courbe situés à la hauteur $2$. On trace donc la droite horizontale d'équation $y=2$ et on repère ses points d'intersection avec la courbe.
+
+<img src="/mabemat/images/automatismes/2nde/s11-q02-corr.svg" alt="Droite y = 2 et solutions" style="display:block;margin:1rem auto;width:100%;max-width:420px;">
 
 Cette droite coupe la courbe en trois points, d'abscisses $-4$, $2$ et $4$.
 
@@ -45,6 +49,8 @@ Toujours avec la même courbe :
 **b.** Donner l'intervalle sur lequel $f$ est croissante.
 ---CORR---
 **a.** Le maximum est la plus grande hauteur atteinte par la courbe. Le point le plus haut est le sommet de coordonnées $(3\,;\,4)$.
+
+<img src="/mabemat/images/automatismes/2nde/s11-q03-corr.svg" alt="Maximum et partie croissante" style="display:block;margin:1rem auto;width:100%;max-width:420px;">
 
 Le maximum de $f$ vaut ${\color{#4A5D7A}4}$, atteint pour $x={\color{#4A5D7A}3}$.
 
@@ -137,6 +143,8 @@ Lire graphiquement $f(-1)$ et $f(3)$.
 ---CORR---
 Pour lire une image, on part de la valeur sur l'axe des abscisses, on monte (ou on descend) jusqu'à la courbe, puis on lit la hauteur sur l'axe des ordonnées.
 
+<img src="/mabemat/images/automatismes/2nde/s11d-q01-corr.svg" alt="Lecture des images de -1 et de 3" style="display:block;margin:1rem auto;width:100%;max-width:420px;">
+
 Pour $x=-1$, la courbe passe par le point $(-1\,;\,2)$ :
 
 $$f(-1)={\color{#4A5D7A}2}$$
@@ -149,7 +157,9 @@ $$f(3)={\color{#4A5D7A}4}$$
 {{< auto2-exo numero="02" >}}
 Avec la courbe de la question précédente, résoudre graphiquement l'équation $f(x)=4$.
 ---CORR---
-Résoudre $f(x)=4$, c'est chercher tous les points de la courbe situés à la hauteur $4$. On trace donc mentalement la droite horizontale d'équation $y=4$ et on repère ses points d'intersection avec la courbe.
+Résoudre $f(x)=4$, c'est chercher tous les points de la courbe situés à la hauteur $4$. On trace donc la droite horizontale d'équation $y=4$ et on repère ses points d'intersection avec la courbe.
+
+<img src="/mabemat/images/automatismes/2nde/s11d-q02-corr.svg" alt="Droite y = 4 et solutions" style="display:block;margin:1rem auto;width:100%;max-width:420px;">
 
 Cette droite coupe la courbe en trois points, d'abscisses $-4$, $1$ et $3$.
 
@@ -166,6 +176,8 @@ Toujours avec la même courbe :
 **b.** Donner l'intervalle sur lequel $f$ est croissante.
 ---CORR---
 **a.** Le maximum est la plus grande hauteur atteinte par la courbe. Le point le plus haut est le sommet de coordonnées $(2\,;\,6)$.
+
+<img src="/mabemat/images/automatismes/2nde/s11d-q03-corr.svg" alt="Maximum et partie croissante" style="display:block;margin:1rem auto;width:100%;max-width:420px;">
 
 Le maximum de $f$ vaut ${\color{#4A5D7A}6}$, atteint pour $x={\color{#4A5D7A}2}$.
 

@@ -16,6 +16,8 @@ Résoudre graphiquement l'inéquation $f(x)\leqslant 0$.
 ---CORR---
 Résoudre $f(x)\leqslant 0$, c'est chercher les abscisses des points de la courbe situés **sur ou en dessous** de l'axe des abscisses.
 
+<img src="/mabemat/images/automatismes/2nde/s12-q01-corr.svg" alt="Partie de la courbe sous l'axe des abscisses" style="display:block;margin:1rem auto;width:100%;max-width:420px;">
+
 On repère d'abord les points où la courbe coupe cet axe : ils ont pour abscisses $-3$, $1$ et $3$.
 
 La courbe est en dessous de l'axe entre $-4$ et $-3$, puis entre $1$ et $3$. Ailleurs, elle est au-dessus. Comme l'inégalité est large, les valeurs qui annulent $f$ sont incluses.
@@ -28,7 +30,9 @@ L'ensemble solution est fait d'abscisses, pas de hauteurs.
 {{< auto2-exo numero="02" >}}
 Avec la même courbe, combien l'équation $f(x)=1$ a-t-elle de solutions ?
 ---CORR---
-On trace mentalement la droite horizontale d'équation $y=1$ et on compte ses points d'intersection avec la courbe.
+On trace la droite horizontale d'équation $y=1$ et on compte ses points d'intersection avec la courbe.
+
+<img src="/mabemat/images/automatismes/2nde/s12-q02-corr.svg" alt="Droite y = 1 et ses trois intersections" style="display:block;margin:1rem auto;width:100%;max-width:420px;">
 
 Cette droite rencontre la courbe une fois sur la partie montante de gauche, une fois sur la partie descendante qui suit le sommet, et une fois sur la partie montante de droite.
 
@@ -42,6 +46,8 @@ Toujours avec la même courbe, dresser le tableau de variations de $f$ sur $[-4\
 ---CORR---
 On parcourt la courbe de gauche à droite et on repère les endroits où elle change de sens.
 
+<img src="/mabemat/images/automatismes/2nde/s12-q03-corr.svg" alt="Parties croissantes et décroissante" style="display:block;margin:1rem auto;width:100%;max-width:420px;">
+
 Elle monte de $x=-4$ jusqu'à $x=-1$, où elle atteint son point le plus haut, à la hauteur $2$.
 
 Elle descend ensuite de $x=-1$ jusqu'à $x=2$, où elle atteint son point le plus bas, à la hauteur $-1$.
@@ -50,10 +56,10 @@ Elle remonte enfin de $x=2$ jusqu'à $x=4$, où elle vaut $2$.
 
 Aux deux bords : $f(-4)=-2$ et $f(4)=2$.
 
-$$\begin{array}{cccccccc}
-x & -4 & & -1 & & 2 & & 4 \\ \hline
-f(x) & -2 & \nearrow & 2 & \searrow & -1 & \nearrow & 2
-\end{array}$$
+{{< tableau >}}
+x : -4 -1 2 4
+f(x) : -2 / 2 \ -1 / 2
+{{< /tableau >}}
 
 $f$ est ${\color{#4A5D7A}\text{croissante sur }[-4\,;\,-1]\text{, décroissante sur }[-1\,;\,2]\text{, croissante sur }[2\,;\,4]}$.
 {{< /auto2-exo >}}
@@ -141,6 +147,8 @@ Résoudre graphiquement l'inéquation $f(x)>0$.
 ---CORR---
 Résoudre $f(x)>0$, c'est chercher les abscisses des points de la courbe situés **strictement au-dessus** de l'axe des abscisses.
 
+<img src="/mabemat/images/automatismes/2nde/s12d-q01-corr.svg" alt="Partie de la courbe strictement au-dessus de l'axe" style="display:block;margin:1rem auto;width:100%;max-width:420px;">
+
 On repère d'abord les points où la courbe coupe cet axe : ils ont pour abscisses $-2$, $0$ et $3$.
 
 La courbe est au-dessus de l'axe entre $-2$ et $0$, puis à partir de $3$ jusqu'au bord droit du domaine. Ailleurs, elle est en dessous.
@@ -155,7 +163,9 @@ L'ensemble solution est fait d'abscisses, pas de hauteurs.
 {{< auto2-exo numero="02" >}}
 Avec la même courbe, résoudre graphiquement l'équation $f(x)=2$.
 ---CORR---
-On trace mentalement la droite horizontale d'équation $y=2$ et on repère ses points d'intersection avec la courbe.
+On trace la droite horizontale d'équation $y=2$ et on repère ses points d'intersection avec la courbe.
+
+<img src="/mabemat/images/automatismes/2nde/s12d-q02-corr.svg" alt="Droite y = 2 et solutions" style="display:block;margin:1rem auto;width:100%;max-width:420px;">
 
 Cette droite est tangente au sommet de la première bosse, au point $(-1\,;\,2)$, et rencontre à nouveau la courbe à l'extrémité droite, au point $(4\,;\,2)$. Entre les deux, la courbe reste toujours en dessous de la hauteur $2$.
 
@@ -172,6 +182,8 @@ Toujours avec la même courbe :
 **b.** Donner le minimum de $f$ sur $[-4\,;\,4]$ et la valeur en laquelle il est atteint.
 ---CORR---
 **a.** On cherche la portion de courbe qui descend quand on la parcourt de gauche à droite.
+
+<img src="/mabemat/images/automatismes/2nde/s12d-q03-corr.svg" alt="Partie décroissante et minimum" style="display:block;margin:1rem auto;width:100%;max-width:420px;">
 
 La courbe monte jusqu'à $x=-1$, puis descend jusqu'à $x=1$, puis remonte.
 

@@ -50,15 +50,16 @@ Une population augmente de $20\,\%$, puis diminue de $15\,\%$.
 
 Déterminer le taux d'évolution global, en pourcentage.
 ---CORR---
-On traduit chaque évolution par son coefficient multiplicateur :
+On traduit chaque évolution par son coefficient multiplicateur, la hausse en orange et la baisse en vert. Le coefficient global est le **produit** des deux coefficients :
 
-$$\begin{aligned}\text{hausse de }20\,\% \longrightarrow 1+0{,}20 &= 1{,}20 \\ \text{baisse de }15\,\% \longrightarrow 1-0{,}15 &= 0{,}85\end{aligned}$$
+$$\begin{aligned}
+\text{CM} &= \textcolor{#D36740}{(1+0{,}20)}\times\textcolor{#5E9B4B}{(1-0{,}15)} \\
+&= \textcolor{#D36740}{1{,}20}\times\textcolor{#5E9B4B}{0{,}85} \\
+&= 1{,}02 \\
+&= 1+0{,}02
+\end{aligned}$$
 
-Le coefficient global est le **produit** des deux coefficients :
-
-$$1{,}20\times 0{,}85=1{,}02$$
-
-On revient au taux : $1{,}02=1+0{,}02$, donc la population a augmenté de ${\color{#4A5D7A}2\,\%}$.
+La population a donc augmenté de $\textcolor{#4A5D7A}{2\,\%}$.
 
 Attention : ce n'est pas $20-15=5\,\%$. Les pourcentages ne s'additionnent pas.
 {{< /auto2-exo >}}
@@ -170,15 +171,15 @@ Une population augmente de $25\,\%$, puis diminue de $20\,\%$.
 
 Déterminer le taux d'évolution global, en pourcentage.
 ---CORR---
-On traduit chaque évolution par son coefficient multiplicateur :
+On traduit chaque évolution par son coefficient multiplicateur, la hausse en orange et la baisse en vert. Le coefficient global est le **produit** des deux coefficients :
 
-$$\begin{aligned}\text{hausse de }25\,\% \longrightarrow 1+0{,}25 &= 1{,}25 \\ \text{baisse de }20\,\% \longrightarrow 1-0{,}20 &= 0{,}80\end{aligned}$$
+$$\begin{aligned}
+\text{CM} &= \textcolor{#D36740}{(1+0{,}25)}\times\textcolor{#5E9B4B}{(1-0{,}20)} \\
+&= \textcolor{#D36740}{1{,}25}\times\textcolor{#5E9B4B}{0{,}80} \\
+&= 1
+\end{aligned}$$
 
-Le coefficient global est le **produit** des deux coefficients :
-
-$$1{,}25\times 0{,}80=1$$
-
-Le coefficient global vaut $1$ : la population revient exactement à sa valeur de départ, le taux d'évolution global est de ${\color{#4A5D7A}0\,\%}$.
+Le coefficient global vaut $1$ : la population revient exactement à sa valeur de départ, le taux d'évolution global est de $\textcolor{#4A5D7A}{0\,\%}$.
 
 Une hausse de $25\,\%$ et une baisse de $20\,\%$ se compensent donc exactement.
 {{< /auto2-exo >}}

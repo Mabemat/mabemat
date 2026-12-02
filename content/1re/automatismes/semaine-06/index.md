@@ -88,22 +88,12 @@ Une augmentation de $10\ $% est suivie d'une augmentation de $20\ $%.
 
 À quelle évolution globale cela correspond-il ?
 ---CORR---
-À partir des évolutions en pourcentage, on déduit les coefficients multiplicateurs :
-
-On note :
+On traduit chaque augmentation par son coefficient multiplicateur (la première en orange, la seconde en vert). Le coefficient multiplicateur global est leur produit :
 
 $$\begin{aligned}
-CM_1 &= 1 + \dfrac{10}{100} \\
-&= 1{,}1 \\
-CM_2 &= 1 + \dfrac{20}{100} \\
-&= 1{,}2
-\end{aligned}$$
-
-Le coefficient multiplicateur global est :
-
-$$\begin{aligned}
-CM &= CM_1 \times CM_2 \\
-&= 1{,}1 \times 1{,}2 \\
+CM &= \textcolor{#D36740}{CM_1}\times\textcolor{#5E9B4B}{CM_2} \\
+&= \textcolor{#D36740}{\left(1+\dfrac{10}{100}\right)}\times\textcolor{#5E9B4B}{\left(1+\dfrac{20}{100}\right)} \\
+&= \textcolor{#D36740}{1{,}1}\times\textcolor{#5E9B4B}{1{,}2} \\
 &= 1{,}32
 \end{aligned}$$
 
@@ -203,22 +193,12 @@ Une augmentation de $20\ $% est suivie d'une augmentation de $10\ $%.
 
 À quelle évolution globale cela correspond-il ?
 ---CORR---
-À partir des évolutions en pourcentage, on déduit les coefficients multiplicateurs : <br>
-
-On note :
+On traduit chaque augmentation par son coefficient multiplicateur (la première en orange, la seconde en vert). Le coefficient multiplicateur global est leur produit :
 
 $$\begin{aligned}
-CM_1 &= 1 + \dfrac{20}{100} \\
-&= 1{,}2 \\
-CM_2 &= 1 + \dfrac{10}{100} \\
-&= 1{,}1
-\end{aligned}$$
-
-Le coefficient multiplicateur global est : <br>
-
-$$\begin{aligned}
-CM &= CM_1 \times CM_2 \\
-&= 1{,}2 \times 1{,}1 \\
+CM &= \textcolor{#D36740}{CM_1}\times\textcolor{#5E9B4B}{CM_2} \\
+&= \textcolor{#D36740}{\left(1+\dfrac{20}{100}\right)}\times\textcolor{#5E9B4B}{\left(1+\dfrac{10}{100}\right)} \\
+&= \textcolor{#D36740}{1{,}2}\times\textcolor{#5E9B4B}{1{,}1} \\
 &= 1{,}32
 \end{aligned}$$
 

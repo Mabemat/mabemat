@@ -44,6 +44,7 @@ Voici la représentation graphique d'une fonction $f$.
 Déterminer graphiquement l'ensemble des antécédents de $2$ par $f$.
 ---CORR---
 Déterminer les antécédents de $2$ revient à déterminer les nombres qui ont pour image $2$.
+<img src="corrige-q03.svg" alt="Droite y = 2 et antécédents de 2" style="display:block;margin:1rem auto;width:100%;max-width:404px">
 
 On part de $2$ sur l'axe des ordonnées et on lit les antécédents (éventuels) sur l'axe des abscisses.
 
@@ -131,6 +132,7 @@ Voici la représentation graphique d'une fonction $f$.
 Déterminer graphiquement l'ensemble des antécédents de $0$ par $f$.
 ---CORR---
 Déterminer les antécédents de $0$ revient à déterminer les nombres qui ont pour image $0$.<br>
+<img src="corrige-q03-devoir.svg" alt="Antécédents de 0" style="display:block;margin:1rem auto;width:100%;max-width:436px">
 On part de $0$ sur l'axe des ordonnées et on lit les antécédents (éventuels) sur l'axe des abscisses.<br>
 On en trouve $3$ : $\boldsymbol{-1\,;\,1\,;\,6}$.
 {{< /auto1-exo >}}

@@ -16,6 +16,7 @@ Voici la représentation graphique d'une fonction $f$ définie sur $[-3\ ;\ 6]$.
 Quel est le minimum de $f$ sur $[-3\ ;\ 6]$ ?
 ---CORR---
 Le minimum de $f$ est l'ordonnée du point le plus bas de la courbe.
+<img src="corrige-q01.svg" alt="Point le plus bas de la courbe" style="display:block;margin:1rem auto;width:100%;max-width:404px">
 
 Le point le plus bas de la courbe a pour ordonnée $-4$.
 
@@ -68,7 +69,14 @@ L'équation $x+7=0$ a pour solution $x=-7$.
 L'équation $x-2=0$ a pour solution $x=2$.
 
 Le tableau de signe du produit $-3(x+7)(x-2)$ est :
-<img src="graphe_c14_4_corr.svg" alt="Graphe" style="display:block;margin:1rem auto;max-width:360px">
+
+{{< tableau >}}
+x : -\infty -7 2 +\infty
+-3 : - | - | -
+x+7 : - 0 + | +
+x-2 : - | - 0 +
+-3(x+7)(x-2) : - 0 + 0 -
+{{< /tableau >}}
 
 On en déduit que l'ensemble des solutions est $\boldsymbol{]-7\ ;\ 2[}.$
 {{< /auto1-exo >}}
@@ -78,23 +86,14 @@ Soit $h$ la fonction définie par $h(x)=-6x+3$.
 
 Calculer $h(-3)+h(1)$.
 ---CORR---
-
-On a :
-
-$$\begin{aligned}
-h(-3) &= -6\times (-3)+3 \\
-&= 21 \\
-h(1) &= -6\times 1+3 \\
-&= -3
-\end{aligned}$$
-
-On en déduit que :
+On calcule les deux images dans le même calcul, $h(-3)$ en orange et $h(1)$ en vert :
 
 $$\begin{aligned}
-h(-3)+h(1) &= 21-3 \\
+h(-3)+h(1) &= \textcolor{#D36740}{\bigl(-6\times(-3)+3\bigr)}+\textcolor{#5E9B4B}{\bigl(-6\times 1+3\bigr)} \\
+&= \textcolor{#D36740}{(18+3)}+\textcolor{#5E9B4B}{(-6+3)} \\
+&= \textcolor{#D36740}{21}+(\textcolor{#5E9B4B}{-3}) \\
 &= \boldsymbol{18}
 \end{aligned}$$
-
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="06" >}}
@@ -103,6 +102,7 @@ Donner le premier quartile de la série statistique suivante :
 $$5\ ;\ 17\ ;\ 14\ ;\ 6\ ;\ 20\ ;\ 23\ ;\ 8\ ;\ 16\ ;\ 15$$
 ---CORR---
 La série triée par ordre croissant est : $5$ ; $6$ ; $8$ ; $14$ ; $15$ ; $16$ ; $17$ ; $20$ ; $23$. <br>
+<img src="corrige-q05-devoir.svg" alt="Courbe au-dessus de l'axe sur [3,3 ; 5,9]" style="display:block;margin:1rem auto;width:100%;max-width:404px">
 La série contient $9$ valeurs. <br>
 
 Pour trouver le rang de $Q_1$, on calcule le quart de 9 qui vaut
@@ -184,7 +184,14 @@ $(x-6)(x+9)$ est un produit de deux fonctions affines.<br>
 L'équation $x-6=0$ a pour solution $x=6$.<br>
 L'équation $x+9=0$ a pour solution $x=-9$.<br>
 Le tableau de signe du produit  $9(x-6)(x+9)$ est : <br>
-<img src="corr_c14_4_devoir.svg" alt="Correction" style="display:block;margin:0.8rem auto;max-width:480px">
+
+{{< tableau >}}
+x : -\infty -9 6 +\infty
+9 : + | + | +
+x+9 : - 0 + | +
+x-6 : - | - 0 +
+9(x-6)(x+9) : + 0 - 0 +
+{{< /tableau >}}
 
 On en déduit que l'ensemble des solutions est $\boldsymbol{]-9\,;\,6[}.$
 {{< /auto1-exo >}}
@@ -194,23 +201,14 @@ Soit $k$ la fonction définie par $k(x)=6x-5$.
 
 Calculer $k(0)+k(3)$.
 ---CORR---
-
-On a :
-
-$$\begin{aligned}
-k(0) &= 6\times 0-5 \\
-&= -5 \\
-k(3) &= 6\times 3-5 \\
-&= 13
-\end{aligned}$$
-
-On en déduit que :
+On calcule les deux images dans le même calcul, $k(0)$ en orange et $k(3)$ en vert :
 
 $$\begin{aligned}
-k(0)+k(3) &= -5+13 \\
+k(0)+k(3) &= \textcolor{#D36740}{\bigl(6\times 0-5\bigr)}+\textcolor{#5E9B4B}{\bigl(6\times 3-5\bigr)} \\
+&= \textcolor{#D36740}{(0-5)}+\textcolor{#5E9B4B}{(18-5)} \\
+&= \textcolor{#D36740}{-5}+\textcolor{#5E9B4B}{13} \\
 &= \boldsymbol{8}
 \end{aligned}$$
-
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="06" >}}

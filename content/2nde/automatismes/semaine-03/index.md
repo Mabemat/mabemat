@@ -46,12 +46,12 @@ Développer et réduire :
 
 $$C=(3x+7)^2-(2x-1)(2x+1)$$
 ---CORR---
-On applique les deux identités remarquables directement dans le même calcul, sans les développer chacune de son côté : $(a+b)^2=a^2+2ab+b^2$ pour ${\color{#8A9CC1}(3x+7)^2}$ avec $a=3x$, $b=7$, et $(a-b)(a+b)=a^2-b^2$ pour ${\color{#A8C68A}(2x-1)(2x+1)}$ avec $a=2x$, $b=1$ :
+On applique les deux identités remarquables directement dans le même calcul, sans les développer chacune de son côté : $(a+b)^2=a^2+2ab+b^2$ pour ${\color{#D36740}(3x+7)^2}$ avec $a=3x$, $b=7$, et $(a-b)(a+b)=a^2-b^2$ pour ${\color{#5E9B4B}(2x-1)(2x+1)}$ avec $a=2x$, $b=1$ :
 
 $$\begin{aligned}
 C &= (3x+7)^2-(2x-1)(2x+1) \\
-&= {\color{#8A9CC1}\left[(3x)^2+2\times 3x\times 7+7^2\right]}-{\color{#A8C68A}\left[(2x)^2-1^2\right]} \\
-&= {\color{#8A9CC1}\left(9x^2+42x+49\right)}-{\color{#A8C68A}\left(4x^2-1\right)} \\
+&= {\color{#D36740}\left[(3x)^2+2\times 3x\times 7+7^2\right]}-{\color{#5E9B4B}\left[(2x)^2-1^2\right]} \\
+&= {\color{#D36740}\left(9x^2+42x+49\right)}-{\color{#5E9B4B}\left(4x^2-1\right)} \\
 &= 9x^2+42x+49-4x^2+1 \\
 &= {\color{#4A5D7A}5x^2+42x+50}
 \end{aligned}$$
@@ -81,17 +81,12 @@ Une factorisation de $16x^2-49$ est :
 <span><strong>D.</strong> $(16x+7)(16x-7)$</span>
 </div>
 ---CORR---
-On reconnaît une différence de deux carrés, qui se factorise avec l'identité remarquable :
+On reconnaît une différence de deux carrés, qui se factorise avec l'identité remarquable $a^2-b^2=(a-b)(a+b)$. On écrit chaque terme comme un carré, avec $\textcolor{#D36740}{a=4x}$ et $\textcolor{#5E9B4B}{b=7}$ :
 
-$$a^2-b^2=(a-b)(a+b)$$
-
-Ici, il faut écrire chaque terme comme un carré :
-
-$$16x^2=(4x)^2 \qquad\text{et}\qquad 49=7^2$$
-
-On applique donc l'identité avec $a=4x$ et $b=7$ :
-
-$$16x^2-49={\color{#4A5D7A}(4x-7)(4x+7)}$$
+$$\begin{aligned}
+16x^2-49 &= {\textcolor{#D36740}{(4x)}}^2-{\textcolor{#5E9B4B}{7}}^2 \\
+&= \textcolor{#4A5D7A}{(4x-7)(4x+7)}
+\end{aligned}$$
 
 <span class="rep">Réponse : B</span>
 {{< /auto2-exo >}}
@@ -168,26 +163,17 @@ Développer et réduire :
 
 $$C=(2x+5)^2-(3x-2)(3x+2)$$
 ---CORR---
-On reconnaît deux identités remarquables.
-
-Pour la première, $(a+b)^2=a^2+2ab+b^2$ avec $a=2x$ et $b=5$ :
-
-$$\begin{aligned}(2x+5)^2 &= (2x)^2+2\times 2x\times 5+5^2 \\ &= 4x^2+20x+25\end{aligned}$$
-
-Pour la seconde, $(a-b)(a+b)=a^2-b^2$ avec $a=3x$ et $b=2$ :
+On reconnaît deux identités remarquables, que l'on applique directement dans le même calcul : $(a+b)^2=a^2+2ab+b^2$ pour $\textcolor{#D36740}{(2x+5)^2}$ avec $a=2x$, $b=5$, et $(a-b)(a+b)=a^2-b^2$ pour $\textcolor{#5E9B4B}{(3x-2)(3x+2)}$ avec $a=3x$, $b=2$ :
 
 $$\begin{aligned}
-(3x-2)(3x+2) &= (3x)^2-2^2 \\
-&= 9x^2-4
-\end{aligned}$$
-
-On soustrait, en faisant attention au signe devant la parenthèse :
-
-$$\begin{aligned}
-C &= 4x^2+20x+25-\left(9x^2-4\right) \\
+C &= \textcolor{#D36740}{(2x+5)^2}-\textcolor{#5E9B4B}{(3x-2)(3x+2)} \\
+&= \textcolor{#D36740}{\left[(2x)^2+2\times 2x\times 5+5^2\right]}-\textcolor{#5E9B4B}{\left[(3x)^2-2^2\right]} \\
+&= \textcolor{#D36740}{\left(4x^2+20x+25\right)}-\textcolor{#5E9B4B}{\left(9x^2-4\right)} \\
 &= 4x^2+20x+25-9x^2+4 \\
-&= {\color{#4A5D7A}-5x^2+20x+29}
+&= \textcolor{#4A5D7A}{-5x^2+20x+29}
 \end{aligned}$$
+
+Attention au signe $-$ devant la deuxième parenthèse : il change le signe de chacun de ses termes.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
@@ -214,17 +200,12 @@ Une factorisation de $25x^2-64$ est :
 <span><strong>D.</strong> $(25x+64)(25x-64)$</span>
 </div>
 ---CORR---
-On reconnaît une différence de deux carrés, qui se factorise avec l'identité remarquable :
+On reconnaît une différence de deux carrés, qui se factorise avec l'identité remarquable $a^2-b^2=(a-b)(a+b)$. On écrit chaque terme comme un carré, avec $\textcolor{#D36740}{a=5x}$ et $\textcolor{#5E9B4B}{b=8}$ :
 
-$$a^2-b^2=(a-b)(a+b)$$
-
-Ici, il faut écrire chaque terme comme un carré :
-
-$$25x^2=(5x)^2 \qquad\text{et}\qquad 64=8^2$$
-
-On applique donc l'identité avec $a=5x$ et $b=8$ :
-
-$$25x^2-64={\color{#4A5D7A}(5x-8)(5x+8)}$$
+$$\begin{aligned}
+25x^2-64 &= {\textcolor{#D36740}{(5x)}}^2-{\textcolor{#5E9B4B}{8}}^2 \\
+&= \textcolor{#4A5D7A}{(5x-8)(5x+8)}
+\end{aligned}$$
 
 <span class="rep">Réponse : C</span>
 {{< /auto2-exo >}}

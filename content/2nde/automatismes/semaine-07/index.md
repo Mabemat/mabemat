@@ -75,23 +75,17 @@ Développer et réduire :
 
 $$A=(2x-3)^2-(x+1)(x-1)$$
 ---CORR---
-On reconnaît deux identités remarquables.
-
-Pour la première, $(a-b)^2=a^2-2ab+b^2$ avec $a=2x$ et $b=3$ :
-
-$$\begin{aligned}(2x-3)^2 &= (2x)^2-2\times 2x\times 3+3^2 \\ &= 4x^2-12x+9\end{aligned}$$
-
-Pour la seconde, $(a+b)(a-b)=a^2-b^2$ avec $a=x$ et $b=1$ :
-
-$$(x+1)(x-1)=x^2-1$$
-
-On soustrait, en faisant attention au signe devant la parenthèse :
+On reconnaît deux identités remarquables, que l'on applique directement dans le même calcul : $(a-b)^2=a^2-2ab+b^2$ pour $\textcolor{#D36740}{(2x-3)^2}$ avec $a=2x$, $b=3$, et $(a+b)(a-b)=a^2-b^2$ pour $\textcolor{#5E9B4B}{(x+1)(x-1)}$ avec $a=x$, $b=1$ :
 
 $$\begin{aligned}
-A &= 4x^2-12x+9-\left(x^2-1\right) \\
+A &= \textcolor{#D36740}{(2x-3)^2}-\textcolor{#5E9B4B}{(x+1)(x-1)} \\
+&= \textcolor{#D36740}{\left[(2x)^2-2\times 2x\times 3+3^2\right]}-\textcolor{#5E9B4B}{\left[x^2-1^2\right]} \\
+&= \textcolor{#D36740}{\left(4x^2-12x+9\right)}-\textcolor{#5E9B4B}{\left(x^2-1\right)} \\
 &= 4x^2-12x+9-x^2+1 \\
-&= {\color{#4A5D7A}3x^2-12x+10}
+&= \textcolor{#4A5D7A}{3x^2-12x+10}
 \end{aligned}$$
+
+Attention au signe $-$ devant la deuxième parenthèse : il change le signe de chacun de ses termes.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
@@ -213,23 +207,17 @@ Développer et réduire :
 
 $$A=(3x+2)^2-(x+4)(x-4)$$
 ---CORR---
-On reconnaît deux identités remarquables.
-
-Pour la première, $(a+b)^2=a^2+2ab+b^2$ avec $a=3x$ et $b=2$ :
-
-$$\begin{aligned}(3x+2)^2 &= (3x)^2+2\times 3x\times 2+2^2 \\ &= 9x^2+12x+4\end{aligned}$$
-
-Pour la seconde, $(a+b)(a-b)=a^2-b^2$ avec $a=x$ et $b=4$ :
-
-$$(x+4)(x-4)=x^2-16$$
-
-On soustrait, en faisant attention au signe devant la parenthèse :
+On reconnaît deux identités remarquables, que l'on applique directement dans le même calcul : $(a+b)^2=a^2+2ab+b^2$ pour $\textcolor{#D36740}{(3x+2)^2}$ avec $a=3x$, $b=2$, et $(a+b)(a-b)=a^2-b^2$ pour $\textcolor{#5E9B4B}{(x+4)(x-4)}$ avec $a=x$, $b=4$ :
 
 $$\begin{aligned}
-A &= 9x^2+12x+4-\left(x^2-16\right) \\
+A &= \textcolor{#D36740}{(3x+2)^2}-\textcolor{#5E9B4B}{(x+4)(x-4)} \\
+&= \textcolor{#D36740}{\left[(3x)^2+2\times 3x\times 2+2^2\right]}-\textcolor{#5E9B4B}{\left[x^2-4^2\right]} \\
+&= \textcolor{#D36740}{\left(9x^2+12x+4\right)}-\textcolor{#5E9B4B}{\left(x^2-16\right)} \\
 &= 9x^2+12x+4-x^2+16 \\
-&= {\color{#4A5D7A}8x^2+12x+20}
+&= \textcolor{#4A5D7A}{8x^2+12x+20}
 \end{aligned}$$
+
+Attention au signe $-$ devant la deuxième parenthèse : il change le signe de chacun de ses termes.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}

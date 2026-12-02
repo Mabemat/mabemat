@@ -104,19 +104,14 @@ Les valeurs de $y$ sont proportionnelles à celles de $x$. Déterminer la valeur
 <tr><td style="border:1px solid #888;padding:4px 14px;background:#ccc;font-weight:bold">$y$</td><td style="border:1px solid #888;padding:4px 14px">$60$</td><td style="border:1px solid #888;padding:4px 14px">$?$</td></tr>
 </table>
 ---CORR---
-On a $y = k\times x$.<br>
+On a $y = k\times x$.
 
-*Méthode 1 – avec le coefficient de proportionnalité* : on calcule $k$ avec une colonne connue :
-
-$$\begin{aligned}
-k &= \dfrac{60}{6} \\
-&= 10
-\end{aligned}$$
-
-On a :
+*Méthode 1 – avec le coefficient de proportionnalité* : on lit $\textcolor{#D36740}{k=\dfrac{60}{6}}$ dans une colonne connue, et on l'applique directement :
 
 $$\begin{aligned}
-? &= 10\times 50 \\
+? &= \textcolor{#D36740}{k}\times 50 \\
+&= \textcolor{#D36740}{\dfrac{60}{6}}\times 50 \\
+&= \textcolor{#D36740}{10}\times 50 \\
 &= \mathbf{500}
 \end{aligned}$$
 
@@ -241,40 +236,25 @@ Les valeurs de $y$ sont proportionnelles à celles de $x$. Déterminer la valeur
 <tr><td style="border:1px solid #888;padding:4px 14px;background:#ccc;font-weight:bold">$y$</td><td style="border:1px solid #888;padding:4px 14px">$40$</td><td style="border:1px solid #888;padding:4px 14px">$?$</td></tr>
 </table>
 ---CORR---
-On a $y = k\times x$.<br>
-*Méthode 1 – avec le coefficient de proportionnalité* :<br>
+On a $y = k\times x$.
 
-On calcule $k$ avec une colonne connue :
-
-$$\begin{aligned}
-k &= \dfrac{40}{8} \\
-&= 5
-\end{aligned}$$
-
-On a :
+*Méthode 1 – avec le coefficient de proportionnalité* : on lit $\textcolor{#D36740}{k=\dfrac{40}{8}}$ dans une colonne connue, et on l'applique directement :
 
 $$\begin{aligned}
-? &= k\times 30 \\
-&= 5\times 30 \\
+? &= \textcolor{#D36740}{k}\times 30 \\
+&= \textcolor{#D36740}{\dfrac{40}{8}}\times 30 \\
+&= \textcolor{#D36740}{5}\times 30 \\
 &= \boldsymbol{150}
 \end{aligned}$$
 
-*Méthode 2 – les produits en croix sont égaux* :<br>
-
-On a $8 \times ? = 30\times 40$, donc :
+*Méthode 2 – les produits en croix sont égaux* : $8 \times ? = 30\times 40$, donc :
 
 $$\begin{aligned}
-\,? &= \dfrac{30\times 40}{8} \\
+? &= \dfrac{30\times 40}{8} \\
 &= \boldsymbol{150}
 \end{aligned}$$
 
-Vérification :
-
-$$\begin{aligned}
-8\times 150 &= 1\,200 \\
-30\times 40 &= 1\,200
-\end{aligned}$$
-
+Vérification : $8\times 150 = 1\,200$ et $30\times 40 = 1\,200$.
 {{< /auto1-exo >}}
 
 </div>

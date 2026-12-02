@@ -12,13 +12,13 @@ Factoriser :
 
 $$A=49x^2-25$$
 ---CORR---
-On reconnaît une différence de deux carrés :
+On reconnaît une différence de deux carrés. On applique l'identité $a^2-b^2=(a-b)(a+b)$ avec $\textcolor{#D36740}{a=7x}$ et $\textcolor{#5E9B4B}{b=5}$, en faisant apparaître les carrés dans le même calcul :
 
-$$49x^2=(7x)^2 \qquad\text{et}\qquad 25=5^2$$
-
-On applique l'identité $a^2-b^2=(a-b)(a+b)$ avec $a=7x$ et $b=5$ :
-
-$$A={\color{#4A5D7A}(7x-5)(7x+5)}$$
+$$\begin{aligned}
+A &= 49x^2-25 \\
+&= {\textcolor{#D36740}{(7x)}}^2-{\textcolor{#5E9B4B}{5}}^2 \\
+&= \textcolor{#4A5D7A}{(7x-5)(7x+5)}
+\end{aligned}$$
 
 Vérification en développant : $(7x)^2-5^2=49x^2-25$.
 {{< /auto2-exo >}}
@@ -46,11 +46,12 @@ x &= 3
 
 Les deux expressions sont affines de coefficient positif : chacune est négative avant sa racine et positive après. On dresse le tableau de signes du quotient :
 
-| $x$ | $-\infty$ | | $-1$ | | $3$ | | $+\infty$ |
-|---|---|---|---|---|---|---|---|
-| $2x-6$ | | $-$ | | $-$ | $0$ | $+$ | |
-| $x+1$ | | $-$ | $0$ | $+$ | | $+$ | |
-| quotient | | $+$ | ‖ | $-$ | $0$ | $+$ | |
+{{< tableau >}}
+x : -\infty -1 3 +\infty
+2x-6 : - | - 0 +
+x+1 : - 0 + | +
+\text{quotient} : + || - 0 +
+{{< /tableau >}}
 
 En $-1$, le quotient n'existe pas : la borne est nécessairement **exclue**, même si l'inégalité est large.
 
@@ -143,13 +144,13 @@ Factoriser :
 
 $$A=64x^2-9$$
 ---CORR---
-On reconnaît une différence de deux carrés :
+On reconnaît une différence de deux carrés. On applique l'identité $a^2-b^2=(a-b)(a+b)$ avec $\textcolor{#D36740}{a=8x}$ et $\textcolor{#5E9B4B}{b=3}$, en faisant apparaître les carrés dans le même calcul :
 
-$$64x^2=(8x)^2 \qquad\text{et}\qquad 9=3^2$$
-
-On applique l'identité $a^2-b^2=(a-b)(a+b)$ avec $a=8x$ et $b=3$ :
-
-$$A={\color{#4A5D7A}(8x-3)(8x+3)}$$
+$$\begin{aligned}
+A &= 64x^2-9 \\
+&= {\textcolor{#D36740}{(8x)}}^2-{\textcolor{#5E9B4B}{3}}^2 \\
+&= \textcolor{#4A5D7A}{(8x-3)(8x+3)}
+\end{aligned}$$
 
 Vérification en développant : $(8x)^2-3^2=64x^2-9$.
 {{< /auto2-exo >}}
@@ -177,11 +178,12 @@ x &= 4
 
 Les deux expressions sont affines de coefficient positif : chacune est négative avant sa racine et positive après. On dresse le tableau de signes du quotient :
 
-| $x$ | $-\infty$ | | $-2$ | | $4$ | | $+\infty$ |
-|---|---|---|---|---|---|---|---|
-| $3x-12$ | | $-$ | | $-$ | $0$ | $+$ | |
-| $x+2$ | | $-$ | $0$ | $+$ | | $+$ | |
-| quotient | | $+$ | ‖ | $-$ | $0$ | $+$ | |
+{{< tableau >}}
+x : -\infty -2 4 +\infty
+3x-12 : - | - 0 +
+x+2 : - 0 + | +
+\text{quotient} : + || - 0 +
+{{< /tableau >}}
 
 En $-2$, le quotient n'existe pas : la borne est nécessairement **exclue**, même si l'inégalité est large.
 

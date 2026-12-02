@@ -75,21 +75,16 @@ On considère $A=\dfrac{3}{4-\dfrac{2}{5}}$. $A$ est égal à :
 <span><strong>D.</strong> $\dfrac{3}{18}$</span>
 </div>
 ---CORR---
-On calcule d'abord le dénominateur, en réduisant au même dénominateur :
+On calcule d'abord le dénominateur (en orange) en réduisant au même dénominateur, puis on divise par une fraction en multipliant par son inverse. Tout se fait dans le même calcul :
 
 $$\begin{aligned}
-4-\dfrac{2}{5} &= \dfrac{20}{5}-\dfrac{2}{5} \\
-&= \dfrac{18}{5}
-\end{aligned}$$
-
-Diviser par une fraction revient à multiplier par son inverse :
-
-$$\begin{aligned}
-A &= \dfrac{3}{\dfrac{18}{5}} \\
+A &= \dfrac{3}{\textcolor{#D36740}{4-\dfrac{2}{5}}} \\
+&= \dfrac{3}{\textcolor{#D36740}{\dfrac{20}{5}-\dfrac{2}{5}}} \\
+&= \dfrac{3}{\textcolor{#D36740}{\dfrac{18}{5}}} \\
 &= 3\times\dfrac{5}{18} \\
 &= \dfrac{15}{18} \\
-&= \dfrac{5\times \cancel{3}}{6\times \cancel{3}} \\
-&= {\color{#4A5D7A}\dfrac{5}{6}}
+&= \dfrac{\textcolor{#5E9B4B}{3}\times 5}{\textcolor{#5E9B4B}{3}\times 6} \\
+&= \textcolor{#4A5D7A}{\dfrac{5}{6}}
 \end{aligned}$$
 
 <span class="rep">Réponse : C</span>
@@ -191,19 +186,14 @@ On considère $A=\dfrac{2}{3-\dfrac{3}{4}}$. $A$ est égal à :
 <span><strong>D.</strong> $\dfrac{2}{9}$</span>
 </div>
 ---CORR---
-On calcule d'abord le dénominateur, en réduisant au même dénominateur :
+On calcule d'abord le dénominateur (en orange) en réduisant au même dénominateur, puis on divise par une fraction en multipliant par son inverse. Tout se fait dans le même calcul :
 
 $$\begin{aligned}
-3-\dfrac{3}{4} &= \dfrac{12}{4}-\dfrac{3}{4} \\
-&= \dfrac{9}{4}
-\end{aligned}$$
-
-Diviser par une fraction revient à multiplier par son inverse :
-
-$$\begin{aligned}
-A &= \dfrac{2}{\dfrac{9}{4}} \\
+A &= \dfrac{2}{\textcolor{#D36740}{3-\dfrac{3}{4}}} \\
+&= \dfrac{2}{\textcolor{#D36740}{\dfrac{12}{4}-\dfrac{3}{4}}} \\
+&= \dfrac{2}{\textcolor{#D36740}{\dfrac{9}{4}}} \\
 &= 2\times\dfrac{4}{9} \\
-&= {\color{#4A5D7A}\dfrac{8}{9}}
+&= \textcolor{#4A5D7A}{\dfrac{8}{9}}
 \end{aligned}$$
 
 <span class="rep">Réponse : A</span>

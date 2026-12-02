@@ -32,25 +32,23 @@ Dans un groupe de $200$ personnes, il y a $120$ femmes, dont $30$ portent des lu
 
 **b.** Quelle est la fréquence des porteuses de lunettes parmi les femmes ?
 ---CORR---
-**a.** Nombre total de porteurs de lunettes :
-
-$$30+50=80$$
-
-Il s'agit d'une fréquence marginale : on divise l'effectif marginal par l'effectif total du groupe.
+**a.** Il s'agit d'une fréquence marginale : on divise le nombre total de porteurs de lunettes (femmes en orange, hommes en vert) par l'effectif total du groupe.
 
 $$\begin{aligned}
-f(\text{lunettes}) &= \dfrac{80}{200} \\
+f(\text{lunettes}) &= \dfrac{\textcolor{#D36740}{30}+\textcolor{#5E9B4B}{50}}{200} \\
+&= \dfrac{80}{200} \\
 &= 0{,}4 \\
-&= {\color{#4A5D7A}40\,\%}
+&= \textcolor{#4A5D7A}{40\,\%}
 \end{aligned}$$
 
 **b.** Il s'agit d'une fréquence conditionnelle : la population de référence change, ce sont les $120$ femmes.
 
 $$\begin{aligned}
 f_{\text{femmes}}(\text{lunettes}) &= \dfrac{30}{120} \\
+&= \dfrac{\textcolor{#D36740}{30}\times 1}{\textcolor{#D36740}{30}\times 4} \\
 &= \dfrac{1}{4} \\
 &= 0{,}25 \\
-&= {\color{#4A5D7A}25\,\%}
+&= \textcolor{#4A5D7A}{25\,\%}
 \end{aligned}$$
 {{< /auto2-exo >}}
 
@@ -178,25 +176,23 @@ Dans un groupe de $250$ personnes, il y a $150$ femmes, dont $45$ portent des lu
 
 **b.** Quelle est la fréquence des porteuses de lunettes parmi les femmes ?
 ---CORR---
-**a.** Nombre total de porteurs de lunettes :
-
-$$45+40=85$$
-
-Il s'agit d'une fréquence marginale : on divise l'effectif marginal par l'effectif total du groupe.
+**a.** Il s'agit d'une fréquence marginale : on divise le nombre total de porteurs de lunettes (femmes en orange, hommes en vert) par l'effectif total du groupe.
 
 $$\begin{aligned}
-f(\text{lunettes}) &= \dfrac{85}{250} \\
+f(\text{lunettes}) &= \dfrac{\textcolor{#D36740}{45}+\textcolor{#5E9B4B}{40}}{250} \\
+&= \dfrac{85}{250} \\
 &= 0{,}34 \\
-&= {\color{#4A5D7A}34\,\%}
+&= \textcolor{#4A5D7A}{34\,\%}
 \end{aligned}$$
 
 **b.** Il s'agit d'une fréquence conditionnelle : la population de référence change, ce sont les $150$ femmes.
 
 $$\begin{aligned}
 f_{\text{femmes}}(\text{lunettes}) &= \dfrac{45}{150} \\
+&= \dfrac{\textcolor{#D36740}{15}\times 3}{\textcolor{#D36740}{15}\times 10} \\
 &= \dfrac{3}{10} \\
 &= 0{,}3 \\
-&= {\color{#4A5D7A}30\,\%}
+&= \textcolor{#4A5D7A}{30\,\%}
 \end{aligned}$$
 {{< /auto2-exo >}}
 

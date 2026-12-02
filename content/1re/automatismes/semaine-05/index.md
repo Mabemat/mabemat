@@ -21,7 +21,11 @@ La fonction $f(x) = 6x+48$ est une fonction affine de coefficient directeur $a =
 
 Le tableau de signes de la fonction $f$ est donc le suivant :
 
-<img src="corr_c14-1_1.svg" alt="Graphique" style="display:block;margin:0.5rem auto;max-width:340px">
+{{< tableau >}}
+x : -\infty -8 +\infty
+f(x) : - 0 +
+{{< /tableau >}}
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="02" >}}
@@ -93,7 +97,12 @@ La fonction $f(x) = 3x+3$ est une fonction affine de coefficient directeur $a = 
 • La fonction s'annule quand $3x+3 = 0$, soit $x = -1$.<br>
 • Comme $a = 3 > 0$, la fonction est croissante : elle est négative avant la racine et positive après.<br>
 Le tableau de signes de la fonction $f$ est donc le suivant :<br>
-<img src="corr_c14_1_devoir.svg" alt="Correction" style="display:block;margin:0.8rem auto;max-width:480px">
+
+{{< tableau >}}
+x : -\infty -1 +\infty
+f(x) : - 0 +
+{{< /tableau >}}
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="02" >}}

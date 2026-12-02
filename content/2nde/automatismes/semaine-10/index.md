@@ -47,15 +47,13 @@ Soient $\overrightarrow{u}$ et $\overrightarrow{v}$ deux vecteurs du plan. Simpl
 
 $$3\left(\overrightarrow{u}+2\overrightarrow{v}\right)-2\left(\overrightarrow{u}+3\overrightarrow{v}\right)$$
 ---CORR---
-On distribue chaque coefficient sur la parenthèse qu'il précède, exactement comme avec des nombres :
+On distribue chaque coefficient sur la parenthèse qu'il précède, exactement comme avec des nombres, puis on regroupe les $\textcolor{#D36740}{\overrightarrow{u}}$ entre eux et les $\textcolor{#5E9B4B}{\overrightarrow{v}}$ entre eux :
 
-$$3\left(\overrightarrow{u}+2\overrightarrow{v}\right)=3\overrightarrow{u}+6\overrightarrow{v}$$
-
-$$-2\left(\overrightarrow{u}+3\overrightarrow{v}\right)=-2\overrightarrow{u}-6\overrightarrow{v}$$
-
-On additionne, en regroupant les $\overrightarrow{u}$ entre eux et les $\overrightarrow{v}$ entre eux :
-
-$$3\overrightarrow{u}-2\overrightarrow{u}+6\overrightarrow{v}-6\overrightarrow{v}={\color{#4A5D7A}\overrightarrow{u}}$$
+$$\begin{aligned}
+3\left(\overrightarrow{u}+2\overrightarrow{v}\right)-2\left(\overrightarrow{u}+3\overrightarrow{v}\right) &= \textcolor{#D36740}{3\overrightarrow{u}}+\textcolor{#5E9B4B}{6\overrightarrow{v}}\textcolor{#D36740}{-2\overrightarrow{u}}\textcolor{#5E9B4B}{-6\overrightarrow{v}} \\
+&= \textcolor{#D36740}{3\overrightarrow{u}-2\overrightarrow{u}}+\textcolor{#5E9B4B}{6\overrightarrow{v}-6\overrightarrow{v}} \\
+&= \textcolor{#4A5D7A}{\overrightarrow{u}}
+\end{aligned}$$
 
 Attention au signe : le $-2$ multiplie aussi le $3\overrightarrow{v}$, ce qui donne bien $-6\overrightarrow{v}$.
 {{< /auto2-exo >}}
@@ -185,15 +183,13 @@ Soient $\overrightarrow{u}$ et $\overrightarrow{v}$ deux vecteurs du plan. Simpl
 
 $$5\left(\overrightarrow{u}-\overrightarrow{v}\right)-3\left(\overrightarrow{u}-2\overrightarrow{v}\right)$$
 ---CORR---
-On distribue chaque coefficient sur la parenthèse qu'il précède, exactement comme avec des nombres :
+On distribue chaque coefficient sur la parenthèse qu'il précède, exactement comme avec des nombres, puis on regroupe les $\textcolor{#D36740}{\overrightarrow{u}}$ entre eux et les $\textcolor{#5E9B4B}{\overrightarrow{v}}$ entre eux :
 
-$$5\left(\overrightarrow{u}-\overrightarrow{v}\right)=5\overrightarrow{u}-5\overrightarrow{v}$$
-
-$$-3\left(\overrightarrow{u}-2\overrightarrow{v}\right)=-3\overrightarrow{u}+6\overrightarrow{v}$$
-
-On additionne, en regroupant les $\overrightarrow{u}$ entre eux et les $\overrightarrow{v}$ entre eux :
-
-$$5\overrightarrow{u}-3\overrightarrow{u}-5\overrightarrow{v}+6\overrightarrow{v}={\color{#4A5D7A}2\overrightarrow{u}+\overrightarrow{v}}$$
+$$\begin{aligned}
+5\left(\overrightarrow{u}-\overrightarrow{v}\right)-3\left(\overrightarrow{u}-2\overrightarrow{v}\right) &= \textcolor{#D36740}{5\overrightarrow{u}}\textcolor{#5E9B4B}{-5\overrightarrow{v}}\textcolor{#D36740}{-3\overrightarrow{u}}\textcolor{#5E9B4B}{+6\overrightarrow{v}} \\
+&= \textcolor{#D36740}{5\overrightarrow{u}-3\overrightarrow{u}}\textcolor{#5E9B4B}{-5\overrightarrow{v}+6\overrightarrow{v}} \\
+&= \textcolor{#4A5D7A}{2\overrightarrow{u}+\overrightarrow{v}}
+\end{aligned}$$
 
 Attention au signe : $-3\times\left(-2\overrightarrow{v}\right)=+6\overrightarrow{v}$.
 {{< /auto2-exo >}}

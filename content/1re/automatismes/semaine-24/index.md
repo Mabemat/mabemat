@@ -78,17 +78,17 @@ Soit $n$ un entier non nul.
 
 Simplifier $\dfrac{1}{\left(-1\right)^{n+5}}$.
 ---CORR---
-Soit $n\in \mathbb{N}$.
+On sépare l'exposant avec $(-1)^{n+5}=(-1)^5\times(-1)^n$, puis on utilise $\dfrac{1}{(-1)^n}=\left(\dfrac{1}{-1}\right)^n=(-1)^n$. Tout tient dans le même calcul :
+
 $$\begin{aligned}
-\left(-1\right)^{n+5}&=\left(-1\right)^5\times \left(-1\right)^{n} \\
-&=-\left(-1\right)^{n}
+\dfrac{1}{\left(-1\right)^{n+5}} &= \dfrac{1}{\textcolor{#D36740}{\left(-1\right)^{5}}\times\left(-1\right)^{n}} \\
+&= \dfrac{1}{\textcolor{#D36740}{-1}\times\left(-1\right)^{n}} \\
+&= -\dfrac{1^n}{\left(-1\right)^{n}} \\
+&= -\left(\dfrac{1}{-1}\right)^{n} \\
+&= \boldsymbol{-\left(-1\right)^{n}}
 \end{aligned}$$
-$$\begin{aligned}
-\text{Or, }\dfrac{1}{\left(-1\right)^{n}}&=\dfrac{1^n}{\left(-1\right)^{n}}\\
-&=\left(\dfrac{1}{-1}\right)^{n}\\
-&=\left(-1\right)^{n}.
-\end{aligned}$$
-En conséquence, pour tout entier $n$, on a $\dfrac{1}{\left(-1\right)^{n+5}}=-\left(-1\right)^{n}$.
+
+Ce résultat est valable pour tout entier $n$.
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="06" >}}
@@ -175,22 +175,17 @@ Soit $n$ un entier non nul.
 
 Simplifier $\dfrac{1}{\left(-1\right)^{n+6}}$.
 ---CORR---
-Soit $n\in \mathbb{N}.$<br>
+On sépare l'exposant avec $(-1)^{n+6}=(-1)^n\times(-1)^6$, puis on utilise $\dfrac{1}{(-1)^n}=\left(\dfrac{1}{-1}\right)^n=(-1)^n$. Tout tient dans le même calcul :
 
-$$
-\begin{aligned}\left(-1\right)^{n+6}&=\left(-1\right)^{n}\times \left(-1\right)^6\\
-&=\left(-1\right)^{n}
-\end{aligned}
-$$
+$$\begin{aligned}
+\dfrac{1}{\left(-1\right)^{n+6}} &= \dfrac{1}{\left(-1\right)^{n}\times\textcolor{#D36740}{\left(-1\right)^{6}}} \\
+&= \dfrac{1}{\left(-1\right)^{n}\times\textcolor{#D36740}{1}} \\
+&= \dfrac{1^n}{\left(-1\right)^{n}} \\
+&= \left(\dfrac{1}{-1}\right)^{n} \\
+&= \boldsymbol{\left(-1\right)^{n}}
+\end{aligned}$$
 
-$$
-\begin{aligned}\text{or, }\dfrac{1}{\left(-1\right)^{n}}&=\dfrac{1^n}{\left(-1\right)^{n}}\\
-&=\left(\dfrac{1}{-1}\right)^{n}\\
-&=\left(-1\right)^{n}.\\
-\end{aligned}
-$$
-
-En conséquence, pour tout entier $n$, on a $\dfrac{1}{\left(-1\right)^{n+6}}=\boldsymbol{\left(-1\right)^{n}}$.
+Ce résultat est valable pour tout entier $n$.
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="06" >}}

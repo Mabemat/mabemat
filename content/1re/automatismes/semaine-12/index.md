@@ -23,7 +23,7 @@ $\bullet$ On trace la droite horizontale d'équation $y=5$. Cette droite coupe l
 
 $\bullet$ Les solutions de l'inéquation sont les abscisses des points de la courbe qui se situent sur ou sous la droite.
 
-<img src="graphe_c10_3_corr.svg" alt="Graphe" style="display:block;margin:1rem auto;max-width:360px">
+<img src="corrige-q01.svg" alt="Parabole, droite y = 5 et solutions" style="display:block;margin:1rem auto;width:100%;max-width:340px">
 
 On en déduit que l'ensemble des solutions est $S=\boldsymbol{[-\sqrt{5}\,;\,\sqrt{5}]}$.
 {{< /auto1-exo >}}
@@ -80,6 +80,7 @@ On considère une fonction $f$ dont la représentation graphique est tracée ci-
 Calculer $f(-3)-f(-1)$.
 ---CORR---
 D'après le graphique, on lit :
+<img src="corrige-q05.svg" alt="Lecture de deux images" style="display:block;margin:1rem auto;width:100%;max-width:404px">
 
 $f(-3) = -4$ et
 $f(-1) = -3$.
@@ -122,7 +123,7 @@ Pour résoudre graphiquement cette inéquation : <br>
 $\bullet$ On trace la parabole d'équation $y=x^2$. <br>
 $\bullet$ On trace la droite horizontale d'équation $y=11$. Cette droite coupe la parabole en $-\sqrt{11}$ et $\sqrt{11}$. <br>
 $\bullet$ Les solutions de l'inéquation sont les abscisses des points de la courbe qui se situent  sur ou sous  la droite.<br>
-<img src="corr_c10_3_devoir.svg" alt="Correction" style="display:block;margin:0.8rem auto;max-width:480px">
+<img src="corrige-q01-devoir.svg" alt="Parabole, droite y = 11 et solutions" style="display:block;margin:1rem auto;width:100%;max-width:412px">
 
 On en déduit que l'ensemble des solutions correspond à : $ -\sqrt{11}  \leqslant  x  \leqslant  \sqrt{11}$.
 {{< /auto1-exo >}}
@@ -178,6 +179,7 @@ On considère une fonction $f$ dont la représentation graphique est tracée ci-
 Calculer $f(5)-f(4)$.
 ---CORR---
 D'après le graphique, on lit :<br>
+<img src="corrige-q05-devoir.svg" alt="Lecture de deux images" style="display:block;margin:1rem auto;width:100%;max-width:404px">
 $f(5) = 3$ et
 $f(4) = 2$.<br>
 

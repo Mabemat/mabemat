@@ -28,13 +28,12 @@ Simplifier :
 
 $$\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CD}$$
 ---CORR---
-On applique la relation de Chasles : quand l'extrémité du premier vecteur est l'origine du second, les deux se recollent.
+On applique la relation de Chasles : quand l'extrémité d'un vecteur est l'origine du suivant, les deux se recollent. On le fait deux fois de suite, dans le même calcul :
 
-$$\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}$$
-
-On recommence avec le vecteur suivant :
-
-$$\overrightarrow{AC}+\overrightarrow{CD}={\color{#4A5D7A}\overrightarrow{AD}}$$
+$$\begin{aligned}
+\textcolor{#D36740}{\overrightarrow{AB}+\overrightarrow{BC}}+\overrightarrow{CD} &= \textcolor{#D36740}{\overrightarrow{AC}}+\overrightarrow{CD} \\
+&= \textcolor{#4A5D7A}{\overrightarrow{AD}}
+\end{aligned}$$
 
 Il ne reste que le point de départ et le point d'arrivée : les points intermédiaires $B$ et $C$ ont disparu.
 {{< /auto2-exo >}}
@@ -65,15 +64,17 @@ Résoudre dans $\mathbb{R}$ l'inéquation, et donner l'ensemble des solutions so
 
 $$-2x+5>11$$
 ---CORR---
-On retranche $5$ à chaque membre :
+On retranche $5$ à chaque membre, puis on divise par $-2$, ce qui change le sens de l'inégalité (en orange) :
 
-$$-2x>6$$
+$$\begin{aligned}
+-2x+5 &> 11 \\
+-2x &> 11-5 \\
+-2x &> 6 \\
+x &\textcolor{#D36740}{<} \dfrac{6}{-2} \\
+x &< -3
+\end{aligned}$$
 
-On divise chaque membre par $-2$, ce qui change le sens de l'inégalité :
-
-$$x<\dfrac{6}{-2} \qquad\text{soit}\qquad x<-3$$
-
-$$S={\color{#4A5D7A}\left]-\infty\,;\,-3\right[}$$
+$$S=\textcolor{#4A5D7A}{\left]-\infty\,;\,-3\right[}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
@@ -151,13 +152,12 @@ Simplifier :
 
 $$\overrightarrow{MN}+\overrightarrow{NP}+\overrightarrow{PQ}$$
 ---CORR---
-On applique la relation de Chasles : quand l'extrémité du premier vecteur est l'origine du second, les deux se recollent.
+On applique la relation de Chasles : quand l'extrémité d'un vecteur est l'origine du suivant, les deux se recollent. On le fait deux fois de suite, dans le même calcul :
 
-$$\overrightarrow{MN}+\overrightarrow{NP}=\overrightarrow{MP}$$
-
-On recommence avec le vecteur suivant :
-
-$$\overrightarrow{MP}+\overrightarrow{PQ}={\color{#4A5D7A}\overrightarrow{MQ}}$$
+$$\begin{aligned}
+\textcolor{#D36740}{\overrightarrow{MN}+\overrightarrow{NP}}+\overrightarrow{PQ} &= \textcolor{#D36740}{\overrightarrow{MP}}+\overrightarrow{PQ} \\
+&= \textcolor{#4A5D7A}{\overrightarrow{MQ}}
+\end{aligned}$$
 
 Il ne reste que le point de départ et le point d'arrivée : les points intermédiaires $N$ et $P$ ont disparu.
 {{< /auto2-exo >}}
@@ -188,15 +188,17 @@ Résoudre dans $\mathbb{R}$ l'inéquation, et donner l'ensemble des solutions so
 
 $$-3x+4>19$$
 ---CORR---
-On retranche $4$ à chaque membre :
+On retranche $4$ à chaque membre, puis on divise par $-3$, ce qui change le sens de l'inégalité (en orange) :
 
-$$-3x>15$$
+$$\begin{aligned}
+-3x+4 &> 19 \\
+-3x &> 19-4 \\
+-3x &> 15 \\
+x &\textcolor{#D36740}{<} \dfrac{15}{-3} \\
+x &< -5
+\end{aligned}$$
 
-On divise chaque membre par $-3$, ce qui change le sens de l'inégalité :
-
-$$x<\dfrac{15}{-3} \qquad\text{soit}\qquad x<-5$$
-
-$$S={\color{#4A5D7A}\left]-\infty\,;\,-5\right[}$$
+$$S=\textcolor{#4A5D7A}{\left]-\infty\,;\,-5\right[}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}

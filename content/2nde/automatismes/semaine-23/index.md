@@ -16,15 +16,15 @@ $\left|x+4\right|$ se lit comme la distance entre $x$ et $-4$, puisque $x+4=x-(-
 
 On cherche donc les réels situés à une distance d'au plus $3$ du nombre $-4$ : ce sont ceux qui se trouvent entre $-4-3$ et $-4+3$.
 
-On peut aussi encadrer directement :
+On peut aussi encadrer directement, puis retrancher $\textcolor{#D36740}{4}$ aux trois membres :
 
-$$-3\leqslant x+4\leqslant 3$$
+$$\begin{aligned}
+-3 &\leqslant x+4\leqslant 3 \\
+-3\textcolor{#D36740}{-4} &\leqslant x\leqslant 3\textcolor{#D36740}{-4} \\
+-7 &\leqslant x\leqslant -1
+\end{aligned}$$
 
-On retranche $4$ aux trois membres :
-
-$$-7\leqslant x\leqslant -1$$
-
-$$S={\color{#4A5D7A}\left[-7\,;\,-1\right]}$$
+$$S=\textcolor{#4A5D7A}{\left[-7\,;\,-1\right]}$$
 
 L'inégalité étant large, les deux bornes sont incluses.
 {{< /auto2-exo >}}
@@ -88,16 +88,13 @@ La somme, en euros, qu'il lui reste à rembourser en mars est :
 <span><strong>D.</strong> $600$</span>
 </div>
 ---CORR---
-Attention : les deux fractions portent sur le crédit **initial**, pas sur ce qui reste. On calcule donc chaque remboursement à partir de $1\,800$ €.
+Attention : les deux fractions portent sur le crédit **initial**, pas sur ce qui reste. On retire donc du crédit le remboursement de janvier (en orange) et celui de février (en vert), tous deux calculés à partir de $1\,800$ € :
 
 $$\begin{aligned}
-\text{janvier}:\ \dfrac{1}{3}\times 1\,800 &= 600 \\
-\text{février}:\ \dfrac{1}{4}\times 1\,800 &= 450
+R &= 1\,800-\textcolor{#D36740}{\dfrac{1}{3}\times 1\,800}-\textcolor{#5E9B4B}{\dfrac{1}{4}\times 1\,800} \\
+&= 1\,800-\textcolor{#D36740}{600}-\textcolor{#5E9B4B}{450} \\
+&= \textcolor{#4A5D7A}{750}
 \end{aligned}$$
-
-Il reste alors :
-
-$$1\,800-600-450={\color{#4A5D7A}750}$$
 
 On peut aussi raisonner en proportions : $\dfrac{1}{3}+\dfrac{1}{4}=\dfrac{7}{12}$ du crédit est remboursé, il en reste $\dfrac{5}{12}$, soit $\dfrac{5}{12}\times 1\,800=750$ €.
 
@@ -118,16 +115,13 @@ Les valeurs de $y$ sont proportionnelles à celles de $x$. Déterminer la valeur
 <span><strong>D.</strong> $15$</span>
 </div>
 ---CORR---
-Dans un tableau de proportionnalité, on passe de la ligne $x$ à la ligne $y$ en multipliant par un coefficient constant. On le calcule avec la colonne complète :
+Dans un tableau de proportionnalité, on passe de la ligne $x$ à la ligne $y$ en multipliant par un coefficient constant $\textcolor{#D36740}{k=\dfrac{6}{4}}$, lu dans la colonne complète. On l'applique directement à la seconde colonne :
 
 $$\begin{aligned}
-k &= \dfrac{6}{4} \\
-&= 1{,}5
+y &= 10\times\textcolor{#D36740}{\dfrac{6}{4}} \\
+&= 10\times\textcolor{#D36740}{1{,}5} \\
+&= \textcolor{#4A5D7A}{15}
 \end{aligned}$$
-
-On applique ce coefficient à la seconde colonne :
-
-$$10\times 1{,}5={\color{#4A5D7A}15}$$
 
 La réponse B est l'erreur classique : ajouter $6$ à $10$ comme on ajoute $2$ à $4$. La proportionnalité se lit avec une multiplication, pas avec un écart constant.
 
@@ -147,15 +141,15 @@ $\left|x-5\right|$ se lit comme la distance entre $x$ et $5$.
 
 On cherche donc les réels situés à une distance d'au plus $2$ du nombre $5$ : ce sont ceux qui se trouvent entre $5-2$ et $5+2$.
 
-On peut aussi encadrer directement :
+On peut aussi encadrer directement, puis ajouter $\textcolor{#D36740}{5}$ aux trois membres :
 
-$$-2\leqslant x-5\leqslant 2$$
+$$\begin{aligned}
+-2 &\leqslant x-5\leqslant 2 \\
+-2\textcolor{#D36740}{+5} &\leqslant x\leqslant 2\textcolor{#D36740}{+5} \\
+3 &\leqslant x\leqslant 7
+\end{aligned}$$
 
-On ajoute $5$ aux trois membres :
-
-$$3\leqslant x\leqslant 7$$
-
-$$S={\color{#4A5D7A}\left[3\,;\,7\right]}$$
+$$S=\textcolor{#4A5D7A}{\left[3\,;\,7\right]}$$
 
 L'inégalité étant large, les deux bornes sont incluses.
 {{< /auto2-exo >}}
@@ -219,16 +213,13 @@ La somme, en euros, qu'il lui reste à rembourser en mars est :
 <span><strong>D.</strong> $800$</span>
 </div>
 ---CORR---
-Attention : les deux fractions portent sur le crédit **initial**, pas sur ce qui reste. On calcule donc chaque remboursement à partir de $2\,400$ €.
+Attention : les deux fractions portent sur le crédit **initial**, pas sur ce qui reste. On retire donc du crédit le remboursement de janvier (en orange) et celui de février (en vert), tous deux calculés à partir de $2\,400$ € :
 
 $$\begin{aligned}
-\text{janvier}:\ \dfrac{1}{4}\times 2\,400 &= 600 \\
-\text{février}:\ \dfrac{1}{3}\times 2\,400 &= 800
+R &= 2\,400-\textcolor{#D36740}{\dfrac{1}{4}\times 2\,400}-\textcolor{#5E9B4B}{\dfrac{1}{3}\times 2\,400} \\
+&= 2\,400-\textcolor{#D36740}{600}-\textcolor{#5E9B4B}{800} \\
+&= \textcolor{#4A5D7A}{1\,000}
 \end{aligned}$$
-
-Il reste alors :
-
-$$2\,400-600-800={\color{#4A5D7A}1\,000}$$
 
 On peut aussi raisonner en proportions : $\dfrac{1}{4}+\dfrac{1}{3}=\dfrac{7}{12}$ du crédit est remboursé, il en reste $\dfrac{5}{12}$, soit $\dfrac{5}{12}\times 2\,400=1\,000$ €.
 
@@ -249,18 +240,14 @@ Les valeurs de $y$ sont proportionnelles à celles de $x$. Déterminer la valeur
 <span><strong>D.</strong> $24$</span>
 </div>
 ---CORR---
-Dans un tableau de proportionnalité, on passe de la ligne $x$ à la ligne $y$ en multipliant par un coefficient constant. On le calcule avec la colonne complète :
+Dans un tableau de proportionnalité, on passe de la ligne $x$ à la ligne $y$ en multipliant par un coefficient constant $\textcolor{#D36740}{k=\dfrac{8}{6}}$, lu dans la colonne complète. On l'applique directement à la seconde colonne :
 
 $$\begin{aligned}
-k &= \dfrac{8}{6} \\
-&= \dfrac{4}{3}
-\end{aligned}$$
-
-On applique ce coefficient à la seconde colonne :
-
-$$\begin{aligned}
-15\times\dfrac{4}{3} &= \dfrac{60}{3} \\
-&= {\color{#4A5D7A}20}
+y &= 15\times\textcolor{#D36740}{\dfrac{8}{6}} \\
+&= 15\times\textcolor{#D36740}{\dfrac{\textcolor{#5E9B4B}{2}\times 4}{\textcolor{#5E9B4B}{2}\times 3}} \\
+&= 15\times\textcolor{#D36740}{\dfrac{4}{3}} \\
+&= \dfrac{60}{3} \\
+&= \textcolor{#4A5D7A}{20}
 \end{aligned}$$
 
 La réponse A est l'erreur classique : ajouter $9$ à $8$ comme on ajoute $9$ à $6$. La proportionnalité se lit avec une multiplication, pas avec un écart constant.

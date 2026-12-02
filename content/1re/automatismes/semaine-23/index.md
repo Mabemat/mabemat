@@ -45,6 +45,7 @@ Sur la figure ci-dessous, $C_f$ et $C_g$ représentent les fonctions $f$ et $g$ 
 Résoudre graphiquement l'inéquation $f(x)<g(x)$.
 ---CORR---
 Les solutions de l'inéquation sont les abscisses des points de $C_f$ qui se situent en dessous de $C_g$, soit $]-1\,;\,1[\cup ]2\,;\,3]$.
+<img src="corrige-q03.svg" alt="Parties de Cf sous Cg" style="display:block;margin:1rem auto;width:100%;max-width:324px">
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="04" >}}
@@ -159,6 +160,7 @@ Sur la figure ci-dessous, $C_f$ et $C_g$ représentent les fonctions $f$ et $g$ 
 Résoudre graphiquement l'inéquation $f(x)\leqslant g(x)$.
 ---CORR---
 Les solutions de l'inéquation sont les abscisses des points de $C_f$ qui se situent en dessous ou sur $C_g$, soit $\boldsymbol{[0\,;\,2]\cup [3\,;\,4]}$.
+<img src="corrige-q03-devoir.svg" alt="Parties de Cf sous ou sur Cg" style="display:block;margin:1rem auto;width:100%;max-width:290px">
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="04" >}}

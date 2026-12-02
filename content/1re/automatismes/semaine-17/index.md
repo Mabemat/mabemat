@@ -75,7 +75,7 @@ $\bullet$ On trace la droite horizontale d'équation $y=-2$. Cette droite coupe 
 
 $\bullet$ Les solutions de l'inéquation sont les abscisses des points de la courbe qui se situent strictement au-dessus de la droite.
 
-<img src="graphe_c10_5_corr.svg" alt="Graphe" style="display:block;margin:1rem auto;max-width:360px">
+<img src="corrige-q04.svg" alt="Hyperbole, droite y = −2 et solutions" style="display:block;margin:1rem auto;width:100%;max-width:316px">
 
 Comme la fonction inverse est définie sur $\mathbb{R}^*$, $0$ est une valeur interdite et donc l'ensemble des solutions de l'inéquation est : $S = \left]-\infty\ ;\ -\dfrac{1}{2}\right[ \cup ]0\ ;\ +\infty[$.
 {{< /auto1-exo >}}
@@ -88,6 +88,7 @@ On donne la courbe représentative $\mathscr{C}$ d'une fonction $f$ définie sur
 Combien de solutions l'équation $f(x)=0$ admet-elle ?
 ---CORR---
 Il y a un point d'intersection entre la courbe et l'axe des abscisses.
+<img src="corrige-q05.svg" alt="Point d'intersection avec l'axe des abscisses" style="display:block;margin:1rem auto;width:100%;max-width:276px">
 
 Par conséquent, **l'équation $f(x)=0$ admet exactement une solution.**.
 {{< /auto1-exo >}}
@@ -169,7 +170,7 @@ Pour résoudre graphiquement cette inéquation : <br>
 $\bullet$ On trace l'hyperbole d'équation $y=\dfrac{1}{x}$. <br>
 $\bullet$ On trace la droite horizontale d'équation $y=2$. Cette droite coupe l'hyperbole en un point dont l'abscisse est : $\dfrac{1}{2}$. <br>
 $\bullet$ Les solutions de l'inéquation sont les abscisses des points de la courbe qui se situent strictement au-dessus de la droite.<br>
-<img src="corr_c10_5_devoir.svg" alt="Correction" style="display:block;margin:0.8rem auto;max-width:480px">
+<img src="corrige-q04-devoir.svg" alt="Hyperbole, droite y = 2 et solutions" style="display:block;margin:1rem auto;width:100%;max-width:316px">
 
 Comme la fonction inverse est définie sur $\mathbb{R}^*$, $0$ est une valeur interdite et donc l'ensemble des solutions de l'inéquation est : $S = \left]0\,;\,\dfrac{1}{2}\right[$.
 {{< /auto1-exo >}}
@@ -182,6 +183,7 @@ On donne la courbe représentative $\mathscr{C}$ d'une fonction $f$ définie sur
 Combien de solutions l'équation $f(x)=0$ admet-elle ?
 ---CORR---
 Il n'y a aucun point d'intersection entre la courbe et l'axe des abscisses.<br>
+<img src="corrige-q05-devoir.svg" alt="Courbe entièrement sous l'axe des abscisses" style="display:block;margin:1rem auto;width:100%;max-width:276px">
 Par conséquent,   l'équation $f(x)=0$ n'admet aucune solution.
 {{< /auto1-exo >}}
 

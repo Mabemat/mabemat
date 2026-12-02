@@ -125,19 +125,14 @@ Le nombre $\dfrac{\left(10^{3}\right)^{2}}{10^{-2}}$ est égal à :
 <span><strong>D.</strong> $10^{-8}$</span>
 </div>
 ---CORR---
-Pour une puissance de puissance, on **multiplie** les exposants :
+Pour une puissance de puissance, on **multiplie** les exposants (en orange) ; pour un quotient de puissances de même base, on les **soustrait** (en vert). Tout tient dans le même calcul :
 
 $$\begin{aligned}
-\left(10^{3}\right)^{2} &= 10^{3\times 2} \\
-&= 10^{6}
-\end{aligned}$$
-
-Pour un quotient de puissances de même base, on soustrait les exposants :
-
-$$\begin{aligned}
-\dfrac{10^{6}}{10^{-2}} &= 10^{6-(-2)} \\
-&= 10^{6+2} \\
-&= {\color{#4A5D7A}10^{8}}
+\dfrac{\left(10^{3}\right)^{2}}{10^{-2}} &= \dfrac{10^{\textcolor{#D36740}{3\times 2}}}{10^{-2}} \\
+&= \dfrac{10^{6}}{10^{-2}} \\
+&= 10^{\textcolor{#5E9B4B}{6-(-2)}} \\
+&= 10^{\textcolor{#5E9B4B}{6+2}} \\
+&= \textcolor{#4A5D7A}{10^{8}}
 \end{aligned}$$
 
 La réponse A additionne les exposants du carré au lieu de les multiplier, et la réponse B oublie le dénominateur.
@@ -267,19 +262,14 @@ Le nombre $\dfrac{\left(10^{4}\right)^{2}}{10^{-3}}$ est égal à :
 <span><strong>D.</strong> $10^{-11}$</span>
 </div>
 ---CORR---
-Pour une puissance de puissance, on **multiplie** les exposants :
+Pour une puissance de puissance, on **multiplie** les exposants (en orange) ; pour un quotient de puissances de même base, on les **soustrait** (en vert). Tout tient dans le même calcul :
 
 $$\begin{aligned}
-\left(10^{4}\right)^{2} &= 10^{4\times 2} \\
-&= 10^{8}
-\end{aligned}$$
-
-Pour un quotient de puissances de même base, on soustrait les exposants :
-
-$$\begin{aligned}
-\dfrac{10^{8}}{10^{-3}} &= 10^{8-(-3)} \\
-&= 10^{8+3} \\
-&= {\color{#4A5D7A}10^{11}}
+\dfrac{\left(10^{4}\right)^{2}}{10^{-3}} &= \dfrac{10^{\textcolor{#D36740}{4\times 2}}}{10^{-3}} \\
+&= \dfrac{10^{8}}{10^{-3}} \\
+&= 10^{\textcolor{#5E9B4B}{8-(-3)}} \\
+&= 10^{\textcolor{#5E9B4B}{8+3}} \\
+&= \textcolor{#4A5D7A}{10^{11}}
 \end{aligned}$$
 
 La réponse B additionne les exposants du carré au lieu de les multiplier, et la réponse C oublie le dénominateur.

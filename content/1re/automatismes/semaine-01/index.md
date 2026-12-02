@@ -76,6 +76,7 @@ Voici la représentation graphique d'une fonction $f$.
 Lire l'image de $-3$ par $f$.
 ---CORR---
 Pour lire l'image de $-3$, on place la valeur de $-3$ sur l'axe des abscisses (axe de lecture  des antécédents) et on lit
+<img src="corrige-q06.svg" alt="Lecture de l'image de -3" style="display:block;margin:1rem auto;width:100%;max-width:404px">
 son image  sur l'axe des ordonnées (axe de lecture des images).<br>
 On obtient :  $f(-3)=-2$
 {{< /auto1-exo >}}
@@ -166,6 +167,7 @@ Voici la représentation graphique d'une fonction $f$.
 Lire l'image de $-1$ par $f$.
 ---CORR---
 Pour lire l'image de $-1$, on place la valeur de $-1$ sur l'axe des abscisses (axe de lecture  des antécédents) et on lit
+<img src="corrige-q06-devoir.svg" alt="Lecture de l'image de -1" style="display:block;margin:1rem auto;width:100%;max-width:404px">
 son image  sur l'axe des ordonnées (axe de lecture des images). On obtient :  $f(-1)=\boldsymbol{2}$
 {{< /auto1-exo >}}
 

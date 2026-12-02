@@ -12,15 +12,17 @@ Résoudre dans $\mathbb{R}$ l'inéquation, et donner l'ensemble des solutions so
 
 $$-3x+7\leqslant 1$$
 ---CORR---
-On retranche $7$ à chaque membre, ce qui ne change pas le sens de l'inégalité :
+On retranche $7$ à chaque membre, ce qui ne change pas le sens de l'inégalité. On divise ensuite chaque membre par $-3$ : diviser par un nombre **négatif** change le sens de l'inégalité (en orange).
 
-$$-3x\leqslant -6$$
+$$\begin{aligned}
+-3x+7 &\leqslant 1 \\
+-3x &\leqslant 1-7 \\
+-3x &\leqslant -6 \\
+x &\textcolor{#D36740}{\geqslant} \dfrac{-6}{-3} \\
+x &\geqslant 2
+\end{aligned}$$
 
-On divise chaque membre par $-3$. Diviser par un nombre **négatif** change le sens de l'inégalité :
-
-$$x\geqslant \dfrac{-6}{-3} \qquad\text{soit}\qquad x\geqslant 2$$
-
-$$S={\color{#4A5D7A}\left[2\,;\,+\infty\right[}$$
+$$S=\textcolor{#4A5D7A}{\left[2\,;\,+\infty\right[}$$
 
 Vérification avec $x=3$ : $-3\times 3+7=-2$, et $-2\leqslant 1$ est bien vraie.
 {{< /auto2-exo >}}
@@ -30,19 +32,19 @@ Résoudre dans $\mathbb{R}$ l'inéquation, et donner l'ensemble des solutions so
 
 $$5x-2>8x+7$$
 ---CORR---
-On retranche $8x$ à chaque membre :
+On retranche $8x$ puis on ajoute $2$ à chaque membre. On divise enfin par $-3$, ce qui change le sens de l'inégalité (en orange) :
 
-$$-3x-2>7$$
+$$\begin{aligned}
+5x-2 &> 8x+7 \\
+5x-8x-2 &> 7 \\
+-3x-2 &> 7 \\
+-3x &> 7+2 \\
+-3x &> 9 \\
+x &\textcolor{#D36740}{<} \dfrac{9}{-3} \\
+x &< -3
+\end{aligned}$$
 
-On ajoute $2$ à chaque membre :
-
-$$-3x>9$$
-
-On divise chaque membre par $-3$, ce qui change le sens de l'inégalité :
-
-$$x<\dfrac{9}{-3} \qquad\text{soit}\qquad x<-3$$
-
-$$S={\color{#4A5D7A}\left]-\infty\,;\,-3\right[}$$
+$$S=\textcolor{#4A5D7A}{\left]-\infty\,;\,-3\right[}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
@@ -150,15 +152,17 @@ Résoudre dans $\mathbb{R}$ l'inéquation, et donner l'ensemble des solutions so
 
 $$-4x+3\leqslant -9$$
 ---CORR---
-On retranche $3$ à chaque membre, ce qui ne change pas le sens de l'inégalité :
+On retranche $3$ à chaque membre, ce qui ne change pas le sens de l'inégalité. On divise ensuite chaque membre par $-4$ : diviser par un nombre **négatif** change le sens de l'inégalité (en orange).
 
-$$-4x\leqslant -12$$
+$$\begin{aligned}
+-4x+3 &\leqslant -9 \\
+-4x &\leqslant -9-3 \\
+-4x &\leqslant -12 \\
+x &\textcolor{#D36740}{\geqslant} \dfrac{-12}{-4} \\
+x &\geqslant 3
+\end{aligned}$$
 
-On divise chaque membre par $-4$. Diviser par un nombre **négatif** change le sens de l'inégalité :
-
-$$x\geqslant \dfrac{-12}{-4} \qquad\text{soit}\qquad x\geqslant 3$$
-
-$$S={\color{#4A5D7A}\left[3\,;\,+\infty\right[}$$
+$$S=\textcolor{#4A5D7A}{\left[3\,;\,+\infty\right[}$$
 
 Vérification avec $x=4$ : $-4\times 4+3=-13$, et $-13\leqslant -9$ est bien vraie.
 {{< /auto2-exo >}}
@@ -168,19 +172,19 @@ Résoudre dans $\mathbb{R}$ l'inéquation, et donner l'ensemble des solutions so
 
 $$6x+5>9x+17$$
 ---CORR---
-On retranche $9x$ à chaque membre :
+On retranche $9x$ puis $5$ à chaque membre. On divise enfin par $-3$, ce qui change le sens de l'inégalité (en orange) :
 
-$$-3x+5>17$$
+$$\begin{aligned}
+6x+5 &> 9x+17 \\
+6x-9x+5 &> 17 \\
+-3x+5 &> 17 \\
+-3x &> 17-5 \\
+-3x &> 12 \\
+x &\textcolor{#D36740}{<} \dfrac{12}{-3} \\
+x &< -4
+\end{aligned}$$
 
-On retranche $5$ à chaque membre :
-
-$$-3x>12$$
-
-On divise chaque membre par $-3$, ce qui change le sens de l'inégalité :
-
-$$x<\dfrac{12}{-3} \qquad\text{soit}\qquad x<-4$$
-
-$$S={\color{#4A5D7A}\left]-\infty\,;\,-4\right[}$$
+$$S=\textcolor{#4A5D7A}{\left]-\infty\,;\,-4\right[}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}

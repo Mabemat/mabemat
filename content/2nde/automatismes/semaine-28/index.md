@@ -71,21 +71,17 @@ Résoudre dans $\mathbb{R}$ l'équation :
 
 $$2x^2-18=0$$
 ---CORR---
-On isole $x^2$ :
-
-$$\begin{aligned}
-2x^2 &= 18 \\
-x^2 &= 9
-\end{aligned}$$
-
-Comme $9>0$, l'équation $x^2=9$ admet deux solutions opposées :
+On isole $x^2$ : on ajoute $18$ à chaque membre, puis on divise par $2$. Comme $9>0$, l'équation $x^2=9$ admet ensuite deux solutions opposées :
 
 $$\begin{alignedat}{2}
+2x^2-18 &= 0 && \\
+2x^2 &= 18 && \\
+x^2 &= 9 && \\
 x &= \sqrt{9} &\qquad\text{ou}\qquad x &= -\sqrt{9} \\
 x &= 3 & x &= -3
 \end{alignedat}$$
 
-$$S={\color{#4A5D7A}\lbrace -3\,;\,3\rbrace}$$
+$$S=\textcolor{#4A5D7A}{\lbrace -3\,;\,3\rbrace}$$
 
 L'erreur classique est de n'en donner qu'une : $(-3)^2$ vaut aussi $9$.
 {{< /auto2-exo >}}
@@ -201,21 +197,17 @@ Résoudre dans $\mathbb{R}$ l'équation :
 
 $$3x^2-75=0$$
 ---CORR---
-On isole $x^2$ :
-
-$$\begin{aligned}
-3x^2 &= 75 \\
-x^2 &= 25
-\end{aligned}$$
-
-Comme $25>0$, l'équation $x^2=25$ admet deux solutions opposées :
+On isole $x^2$ : on ajoute $75$ à chaque membre, puis on divise par $3$. Comme $25>0$, l'équation $x^2=25$ admet ensuite deux solutions opposées :
 
 $$\begin{alignedat}{2}
+3x^2-75 &= 0 && \\
+3x^2 &= 75 && \\
+x^2 &= 25 && \\
 x &= \sqrt{25} &\qquad\text{ou}\qquad x &= -\sqrt{25} \\
 x &= 5 & x &= -5
 \end{alignedat}$$
 
-$$S={\color{#4A5D7A}\lbrace -5\,;\,5\rbrace}$$
+$$S=\textcolor{#4A5D7A}{\lbrace -5\,;\,5\rbrace}$$
 
 L'erreur classique est de n'en donner qu'une : $(-5)^2$ vaut aussi $25$.
 {{< /auto2-exo >}}

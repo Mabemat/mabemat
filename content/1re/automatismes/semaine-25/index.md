@@ -15,24 +15,16 @@ On donne l'arbre de probabilités ci-dessous.
 
 Calculer $P_C(A)$.
 ---CORR---
-On sait que $ P_C(A)=\dfrac{P(A \cap C)}{P(C)}$
-
-D'après la formule des probabilités totales :
+On part de $P_C(A)=\dfrac{P(A\cap C)}{P(C)}$. Le numérateur (en orange) se lit sur le chemin qui passe par $A$ puis $C$ ; le dénominateur s'obtient avec la formule des probabilités totales, en ajoutant le chemin qui passe par $\overline{A}$ puis $C$ (en vert). Tout tient dans le même calcul :
 
 $$\begin{aligned}
-P(C)&=p(A\cap C)+p(\bar A \cap C)\\
-&=P(A)\times P_A(C)+P(\bar A)\times P_{\bar A}(C)\\
-&=\dfrac{1}{2}\times \dfrac{4}{5}+\dfrac{1}{2}\times \dfrac{2}{5}\\
-&=\dfrac{2}{5}+\dfrac{1}{5}\\
-&=\dfrac{3}{5}
-\end{aligned}$$
-
-Et donc :
-$$\begin{aligned}
-P_C(A)&=\dfrac{P(A \cap C)}{P(C)}\\
-&=\dfrac{P(A)\times P_A(C)}{P(C)}\\
-&=\dfrac{\dfrac{2}{5}}{\dfrac{3}{5}}\\
-&=\dfrac{2}{3}
+P_C(A) &= \dfrac{P(A\cap C)}{P(C)} \\
+&= \dfrac{\textcolor{#D36740}{P(A)\times P_A(C)}}{\textcolor{#D36740}{P(A)\times P_A(C)}+\textcolor{#5E9B4B}{P(\bar A)\times P_{\bar A}(C)}} \\
+&= \dfrac{\textcolor{#D36740}{\dfrac{1}{2}\times\dfrac{4}{5}}}{\textcolor{#D36740}{\dfrac{1}{2}\times\dfrac{4}{5}}+\textcolor{#5E9B4B}{\dfrac{1}{2}\times\dfrac{2}{5}}} \\
+&= \dfrac{\textcolor{#D36740}{\dfrac{2}{5}}}{\textcolor{#D36740}{\dfrac{2}{5}}+\textcolor{#5E9B4B}{\dfrac{1}{5}}} \\
+&= \dfrac{\dfrac{2}{5}}{\dfrac{3}{5}} \\
+&= \dfrac{2}{5}\times\dfrac{5}{3} \\
+&= \boldsymbol{\dfrac{2}{3}}
 \end{aligned}$$
 {{< /auto1-exo >}}
 
@@ -107,26 +99,18 @@ On donne l'arbre de probabilités ci-dessous.
 
 Calculer $P_C(A)$.
 ---CORR---
-On sait que $ P_C(A)=\dfrac{P(A \cap C)}{P(C)}$<br>
-D'après la formule des probabilités totales :<br>
+On part de $P_C(A)=\dfrac{P(A\cap C)}{P(C)}$. Le numérateur (en orange) se lit sur le chemin qui passe par $A$ puis $C$ ; le dénominateur s'obtient avec la formule des probabilités totales, en ajoutant le chemin qui passe par $\overline{A}$ puis $C$ (en vert). Tout tient dans le même calcul :
 
-$$
-\begin{aligned}P(C)&=p(A\cap C)+p(\bar A \cap C)\\
-&=P(A)\times P_A(C)+P(\bar A)\times P_{\bar A}(C)\\
-&=\dfrac{7}{10}\times \dfrac{1}{2}+\dfrac{3}{10}\times \dfrac{7}{10}\\
-&=\dfrac{7}{20}+\dfrac{21}{100}\\
-&=\dfrac{14}{25}\\
-\end{aligned}
-$$
-
-$$
-\begin{aligned}
-P_C(A)&=\dfrac{P(A \cap C)}{P(C)}\\
-&=\dfrac{P(A)\times P_A(C)}{P(C)}\\
-&=\dfrac{\dfrac{7}{20}}{\dfrac{14}{25}}\\
-&=\dfrac{5}{8}\\
-\end{aligned}
-$$
+$$\begin{aligned}
+P_C(A) &= \dfrac{P(A\cap C)}{P(C)} \\
+&= \dfrac{\textcolor{#D36740}{P(A)\times P_A(C)}}{\textcolor{#D36740}{P(A)\times P_A(C)}+\textcolor{#5E9B4B}{P(\bar A)\times P_{\bar A}(C)}} \\
+&= \dfrac{\textcolor{#D36740}{\dfrac{7}{10}\times\dfrac{1}{2}}}{\textcolor{#D36740}{\dfrac{7}{10}\times\dfrac{1}{2}}+\textcolor{#5E9B4B}{\dfrac{3}{10}\times\dfrac{7}{10}}} \\
+&= \dfrac{\textcolor{#D36740}{\dfrac{35}{100}}}{\textcolor{#D36740}{\dfrac{35}{100}}+\textcolor{#5E9B4B}{\dfrac{21}{100}}} \\
+&= \dfrac{\dfrac{35}{100}}{\dfrac{56}{100}} \\
+&= \dfrac{35}{56} \\
+&= \dfrac{7\times 5}{7\times 8} \\
+&= \boldsymbol{\dfrac{5}{8}}
+\end{aligned}$$
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="02" >}}

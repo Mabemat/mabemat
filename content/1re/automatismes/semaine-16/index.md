@@ -38,7 +38,7 @@ $\bullet$ On trace la droite horizontale d'équation $y=6$. Cette droite coupe l
 
 $\bullet$ Les solutions de l'inéquation sont les abscisses des points de la courbe qui se situent sur ou sous la droite.
 
-<img src="graphe_c10_4_corr.svg" alt="Graphe" style="display:block;margin:1rem auto;max-width:360px">
+<img src="corrige-q02.svg" alt="Parabole, droite y = 6 et solutions" style="display:block;margin:1rem auto;width:100%;max-width:340px">
 
 On en déduit que l'ensemble des solutions de l'inéquation est : $S = [-\sqrt{6}\ ;\ \sqrt{6}]$.
 {{< /auto1-exo >}}
@@ -144,7 +144,7 @@ Pour résoudre graphiquement cette inéquation : <br>
 $\bullet$ On trace la parabole d'équation $y=x^2$. <br>
 $\bullet$ On trace la droite horizontale d'équation $y=12$. Cette droite coupe la parabole en $-\sqrt{12}$ et $\sqrt{12}$. <br>
 $\bullet$ Les solutions de l'inéquation sont les abscisses des points de la courbe qui se situent  sur ou sous  la droite.<br>
-<img src="corr_c10_4_devoir.svg" alt="Correction" style="display:block;margin:0.8rem auto;max-width:480px">
+<img src="corrige-q02-devoir.svg" alt="Parabole, droite y = 12 et solutions" style="display:block;margin:1rem auto;width:100%;max-width:412px">
 
 On en déduit que l'ensemble des solutions de l'inéquation est : $S = [-\sqrt{12}\,;\,\sqrt{12}]$.
 {{< /auto1-exo >}}

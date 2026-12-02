@@ -53,16 +53,17 @@ Résoudre dans $\mathbb{R}$ l'équation :
 
 $$3x^2-5=43$$
 ---CORR---
-On isole d'abord $x^2$. On ajoute $5$ à chaque membre. On divise par $3$ :
+On isole d'abord $x^2$ : on ajoute $5$ à chaque membre, puis on divise par $3$. Comme $16>0$, il y a ensuite deux solutions opposées :
 
-$$\begin{aligned}
-3x^2 &= 48 \\
-x^2 &= 16
-\end{aligned}$$
+$$\begin{alignedat}{2}
+3x^2-5 &= 43 && \\
+3x^2 &= 48 && \\
+x^2 &= 16 && \\
+x &= -\sqrt{16} &\qquad\text{ou}\qquad x &= \sqrt{16} \\
+x &= -4 & x &= 4
+\end{alignedat}$$
 
-Comme $16>0$, il y a deux solutions opposées :
-
-$$S={\color{#4A5D7A}\lbrace -4\,;\,4\rbrace}$$
+$$S=\textcolor{#4A5D7A}{\lbrace -4\,;\,4\rbrace}$$
 
 Erreur fréquente : n'écrire que $x=4$. La solution négative compte autant.
 {{< /auto2-exo >}}
@@ -180,16 +181,17 @@ Résoudre dans $\mathbb{R}$ l'équation :
 
 $$5x^2-7=38$$
 ---CORR---
-On isole d'abord $x^2$. On ajoute $7$ à chaque membre. On divise par $5$ :
+On isole d'abord $x^2$ : on ajoute $7$ à chaque membre, puis on divise par $5$. Comme $9>0$, il y a ensuite deux solutions opposées :
 
-$$\begin{aligned}
-5x^2 &= 45 \\
-x^2 &= 9
-\end{aligned}$$
+$$\begin{alignedat}{2}
+5x^2-7 &= 38 && \\
+5x^2 &= 45 && \\
+x^2 &= 9 && \\
+x &= -\sqrt{9} &\qquad\text{ou}\qquad x &= \sqrt{9} \\
+x &= -3 & x &= 3
+\end{alignedat}$$
 
-Comme $9>0$, il y a deux solutions opposées :
-
-$$S={\color{#4A5D7A}\lbrace -3\,;\,3\rbrace}$$
+$$S=\textcolor{#4A5D7A}{\lbrace -3\,;\,3\rbrace}$$
 
 Erreur fréquente : n'écrire que $x=3$. La solution négative compte autant.
 {{< /auto2-exo >}}

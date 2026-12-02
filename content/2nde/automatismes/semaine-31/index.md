@@ -17,15 +17,12 @@ On considère $A=\dfrac{3}{4}+\dfrac{7}{100}$. On a :
 <span><strong>D.</strong> $A=1{,}45$</span>
 </div>
 ---CORR---
-On écrit chaque fraction sous forme décimale :
-
-$$\dfrac{3}{4}=0{,}75 \qquad\text{et}\qquad \dfrac{7}{100}=0{,}07$$
-
-On additionne :
+On écrit chaque fraction sous forme décimale, puis on additionne, dans le même calcul :
 
 $$\begin{aligned}
-A &= 0{,}75+0{,}07 \\
-&= {\color{#4A5D7A}0{,}82}
+A &= \textcolor{#D36740}{\dfrac{3}{4}}+\textcolor{#5E9B4B}{\dfrac{7}{100}} \\
+&= \textcolor{#D36740}{0{,}75}+\textcolor{#5E9B4B}{0{,}07} \\
+&= \textcolor{#4A5D7A}{0{,}82}
 \end{aligned}$$
 
 La réponse A additionne numérateurs et dénominateurs, ce qui n'est jamais une addition de fractions.
@@ -113,13 +110,13 @@ La moyenne de la série $2\ ;\ 5\ ;\ 5\ ;\ 8\ ;\ 10\ ;\ 12$ est :
 <span><strong>D.</strong> $8$</span>
 </div>
 ---CORR---
-On additionne les six valeurs :
+On additionne les six valeurs (en orange) et on divise par l'effectif (en vert) :
 
-$$2+5+5+8+10+12=42$$
-
-On divise par l'effectif :
-
-$$\dfrac{42}{6}={\color{#4A5D7A}7}$$
+$$\begin{aligned}
+\overline{x} &= \dfrac{\textcolor{#D36740}{2+5+5+8+10+12}}{\textcolor{#5E9B4B}{6}} \\
+&= \dfrac{\textcolor{#D36740}{42}}{\textcolor{#5E9B4B}{6}} \\
+&= \textcolor{#4A5D7A}{7}
+\end{aligned}$$
 
 La réponse A est la médiane $\dfrac{5+8}{2}=6{,}5$, et la réponse B le mode : trois indicateurs différents à ne pas confondre.
 
@@ -136,13 +133,12 @@ On tire une carte au hasard dans un jeu de $32$ cartes. La probabilité d'obteni
 <span><strong>D.</strong> $\dfrac{12}{32}$</span>
 </div>
 ---CORR---
-Le jeu contient $8$ piques et $4$ rois. Mais le roi de pique appartient aux deux catégories : si on additionne $8$ et $4$, on le compte deux fois.
+Le jeu contient $\textcolor{#D36740}{8}$ piques et $\textcolor{#5E9B4B}{4}$ rois. Mais le roi de pique appartient aux deux catégories : si on additionne $8$ et $4$, on le compte deux fois. On le retire donc une fois, dans le même calcul :
 
-$$8+4-1=11$$
-
-D'où :
-
-$$P={\color{#4A5D7A}\dfrac{11}{32}}$$
+$$\begin{aligned}
+P &= \dfrac{\textcolor{#D36740}{8}+\textcolor{#5E9B4B}{4}-1}{32} \\
+&= \textcolor{#4A5D7A}{\dfrac{11}{32}}
+\end{aligned}$$
 
 C'est la formule $P(A\cup B)=P(A)+P(B)-P(A\cap B)$. La réponse D oublie de retrancher l'intersection.
 
@@ -163,15 +159,12 @@ On considère $A=\dfrac{2}{5}+\dfrac{9}{100}$. On a :
 <span><strong>D.</strong> $A=1{,}3$</span>
 </div>
 ---CORR---
-On écrit chaque fraction sous forme décimale :
-
-$$\dfrac{2}{5}=0{,}4 \qquad\text{et}\qquad \dfrac{9}{100}=0{,}09$$
-
-On additionne :
+On écrit chaque fraction sous forme décimale, puis on additionne, dans le même calcul :
 
 $$\begin{aligned}
-A &= 0{,}4+0{,}09 \\
-&= {\color{#4A5D7A}0{,}49}
+A &= \textcolor{#D36740}{\dfrac{2}{5}}+\textcolor{#5E9B4B}{\dfrac{9}{100}} \\
+&= \textcolor{#D36740}{0{,}4}+\textcolor{#5E9B4B}{0{,}09} \\
+&= \textcolor{#4A5D7A}{0{,}49}
 \end{aligned}$$
 
 La réponse A additionne numérateurs et dénominateurs, ce qui n'est jamais une addition de fractions.
@@ -259,13 +252,13 @@ La moyenne de la série $3\ ;\ 4\ ;\ 6\ ;\ 9\ ;\ 11\ ;\ 15$ est :
 <span><strong>D.</strong> $7{,}5$</span>
 </div>
 ---CORR---
-On additionne les six valeurs :
+On additionne les six valeurs (en orange) et on divise par l'effectif (en vert) :
 
-$$3+4+6+9+11+15=48$$
-
-On divise par l'effectif :
-
-$$\dfrac{48}{6}={\color{#4A5D7A}8}$$
+$$\begin{aligned}
+\overline{x} &= \dfrac{\textcolor{#D36740}{3+4+6+9+11+15}}{\textcolor{#5E9B4B}{6}} \\
+&= \dfrac{\textcolor{#D36740}{48}}{\textcolor{#5E9B4B}{6}} \\
+&= \textcolor{#4A5D7A}{8}
+\end{aligned}$$
 
 La réponse D est la médiane $\dfrac{6+9}{2}=7{,}5$ : ce n'est pas la même notion que la moyenne, même si les deux valeurs sont ici proches.
 
@@ -282,16 +275,13 @@ On tire une carte au hasard dans un jeu de $52$ cartes. La probabilité d'obteni
 <span><strong>D.</strong> $\dfrac{4}{13}$</span>
 </div>
 ---CORR---
-Le jeu contient $13$ cœurs et $4$ dames. Mais la dame de cœur appartient aux deux catégories : si on additionne $13$ et $4$, on la compte deux fois.
-
-$$13+4-1=16$$
-
-D'où :
+Le jeu contient $\textcolor{#D36740}{13}$ cœurs et $\textcolor{#5E9B4B}{4}$ dames. Mais la dame de cœur appartient aux deux catégories : si on additionne $13$ et $4$, on la compte deux fois. On la retire donc une fois, dans le même calcul :
 
 $$\begin{aligned}
-P &= \dfrac{16}{52} \\
-&= \dfrac{4\times \cancel{4}}{13\times \cancel{4}} \\
-&= {\color{#4A5D7A}\dfrac{4}{13}}
+P &= \dfrac{\textcolor{#D36740}{13}+\textcolor{#5E9B4B}{4}-1}{52} \\
+&= \dfrac{16}{52} \\
+&= \dfrac{4\times 4}{4\times 13} \\
+&= \textcolor{#4A5D7A}{\dfrac{4}{13}}
 \end{aligned}$$
 
 C'est la formule $P(A\cup B)=P(A)+P(B)-P(A\cap B)$. La réponse A oublie de retrancher l'intersection.

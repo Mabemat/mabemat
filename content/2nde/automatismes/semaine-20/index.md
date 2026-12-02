@@ -84,28 +84,17 @@ On remarque que l'ordre des carrés n'est pas celui des nombres de départ : la 
 
 $$A=\dfrac{3^{5}\times 3^{-2}}{3^{4}}$$
 ---CORR---
-On regroupe d'abord le numérateur, avec $a^m\times a^n=a^{m+n}$ :
+On regroupe d'abord le numérateur avec $a^m\times a^n=a^{m+n}$ (en orange), puis on divise avec $\dfrac{a^m}{a^n}=a^{m-n}$ (en vert), dans le même calcul :
 
 $$\begin{aligned}
-3^{5}\times 3^{-2} &= 3^{5+(-2)} \\
-&= 3^{3}
+A &= \dfrac{3^{5}\times 3^{-2}}{3^{4}} \\
+&= \dfrac{3^{\textcolor{#D36740}{5+(-2)}}}{3^{4}} \\
+&= \dfrac{3^{3}}{3^{4}} \\
+&= 3^{\textcolor{#5E9B4B}{3-4}} \\
+&= \textcolor{#4A5D7A}{3^{-1}}
 \end{aligned}$$
 
-On divise ensuite, avec $\dfrac{a^m}{a^n}=a^{m-n}$ :
-
-$$\begin{aligned}
-A &= \dfrac{3^{3}}{3^{4}} \\
-&= 3^{3-4} \\
-&= {\color{#4A5D7A}3^{-1}}
-\end{aligned}$$
-
-Vérification : $3^{-1}=\dfrac{1}{3}$, et :
-
-$$\begin{aligned}
-\dfrac{243\times\frac{1}{9}}{81} &= \dfrac{27}{81} \\
-&= \dfrac{1}{3}
-\end{aligned}$$
-
+Vérification : $3^{-1}=\dfrac{1}{3}$, et $\dfrac{243\times\frac{1}{9}}{81}=\dfrac{27}{81}=\dfrac{1}{3}$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
@@ -234,19 +223,14 @@ On remarque que l'ordre des carrés n'est pas celui des nombres de départ : la 
 
 $$A=\dfrac{5^{-3}\times 5^{6}}{5^{5}}$$
 ---CORR---
-On regroupe d'abord le numérateur, avec $a^m\times a^n=a^{m+n}$ :
+On regroupe d'abord le numérateur avec $a^m\times a^n=a^{m+n}$ (en orange), puis on divise avec $\dfrac{a^m}{a^n}=a^{m-n}$ (en vert), dans le même calcul :
 
 $$\begin{aligned}
-5^{-3}\times 5^{6} &= 5^{-3+6} \\
-&= 5^{3}
-\end{aligned}$$
-
-On divise ensuite, avec $\dfrac{a^m}{a^n}=a^{m-n}$ :
-
-$$\begin{aligned}
-A &= \dfrac{5^{3}}{5^{5}} \\
-&= 5^{3-5} \\
-&= {\color{#4A5D7A}5^{-2}}
+A &= \dfrac{5^{-3}\times 5^{6}}{5^{5}} \\
+&= \dfrac{5^{\textcolor{#D36740}{-3+6}}}{5^{5}} \\
+&= \dfrac{5^{3}}{5^{5}} \\
+&= 5^{\textcolor{#5E9B4B}{3-5}} \\
+&= \textcolor{#4A5D7A}{5^{-2}}
 \end{aligned}$$
 
 Vérification : $5^{-2}=\dfrac{1}{25}$, et $\dfrac{125}{3125}=\dfrac{1}{25}$.

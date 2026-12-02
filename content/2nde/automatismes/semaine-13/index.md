@@ -34,17 +34,13 @@ Une série statistique est donnée par le tableau suivant :
 
 Calculer la moyenne de cette série.
 ---CORR---
-L'effectif total est la somme des effectifs :
-
-$$4+6+5+5=20$$
-
-La moyenne est la somme de toutes les valeurs, chacune comptée autant de fois que son effectif, divisée par l'effectif total. On calcule d'abord le numérateur :
+La moyenne est la somme de toutes les valeurs, chacune comptée autant de fois que son effectif (en orange), divisée par l'effectif total (en vert) :
 
 $$\begin{aligned}
-\overline{x} &= \dfrac{2\times 4+3\times 6+5\times 5+8\times 5}{20} \\
-&= \dfrac{8+18+25+40}{20} \\
+\overline{x} &= \dfrac{\textcolor{#D36740}{2\times 4+3\times 6+5\times 5+8\times 5}}{\textcolor{#5E9B4B}{4+6+5+5}} \\
+&= \dfrac{\textcolor{#D36740}{8+18+25+40}}{\textcolor{#5E9B4B}{20}} \\
 &= \dfrac{91}{20} \\
-&= {\color{#4A5D7A}4{,}55}
+&= \textcolor{#4A5D7A}{4{,}55}
 \end{aligned}$$
 
 On divise bien par l'effectif total $20$, et non par le nombre de valeurs différentes.
@@ -137,22 +133,13 @@ La moyenne de la classe entière est :
 <span><strong>D.</strong> $12{,}5$</span>
 </div>
 ---CORR---
-On ne peut pas faire la moyenne des deux moyennes : les groupes n'ont pas le même effectif. Il faut reconstituer la somme totale des notes.
-
-Somme des notes des filles :
-
-$$12\times 14=168$$
-
-Somme des notes des garçons :
-
-$$8\times 9=72$$
-
-On divise la somme totale par l'effectif total, soit $12+8=20$ élèves :
+On ne peut pas faire la moyenne des deux moyennes : les groupes n'ont pas le même effectif. Il faut reconstituer la somme totale des notes (filles en orange, garçons en vert) et la diviser par l'effectif total :
 
 $$\begin{aligned}
-\overline{x} &= \dfrac{168+72}{20} \\
+\overline{x} &= \dfrac{\textcolor{#D36740}{12\times 14}+\textcolor{#5E9B4B}{8\times 9}}{\textcolor{#D36740}{12}+\textcolor{#5E9B4B}{8}} \\
+&= \dfrac{\textcolor{#D36740}{168}+\textcolor{#5E9B4B}{72}}{20} \\
 &= \dfrac{240}{20} \\
-&= {\color{#4A5D7A}12}
+&= \textcolor{#4A5D7A}{12}
 \end{aligned}$$
 
 La réponse B est le piège : c'est $\dfrac{14+9}{2}$, la moyenne des deux moyennes, qui ne tient pas compte du fait qu'il y a plus de filles que de garçons.
@@ -191,17 +178,13 @@ Une série statistique est donnée par le tableau suivant :
 
 Calculer la moyenne de cette série.
 ---CORR---
-L'effectif total est la somme des effectifs :
-
-$$5+5+4+6=20$$
-
-La moyenne est la somme de toutes les valeurs, chacune comptée autant de fois que son effectif, divisée par l'effectif total. On calcule d'abord le numérateur :
+La moyenne est la somme de toutes les valeurs, chacune comptée autant de fois que son effectif (en orange), divisée par l'effectif total (en vert) :
 
 $$\begin{aligned}
-\overline{x} &= \dfrac{1\times 5+4\times 5+6\times 4+9\times 6}{20} \\
-&= \dfrac{5+20+24+54}{20} \\
+\overline{x} &= \dfrac{\textcolor{#D36740}{1\times 5+4\times 5+6\times 4+9\times 6}}{\textcolor{#5E9B4B}{5+5+4+6}} \\
+&= \dfrac{\textcolor{#D36740}{5+20+24+54}}{\textcolor{#5E9B4B}{20}} \\
 &= \dfrac{103}{20} \\
-&= {\color{#4A5D7A}5{,}15}
+&= \textcolor{#4A5D7A}{5{,}15}
 \end{aligned}$$
 
 On divise bien par l'effectif total $20$, et non par le nombre de valeurs différentes.
@@ -294,22 +277,13 @@ La moyenne de la classe entière est :
 <span><strong>D.</strong> $13$</span>
 </div>
 ---CORR---
-On ne peut pas faire la moyenne des deux moyennes : les groupes n'ont pas le même effectif. Il faut reconstituer la somme totale des notes.
-
-Somme des notes des filles :
-
-$$15\times 12=180$$
-
-Somme des notes des garçons :
-
-$$5\times 16=80$$
-
-On divise la somme totale par l'effectif total, soit $15+5=20$ élèves :
+On ne peut pas faire la moyenne des deux moyennes : les groupes n'ont pas le même effectif. Il faut reconstituer la somme totale des notes (filles en orange, garçons en vert) et la diviser par l'effectif total :
 
 $$\begin{aligned}
-\overline{x} &= \dfrac{180+80}{20} \\
+\overline{x} &= \dfrac{\textcolor{#D36740}{15\times 12}+\textcolor{#5E9B4B}{5\times 16}}{\textcolor{#D36740}{15}+\textcolor{#5E9B4B}{5}} \\
+&= \dfrac{\textcolor{#D36740}{180}+\textcolor{#5E9B4B}{80}}{20} \\
 &= \dfrac{260}{20} \\
-&= {\color{#4A5D7A}13}
+&= \textcolor{#4A5D7A}{13}
 \end{aligned}$$
 
 La réponse B est le piège : c'est $\dfrac{12+16}{2}$, la moyenne des deux moyennes, qui ne tient pas compte du fait qu'il y a trois fois plus de filles que de garçons.

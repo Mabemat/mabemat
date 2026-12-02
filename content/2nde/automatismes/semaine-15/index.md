@@ -21,9 +21,10 @@ x &= 3
 
 Le coefficient directeur vaut $-2$, il est négatif : la fonction est décroissante. Elle est donc positive **avant** sa racine et négative **après**.
 
-| $x$ | $-\infty$ | | $3$ | | $+\infty$ |
-|---|---|---|---|---|---|
-| signe de $f(x)$ | | $+$ | $0$ | $-$ | |
+{{< tableau >}}
+x : -\infty 3 +\infty
+f(x) : + 0 -
+{{< /tableau >}}
 
 $$\begin{aligned}{\color{#4A5D7A}f(x)>0} &\ {\color{#4A5D7A}\text{sur}\ \left]-\infty\,;\,3\right[} \\ {\color{#4A5D7A}f(x)<0} &\ {\color{#4A5D7A}\text{sur}\ \left]3\,;\,+\infty\right[}\end{aligned}$$
 
@@ -46,11 +47,12 @@ x &= 2 & 3x &= -9 \\
 
 Les deux facteurs ont un coefficient directeur positif : chacun est négatif avant sa racine et positif après. On dresse le tableau de signes du produit :
 
-| $x$ | $-\infty$ | | $-3$ | | $2$ | | $+\infty$ |
-|---|---|---|---|---|---|---|---|
-| $x-2$ | | $-$ | | $-$ | $0$ | $+$ | |
-| $3x+9$ | | $-$ | $0$ | $+$ | | $+$ | |
-| produit | | $+$ | $0$ | $-$ | $0$ | $+$ | |
+{{< tableau >}}
+x : -\infty -3 2 +\infty
+x-2 : - | - 0 +
+3x+9 : - 0 + | +
+\text{produit} : + 0 - 0 +
+{{< /tableau >}}
 
 L'inégalité est large, donc les racines sont incluses :
 
@@ -73,12 +75,12 @@ x &= -3
 
 On étudie ensuite le signe de chaque facteur. $x-4$ s'annule en $4$ et, son coefficient étant positif, il est négatif avant et positif après. De même $2x+6$ s'annule en $-3$, négatif avant, positif après.
 
-$$\begin{array}{ccccccc}
-x & -\infty & & -3 & & 4 & +\infty \\ \hline
-x-4 & & - & \vert & - & 0 & + \\
-2x+6 & & - & 0 & + & \vert & + \\ \hline
-\text{quotient} & & + & \Vert & - & 0 & +
-\end{array}$$
+{{< tableau >}}
+x : -\infty -3 4 +\infty
+x-4 : - | - 0 +
+2x+6 : - 0 + | +
+\text{quotient} : + || - 0 +
+{{< /tableau >}}
 
 Le quotient est négatif ou nul entre $-3$ et $4$. La borne $4$ est incluse (elle annule le quotient), la borne $-3$ est exclue (valeur interdite).
 
@@ -97,25 +99,19 @@ Soit $f$ la fonction définie sur $\mathbb{R}$ par $f(x)=x^2-5x$.
 $$\begin{aligned}
 f(-2) &= (-2)^2-5\times(-2) \\
 &= 4+10 \\
-&= {\color{#4A5D7A}14}
+&= \textcolor{#4A5D7A}{14}
 \end{aligned}$$
 
-**b.** Chercher les antécédents de $0$, c'est résoudre $f(x)=0$ :
-
-$$x^2-5x=0$$
-
-On factorise par $x$ pour se ramener à une équation produit :
-
-$$x(x-5)=0$$
-
-Un produit est nul si et seulement si l'un de ses facteurs est nul :
+**b.** Chercher les antécédents de $0$, c'est résoudre $f(x)=0$. On factorise par $\textcolor{#D36740}{x}$ pour se ramener à une équation produit, puis on utilise : un produit est nul si et seulement si l'un de ses facteurs est nul.
 
 $$\begin{alignedat}{2}
-x &= 0 &\qquad\text{ou}\qquad x-5 &= 0 \\
+x^2-5x &= 0 && \\
+\textcolor{#D36740}{x}(x-5) &= 0 && \\
+\textcolor{#D36740}{x} &= 0 &\qquad\text{ou}\qquad x-5 &= 0 \\
 & & x &= 5
 \end{alignedat}$$
 
-$${\color{#4A5D7A}0\ \text{et}\ 5}$$
+Les antécédents de $0$ par $f$ sont $\textcolor{#4A5D7A}{0\ \text{et}\ 5}$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
@@ -184,9 +180,10 @@ x &= 4
 
 Le coefficient directeur vaut $-3$, il est négatif : la fonction est décroissante. Elle est donc positive **avant** sa racine et négative **après**.
 
-| $x$ | $-\infty$ | | $4$ | | $+\infty$ |
-|---|---|---|---|---|---|
-| signe de $f(x)$ | | $+$ | $0$ | $-$ | |
+{{< tableau >}}
+x : -\infty 4 +\infty
+f(x) : + 0 -
+{{< /tableau >}}
 
 $$\begin{aligned}{\color{#4A5D7A}f(x)>0} &\ {\color{#4A5D7A}\text{sur}\ \left]-\infty\,;\,4\right[} \\ {\color{#4A5D7A}f(x)<0} &\ {\color{#4A5D7A}\text{sur}\ \left]4\,;\,+\infty\right[}\end{aligned}$$
 
@@ -209,11 +206,12 @@ x &= 1 & 2x &= -8 \\
 
 Les deux facteurs ont un coefficient directeur positif : chacun est négatif avant sa racine et positif après. On dresse le tableau de signes du produit :
 
-| $x$ | $-\infty$ | | $-4$ | | $1$ | | $+\infty$ |
-|---|---|---|---|---|---|---|---|
-| $x-1$ | | $-$ | | $-$ | $0$ | $+$ | |
-| $2x+8$ | | $-$ | $0$ | $+$ | | $+$ | |
-| produit | | $+$ | $0$ | $-$ | $0$ | $+$ | |
+{{< tableau >}}
+x : -\infty -4 1 +\infty
+x-1 : - | - 0 +
+2x+8 : - 0 + | +
+\text{produit} : + 0 - 0 +
+{{< /tableau >}}
 
 L'inégalité est large, donc les racines sont incluses :
 
@@ -236,12 +234,12 @@ x &= 3
 
 On étudie ensuite le signe de chaque facteur. $x+2$ s'annule en $-2$ et, son coefficient étant positif, il est négatif avant et positif après. De même $3x-9$ s'annule en $3$, négatif avant, positif après.
 
-$$\begin{array}{ccccccc}
-x & -\infty & & -2 & & 3 & +\infty \\ \hline
-x+2 & & - & 0 & + & \vert & + \\
-3x-9 & & - & \vert & - & 0 & + \\ \hline
-\text{quotient} & & + & 0 & - & \Vert & +
-\end{array}$$
+{{< tableau >}}
+x : -\infty -2 3 +\infty
+x+2 : - 0 + | +
+3x-9 : - | - 0 +
+\text{quotient} : + 0 - || +
+{{< /tableau >}}
 
 Le quotient est positif ou nul avant $-2$ et après $3$. La borne $-2$ est incluse (elle annule le quotient), la borne $3$ est exclue (valeur interdite).
 
@@ -260,25 +258,19 @@ Soit $f$ la fonction définie sur $\mathbb{R}$ par $f(x)=x^2+3x$.
 $$\begin{aligned}
 f(-4) &= (-4)^2+3\times(-4) \\
 &= 16-12 \\
-&= {\color{#4A5D7A}4}
+&= \textcolor{#4A5D7A}{4}
 \end{aligned}$$
 
-**b.** Chercher les antécédents de $0$, c'est résoudre $f(x)=0$ :
-
-$$x^2+3x=0$$
-
-On factorise par $x$ pour se ramener à une équation produit :
-
-$$x(x+3)=0$$
-
-Un produit est nul si et seulement si l'un de ses facteurs est nul :
+**b.** Chercher les antécédents de $0$, c'est résoudre $f(x)=0$. On factorise par $\textcolor{#D36740}{x}$ pour se ramener à une équation produit, puis on utilise : un produit est nul si et seulement si l'un de ses facteurs est nul.
 
 $$\begin{alignedat}{2}
-x &= 0 &\qquad\text{ou}\qquad x+3 &= 0 \\
+x^2+3x &= 0 && \\
+\textcolor{#D36740}{x}(x+3) &= 0 && \\
+\textcolor{#D36740}{x} &= 0 &\qquad\text{ou}\qquad x+3 &= 0 \\
 & & x &= -3
 \end{alignedat}$$
 
-$${\color{#4A5D7A}-3\ \text{et}\ 0}$$
+Les antécédents de $0$ par $f$ sont $\textcolor{#4A5D7A}{-3\ \text{et}\ 0}$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}

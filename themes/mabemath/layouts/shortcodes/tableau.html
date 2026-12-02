@@ -1,0 +1,112 @@
+{{- /*
+  Tableau de signes et/ou de variations (rendu HTML + KaTeX, style tkz-tab).
+
+  Syntaxe (une ligne par ligne du tableau, « libellé : éléments séparés par des espaces ») :
+
+  {{< tableau >}}
+  x : -\infty -3 4 +\infty
+  x-4 : - | - 0 +
+  2x+6 : - 0 + | +
+  \text{quotient} : + || - 0 +
+  {{< /tableau >}}
+
+  {{< tableau >}}
+  x : -4 -1 2 4
+  f(x) : -2 / 2 \ -1 / 2
+  {{< /tableau >}}
+
+  - Première ligne : les valeurs de x (écrites en LaTeX, sans espace dans une valeur).
+  - Ligne de signes : signes sur les intervalles ; entre deux signes, | (trait), 0 (zéro) ou || (valeur interdite).
+    On peut aussi donner les bornes extrêmes : 2n-1 éléments au lieu de 2n-3 (. = rien).
+  - Ligne de variations : valeur / valeur \ valeur ... (/ monte, \ descend, = constante).
+  - Option : hauteur="5" (hauteur de la ligne de variations, en em).
+*/ -}}
+{{- $raw := trim .Inner "\n\r " -}}
+{{- $lines := slice -}}
+{{- range split $raw "\n" -}}{{- $l := trim . " \t\r" -}}{{- if $l -}}{{- $lines = $lines | append $l -}}{{- end -}}{{- end -}}
+{{- $hvar := .Get "hauteur" | default "4.6" -}}
+{{- $po := 0 -}}{{- with .Parent -}}{{- $po = .Ordinal -}}{{- end -}}
+{{- $uid := substr (md5 (printf "%s|%d|%d" .Inner .Ordinal $po)) 0 8 -}}
+{{- $out := "" -}}
+{{- $cells := "" -}}
+{{- $rows := slice -}}
+{{- $n := 0 -}}
+{{- $r := 0 -}}
+{{- range $i, $line := $lines -}}
+  {{- $parts := split $line " : " -}}
+  {{- $lab := trim (index $parts 0) " " -}}
+  {{- $toks := findRE `\S+` (trim (delimit (after 1 $parts) " : ") " ") -}}
+  {{- $r = add $i 1 -}}
+  {{- $cells = printf `%s<div class="tabx-lab" style="grid-area:%d/1">$%s$</div>` $cells $r $lab -}}
+  {{- if eq $i 0 -}}
+    {{- $n = len $toks -}}
+    {{- $rows = $rows | append "2.6em" -}}
+    {{- range $k, $v := $toks -}}
+      {{- $cells = printf `%s<div class="tabx-xv" style="grid-area:%d/%d">$%s$</div>` $cells $r (add 2 (mul 2 $k)) $v -}}
+    {{- end -}}
+  {{- else -}}
+    {{- $isVar := or (in $toks "/") (in $toks `\`) (in $toks "=") -}}
+    {{- if $isVar -}}
+      {{- $rows = $rows | append (printf "%sem" $hvar) -}}
+      {{- /* positions des valeurs : 0 = bas, 1 = milieu, 2 = haut */ -}}
+      {{- $pos := slice -}}
+      {{- range $k := seq 0 (sub $n 1) -}}
+        {{- $prev := "" -}}{{- $next := "" -}}
+        {{- if gt $k 0 -}}{{- $prev = index $toks (sub (mul 2 $k) 1) -}}{{- end -}}
+        {{- if lt $k (sub $n 1) -}}{{- $next = index $toks (add (mul 2 $k) 1) -}}{{- end -}}
+        {{- $p := 1 -}}
+        {{- if and (eq $prev "/") (eq $next `\`) -}}{{- $p = 2 -}}
+        {{- else if and (eq $prev `\`) (eq $next "/") -}}{{- $p = 0 -}}
+        {{- else if and (eq $prev "") (eq $next "/") -}}{{- $p = 0 -}}
+        {{- else if and (eq $prev "") (eq $next `\`) -}}{{- $p = 2 -}}
+        {{- else if and (eq $prev "/") (eq $next "") -}}{{- $p = 2 -}}
+        {{- else if and (eq $prev `\`) (eq $next "") -}}{{- $p = 0 -}}
+        {{- end -}}
+        {{- $pos = $pos | append $p -}}
+      {{- end -}}
+      {{- range $k := seq 0 (sub $n 1) -}}
+        {{- $v := index $toks (mul 2 $k) -}}
+        {{- $p := index $pos $k -}}
+        {{- $cls := "tabx-mid" -}}{{- if eq $p 2 -}}{{- $cls = "tabx-top" -}}{{- else if eq $p 0 -}}{{- $cls = "tabx-bot" -}}{{- end -}}
+        {{- if ne $v "." -}}
+          {{- $cells = printf `%s<div class="tabx-v %s" style="grid-area:%d/%d">$%s$</div>` $cells $cls $r (add 2 (mul 2 $k)) $v -}}
+        {{- end -}}
+        {{- if lt $k (sub $n 1) -}}
+          {{- $y1 := index (slice "80%" "50%" "20%") $p -}}
+          {{- $y2 := index (slice "80%" "50%" "20%") (index $pos (add $k 1)) -}}
+          {{- $cells = printf `%s<div class="tabx-arr" style="grid-area:%d/%d"><svg aria-hidden="true"><defs><marker id="tx%s-%d-%d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,1.2 L10,5 L0,8.8 z"/></marker></defs><line x1="8%%" y1="%s" x2="92%%" y2="%s" marker-end="url(#tx%s-%d-%d)"/></svg></div>` $cells $r (add 3 (mul 2 $k)) $uid $r $k $y1 $y2 $uid $r $k -}}
+        {{- end -}}
+      {{- end -}}
+    {{- else -}}
+      {{- $rows = $rows | append "2.6em" -}}
+      {{- $t := $toks -}}
+      {{- if eq (len $t) (sub (mul 2 $n) 3) -}}{{- $t = (slice ".") | append $t | append "." -}}{{- end -}}
+      {{- range $k, $v := $t -}}
+        {{- $c := add 2 $k -}}
+        {{- if modBool $k 2 -}}
+          {{- /* position d'une valeur de x */ -}}
+          {{- $interieur := and (gt $k 0) (lt $k (sub (len $t) 1)) -}}
+          {{- if eq $v "0" -}}
+            {{- $cells = printf `%s<div class="tabx-bar" style="grid-area:%d/%d"><span>$0$</span></div>` $cells $r $c -}}
+          {{- else if eq $v "||" -}}
+            {{- $cells = printf `%s<div class="tabx-bar tabx-dbl" style="grid-area:%d/%d"></div>` $cells $r $c -}}
+          {{- else if or (eq $v "|") $interieur -}}
+            {{- $cells = printf `%s<div class="tabx-bar" style="grid-area:%d/%d"></div>` $cells $r $c -}}
+          {{- end -}}
+        {{- else -}}
+          {{- $cells = printf `%s<div class="tabx-s" style="grid-area:%d/%d">$%s$</div>` $cells $r $c $v -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if gt $i 0 -}}
+    {{- $cells = printf `%s<div class="tabx-hl" style="grid-row:%d;grid-column:1/-1"></div>` $cells $r -}}
+  {{- end -}}
+{{- end -}}
+{{- $cols := "auto" -}}
+{{- range $k := seq 0 (sub (mul 2 $n) 2) -}}
+  {{- if modBool $k 2 -}}{{- $cols = printf "%s minmax(2.2em,auto)" $cols -}}{{- else -}}{{- $cols = printf "%s 4.6em" $cols -}}{{- end -}}
+{{- end -}}
+{{- $cells = printf `%s<div class="tabx-vl" style="grid-row:1/-1;grid-column:1"></div>` $cells -}}
+{{- $out = printf `<div class="tabx"><div class="tabx-grid" style="grid-template-columns:%s;grid-template-rows:%s">%s</div></div>` $cols (delimit $rows " ") $cells -}}
+{{- $out | safeHTML -}}

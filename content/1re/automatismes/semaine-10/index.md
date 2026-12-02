@@ -287,20 +287,13 @@ Un prix a été divisé par $4$.
 
 De quel pourcentage a-t-il diminué ?
 ---CORR---
-
-Si un prix a été divisé par $4$, cela signifie que le coefficient multiplicateur est :
-
-$$\begin{aligned}
-CM &= \dfrac{1}{4} \\
-&= 0,25
-\end{aligned}$$
-
-Le taux d'évolution $T$  vérifie :
+Si un prix a été divisé par $4$, le coefficient multiplicateur est $\textcolor{#D36740}{CM=\dfrac{1}{4}}$. Le taux d'évolution $T$ s'en déduit dans le même calcul :
 
 $$\begin{aligned}
-T &= CM - 1 \\
-&= 0,25 - 1 \\
-&= -0,75 \\
+T &= \textcolor{#D36740}{CM}-1 \\
+&= \textcolor{#D36740}{\dfrac{1}{4}}-1 \\
+&= \textcolor{#D36740}{0{,}25}-1 \\
+&= -0{,}75 \\
 &= -75\,\%
 \end{aligned}$$
 

@@ -77,7 +77,7 @@ $\bullet$ On trace la droite horizontale d'équation $y=2$. Cette droite coupe l
 
 $\bullet$ Les solutions de l'inéquation sont les abscisses des points de la courbe qui se situent sur ou au dessus de la droite.
 
-<img src="graphe_c10_6_corr.png" alt="Graphe" style="display:block;margin:1rem auto;max-width:360px">
+<img src="corrige-q04.svg" alt="Courbe de la racine carrée, droite y = 2 et solutions" style="display:block;margin:1rem auto;width:100%;max-width:378px">
 
 Comme la fonction racine carrée est définie sur $[0\ ;\ +\infty[$, l'ensemble des solutions de l'inéquation est : **$S = [4\ ;\ +\infty[$**.
 {{< /auto1-exo >}}
@@ -201,7 +201,7 @@ Pour résoudre graphiquement cette inéquation : <br>
 $\bullet$ On trace la courbe d'équation $y=\sqrt{x}$. <br>
 $\bullet$ On trace la droite horizontale d'équation $y=7$. Cette droite coupe la courbe en $7^2=49$. <br>
 $\bullet$ Les solutions de l'inéquation sont les abscisses des points de la courbe qui se situent strictement au dessus de la droite.<br>
-<img src="corr_c10_6_devoir.svg" alt="Correction" style="display:block;margin:0.8rem auto;max-width:480px">
+<img src="corrige-q04-devoir.svg" alt="Courbe de la racine carrée, droite y = 7 et solutions" style="display:block;margin:1rem auto;width:100%;max-width:406px">
 
 Comme la fonction racine carrée est définie sur $[0\,;\,+\infty[$, l'ensemble des solutions de l'inéquation est : $S = ]49\,;\,+\infty[$.
 {{< /auto1-exo >}}

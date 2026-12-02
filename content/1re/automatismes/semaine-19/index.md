@@ -198,21 +198,14 @@ En isolant $m$, on obtient : $\boldsymbol{m = \dfrac{2E}{v^2}}$.
 {{< auto1-exo numero="04" >}}
 Calculer $25\ $% de $600$.
 ---CORR---
-
-On a :
-
-$$\begin{aligned}
-25\,\% &= \dfrac{25}{100} \\
-&= \dfrac{1}{4}
-\end{aligned}$$
-
-donc :
+On écrit $25\,\%$ sous forme de fraction, que l'on simplifie en faisant apparaître le facteur commun $\textcolor{#D36740}{25}$, dans le même calcul :
 
 $$\begin{aligned}
-25\,\%\text{ de }600 &= \dfrac{1}{4}\times 600 \\
+25\,\%\text{ de }600 &= \dfrac{25}{100}\times 600 \\
+&= \dfrac{\textcolor{#D36740}{25}\times 1}{\textcolor{#D36740}{25}\times 4}\times 600 \\
+&= \dfrac{1}{4}\times 600 \\
 &= \boldsymbol{150}
 \end{aligned}$$
-
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="05" >}}
