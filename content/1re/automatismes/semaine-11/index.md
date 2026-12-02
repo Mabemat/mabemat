@@ -79,7 +79,11 @@ Donner l'équation réduite de la droite ci-dessous.
 ---CORR---
 Le coefficient directeur $m$ de la droite $(AB)$ est donné par :
 
-$m=\dfrac{\boldsymbol{2}}{\boldsymbol{2}}=1$. <br>
+$$\begin{aligned}
+m &= \dfrac{\boldsymbol{2}}{\boldsymbol{2}} \\
+&= 1
+\end{aligned}$$
+
 Son ordonnée à l'origine est $4$, ainsi l'équation réduite de la droite est $\boldsymbol{y=x+4}$.
 <img src="graphe_f07_4_corr.svg" alt="Graphe" style="display:block;margin:1rem auto;max-width:360px">
 {{< /auto1-exo >}}
@@ -149,7 +153,13 @@ Donner l'équation réduite de la droite ci-dessous.
 <img src="graphe_f07_4_devoir.svg" alt="Graphique" style="display:block;margin:1rem auto;max-width:360px">
 ---CORR---
 Le coefficient directeur $m$ de la droite $(AB)$ est donné par : <br>
-$m=\dfrac{\boldsymbol{3}}{\boldsymbol{3}}=\dfrac{1\boldsymbol{\times3} }{1\boldsymbol{\times3}}=1$.<br>
+
+$$\begin{aligned}
+m &= \dfrac{\boldsymbol{3}}{\boldsymbol{3}} \\
+&= \dfrac{1\boldsymbol{\times3} }{1\boldsymbol{\times3}} \\
+&= 1
+\end{aligned}$$
+
 Son ordonnée à l'origine est $3$, ainsi l'équation réduite de la droite est $\boldsymbol{y=x+3}$.<br>
 <img src="corr_f07_4_devoir.svg" alt="Correction" style="display:block;margin:0.8rem auto;max-width:480px">
 {{< /auto1-exo >}}

@@ -11,13 +11,13 @@ weight: 3
 {{< auto1-exo numero="01" >}}
 Calculer $A=\dfrac{4}{5-\dfrac{2}{3}}$ et donner le résultat sous forme de fraction irréductible.
 ---CORR---
-$\begin{aligned}
+$$\begin{aligned}
 A &= \dfrac{4}{5-\dfrac{2}{3}} \\
 &= \dfrac{4}{\dfrac{15}{3}-\dfrac{2}{3}} \\
 &= \dfrac{4}{\dfrac{13}{3}} \\
 &= 4 \times \dfrac{3}{13} \\
 &= \dfrac{12}{13}
-\end{aligned}$
+\end{aligned}$$
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="02" >}}
@@ -27,11 +27,11 @@ Exprimer $L$ en fonction de $K$, $I$ et $J$.
 ---CORR---
 On isole $L$ dans un membre de l'égalité :
 
-$\begin{aligned}
+$$\begin{aligned}
 K &= \dfrac{L + I}{J}\\
 K \times J &= L + I\\
 K \times J - I &= L
-\end{aligned}$
+\end{aligned}$$
 
 Une expression de $L$ en fonction de $K$, $I$ et $J$ est $L = J \times K - I$.
 {{< /auto1-exo >}}
@@ -65,11 +65,11 @@ Calculer le coefficient directeur $m$ de la droite $(AE)$.
 ---CORR---
 Le coefficient directeur $m$ de la droite $(AE)$ est donnée par la formule : $\dfrac{y_{E}-y_{A}}{x_{E}-x_{A}}$.
 
-$\begin{aligned}
+$$\begin{aligned}
 m&=\dfrac{-8-2}{-10-(-3)}\\
 &= \dfrac{-10}{-7}\\
 &=\dfrac{10}{7}
-\end{aligned}$
+\end{aligned}$$
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="06" >}}
@@ -79,11 +79,11 @@ Calculer l'image de $2$ par $f$.
 ---CORR---
 Comme $f(x)=\dfrac{2}{3}x-4$, on a :
 
-$\begin{aligned}
+$$\begin{aligned}
 f(2)&=\dfrac{2}{3}\times 2-4\\
 &=\dfrac{4}{3}-4\\
 &=-\dfrac{8}{3}
-\end{aligned}$
+\end{aligned}$$
 {{< /auto1-exo >}}
 
 </div>

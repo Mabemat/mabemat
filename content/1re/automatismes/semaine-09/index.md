@@ -17,7 +17,13 @@ Par quel nombre ce prix a-t-il été multiplié ?
 
 On cherche le nombre $k$ tel que $ k \times 100=90 $.
 
-On obtient $k=\dfrac{90}{100} = \dfrac{9}{10}=0{,}9$.
+On obtient :
+
+$$\begin{aligned}
+k &= \dfrac{90}{100} \\
+&= \dfrac{9}{10} \\
+&= 0{,}9
+\end{aligned}$$
 
 **Méthode 2 :**
 
@@ -49,12 +55,14 @@ On reconnaît une équation produit nul.
 
 Un produit de facteurs est nul, si et seulement si l'un au moins de ses facteurs est nul.
 
-$\begin{aligned}
-(4x+12)(4x+20)&=0\\
-4x+12=0 &\text{ ou } 4x+20=0\\
-4x=-12 &\text{ ou } 4x=-20\\
-x=-3 &\text{ ou } x=-5
-\end{aligned}$
+$$(4x+12)(4x+20)=0$$
+
+$$\begin{alignedat}{2}
+4x+12 &= 0 &\qquad\text{ou}\qquad 4x+20 &= 0 \\
+4x &= -12 & 4x &= -20 \\
+x &= \dfrac{-12}{4} & x &= \dfrac{-20}{4} \\
+x &= -3 & x &= -5
+\end{alignedat}$$
 
 La somme de ces solutions est donc égale à : $(-3)+(-5)=\boldsymbol{-8}$.
 {{< /auto1-exo >}}
@@ -64,11 +72,11 @@ On considère la fonction $f$ définie sur $\mathbb{R}$ par $f(x)=7-\dfrac{6}{5}
 
 Calculer l'image de $2$ par $f$.
 ---CORR---
-$\begin{aligned}
+$$\begin{aligned}
 f\left(2\right)&=7-\dfrac{6}{5}(2-2)^2\\
 &=7-\dfrac{6}{5}\times 0\\
 &=7
-\end{aligned}$
+\end{aligned}$$
 
 L'image de $2$ par la fonction $f$ est : $7$.
 {{< /auto1-exo >}}
@@ -97,11 +105,11 @@ Donner l'écriture décimale de $A$.
 ---CORR---
 On a :
 
-$\begin{aligned}
+$$\begin{aligned}
 A&=\dfrac{5}{10\ 000}+\dfrac{5}{100}\\
 &=0{,}000\ 5+0{,}05\\
 &=0{,}050\ 5
-\end{aligned}$
+\end{aligned}$$
 {{< /auto1-exo >}}
 
 </div>
@@ -115,7 +123,14 @@ Par quel nombre ce prix a-t-il été multiplié ?
 ---CORR---
 **Méthode 1 :**<br>
 On cherche le nombre $k$ tel que $ k \times 68=85 $.<br>
-On obtient $k=\dfrac{85}{68} = \dfrac{5}{4}=\boldsymbol{1{,}25}$.
+
+On obtient :
+
+$$\begin{aligned}
+k &= \dfrac{85}{68} \\
+&= \dfrac{5}{4} \\
+&= \boldsymbol{1{,}25}
+\end{aligned}$$
 
 **Méthode 2 :**<br>
 Le prix a augmenté de $17$ euros, ce qui représente $25\,\%$ de $68$ euros.<br>
@@ -142,14 +157,14 @@ Calculer le produit de ses solutions.
 On reconnaît une équation produit nul. <br>
 Un produit de facteurs est nul, si et seulement si l'un au moins de ses facteurs est nul.<br>
 
-$$
-\begin{aligned}
-(2x-12)(5x-25)&=0\\
-2x-12=0 &\text{ ou } 5x-25=0\\
-2x=12 &\text{ ou } 5x=25\\
-x=6 &\text{ ou } x=5
-\end{aligned}
-$$
+$$(2x-12)(5x-25)=0$$
+
+$$\begin{alignedat}{2}
+2x-12 &= 0 &\qquad\text{ou}\qquad 5x-25 &= 0 \\
+2x &= 12 & 5x &= 25 \\
+x &= \dfrac{12}{2} & x &= \dfrac{25}{5} \\
+x &= 6 & x &= 5
+\end{alignedat}$$
 
 Le produit de ces solutions est donc égal à : $6\times 5=\boldsymbol{30}$.
 {{< /auto1-exo >}}

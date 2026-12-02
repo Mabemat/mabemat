@@ -13,7 +13,11 @@ weight: 4
 ---CORR---
 On utilise la formule $a^n\times a^m=a^{n+m}$ avec $a=2$, $n=-3$ et $p=3$.
 
-$2^{-3}\times 2^{3}=2^{-3+3}=2^{0}$
+$$\begin{aligned}
+2^{-3}\times 2^{3} &= 2^{-3+3} \\
+&= 2^{0}
+\end{aligned}$$
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="02" >}}
@@ -35,7 +39,14 @@ Quel est le pourcentage de réduction ?
 ---CORR---
 La réduction est de $15$ euros sur un total de $50$ euros.
 
-Le pourcentage de baisse est donné par le quotient : $\dfrac{15}{50}=\dfrac{3{\boldsymbol{\times5}}}{10{\boldsymbol{\times5}}}={\color{black}\boldsymbol{\dfrac{3}{10}}}=0{,}3= 30\ $%.
+Le pourcentage de baisse est donné par le quotient :
+
+$$\begin{aligned}
+\dfrac{15}{50} &= \dfrac{3{\boldsymbol{\times5}}}{10{\boldsymbol{\times5}}} \\
+&= {\color{black}\boldsymbol{\dfrac{3}{10}}} \\
+&= 0{,}3 \\
+&= 30\,\%
+\end{aligned}$$
 
 Mentalement :
 
@@ -60,7 +71,12 @@ Un sac coûte $274$ euros. Son prix baisse de $15\ $%.
 ---CORR---
 Diminuer de $15\ $% revient à multiplier par $\left(1 - 0{,}15\right)$ (coefficient multiplicateur).
 
-En effet, $15\ $%$ = \dfrac{15}{100} = 0{,}15$.
+En effet :
+
+$$\begin{aligned}
+15\,\% &= \dfrac{15}{100} \\
+&= 0{,}15
+\end{aligned}$$
 
 Ainsi, le nouveau prix est donné par : $274 \times \left(1 - 0{,}15\right)$.
 {{< /auto1-exo >}}
@@ -91,7 +107,12 @@ Le taux d'évolution est donc $- 80\  $%.
 Écrire $6^{-9}\times 6^{9}$ sous la forme d'une puissance de $6$.
 ---CORR---
 On utilise la formule $a^n\times a^m=a^{n+m}$ avec $a=6$, $n=-9$ et $p=9$.<br>
-$6^{-9}\times 6^{9}=6^{-9+9}=\boldsymbol{6^{0}}$
+
+$$\begin{aligned}
+6^{-9}\times 6^{9} &= 6^{-9+9} \\
+&= \boldsymbol{6^{0}}
+\end{aligned}$$
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="02" >}}
@@ -107,7 +128,15 @@ Dans un groupe de $60$ enfants, $12$ sont des filles.
 
 Quel est le pourcentage de filles dans ce groupe ?
 ---CORR---
-La proportion de filles est donnée par $\dfrac{12}{60}=\dfrac{1}{5}=0{,}2$, soit $\boldsymbol{20}$ $\%$.
+
+La proportion de filles est donnée par :
+
+$$\begin{aligned}
+\dfrac{12}{60} &= \dfrac{1}{5} \\
+&= 0{,}2 \\
+&= \boldsymbol{20}\,\%
+\end{aligned}$$
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="04" >}}

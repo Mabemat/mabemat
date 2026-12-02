@@ -64,11 +64,13 @@ Déterminer le taux d'évolution de ce prix, en pourcentage.
 ---CORR---
 Le taux d'évolution se calcule en comparant la variation à la valeur de départ :
 
-$$t=\dfrac{\text{valeur d'arrivée}-\text{valeur de départ}}{\text{valeur de départ}}$$
-
-$$t=\dfrac{200-250}{250}=\dfrac{-50}{250}=-0{,}2$$
-
-$$t={\color{#4A5D7A}-20\,\%}$$
+$$\begin{aligned}
+t &= \dfrac{\text{valeur d'arrivée}-\text{valeur de départ}}{\text{valeur de départ}} \\
+&= \dfrac{200-250}{250} \\
+&= \dfrac{-50}{250} \\
+&= -0{,}2 \\
+&= {\color{#4A5D7A}-20\,\%}
+\end{aligned}$$
 
 Le prix a donc baissé de $20\,\%$. Le dénominateur est bien le prix de départ, $250$, et non le prix d'arrivée.
 {{< /auto2-exo >}}
@@ -87,13 +89,12 @@ Le prix initial, en euros, est donné par le calcul :
 ---CORR---
 Une baisse de $19\,\%$ correspond au coefficient multiplicateur $1-0{,}19=0{,}81$.
 
-En notant $P$ le prix initial, on a donc :
+En notant $P$ le prix initial, on retrouve $P$ en **divisant** par le coefficient multiplicateur :
 
-$$P\times 0{,}81=298$$
-
-Pour retrouver $P$, on **divise** par le coefficient multiplicateur :
-
-$$P={\color{#4A5D7A}\dfrac{298}{0{,}81}}$$
+$$\begin{aligned}
+P\times 0{,}81 &= 298 \\
+P &= {\color{#4A5D7A}\dfrac{298}{0{,}81}}
+\end{aligned}$$
 
 Les réponses A et C appliquent une évolution au lieu de la défaire, et la réponse B utilise le coefficient d'une hausse de $19\,\%$, qui n'est pas le coefficient réciproque d'une baisse de $19\,\%$.
 
@@ -112,17 +113,13 @@ L'image de $-2$ par la fonction $f$ est égale à :
 <span><strong>D.</strong> $-14$</span>
 </div>
 ---CORR---
-Inutile de développer : on remplace directement $x$ par $-2$ dans chaque parenthèse.
+Inutile de développer : on remplace directement $x$ par $-2$ dans chaque parenthèse, on calcule chaque parenthèse, puis on multiplie les deux résultats.
 
-$$f(-2)=\bigl(3\times(-2)-1\bigr)\bigl(2\times(-2)+5\bigr)$$
-
-On calcule chaque parenthèse séparément :
-
-$$\begin{aligned}3\times(-2)-1 &= -7 \\ \text{et}\quad 2\times(-2)+5 &= 1\end{aligned}$$
-
-Puis on multiplie les deux résultats :
-
-$$f(-2)=-7\times 1={\color{#4A5D7A}-7}$$
+$$\begin{aligned}
+f(-2) &= \bigl(3\times(-2)-1\bigr)\bigl(2\times(-2)+5\bigr) \\
+&= -7\times 1 \\
+&= {\color{#4A5D7A}-7}
+\end{aligned}$$
 
 <span class="rep">Réponse : C</span>
 {{< /auto2-exo >}}
@@ -188,11 +185,13 @@ Déterminer le taux d'évolution de ce prix, en pourcentage.
 ---CORR---
 Le taux d'évolution se calcule en comparant la variation à la valeur de départ :
 
-$$t=\dfrac{\text{valeur d'arrivée}-\text{valeur de départ}}{\text{valeur de départ}}$$
-
-$$t=\dfrac{186-150}{150}=\dfrac{36}{150}=0{,}24$$
-
-$$t={\color{#4A5D7A}+24\,\%}$$
+$$\begin{aligned}
+t &= \dfrac{\text{valeur d'arrivée}-\text{valeur de départ}}{\text{valeur de départ}} \\
+&= \dfrac{186-150}{150} \\
+&= \dfrac{36}{150} \\
+&= 0{,}24 \\
+&= {\color{#4A5D7A}+24\,\%}
+\end{aligned}$$
 
 Le prix a donc augmenté de $24\,\%$. Le dénominateur est bien le prix de départ, $150$, et non le prix d'arrivée.
 {{< /auto2-exo >}}
@@ -211,13 +210,12 @@ Le prix initial, en euros, est donné par le calcul :
 ---CORR---
 Une baisse de $23\,\%$ correspond au coefficient multiplicateur $1-0{,}23=0{,}77$.
 
-En notant $P$ le prix initial, on a donc :
+En notant $P$ le prix initial, on retrouve $P$ en **divisant** par le coefficient multiplicateur :
 
-$$P\times 0{,}77=154$$
-
-Pour retrouver $P$, on **divise** par le coefficient multiplicateur :
-
-$$P={\color{#4A5D7A}\dfrac{154}{0{,}77}}$$
+$$\begin{aligned}
+P\times 0{,}77 &= 154 \\
+P &= {\color{#4A5D7A}\dfrac{154}{0{,}77}}
+\end{aligned}$$
 
 Les réponses C et D appliquent une évolution au lieu de la défaire, et la réponse B utilise le coefficient d'une hausse de $23\,\%$, qui n'est pas le coefficient réciproque d'une baisse de $23\,\%$.
 
@@ -236,17 +234,13 @@ L'image de $-3$ par la fonction $f$ est égale à :
 <span><strong>D.</strong> $-9$</span>
 </div>
 ---CORR---
-Inutile de développer : on remplace directement $x$ par $-3$ dans chaque parenthèse.
+Inutile de développer : on remplace directement $x$ par $-3$ dans chaque parenthèse, on calcule chaque parenthèse, puis on multiplie les deux résultats. Le produit de deux nombres négatifs est positif.
 
-$$f(-3)=\bigl(2\times(-3)+3\bigr)\bigl(4\times(-3)-1\bigr)$$
-
-On calcule chaque parenthèse séparément :
-
-$$\begin{aligned}2\times(-3)+3 &= -3 \\ \text{et}\quad 4\times(-3)-1 &= -13\end{aligned}$$
-
-Puis on multiplie les deux résultats. Le produit de deux nombres négatifs est positif :
-
-$$f(-3)=-3\times(-13)={\color{#4A5D7A}39}$$
+$$\begin{aligned}
+f(-3) &= \bigl(2\times(-3)+3\bigr)\bigl(4\times(-3)-1\bigr) \\
+&= -3\times (-13) \\
+&= {\color{#4A5D7A}39}
+\end{aligned}$$
 
 <span class="rep">Réponse : B</span>
 {{< /auto2-exo >}}

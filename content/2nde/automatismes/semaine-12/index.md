@@ -63,13 +63,13 @@ Après une baisse de $15\,\%$, un article coûte $68$ €.
 
 Quel était son prix avant la baisse ?
 ---CORR---
-Une baisse de $15\,\%$ correspond au coefficient multiplicateur $1-0{,}15=0{,}85$. En notant $P$ le prix initial :
+Une baisse de $15\,\%$ correspond au coefficient multiplicateur $1-0{,}15=0{,}85$. On note $P$ le prix initial. On divise par le coefficient multiplicateur :
 
-$$P\times 0{,}85=68$$
-
-On divise par le coefficient multiplicateur :
-
-$$P=\dfrac{68}{0{,}85}={\color{#4A5D7A}80}$$
+$$\begin{aligned}
+P\times 0{,}85 &= 68 \\
+P &= \dfrac{68}{0{,}85} \\
+&= {\color{#4A5D7A}80}
+\end{aligned}$$
 
 Le prix avant la baisse était donc de $80$ €. Vérification : $80\times 0{,}85=68$.
 {{< /auto2-exo >}}
@@ -90,7 +90,13 @@ Le classement par ordre croissant est :
 ---CORR---
 Pour comparer, on écrit tout sous forme décimale.
 
-$$B=\dfrac{58}{100}=0{,}58 \qquad C=\dfrac{3}{5}=\dfrac{6}{10}=0{,}6$$
+$$\begin{aligned}
+B &= \dfrac{58}{100} \\
+&= 0{,}58 \\
+C &= \dfrac{3}{5} \\
+&= \dfrac{6}{10} \\
+&= 0{,}6
+\end{aligned}$$
 
 On range ensuite les trois décimaux :
 
@@ -185,13 +191,13 @@ Après une hausse de $12\,\%$, un article coûte $84$ €.
 
 Quel était son prix avant la hausse ?
 ---CORR---
-Une hausse de $12\,\%$ correspond au coefficient multiplicateur $1+0{,}12=1{,}12$. En notant $P$ le prix initial :
+Une hausse de $12\,\%$ correspond au coefficient multiplicateur $1+0{,}12=1{,}12$. On note $P$ le prix initial. On divise par le coefficient multiplicateur :
 
-$$P\times 1{,}12=84$$
-
-On divise par le coefficient multiplicateur :
-
-$$P=\dfrac{84}{1{,}12}={\color{#4A5D7A}75}$$
+$$\begin{aligned}
+P\times 1{,}12 &= 84 \\
+P &= \dfrac{84}{1{,}12} \\
+&= {\color{#4A5D7A}75}
+\end{aligned}$$
 
 Le prix avant la hausse était donc de $75$ €. Vérification : $75\times 1{,}12=84$.
 {{< /auto2-exo >}}
@@ -212,7 +218,13 @@ Le classement par ordre croissant est :
 ---CORR---
 Pour comparer, on écrit tout sous forme décimale.
 
-$$\begin{aligned}B &= \dfrac{51}{100} \\ &= 0{,}51 \qquad C \\ &= \dfrac{9}{20} \\ &= \dfrac{45}{100} \\ &= 0{,}45\end{aligned}$$
+$$\begin{aligned}
+B &= \dfrac{51}{100} \\
+&= 0{,}51 \\
+C &= \dfrac{9}{20} \\
+&= \dfrac{45}{100} \\
+&= 0{,}45
+\end{aligned}$$
 
 On range ensuite les trois décimaux :
 

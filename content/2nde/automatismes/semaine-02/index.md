@@ -77,11 +77,20 @@ On considère $A=\dfrac{3}{4-\dfrac{2}{5}}$. $A$ est égal à :
 ---CORR---
 On calcule d'abord le dénominateur, en réduisant au même dénominateur :
 
-$$4-\dfrac{2}{5}=\dfrac{20}{5}-\dfrac{2}{5}=\dfrac{18}{5}$$
+$$\begin{aligned}
+4-\dfrac{2}{5} &= \dfrac{20}{5}-\dfrac{2}{5} \\
+&= \dfrac{18}{5}
+\end{aligned}$$
 
 Diviser par une fraction revient à multiplier par son inverse :
 
-$$A=\dfrac{3}{\dfrac{18}{5}}=3\times\dfrac{5}{18}=\dfrac{15}{18}=\dfrac{5\times \cancel{3}}{6\times \cancel{3}}={\color{#4A5D7A}\dfrac{5}{6}}$$
+$$\begin{aligned}
+A &= \dfrac{3}{\dfrac{18}{5}} \\
+&= 3\times\dfrac{5}{18} \\
+&= \dfrac{15}{18} \\
+&= \dfrac{5\times \cancel{3}}{6\times \cancel{3}} \\
+&= {\color{#4A5D7A}\dfrac{5}{6}}
+\end{aligned}$$
 
 <span class="rep">Réponse : C</span>
 {{< /auto2-exo >}}
@@ -98,7 +107,12 @@ Une durée de $96$ minutes correspond à :
 ---CORR---
 Une heure vaut $60$ minutes. Pour convertir des minutes en heures, on divise donc par $60$ :
 
-$$96\div 60=\dfrac{96}{60}=\dfrac{8\times \cancel{12}}{5\times \cancel{12}}=\dfrac{8}{5}={\color{#4A5D7A}1{,}6}\ \text{heure}$$
+$$\begin{aligned}
+96\div 60 &= \dfrac{96}{60} \\
+&= \dfrac{8\times \cancel{12}}{5\times \cancel{12}} \\
+&= \dfrac{8}{5} \\
+&= {\color{#4A5D7A}1{,}6}\ \text{heure}
+\end{aligned}$$
 
 On peut vérifier : $1{,}6$ heure $=1$ heure $+\ 0{,}6\times 60=1$ heure et $36$ minutes, soit bien $96$ minutes.
 
@@ -179,11 +193,18 @@ On considère $A=\dfrac{2}{3-\dfrac{3}{4}}$. $A$ est égal à :
 ---CORR---
 On calcule d'abord le dénominateur, en réduisant au même dénominateur :
 
-$$3-\dfrac{3}{4}=\dfrac{12}{4}-\dfrac{3}{4}=\dfrac{9}{4}$$
+$$\begin{aligned}
+3-\dfrac{3}{4} &= \dfrac{12}{4}-\dfrac{3}{4} \\
+&= \dfrac{9}{4}
+\end{aligned}$$
 
 Diviser par une fraction revient à multiplier par son inverse :
 
-$$A=\dfrac{2}{\dfrac{9}{4}}=2\times\dfrac{4}{9}={\color{#4A5D7A}\dfrac{8}{9}}$$
+$$\begin{aligned}
+A &= \dfrac{2}{\dfrac{9}{4}} \\
+&= 2\times\dfrac{4}{9} \\
+&= {\color{#4A5D7A}\dfrac{8}{9}}
+\end{aligned}$$
 
 <span class="rep">Réponse : A</span>
 {{< /auto2-exo >}}

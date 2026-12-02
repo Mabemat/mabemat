@@ -49,7 +49,7 @@ Calculer l'image de $-\dfrac{3}{5}$ par $p$.
 ---CORR---
 Comme $p(x)=-4x-6$, on a :
 
-$\begin{aligned}p\left(-\dfrac{3}{5}\right)&=-4\times \left(-\dfrac{3}{5}\right)-6\\&=\dfrac{12}{5}-6\\&=-\dfrac{18}{5}\end{aligned}$
+$$\begin{aligned}p\left(-\dfrac{3}{5}\right)&=-4\times \left(-\dfrac{3}{5}\right)-6\\&=\dfrac{12}{5}-6\\&=-\dfrac{18}{5}\end{aligned}$$
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="05" >}}
@@ -68,10 +68,10 @@ de la bouteille à midi.
 {{< auto1-exo numero="06" >}}
 Développer et réduire l'expression $(x-4)(x-1)$.
 ---CORR---
-$\begin{aligned}
+$$\begin{aligned}
 (x-4)(x-1)&=x^2-x-4x+4\\
 &=x^2-5x+4
-\end{aligned}$
+\end{aligned}$$
 
 Le terme en $x^2$ vient de $x\times x=x^2$.
 

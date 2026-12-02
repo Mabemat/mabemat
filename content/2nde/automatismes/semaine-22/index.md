@@ -34,9 +34,15 @@ $$\left|-7\right|={\color{#4A5D7A}7}$$
 
 Pour les deux autres, on calcule d'abord ce qui est à l'intérieur :
 
-$$\left|3-11\right|=\left|-8\right|={\color{#4A5D7A}8}$$
+$$\begin{aligned}
+\left|3-11\right| &= \left|-8\right| \\
+&= {\color{#4A5D7A}8}
+\end{aligned}$$
 
-$$\left|4-4\right|=\left|0\right|={\color{#4A5D7A}0}$$
+$$\begin{aligned}
+\left|4-4\right| &= \left|0\right| \\
+&= {\color{#4A5D7A}0}
+\end{aligned}$$
 
 Attention : on ne « supprime » pas les barres, on prend la distance à zéro du résultat obtenu à l'intérieur.
 {{< /auto2-exo >}}
@@ -50,7 +56,10 @@ On traduit par une distance : $\left|x-3\right|$ est la distance entre $x$ et $3
 
 Il y en a deux, un de chaque côté :
 
-$$\begin{aligned}x-3 &= 5 \quad\text{donc}\quad x=8 \\ \text{ou}\quad x-3 &= -5 \quad\text{donc}\quad x=-2\end{aligned}$$
+$$\begin{alignedat}{2}
+x-3 &= 5 &\qquad\text{ou}\qquad x-3 &= -5 \\
+x &= 8 & x &= -2
+\end{alignedat}$$
 
 $$S={\color{#4A5D7A}\lbrace -2\,;\,8\rbrace}$$
 
@@ -66,7 +75,11 @@ Déterminer sa moyenne et sa médiane.
 ---CORR---
 La moyenne est la somme des valeurs divisée par leur nombre :
 
-$$\overline{x}=\dfrac{4+7+9+9+11}{5}=\dfrac{40}{5}={\color{#4A5D7A}8}$$
+$$\begin{aligned}
+\overline{x} &= \dfrac{4+7+9+9+11}{5} \\
+&= \dfrac{40}{5} \\
+&= {\color{#4A5D7A}8}
+\end{aligned}$$
 
 La série compte $5$ valeurs, un effectif impair : la médiane est la valeur centrale, celle de rang $3$.
 
@@ -89,7 +102,11 @@ Le taux d'évolution de ce prix est :
 ---CORR---
 Le taux d'évolution se calcule toujours par rapport à la valeur de **départ** :
 
-$$t=\dfrac{60-80}{80}=\dfrac{-20}{80}=-0{,}25$$
+$$\begin{aligned}
+t &= \dfrac{60-80}{80} \\
+&= \dfrac{-20}{80} \\
+&= -0{,}25
+\end{aligned}$$
 
 Il s'agit donc d'une baisse de ${\color{#4A5D7A}25\,\%}$.
 
@@ -110,7 +127,10 @@ La solution de l'équation $\dfrac{x}{8}=112$ est :
 ---CORR---
 $x$ est divisé par $8$ : pour l'isoler, on multiplie chaque membre par $8$.
 
-$$x=112\times 8={\color{#4A5D7A}896}$$
+$$\begin{aligned}
+x &= 112\times 8 \\
+&= {\color{#4A5D7A}896}
+\end{aligned}$$
 
 La réponse A divise au lieu de multiplier. Un réflexe de contrôle : $x$ vaut le huitième de quelque chose valant $112$, il doit donc être bien plus grand que $112$.
 
@@ -148,9 +168,15 @@ $$\left|-12\right|={\color{#4A5D7A}12}$$
 
 Pour les deux autres, on calcule d'abord ce qui est à l'intérieur :
 
-$$\left|5-14\right|=\left|-9\right|={\color{#4A5D7A}9}$$
+$$\begin{aligned}
+\left|5-14\right| &= \left|-9\right| \\
+&= {\color{#4A5D7A}9}
+\end{aligned}$$
 
-$$\left|6-6\right|=\left|0\right|={\color{#4A5D7A}0}$$
+$$\begin{aligned}
+\left|6-6\right| &= \left|0\right| \\
+&= {\color{#4A5D7A}0}
+\end{aligned}$$
 
 Attention : on ne « supprime » pas les barres, on prend la distance à zéro du résultat obtenu à l'intérieur.
 {{< /auto2-exo >}}
@@ -164,7 +190,10 @@ On traduit par une distance : $\left|x-2\right|$ est la distance entre $x$ et $2
 
 Il y en a deux, un de chaque côté :
 
-$$\begin{aligned}x-2 &= 6 \quad\text{donc}\quad x=8 \\ \text{ou}\quad x-2 &= -6 \quad\text{donc}\quad x=-4\end{aligned}$$
+$$\begin{alignedat}{2}
+x-2 &= 6 &\qquad\text{ou}\qquad x-2 &= -6 \\
+x &= 8 & x &= -4
+\end{alignedat}$$
 
 $$S={\color{#4A5D7A}\lbrace -4\,;\,8\rbrace}$$
 
@@ -180,7 +209,11 @@ Déterminer sa moyenne et sa médiane.
 ---CORR---
 La moyenne est la somme des valeurs divisée par leur nombre :
 
-$$\overline{x}=\dfrac{3+6+8+12+16}{5}=\dfrac{45}{5}={\color{#4A5D7A}9}$$
+$$\begin{aligned}
+\overline{x} &= \dfrac{3+6+8+12+16}{5} \\
+&= \dfrac{45}{5} \\
+&= {\color{#4A5D7A}9}
+\end{aligned}$$
 
 La série compte $5$ valeurs, un effectif impair : la médiane est la valeur centrale, celle de rang $3$.
 
@@ -203,7 +236,11 @@ Le taux d'évolution de ce prix est :
 ---CORR---
 Le taux d'évolution se calcule toujours par rapport à la valeur de **départ** :
 
-$$t=\dfrac{120-150}{150}=\dfrac{-30}{150}=-0{,}2$$
+$$\begin{aligned}
+t &= \dfrac{120-150}{150} \\
+&= \dfrac{-30}{150} \\
+&= -0{,}2
+\end{aligned}$$
 
 Il s'agit donc d'une baisse de ${\color{#4A5D7A}20\,\%}$.
 
@@ -224,7 +261,10 @@ La solution de l'équation $\dfrac{x}{6}=132$ est :
 ---CORR---
 $x$ est divisé par $6$ : pour l'isoler, on multiplie chaque membre par $6$.
 
-$$x=132\times 6={\color{#4A5D7A}792}$$
+$$\begin{aligned}
+x &= 132\times 6 \\
+&= {\color{#4A5D7A}792}
+\end{aligned}$$
 
 La réponse B divise au lieu de multiplier. Un réflexe de contrôle : $x$ vaut le sixième de quelque chose valant $132$, il doit donc être bien plus grand que $132$.
 

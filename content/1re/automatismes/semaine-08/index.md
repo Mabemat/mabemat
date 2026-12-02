@@ -21,7 +21,12 @@ Ainsi, l'ensemble des solutions de l'équation est $S=\emptyset$.
 {{< auto1-exo numero="02" >}}
 Convertir $72$ minutes en heures (écriture décimale).
 ---CORR---
-$72\text{ min}= 60 \text{ min}+12\text{ min}=1\text{ h}+\dfrac{2}{10}\text{ h}=1{,}2\text{ h}$.
+
+$$\begin{aligned}
+72\text{ min} &= 60 \text{ min}+12\text{ min} \\
+&= 1\text{ h}+\dfrac{2}{10}\text{ h} \\
+&= 1{,}2\text{ h}
+\end{aligned}$$
 
 Ainsi, $72$ min correspond à $1{,}2$ heure.
 {{< /auto1-exo >}}
@@ -43,7 +48,12 @@ Après une augmentation de $70\ $%, le nouveau prix est $P \times 1{,}7$.
 
 Après une deuxième augmentation de $70\ $%, le prix devient :
 
-$(P \times 1{,}7) \times 1{,}7 = P \times \left(1 + \dfrac{70}{100}\right)^2=P \times  \left(1 + \dfrac{7}{10}\right)^2 = P \times 1{,}7^2$
+$$\begin{aligned}
+(P \times 1{,}7) \times 1{,}7 &= P \times \left(1 + \dfrac{70}{100}\right)^2 \\
+&= P \times  \left(1 + \dfrac{7}{10}\right)^2 \\
+&= P \times 1{,}7^2
+\end{aligned}$$
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="05" >}}
@@ -55,7 +65,13 @@ Le coefficient multiplicateur associé à une baisse de $20\ $% est $0{,}8$.
 
 Le coefficient multiplicateur associé à deux baisses successives de $20\ $% est le produit des coefficients multiplicateurs, soit $0{,}8\times 0{,}8=0{,}64$.
 
-L'évolution globale est donnée par $0{,}64-1=-0{,}36=-36\ $%.
+L'évolution globale est donnée par :
+
+$$\begin{aligned}
+0{,}64-1 &= -0{,}36 \\
+&= -36\,\%
+\end{aligned}$$
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="06" >}}
@@ -89,7 +105,13 @@ Ainsi, l'ensemble des solutions de l'équation est $S=\boldsymbol{\{-\sqrt{13}-2
 {{< auto1-exo numero="02" >}}
 Convertir $84$ minutes en heures (écriture décimale).
 ---CORR---
-$84\text{ min}= 60 \text{ min}+24\text{ min}=1\text{ h}+\dfrac{4}{10}\text{ h}=1{,}4\text{ h}$.<br>
+
+$$\begin{aligned}
+84\text{ min} &= 60 \text{ min}+24\text{ min} \\
+&= 1\text{ h}+\dfrac{4}{10}\text{ h} \\
+&= 1{,}4\text{ h}
+\end{aligned}$$
+
 Ainsi, $84$ min correspond à $\boldsymbol{1{,}4}$ heure.
 {{< /auto1-exo >}}
 
@@ -107,7 +129,13 @@ Exprimer le prix après ces augmentations en fonction de $P$.
 ---CORR---
 Après une augmentation de $50\,\%$, le nouveau prix est $P \times 1{,}5$.<br>
 Après une deuxième augmentation de $50\,\%$, le prix devient : <br>
-$(P \times 1{,}5) \times 1{,}5 = \boldsymbol{P \times \left(1 + \dfrac{50}{100}\right)^2}=\boldsymbol{P \times  \left(1 + \dfrac{1}{2}\right)^2} = \boldsymbol{P \times 1{,}5^2}$
+
+$$\begin{aligned}
+(P \times 1{,}5) \times 1{,}5 &= \boldsymbol{P \times \left(1 + \dfrac{50}{100}\right)^2} \\
+&= \boldsymbol{P \times  \left(1 + \dfrac{1}{2}\right)^2} \\
+&= \boldsymbol{P \times 1{,}5^2}
+\end{aligned}$$
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="05" >}}
@@ -117,7 +145,14 @@ Donner le taux d'évolution global.
 ---CORR---
 Le coefficient multiplicateur associé à une baisse de $20\,\%$ est $0{,}8$.<br>
 Le coefficient multiplicateur associé à deux baisses successives de $20\,\%$ est le produit des coefficients multiplicateurs, soit $0{,}8\times 0{,}8=0{,}64$.<br>
-L'évolution globale est donnée par $0{,}64-1=-0{,}36=\boldsymbol{-36}\,\%$.
+
+L'évolution globale est donnée par :
+
+$$\begin{aligned}
+0{,}64-1 &= -0{,}36 \\
+&= \boldsymbol{-36}\,\%
+\end{aligned}$$
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="06" >}}

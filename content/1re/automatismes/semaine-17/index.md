@@ -55,9 +55,9 @@ et la propriété des puissances de puissances :
 
 Pour tous entiers $n$ et $p$ et $a$ réel, on a : $\left(a^{n}\right)^p=a^{np}$
 
-$\begin{aligned} a^{2n}(a^n)^5&=a^{2n}\times a^{5n}\\
+$$\begin{aligned} a^{2n}(a^n)^5&=a^{2n}\times a^{5n}\\
 &=\boldsymbol{a^{7n}}
-\end{aligned}$
+\end{aligned}$$
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="04" >}}
@@ -101,7 +101,10 @@ Donner l'équation réduite de la droite $\mathcal{D}$.
 ---CORR---
 En prenant deux points $A$ et $B$ sur la droite, on obtient le coefficient directeur :
 
-$m=\dfrac{\boldsymbol{-1}}{\boldsymbol{3}}=\boldsymbol{-\dfrac{1}{3}}$.
+$$\begin{aligned}
+m &= \dfrac{\boldsymbol{-1}}{\boldsymbol{3}} \\
+&= \boldsymbol{-\dfrac{1}{3}}
+\end{aligned}$$
 
 L'ordonnée à l'origine est $p=3$.
 
@@ -190,7 +193,12 @@ On a représenté une droite $\mathcal{D}$ dans un repère orthonormé.
 Donner l'équation réduite de la droite $\mathcal{D}$.
 ---CORR---
 En prenant deux points $A$ et $B$ sur la droite, on obtient le coefficient directeur :<br>
-$m=\dfrac{\boldsymbol{-3}}{\boldsymbol{4}}=\boldsymbol{-\dfrac{3}{4}}$.<br>
+
+$$\begin{aligned}
+m &= \dfrac{\boldsymbol{-3}}{\boldsymbol{4}} \\
+&= \boldsymbol{-\dfrac{3}{4}}
+\end{aligned}$$
+
 L'ordonnée à l'origine est $p=2$.<br>
 L'équation réduite de la droite est donc : $\boldsymbol{y=-\dfrac{3}{4}x+2}$.<br>
 <img src="corr_f07_5_devoir.svg" alt="Correction" style="display:block;margin:0.8rem auto;max-width:480px">

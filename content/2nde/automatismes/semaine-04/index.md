@@ -22,7 +22,11 @@ Il y a donc $168$ élèves de sixième.
 
 **b.** Une proportion est un quotient : la partie divisée par le tout.
 
-$$p=\dfrac{216}{480}=0{,}45={\color{#4A5D7A}45\,\%}$$
+$$\begin{aligned}
+p &= \dfrac{216}{480} \\
+&= 0{,}45 \\
+&= {\color{#4A5D7A}45\,\%}
+\end{aligned}$$
 
 Vérification : $45\,\%$ de $480$ vaut $480\times 0{,}45=216$.
 {{< /auto2-exo >}}
@@ -54,11 +58,18 @@ $$C=\dfrac{3}{x}+\dfrac{x-2}{2x}$$
 ---CORR---
 Le dénominateur commun est $2x$. On transforme la première fraction :
 
-$$\dfrac{3}{x}=\dfrac{3{\color{#4A5D7A}\boldsymbol{\times 2}}}{x{\color{#4A5D7A}\boldsymbol{\times 2}}}=\dfrac{6}{2x}$$
+$$\begin{aligned}
+\dfrac{3}{x} &= \dfrac{3{\color{#4A5D7A}\boldsymbol{\times 2}}}{x{\color{#4A5D7A}\boldsymbol{\times 2}}} \\
+&= \dfrac{6}{2x}
+\end{aligned}$$
 
 On additionne les deux numérateurs :
 
-$$C=\dfrac{6}{2x}+\dfrac{x-2}{2x}=\dfrac{6+x-2}{2x}={\color{#4A5D7A}\dfrac{x+4}{2x}}$$
+$$\begin{aligned}
+C &= \dfrac{6}{2x}+\dfrac{x-2}{2x} \\
+&= \dfrac{6+x-2}{2x} \\
+&= {\color{#4A5D7A}\dfrac{x+4}{2x}}
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
@@ -93,7 +104,11 @@ $$6x=\dfrac{36x}{6}$$
 
 Donc :
 
-$$6x-\dfrac{x}{6}=\dfrac{36x}{6}-\dfrac{x}{6}=\dfrac{36x-x}{6}={\color{#4A5D7A}\dfrac{35}{6}x}$$
+$$\begin{aligned}
+6x-\dfrac{x}{6} &= \dfrac{36x}{6}-\dfrac{x}{6} \\
+&= \dfrac{36x-x}{6} \\
+&= {\color{#4A5D7A}\dfrac{35}{6}x}
+\end{aligned}$$
 
 <span class="rep">Réponse : C</span>
 {{< /auto2-exo >}}
@@ -138,7 +153,11 @@ Il y a donc $180$ élèves de terminale.
 
 **b.** Une proportion est un quotient : la partie divisée par le tout.
 
-$$p=\dfrac{330}{750}=0{,}44={\color{#4A5D7A}44\,\%}$$
+$$\begin{aligned}
+p &= \dfrac{330}{750} \\
+&= 0{,}44 \\
+&= {\color{#4A5D7A}44\,\%}
+\end{aligned}$$
 
 Vérification : $44\,\%$ de $750$ vaut $750\times 0{,}44=330$.
 {{< /auto2-exo >}}
@@ -170,11 +189,18 @@ $$C=\dfrac{5}{x}+\dfrac{x+3}{3x}$$
 ---CORR---
 Le dénominateur commun est $3x$. On transforme la première fraction :
 
-$$\dfrac{5}{x}=\dfrac{5{\color{#4A5D7A}\boldsymbol{\times 3}}}{x{\color{#4A5D7A}\boldsymbol{\times 3}}}=\dfrac{15}{3x}$$
+$$\begin{aligned}
+\dfrac{5}{x} &= \dfrac{5{\color{#4A5D7A}\boldsymbol{\times 3}}}{x{\color{#4A5D7A}\boldsymbol{\times 3}}} \\
+&= \dfrac{15}{3x}
+\end{aligned}$$
 
 On additionne les deux numérateurs :
 
-$$C=\dfrac{15}{3x}+\dfrac{x+3}{3x}=\dfrac{15+x+3}{3x}={\color{#4A5D7A}\dfrac{x+18}{3x}}$$
+$$\begin{aligned}
+C &= \dfrac{15}{3x}+\dfrac{x+3}{3x} \\
+&= \dfrac{15+x+3}{3x} \\
+&= {\color{#4A5D7A}\dfrac{x+18}{3x}}
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}

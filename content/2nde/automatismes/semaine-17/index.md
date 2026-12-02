@@ -14,13 +14,18 @@ $$A=\sqrt{50}+\sqrt{18}$$
 ---CORR---
 On cherche dans chaque nombre sous la racine le plus grand carré parfait qui le divise.
 
-$$\begin{aligned}50 &= 25\times 2 \\ \text{donc}\quad \sqrt{50} &= \sqrt{25}\times\sqrt{2}=5\sqrt{2}\end{aligned}$$
+$$\begin{aligned}50 &= 25\times 2 \\  \text{donc}\quad \sqrt{50} &= \sqrt{25}\times\sqrt{2} \\
+&= 5\sqrt{2}\end{aligned}$$
 
-$$\begin{aligned}18 &= 9\times 2 \\ \text{donc}\quad \sqrt{18} &= \sqrt{9}\times\sqrt{2}=3\sqrt{2}\end{aligned}$$
+$$\begin{aligned}18 &= 9\times 2 \\  \text{donc}\quad \sqrt{18} &= \sqrt{9}\times\sqrt{2} \\
+&= 3\sqrt{2}\end{aligned}$$
 
 Les deux termes ont maintenant la même partie irrationnelle $\sqrt{2}$ : on peut les additionner comme des termes semblables.
 
-$$A=5\sqrt{2}+3\sqrt{2}={\color{#4A5D7A}8\sqrt{2}}$$
+$$\begin{aligned}
+A &= 5\sqrt{2}+3\sqrt{2} \\
+&= {\color{#4A5D7A}8\sqrt{2}}
+\end{aligned}$$
 
 Attention : $\sqrt{50}+\sqrt{18}$ n'est **pas** égal à $\sqrt{68}$. La racine d'une somme n'est pas la somme des racines.
 {{< /auto2-exo >}}
@@ -30,15 +35,13 @@ Attention : $\sqrt{50}+\sqrt{18}$ n'est **pas** égal à $\sqrt{68}$. La racine 
 
 $$B=\dfrac{6}{\sqrt{3}}$$
 ---CORR---
-On multiplie le numérateur et le dénominateur par $\sqrt{3}$, ce qui ne change pas la valeur du quotient :
+On multiplie le numérateur et le dénominateur par $\sqrt{3}$, ce qui ne change pas la valeur du quotient. En effet, $\sqrt{3}\times\sqrt{3}=3$ : c'est ce qui fait disparaître la racine du dénominateur. On simplifie enfin par $3$ :
 
-$$B=\dfrac{6{\color{#4A5D7A}\boldsymbol{\times\sqrt{3}}}}{\sqrt{3}{\color{#4A5D7A}\boldsymbol{\times\sqrt{3}}}}=\dfrac{6\sqrt{3}}{3}$$
-
-En effet, $\sqrt{3}\times\sqrt{3}=3$ : c'est ce qui fait disparaître la racine du dénominateur.
-
-On simplifie enfin par $3$ :
-
-$$B={\color{#4A5D7A}2\sqrt{3}}$$
+$$\begin{aligned}
+B &= \dfrac{6{\color{#4A5D7A}\boldsymbol{\times\sqrt{3}}}}{\sqrt{3}{\color{#4A5D7A}\boldsymbol{\times\sqrt{3}}}} \\
+&= \dfrac{6\sqrt{3}}{3} \\
+&= {\color{#4A5D7A}2\sqrt{3}}
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
@@ -48,11 +51,20 @@ $$A=\sqrt{12}\times\sqrt{3} \qquad\text{et}\qquad B=\left(2\sqrt{5}\right)^2$$
 ---CORR---
 Pour $A$, on utilise $\sqrt{a}\times\sqrt{b}=\sqrt{a\times b}$ :
 
-$$A=\sqrt{12\times 3}=\sqrt{36}={\color{#4A5D7A}6}$$
+$$\begin{aligned}
+A &= \sqrt{12\times 3} \\
+&= \sqrt{36} \\
+&= {\color{#4A5D7A}6}
+\end{aligned}$$
 
 Pour $B$, on élève au carré chacun des deux facteurs :
 
-$$B=\left(2\sqrt{5}\right)^2=2^2\times\left(\sqrt{5}\right)^2=4\times 5={\color{#4A5D7A}20}$$
+$$\begin{aligned}
+B &= \left(2\sqrt{5}\right)^2 \\
+&= 2^2\times\left(\sqrt{5}\right)^2 \\
+&= 4\times 5 \\
+&= {\color{#4A5D7A}20}
+\end{aligned}$$
 
 C'est la définition même de la racine carrée : $\left(\sqrt{5}\right)^2=5$.
 {{< /auto2-exo >}}
@@ -79,7 +91,11 @@ Le nombre $\dfrac{2^{10}}{2^{7}}$ est égal à :
 ---CORR---
 Pour un quotient de puissances de même base, on soustrait les exposants :
 
-$$\dfrac{2^{10}}{2^{7}}=2^{10-7}=2^{3}={\color{#4A5D7A}8}$$
+$$\begin{aligned}
+\dfrac{2^{10}}{2^{7}} &= 2^{10-7} \\
+&= 2^{3} \\
+&= {\color{#4A5D7A}8}
+\end{aligned}$$
 
 La réponse C additionne les exposants au lieu de les soustraire, et la réponse D vient de l'erreur consistant à simplifier les bases entre elles : on ne divise pas $2$ par $2$, on travaille sur les exposants.
 
@@ -118,13 +134,18 @@ $$A=\sqrt{75}+\sqrt{27}$$
 ---CORR---
 On cherche dans chaque nombre sous la racine le plus grand carré parfait qui le divise.
 
-$$\begin{aligned}75 &= 25\times 3 \\ \text{donc}\quad \sqrt{75} &= \sqrt{25}\times\sqrt{3}=5\sqrt{3}\end{aligned}$$
+$$\begin{aligned}75 &= 25\times 3 \\  \text{donc}\quad \sqrt{75} &= \sqrt{25}\times\sqrt{3} \\
+&= 5\sqrt{3}\end{aligned}$$
 
-$$\begin{aligned}27 &= 9\times 3 \\ \text{donc}\quad \sqrt{27} &= \sqrt{9}\times\sqrt{3}=3\sqrt{3}\end{aligned}$$
+$$\begin{aligned}27 &= 9\times 3 \\  \text{donc}\quad \sqrt{27} &= \sqrt{9}\times\sqrt{3} \\
+&= 3\sqrt{3}\end{aligned}$$
 
 Les deux termes ont maintenant la même partie irrationnelle $\sqrt{3}$ : on peut les additionner comme des termes semblables.
 
-$$A=5\sqrt{3}+3\sqrt{3}={\color{#4A5D7A}8\sqrt{3}}$$
+$$\begin{aligned}
+A &= 5\sqrt{3}+3\sqrt{3} \\
+&= {\color{#4A5D7A}8\sqrt{3}}
+\end{aligned}$$
 
 Attention : $\sqrt{75}+\sqrt{27}$ n'est **pas** égal à $\sqrt{102}$. La racine d'une somme n'est pas la somme des racines.
 {{< /auto2-exo >}}
@@ -134,15 +155,13 @@ Attention : $\sqrt{75}+\sqrt{27}$ n'est **pas** égal à $\sqrt{102}$. La racine
 
 $$B=\dfrac{10}{\sqrt{5}}$$
 ---CORR---
-On multiplie le numérateur et le dénominateur par $\sqrt{5}$, ce qui ne change pas la valeur du quotient :
+On multiplie le numérateur et le dénominateur par $\sqrt{5}$, ce qui ne change pas la valeur du quotient. En effet, $\sqrt{5}\times\sqrt{5}=5$ : c'est ce qui fait disparaître la racine du dénominateur. On simplifie enfin par $5$ :
 
-$$B=\dfrac{10{\color{#4A5D7A}\boldsymbol{\times\sqrt{5}}}}{\sqrt{5}{\color{#4A5D7A}\boldsymbol{\times\sqrt{5}}}}=\dfrac{10\sqrt{5}}{5}$$
-
-En effet, $\sqrt{5}\times\sqrt{5}=5$ : c'est ce qui fait disparaître la racine du dénominateur.
-
-On simplifie enfin par $5$ :
-
-$$B={\color{#4A5D7A}2\sqrt{5}}$$
+$$\begin{aligned}
+B &= \dfrac{10{\color{#4A5D7A}\boldsymbol{\times\sqrt{5}}}}{\sqrt{5}{\color{#4A5D7A}\boldsymbol{\times\sqrt{5}}}} \\
+&= \dfrac{10\sqrt{5}}{5} \\
+&= {\color{#4A5D7A}2\sqrt{5}}
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
@@ -152,11 +171,20 @@ $$A=\sqrt{8}\times\sqrt{2} \qquad\text{et}\qquad B=\left(3\sqrt{2}\right)^2$$
 ---CORR---
 Pour $A$, on utilise $\sqrt{a}\times\sqrt{b}=\sqrt{a\times b}$ :
 
-$$A=\sqrt{8\times 2}=\sqrt{16}={\color{#4A5D7A}4}$$
+$$\begin{aligned}
+A &= \sqrt{8\times 2} \\
+&= \sqrt{16} \\
+&= {\color{#4A5D7A}4}
+\end{aligned}$$
 
 Pour $B$, on élève au carré chacun des deux facteurs :
 
-$$B=\left(3\sqrt{2}\right)^2=3^2\times\left(\sqrt{2}\right)^2=9\times 2={\color{#4A5D7A}18}$$
+$$\begin{aligned}
+B &= \left(3\sqrt{2}\right)^2 \\
+&= 3^2\times\left(\sqrt{2}\right)^2 \\
+&= 9\times 2 \\
+&= {\color{#4A5D7A}18}
+\end{aligned}$$
 
 C'est la définition même de la racine carrée : $\left(\sqrt{2}\right)^2=2$.
 {{< /auto2-exo >}}
@@ -183,7 +211,11 @@ Le nombre $\dfrac{3^{9}}{3^{6}}$ est égal à :
 ---CORR---
 Pour un quotient de puissances de même base, on soustrait les exposants :
 
-$$\dfrac{3^{9}}{3^{6}}=3^{9-6}=3^{3}={\color{#4A5D7A}27}$$
+$$\begin{aligned}
+\dfrac{3^{9}}{3^{6}} &= 3^{9-6} \\
+&= 3^{3} \\
+&= {\color{#4A5D7A}27}
+\end{aligned}$$
 
 La réponse A additionne les exposants au lieu de les soustraire, et la réponse B vient de l'erreur consistant à simplifier les bases entre elles : on ne divise pas $3$ par $3$, on travaille sur les exposants.
 

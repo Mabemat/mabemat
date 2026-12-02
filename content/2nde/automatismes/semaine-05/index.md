@@ -16,7 +16,10 @@ Un lycée compte $1\,200$ élèves. $45\,\%$ d'entre eux sont en seconde, et par
 ---CORR---
 **a.** Il s'agit d'une proportion de proportion : on multiplie les deux coefficients.
 
-$$0{,}45\times 0{,}60=0{,}27={\color{#4A5D7A}27\,\%}$$
+$$\begin{aligned}
+0{,}45\times 0{,}60 &= 0{,}27 \\
+&= {\color{#4A5D7A}27\,\%}
+\end{aligned}$$
 
 **b.** On applique cette proportion à l'effectif total :
 
@@ -28,13 +31,16 @@ Le prix d'un abonnement passe de $48$ € à $54$ €.
 
 Déterminer le taux d'évolution de ce prix, en pourcentage.
 ---CORR---
-Le taux d'évolution se calcule à partir de la valeur de départ :
+Le taux d'évolution se calcule à partir de la valeur de départ. On simplifie :
 
-$$\begin{aligned}t &= \dfrac{\text{valeur d'arrivée}-\text{valeur de départ}}{\text{valeur de départ}} \\ &= \dfrac{54-48}{48} \\ &= \dfrac{6}{48}\end{aligned}$$
-
-On simplifie :
-
-$$\dfrac{6}{48}=\dfrac{\cancel{6}\times 1}{\cancel{6}\times 8}=\dfrac{1}{8}=0{,}125$$
+$$\begin{aligned}
+t &= \dfrac{\text{valeur d'arrivée}-\text{valeur de départ}}{\text{valeur de départ}} \\
+&= \dfrac{54-48}{48} \\
+&= \dfrac{6}{48} \\
+&= \dfrac{\cancel{6}\times 1}{\cancel{6}\times 8} \\
+&= \dfrac{1}{8} \\
+&= 0{,}125
+\end{aligned}$$
 
 Le prix a donc augmenté de ${\color{#4A5D7A}12{,}5\,\%}$.
 {{< /auto2-exo >}}
@@ -46,7 +52,7 @@ Déterminer le taux d'évolution global, en pourcentage.
 ---CORR---
 On traduit chaque évolution par son coefficient multiplicateur :
 
-$$\begin{aligned}\text{hausse de }20\,\% \longrightarrow 1+0{,}20 &= 1{,}20 \\ \text{baisse de }15\,\% \longrightarrow 1-0{,}15 \\ &= 0{,}85\end{aligned}$$
+$$\begin{aligned}\text{hausse de }20\,\% \longrightarrow 1+0{,}20 &= 1{,}20 \\ \text{baisse de }15\,\% \longrightarrow 1-0{,}15 &= 0{,}85\end{aligned}$$
 
 Le coefficient global est le **produit** des deux coefficients :
 
@@ -62,13 +68,12 @@ Factoriser :
 
 $$A=(x-4)(2x+3)-(x-4)$$
 ---CORR---
-Le second terme s'écrit $(x-4)=(x-4)\times 1$ : le facteur commun est $(x-4)$.
+Le second terme s'écrit $(x-4)=(x-4)\times 1$ : le facteur commun est $(x-4)$. On réduit le contenu du crochet :
 
-$$A=(x-4)\Bigl[(2x+3)-1\Bigr]$$
-
-On réduit le contenu du crochet :
-
-$$A={\color{#4A5D7A}(x-4)(2x+2)}$$
+$$\begin{aligned}
+A &= (x-4)\Bigl[(2x+3)-1\Bigr] \\
+&= {\color{#4A5D7A}(x-4)(2x+2)}
+\end{aligned}$$
 
 On peut encore factoriser par $2$ le second facteur : $A=2(x-4)(x+1)$.
 {{< /auto2-exo >}}
@@ -104,7 +109,12 @@ Une grandeur passe de $400$ à $500$. L'évolution est :
 ---CORR---
 On calcule le taux d'évolution, en divisant par la valeur de **départ** :
 
-$$t=\dfrac{500-400}{400}=\dfrac{100}{400}=\dfrac{1}{4}=0{,}25$$
+$$\begin{aligned}
+t &= \dfrac{500-400}{400} \\
+&= \dfrac{100}{400} \\
+&= \dfrac{1}{4} \\
+&= 0{,}25
+\end{aligned}$$
 
 Il s'agit donc d'une augmentation de ${\color{#4A5D7A}25\,\%}$.
 
@@ -126,7 +136,10 @@ Un lycée compte $1\,500$ élèves. $40\,\%$ d'entre eux sont en première, et p
 ---CORR---
 **a.** Il s'agit d'une proportion de proportion : on multiplie les deux coefficients.
 
-$$0{,}40\times 0{,}65=0{,}26={\color{#4A5D7A}26\,\%}$$
+$$\begin{aligned}
+0{,}40\times 0{,}65 &= 0{,}26 \\
+&= {\color{#4A5D7A}26\,\%}
+\end{aligned}$$
 
 **b.** On applique cette proportion à l'effectif total :
 
@@ -138,13 +151,16 @@ Le prix d'un abonnement passe de $75$ € à $90$ €.
 
 Déterminer le taux d'évolution de ce prix, en pourcentage.
 ---CORR---
-Le taux d'évolution se calcule à partir de la valeur de départ :
+Le taux d'évolution se calcule à partir de la valeur de départ. On simplifie :
 
-$$\begin{aligned}t &= \dfrac{\text{valeur d'arrivée}-\text{valeur de départ}}{\text{valeur de départ}} \\ &= \dfrac{90-75}{75} \\ &= \dfrac{15}{75}\end{aligned}$$
-
-On simplifie :
-
-$$\dfrac{15}{75}=\dfrac{\cancel{15}\times 1}{\cancel{15}\times 5}=\dfrac{1}{5}=0{,}2$$
+$$\begin{aligned}
+t &= \dfrac{\text{valeur d'arrivée}-\text{valeur de départ}}{\text{valeur de départ}} \\
+&= \dfrac{90-75}{75} \\
+&= \dfrac{15}{75} \\
+&= \dfrac{\cancel{15}\times 1}{\cancel{15}\times 5} \\
+&= \dfrac{1}{5} \\
+&= 0{,}2
+\end{aligned}$$
 
 Le prix a donc augmenté de ${\color{#4A5D7A}20\,\%}$.
 {{< /auto2-exo >}}
@@ -156,7 +172,7 @@ Déterminer le taux d'évolution global, en pourcentage.
 ---CORR---
 On traduit chaque évolution par son coefficient multiplicateur :
 
-$$\begin{aligned}\text{hausse de }25\,\% \longrightarrow 1+0{,}25 &= 1{,}25 \\ \text{baisse de }20\,\% \longrightarrow 1-0{,}20 \\ &= 0{,}80\end{aligned}$$
+$$\begin{aligned}\text{hausse de }25\,\% \longrightarrow 1+0{,}25 &= 1{,}25 \\ \text{baisse de }20\,\% \longrightarrow 1-0{,}20 &= 0{,}80\end{aligned}$$
 
 Le coefficient global est le **produit** des deux coefficients :
 
@@ -172,13 +188,12 @@ Factoriser :
 
 $$A=(x+5)(3x-2)+(x+5)$$
 ---CORR---
-Le second terme s'écrit $(x+5)=(x+5)\times 1$ : le facteur commun est $(x+5)$.
+Le second terme s'écrit $(x+5)=(x+5)\times 1$ : le facteur commun est $(x+5)$. On réduit le contenu du crochet :
 
-$$A=(x+5)\Bigl[(3x-2)+1\Bigr]$$
-
-On réduit le contenu du crochet :
-
-$$A={\color{#4A5D7A}(x+5)(3x-1)}$$
+$$\begin{aligned}
+A &= (x+5)\Bigl[(3x-2)+1\Bigr] \\
+&= {\color{#4A5D7A}(x+5)(3x-1)}
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
@@ -212,7 +227,12 @@ Une grandeur passe de $250$ à $300$. L'évolution est :
 ---CORR---
 On calcule le taux d'évolution, en divisant par la valeur de **départ** :
 
-$$t=\dfrac{300-250}{250}=\dfrac{50}{250}=\dfrac{1}{5}=0{,}2$$
+$$\begin{aligned}
+t &= \dfrac{300-250}{250} \\
+&= \dfrac{50}{250} \\
+&= \dfrac{1}{5} \\
+&= 0{,}2
+\end{aligned}$$
 
 Il s'agit donc d'une augmentation de ${\color{#4A5D7A}20\,\%}$.
 

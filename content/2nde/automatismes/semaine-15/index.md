@@ -12,7 +12,12 @@ Dresser le tableau de signes de la fonction $f$ définie sur $\mathbb{R}$ par $f
 ---CORR---
 On cherche d'abord la valeur qui annule $f$ :
 
-$$\begin{aligned}-2x+6 &= 0 \quad\Longrightarrow\quad -2x \\ &= -6 \quad\Longrightarrow\quad x \\ &= 3\end{aligned}$$
+$$\begin{aligned}
+-2x+6 &= 0 \\
+-2x &= -6 \\
+x &= \dfrac{-6}{-2} \\
+x &= 3
+\end{aligned}$$
 
 Le coefficient directeur vaut $-2$, il est négatif : la fonction est décroissante. Elle est donc positive **avant** sa racine et négative **après**.
 
@@ -32,7 +37,12 @@ $$(x-2)(3x+9)\geqslant 0$$
 ---CORR---
 On cherche les racines de chaque facteur :
 
-$$\begin{aligned}x-2 &= 0 \Longrightarrow x=2 \\ 3x+9 &= 0 \Longrightarrow x=-3\end{aligned}$$
+$$\begin{alignedat}{2}
+x-2 &= 0 &\qquad\qquad 3x+9 &= 0 \\
+x &= 2 & 3x &= -9 \\
+& & x &= \dfrac{-9}{3} \\
+& & x &= -3
+\end{alignedat}$$
 
 Les deux facteurs ont un coefficient directeur positif : chacun est négatif avant sa racine et positif après. On dresse le tableau de signes du produit :
 
@@ -54,7 +64,12 @@ $$\dfrac{x-4}{2x+6}\leqslant 0$$
 ---CORR---
 On cherche d'abord la valeur interdite, celle qui annule le dénominateur :
 
-$$2x+6=0 \quad\text{donc}\quad x=-3$$
+$$\begin{aligned}
+2x+6 &= 0 \\
+2x &= -6 \\
+x &= \dfrac{-6}{2} \\
+x &= -3
+\end{aligned}$$
 
 On étudie ensuite le signe de chaque facteur. $x-4$ s'annule en $4$ et, son coefficient étant positif, il est négatif avant et positif après. De même $2x+6$ s'annule en $-3$, négatif avant, positif après.
 
@@ -79,7 +94,11 @@ Soit $f$ la fonction définie sur $\mathbb{R}$ par $f(x)=x^2-5x$.
 ---CORR---
 **a.** On remplace $x$ par $-2$, sans oublier les parenthèses :
 
-$$f(-2)=(-2)^2-5\times(-2)=4+10={\color{#4A5D7A}14}$$
+$$\begin{aligned}
+f(-2) &= (-2)^2-5\times(-2) \\
+&= 4+10 \\
+&= {\color{#4A5D7A}14}
+\end{aligned}$$
 
 **b.** Chercher les antécédents de $0$, c'est résoudre $f(x)=0$ :
 
@@ -91,7 +110,10 @@ $$x(x-5)=0$$
 
 Un produit est nul si et seulement si l'un de ses facteurs est nul :
 
-$$\begin{aligned}x &= 0 \\ \text{ou}\quad x-5 &= 0 \quad\text{donc}\quad x=5\end{aligned}$$
+$$\begin{alignedat}{2}
+x &= 0 &\qquad\text{ou}\qquad x-5 &= 0 \\
+& & x &= 5
+\end{alignedat}$$
 
 $${\color{#4A5D7A}0\ \text{et}\ 5}$$
 {{< /auto2-exo >}}
@@ -153,7 +175,12 @@ Dresser le tableau de signes de la fonction $f$ définie sur $\mathbb{R}$ par $f
 ---CORR---
 On cherche d'abord la valeur qui annule $f$ :
 
-$$\begin{aligned}-3x+12 &= 0 \quad\Longrightarrow\quad -3x \\ &= -12 \quad\Longrightarrow\quad x \\ &= 4\end{aligned}$$
+$$\begin{aligned}
+-3x+12 &= 0 \\
+-3x &= -12 \\
+x &= \dfrac{-12}{-3} \\
+x &= 4
+\end{aligned}$$
 
 Le coefficient directeur vaut $-3$, il est négatif : la fonction est décroissante. Elle est donc positive **avant** sa racine et négative **après**.
 
@@ -173,7 +200,12 @@ $$(x-1)(2x+8)\geqslant 0$$
 ---CORR---
 On cherche les racines de chaque facteur :
 
-$$\begin{aligned}x-1 &= 0 \Longrightarrow x=1 \\ 2x+8 &= 0 \Longrightarrow x=-4\end{aligned}$$
+$$\begin{alignedat}{2}
+x-1 &= 0 &\qquad\qquad 2x+8 &= 0 \\
+x &= 1 & 2x &= -8 \\
+& & x &= \dfrac{-8}{2} \\
+& & x &= -4
+\end{alignedat}$$
 
 Les deux facteurs ont un coefficient directeur positif : chacun est négatif avant sa racine et positif après. On dresse le tableau de signes du produit :
 
@@ -195,7 +227,12 @@ $$\dfrac{x+2}{3x-9}\geqslant 0$$
 ---CORR---
 On cherche d'abord la valeur interdite, celle qui annule le dénominateur :
 
-$$3x-9=0 \quad\text{donc}\quad x=3$$
+$$\begin{aligned}
+3x-9 &= 0 \\
+3x &= 9 \\
+x &= \dfrac{9}{3} \\
+x &= 3
+\end{aligned}$$
 
 On étudie ensuite le signe de chaque facteur. $x+2$ s'annule en $-2$ et, son coefficient étant positif, il est négatif avant et positif après. De même $3x-9$ s'annule en $3$, négatif avant, positif après.
 
@@ -220,7 +257,11 @@ Soit $f$ la fonction définie sur $\mathbb{R}$ par $f(x)=x^2+3x$.
 ---CORR---
 **a.** On remplace $x$ par $-4$, sans oublier les parenthèses :
 
-$$f(-4)=(-4)^2+3\times(-4)=16-12={\color{#4A5D7A}4}$$
+$$\begin{aligned}
+f(-4) &= (-4)^2+3\times(-4) \\
+&= 16-12 \\
+&= {\color{#4A5D7A}4}
+\end{aligned}$$
 
 **b.** Chercher les antécédents de $0$, c'est résoudre $f(x)=0$ :
 
@@ -232,7 +273,10 @@ $$x(x+3)=0$$
 
 Un produit est nul si et seulement si l'un de ses facteurs est nul :
 
-$$\begin{aligned}x &= 0 \\ \text{ou}\quad x+3 &= 0 \quad\text{donc}\quad x=-3\end{aligned}$$
+$$\begin{alignedat}{2}
+x &= 0 &\qquad\text{ou}\qquad x+3 &= 0 \\
+& & x &= -3
+\end{alignedat}$$
 
 $${\color{#4A5D7A}-3\ \text{et}\ 0}$$
 {{< /auto2-exo >}}

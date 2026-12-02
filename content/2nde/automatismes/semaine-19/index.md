@@ -14,7 +14,14 @@ Déterminer les coordonnées du milieu $I$ de $[AB]$, puis la distance $AB$.
 ---CORR---
 Les coordonnées du milieu sont les moyennes des coordonnées des extrémités :
 
-$$\begin{aligned}x_I &= \dfrac{x_A+x_B}{2} \\ &= \dfrac{-3+5}{2} \\ &= 1 \qquad y_I \\ &= \dfrac{y_A+y_B}{2} \\ &= \dfrac{2+(-4)}{2} \\ &= -1\end{aligned}$$
+$$\begin{aligned}
+x_I &= \dfrac{x_A+x_B}{2} \\
+&= \dfrac{-3+5}{2} \\
+&= 1 \\
+y_I &= \dfrac{y_A+y_B}{2} \\
+&= \dfrac{2+(-4)}{2} \\
+&= -1
+\end{aligned}$$
 
 $$I\ {\color{#4A5D7A}(1\,;\,-1)}$$
 
@@ -32,11 +39,17 @@ Les droites $(AB)$ et $(CD)$ sont-elles parallèles ?
 ---CORR---
 Deux droites sont parallèles lorsque les vecteurs qui les dirigent sont colinéaires. On calcule d'abord ces vecteurs :
 
-$$\begin{aligned}\overrightarrow{AB}\ (4-1\,;\,8-2) &= (3\,;\,6) \\ \overrightarrow{CD}\ (0-(-2)\,;\,4-0) \\ &= (2\,;\,4)\end{aligned}$$
+$$\begin{aligned}
+\overrightarrow{AB}\ (4-1\,;\,8-2) &= (3\,;\,6) \\
+\overrightarrow{CD}\ (0-(-2)\,;\,4-0) &= (2\,;\,4)
+\end{aligned}$$
 
 On calcule le déterminant :
 
-$$3\times 4-6\times 2=12-12={\color{#4A5D7A}0}$$
+$$\begin{aligned}
+3\times 4-6\times 2 &= 12-12 \\
+&= {\color{#4A5D7A}0}
+\end{aligned}$$
 
 Le déterminant est nul, donc les vecteurs sont colinéaires : les droites $(AB)$ et $(CD)$ sont ${\color{#4A5D7A}\text{parallèles}}$.
 {{< /auto2-exo >}}
@@ -48,11 +61,20 @@ Déterminer les coordonnées de $B$.
 ---CORR---
 On part de la formule du milieu et on la retourne. Pour les abscisses :
 
-$$\begin{aligned}\dfrac{x_A+x_B}{2} &= x_I \quad\Longrightarrow\quad x_A+x_B \\ &= 2x_I \quad\Longrightarrow\quad x_B \\ &= 2x_I-x_A\end{aligned}$$
+$$\begin{aligned}
+\dfrac{x_A+x_B}{2} &= x_I \\
+x_A+x_B &= 2x_I \\
+x_B &= 2x_I-x_A
+\end{aligned}$$
 
 On applique aux deux coordonnées :
 
-$$\begin{aligned}x_B &= 2\times 1-(-2) \\ &= 4 \qquad y_B \\ &= 2\times 3-5 \\ &= 1\end{aligned}$$
+$$\begin{aligned}
+x_B &= 2\times 1-(-2) \\
+&= 4 \\
+y_B &= 2\times 3-5 \\
+&= 1
+\end{aligned}$$
 
 $$B\ {\color{#4A5D7A}(4\,;\,1)}$$
 
@@ -66,7 +88,10 @@ $$\dfrac{8}{\sqrt{2}}$$
 ---CORR---
 On multiplie numérateur et dénominateur par $\sqrt{2}$ :
 
-$$\dfrac{8\times\sqrt{2}}{\sqrt{2}\times\sqrt{2}}=\dfrac{8\sqrt{2}}{2}={\color{#4A5D7A}4\sqrt{2}}$$
+$$\begin{aligned}
+\dfrac{8\times\sqrt{2}}{\sqrt{2}\times\sqrt{2}} &= \dfrac{8\sqrt{2}}{2} \\
+&= {\color{#4A5D7A}4\sqrt{2}}
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
@@ -81,13 +106,13 @@ Le pourcentage de remise le plus proche est :
 <span><strong>D.</strong> $30\,\%$</span>
 </div>
 ---CORR---
-Le taux de remise est le quotient de la remise par le prix de départ :
+Le taux de remise est le quotient de la remise par le prix de départ. On simplifie par $500$ :
 
-$$t=\dfrac{500}{148\,000}$$
-
-On simplifie par $500$ :
-
-$$t=\dfrac{1}{296}\approx 0{,}003\,4$$
+$$\begin{aligned}
+t &= \dfrac{500}{148\,000} \\
+&= \dfrac{1}{296} \\
+&\approx 0{,}003\,4
+\end{aligned}$$
 
 Un taux de $0{,}003\,4$ correspond à ${\color{#4A5D7A}0{,}34\,\%}$, soit environ $0{,}3\,\%$.
 
@@ -112,7 +137,10 @@ Le dé est équilibré : les $6$ issues sont équiprobables.
 
 Les nombres pairs de $1$ à $6$ sont $2$, $4$ et $6$ : il y a $3$ cas favorables.
 
-$$P=\dfrac{3}{6}={\color{#4A5D7A}\dfrac{1}{2}}$$
+$$\begin{aligned}
+P &= \dfrac{3}{6} \\
+&= {\color{#4A5D7A}\dfrac{1}{2}}
+\end{aligned}$$
 
 <span class="rep">Réponse : C</span>
 {{< /auto2-exo >}}
@@ -128,7 +156,14 @@ Déterminer les coordonnées du milieu $I$ de $[AB]$, puis la distance $AB$.
 ---CORR---
 Les coordonnées du milieu sont les moyennes des coordonnées des extrémités :
 
-$$\begin{aligned}x_I &= \dfrac{x_A+x_B}{2} \\ &= \dfrac{-6+6}{2} \\ &= 0 \qquad y_I \\ &= \dfrac{y_A+y_B}{2} \\ &= \dfrac{-3+13}{2} \\ &= 5\end{aligned}$$
+$$\begin{aligned}
+x_I &= \dfrac{x_A+x_B}{2} \\
+&= \dfrac{-6+6}{2} \\
+&= 0 \\
+y_I &= \dfrac{y_A+y_B}{2} \\
+&= \dfrac{-3+13}{2} \\
+&= 5
+\end{aligned}$$
 
 $$I\ {\color{#4A5D7A}(0\,;\,5)}$$
 
@@ -146,11 +181,17 @@ Les droites $(AB)$ et $(CD)$ sont-elles parallèles ?
 ---CORR---
 Deux droites sont parallèles lorsque les vecteurs qui les dirigent sont colinéaires. On calcule d'abord ces vecteurs :
 
-$$\begin{aligned}\overrightarrow{AB}\ (4-0\,;\,7-1) &= (4\,;\,6) \\ \overrightarrow{CD}\ (4-(-2)\,;\,9-0) \\ &= (6\,;\,9)\end{aligned}$$
+$$\begin{aligned}
+\overrightarrow{AB}\ (4-0\,;\,7-1) &= (4\,;\,6) \\
+\overrightarrow{CD}\ (4-(-2)\,;\,9-0) &= (6\,;\,9)
+\end{aligned}$$
 
 On calcule le déterminant :
 
-$$4\times 9-6\times 6=36-36={\color{#4A5D7A}0}$$
+$$\begin{aligned}
+4\times 9-6\times 6 &= 36-36 \\
+&= {\color{#4A5D7A}0}
+\end{aligned}$$
 
 Le déterminant est nul, donc les vecteurs sont colinéaires : les droites $(AB)$ et $(CD)$ sont ${\color{#4A5D7A}\text{parallèles}}$.
 {{< /auto2-exo >}}
@@ -162,11 +203,20 @@ Déterminer les coordonnées de $B$.
 ---CORR---
 On part de la formule du milieu et on la retourne. Pour les abscisses :
 
-$$\begin{aligned}\dfrac{x_A+x_B}{2} &= x_I \quad\Longrightarrow\quad x_A+x_B \\ &= 2x_I \quad\Longrightarrow\quad x_B \\ &= 2x_I-x_A\end{aligned}$$
+$$\begin{aligned}
+\dfrac{x_A+x_B}{2} &= x_I \\
+x_A+x_B &= 2x_I \\
+x_B &= 2x_I-x_A
+\end{aligned}$$
 
 On applique aux deux coordonnées :
 
-$$\begin{aligned}x_B &= 2\times(-2)-3 \\ &= -7 \qquad y_B \\ &= 2\times 1-(-4) \\ &= 6\end{aligned}$$
+$$\begin{aligned}
+x_B &= 2\times(-2)-3 \\
+&= -7 \\
+y_B &= 2\times 1-(-4) \\
+&= 6
+\end{aligned}$$
 
 $$B\ {\color{#4A5D7A}(-7\,;\,6)}$$
 
@@ -180,7 +230,10 @@ $$\dfrac{12}{\sqrt{3}}$$
 ---CORR---
 On multiplie numérateur et dénominateur par $\sqrt{3}$ :
 
-$$\dfrac{12\times\sqrt{3}}{\sqrt{3}\times\sqrt{3}}=\dfrac{12\sqrt{3}}{3}={\color{#4A5D7A}4\sqrt{3}}$$
+$$\begin{aligned}
+\dfrac{12\times\sqrt{3}}{\sqrt{3}\times\sqrt{3}} &= \dfrac{12\sqrt{3}}{3} \\
+&= {\color{#4A5D7A}4\sqrt{3}}
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
@@ -195,13 +248,13 @@ Le pourcentage de remise le plus proche est :
 <span><strong>D.</strong> $30\,\%$</span>
 </div>
 ---CORR---
-Le taux de remise est le quotient de la remise par le prix de départ :
+Le taux de remise est le quotient de la remise par le prix de départ. On simplifie par $300$ :
 
-$$t=\dfrac{300}{96\,000}$$
-
-On simplifie par $300$ :
-
-$$t=\dfrac{1}{320}\approx 0{,}003\,1$$
+$$\begin{aligned}
+t &= \dfrac{300}{96\,000} \\
+&= \dfrac{1}{320} \\
+&\approx 0{,}003\,1
+\end{aligned}$$
 
 Un taux de $0{,}003\,1$ correspond à ${\color{#4A5D7A}0{,}31\,\%}$, soit environ $0{,}3\,\%$.
 
@@ -226,7 +279,10 @@ Le dé est équilibré : les $6$ issues sont équiprobables.
 
 Les multiples de $3$ compris entre $1$ et $6$ sont $3$ et $6$ : il y a $2$ cas favorables.
 
-$$P=\dfrac{2}{6}={\color{#4A5D7A}\dfrac{1}{3}}$$
+$$\begin{aligned}
+P &= \dfrac{2}{6} \\
+&= {\color{#4A5D7A}\dfrac{1}{3}}
+\end{aligned}$$
 
 La réponse B ne compte que le $3$, en oubliant que $6$ est aussi un multiple de $3$.
 

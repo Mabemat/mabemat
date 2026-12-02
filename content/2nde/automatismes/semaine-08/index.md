@@ -52,13 +52,21 @@ $$\dfrac{4x-8}{x+3}=0$$
 ---CORR---
 On commence par chercher la valeur interdite, celle qui annule le dénominateur :
 
-$$x+3=0 \quad\text{donc}\quad x=-3$$
+$$\begin{aligned}
+x+3 &= 0 \\
+x &= -3
+\end{aligned}$$
 
 L'équation n'a de sens que pour $x\neq -3$.
 
 Un quotient est nul si et seulement si son numérateur est nul (le dénominateur étant non nul) :
 
-$$\begin{aligned}4x-8 &= 0 \quad\text{donc}\quad 4x \\ &= 8 \quad\text{donc}\quad x \\ &= 2\end{aligned}$$
+$$\begin{aligned}
+4x-8 &= 0 \\
+4x &= 8 \\
+x &= \dfrac{8}{4} \\
+x &= 2
+\end{aligned}$$
 
 Comme $2\neq -3$, cette solution est acceptable.
 
@@ -72,7 +80,11 @@ $$(4x+1)(x-6)=0$$
 ---CORR---
 Un produit de facteurs est nul si et seulement si l'un au moins de ses facteurs est nul :
 
-$$\begin{aligned}4x+1 &= 0 \quad\text{donc}\quad x=-\dfrac{1}{4} \\ x-6 &= 0 \quad\text{donc}\quad x=6\end{aligned}$$
+$$\begin{alignedat}{2}
+4x+1 &= 0 &\qquad\text{ou}\qquad x-6 &= 0 \\
+4x &= -1 & x &= 6 \\
+x &= -\dfrac{1}{4} & &
+\end{alignedat}$$
 
 $$S={\color{#4A5D7A}\left\lbrace -\dfrac{1}{4}\,;\,6\right\rbrace}$$
 {{< /auto2-exo >}}
@@ -112,13 +124,15 @@ Le nombre d'élèves inscrits dans ce lycée est :
 <span><strong>D.</strong> $2\,700$</span>
 </div>
 ---CORR---
-On note $N$ le nombre d'élèves inscrits. L'énoncé se traduit par :
+On note $N$ le nombre d'élèves inscrits. On traduit l'énoncé par une égalité. On divise chaque membre par $0{,}15$ :
 
-$$\begin{aligned}\dfrac{15}{100}\times N &= 180 \\ \text{soit}\quad 0{,}15\times N &= 180\end{aligned}$$
-
-On divise chaque membre par $0{,}15$ :
-
-$$N=\dfrac{180}{0{,}15}=\dfrac{18\,000}{15}={\color{#4A5D7A}1\,200}$$
+$$\begin{aligned}
+\dfrac{15}{100}\times N &= 180 \\
+0{,}15\times N &= 180 \\
+N &= \dfrac{180}{0{,}15} \\
+&= \dfrac{18\,000}{15} \\
+&= {\color{#4A5D7A}1\,200}
+\end{aligned}$$
 
 Vérification : $15\,\%$ de $1\,200$ vaut $\dfrac{15\times 1\,200}{100}=180$.
 
@@ -176,13 +190,21 @@ $$\dfrac{6x+18}{x-4}=0$$
 ---CORR---
 On commence par chercher la valeur interdite, celle qui annule le dénominateur :
 
-$$x-4=0 \quad\text{donc}\quad x=4$$
+$$\begin{aligned}
+x-4 &= 0 \\
+x &= 4
+\end{aligned}$$
 
 L'équation n'a de sens que pour $x\neq 4$.
 
 Un quotient est nul si et seulement si son numérateur est nul (le dénominateur étant non nul) :
 
-$$\begin{aligned}6x+18 &= 0 \quad\text{donc}\quad 6x \\ &= -18 \quad\text{donc}\quad x \\ &= -3\end{aligned}$$
+$$\begin{aligned}
+6x+18 &= 0 \\
+6x &= -18 \\
+x &= \dfrac{-18}{6} \\
+x &= -3
+\end{aligned}$$
 
 Comme $-3\neq 4$, cette solution est acceptable.
 
@@ -196,7 +218,11 @@ $$(3x-2)(x+8)=0$$
 ---CORR---
 Un produit de facteurs est nul si et seulement si l'un au moins de ses facteurs est nul :
 
-$$\begin{aligned}3x-2 &= 0 \quad\text{donc}\quad x=\dfrac{2}{3} \\ x+8 &= 0 \quad\text{donc}\quad x=-8\end{aligned}$$
+$$\begin{alignedat}{2}
+3x-2 &= 0 &\qquad\text{ou}\qquad x+8 &= 0 \\
+3x &= 2 & x &= -8 \\
+x &= \dfrac{2}{3} & &
+\end{alignedat}$$
 
 $$S={\color{#4A5D7A}\left\lbrace -8\,;\,\dfrac{2}{3}\right\rbrace}$$
 {{< /auto2-exo >}}
@@ -236,13 +262,15 @@ Le nombre d'élèves inscrits dans ce lycée est :
 <span><strong>D.</strong> $504$</span>
 </div>
 ---CORR---
-On note $N$ le nombre d'élèves inscrits. L'énoncé se traduit par :
+On note $N$ le nombre d'élèves inscrits. On traduit l'énoncé par une égalité. On divise chaque membre par $0{,}06$ :
 
-$$\begin{aligned}\dfrac{6}{100}\times N &= 84 \\ \text{soit}\quad 0{,}06\times N &= 84\end{aligned}$$
-
-On divise chaque membre par $0{,}06$ :
-
-$$N=\dfrac{84}{0{,}06}=\dfrac{8\,400}{6}={\color{#4A5D7A}1\,400}$$
+$$\begin{aligned}
+\dfrac{6}{100}\times N &= 84 \\
+0{,}06\times N &= 84 \\
+N &= \dfrac{84}{0{,}06} \\
+&= \dfrac{8\,400}{6} \\
+&= {\color{#4A5D7A}1\,400}
+\end{aligned}$$
 
 Vérification : $6\,\%$ de $1\,400$ vaut $\dfrac{6\times 1\,400}{100}=84$.
 

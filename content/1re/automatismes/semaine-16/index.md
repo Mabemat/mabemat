@@ -17,10 +17,10 @@ On applique la propriété du quotient des puissances d'un réel :
 
 Soit $n$ et $p$ deux entiers et $a$ un réel : $\dfrac{a^n}{a^p}=a^{n-p}$
 
-$\begin{aligned} \dfrac{a^{n}}{a^{n^{3}}}&=a^{n-n^{3}}\\
+$$\begin{aligned} \dfrac{a^{n}}{a^{n^{3}}}&=a^{n-n^{3}}\\
 &=a^{-n(-1+n^{2})}\\
 &=\boldsymbol{a^{-n(n^{2}-1)}}
-\end{aligned}$
+\end{aligned}$$
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="02" >}}
@@ -62,11 +62,11 @@ Sur quel intervalle la droite $(D)$ est-elle strictement au-dessus de la droite 
 ---CORR---
 La droite $(D)$ est strictement au-dessus de la droite $(D')$ lorsque $-3x+5>x-2$.
 
-$\begin{aligned}
+$$\begin{aligned}
 -3x+5&>x-2\\
 -4x&>-7\\
 x&<\dfrac{7}{4}
-\end{aligned}$
+\end{aligned}$$
 
 La droite $(D)$ est donc strictement au-dessus de la droite $(D')$ sur :
 $\boldsymbol{\left]-\infty\ ;\ \dfrac{7}{4}\right[}$.
@@ -81,11 +81,11 @@ Calculer $p(B)$.
 ---CORR---
 Comme $A$ et $\overline A$ fonrment une partition de l'univers, on applique la formule de probabilité totale :
 
-$\begin{aligned}
+$$\begin{aligned}
 p(B)&=p(A)\times p_A(B)+p(\overline A)\times p_{\overline A}(B)\\
 &=0{,}6\times 0{,}3+0{,}4\times 0{,}8\\
 &=\boldsymbol{0{,}5}.
-\end{aligned}$
+\end{aligned}$$
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="06" >}}
@@ -101,7 +101,11 @@ L'énergie en Joules est : $E = 16{,}56 \times 10^{6} \text{ J}$<br>
 
 Pour trouver l'énergie en kWh, on divise par $3,6 \times 10^{6}$ :<br>
 
-$E_{\text{kWh}} = \dfrac{16{,}56 \times 10^{6}}{3,6 \times 10^{6}} = \dfrac{16{,}56}{3,6} = 4{,}6~\text{kWh}$<br>
+$$\begin{aligned}
+E_{\text{kWh}} &= \dfrac{16{,}56 \times 10^{6}}{3,6 \times 10^{6}} \\
+&= \dfrac{16{,}56}{3,6} \\
+&= 4{,}6~\text{kWh}
+\end{aligned}$$
 
 Sans calculatrice, on peut estimer la valeur en approchant $16{,}56$ par $17$ et $3,6$ par $4$.<br>
 
@@ -201,7 +205,13 @@ Pour convertir des Joules en kWh, on utilise la relation donnée :<br>
 $1~\text{kWh} = 3,6 \times 10^{6}~\text{J}$<br>
 L'énergie en Joules est : $E = 6{,}12 \times 10^{6}~\text{J}$<br>
 Pour trouver l'énergie en kWh, on divise par $3,6 \times 10^{6}$ :<br>
-$E_{\text{kWh}} = \dfrac{6{,}12 \times 10^{6}}{3,6 \times 10^{6}} = \dfrac{6{,}12}{3,6} = 1{,}7~\text{kWh}$<br>
+
+$$\begin{aligned}
+E_{\text{kWh}} &= \dfrac{6{,}12 \times 10^{6}}{3,6 \times 10^{6}} \\
+&= \dfrac{6{,}12}{3,6} \\
+&= 1{,}7~\text{kWh}
+\end{aligned}$$
+
 Sans calculatrice, on peut estimer la valeur en approchant $6{,}12$ par $6$ et $3,6$ par $4$.<br>
 On obtient alors : $\dfrac{6}{4} = 1{,}5$, ce qui nous indique que le résultat est proche de $1{,}5$.<br>
 L'énergie nécessaire est donc de $\boldsymbol{1{,}7}$ $\text{kWh}$.

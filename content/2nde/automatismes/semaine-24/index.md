@@ -12,7 +12,12 @@ Décomposer $180$ en produit de facteurs premiers.
 ---CORR---
 On divise successivement par les nombres premiers, en commençant par le plus petit :
 
-$$\begin{aligned}180 &= 2\times 90 \qquad 90 \\ &= 2\times 45 \qquad 45 \\ &= 3\times 15 \qquad 15 \\ &= 3\times 5\end{aligned}$$
+$$\begin{aligned}
+180 &= 2\times 90 \\
+90 &= 2\times 45 \\
+45 &= 3\times 15 \\
+15 &= 3\times 5
+\end{aligned}$$
 
 En regroupant :
 
@@ -28,13 +33,13 @@ On traduit l'hypothèse : soit $n$ un entier impair. Il existe alors un entier $
 
 $$n=2k+1$$
 
-On calcule le carré en développant l'identité remarquable :
+On calcule le carré en développant l'identité remarquable. Pour reconnaître un nombre impair, il faut le mettre sous la forme $2\times\text{entier}+1$. On factorise donc les deux premiers termes par $2$ :
 
-$$n^2=(2k+1)^2=4k^2+4k+1$$
-
-Pour reconnaître un nombre impair, il faut le mettre sous la forme $2\times\text{entier}+1$. On factorise donc les deux premiers termes par $2$ :
-
-$$n^2={\color{#4A5D7A}2\left(2k^2+2k\right)+1}$$
+$$\begin{aligned}
+n^2 &= (2k+1)^2 \\
+&= 4k^2+4k+1 \\
+&= {\color{#4A5D7A}2\left(2k^2+2k\right)+1}
+\end{aligned}$$
 
 Comme $2k^2+2k$ est un entier, $n^2$ est bien impair.
 
@@ -60,9 +65,14 @@ Calculer la distance $AB$.
 ---CORR---
 On applique la formule issue du théorème de Pythagore :
 
-$$AB=\sqrt{(x_B-x_A)^2+(y_B-y_A)^2}$$
-
-$$\begin{aligned}AB &= \sqrt{(3-(-1))^2+(6-3)^2} \\ &= \sqrt{4^2+3^2} \\ &= \sqrt{16+9} \\ &= \sqrt{25} \\ &= {\color{#4A5D7A}5}\end{aligned}$$
+$$\begin{aligned}
+AB &= \sqrt{(x_B-x_A)^2+(y_B-y_A)^2} \\
+&= \sqrt{(3-(-1))^2+(6-3)^2} \\
+&= \sqrt{4^2+3^2} \\
+&= \sqrt{16+9} \\
+&= \sqrt{25} \\
+&= {\color{#4A5D7A}5}
+\end{aligned}$$
 
 Les différences sont élevées au carré : leur signe n'a aucune importance.
 {{< /auto2-exo >}}
@@ -108,7 +118,11 @@ La proportion d'électeurs ayant voté pour D est :
 ---CORR---
 On convertit tout en écriture décimale pour pouvoir additionner :
 
-$$\begin{aligned}\dfrac{1}{4} &= 0{,}25 \qquad 30\,\% \\ &= 0{,}30 \qquad \dfrac{1}{5} \\ &= 0{,}20\end{aligned}$$
+$$\begin{aligned}
+\dfrac{1}{4} &= 0{,}25 \\
+30\,\% &= 0{,}30 \\
+\dfrac{1}{5} &= 0{,}20
+\end{aligned}$$
 
 La somme des quatre proportions vaut $1$, puisque chaque électeur a voté pour exactement un candidat :
 
@@ -116,7 +130,10 @@ $$0{,}25+0{,}30+0{,}20=0{,}75$$
 
 D'où :
 
-$$1-0{,}75=0{,}25={\color{#4A5D7A}25\,\%}$$
+$$\begin{aligned}
+1-0{,}75 &= 0{,}25 \\
+&= {\color{#4A5D7A}25\,\%}
+\end{aligned}$$
 
 <span class="rep">Réponse : D</span>
 {{< /auto2-exo >}}
@@ -130,7 +147,12 @@ Décomposer $252$ en produit de facteurs premiers.
 ---CORR---
 On divise successivement par les nombres premiers, en commençant par le plus petit :
 
-$$\begin{aligned}252 &= 2\times 126 \qquad 126 \\ &= 2\times 63 \qquad 63 \\ &= 3\times 21 \qquad 21 \\ &= 3\times 7\end{aligned}$$
+$$\begin{aligned}
+252 &= 2\times 126 \\
+126 &= 2\times 63 \\
+63 &= 3\times 21 \\
+21 &= 3\times 7
+\end{aligned}$$
 
 En regroupant :
 
@@ -146,13 +168,13 @@ On traduit l'hypothèse : soit $n$ un entier pair. Il existe alors un entier $k$
 
 $$n=2k$$
 
-On calcule le carré :
+On calcule le carré. Pour reconnaître un nombre pair, il faut le mettre sous la forme $2\times\text{entier}$. On factorise donc par $2$ :
 
-$$n^2=(2k)^2=4k^2$$
-
-Pour reconnaître un nombre pair, il faut le mettre sous la forme $2\times\text{entier}$. On factorise donc par $2$ :
-
-$$n^2={\color{#4A5D7A}2\left(2k^2\right)}$$
+$$\begin{aligned}
+n^2 &= (2k)^2 \\
+&= 4k^2 \\
+&= {\color{#4A5D7A}2\left(2k^2\right)}
+\end{aligned}$$
 
 Comme $2k^2$ est un entier, $n^2$ est bien pair.
 
@@ -182,9 +204,14 @@ Calculer la distance $AB$.
 ---CORR---
 On applique la formule issue du théorème de Pythagore :
 
-$$AB=\sqrt{(x_B-x_A)^2+(y_B-y_A)^2}$$
-
-$$\begin{aligned}AB &= \sqrt{(-4-2)^2+(7-(-1))^2} \\ &= \sqrt{(-6)^2+8^2} \\ &= \sqrt{36+64} \\ &= \sqrt{100} \\ &= {\color{#4A5D7A}10}\end{aligned}$$
+$$\begin{aligned}
+AB &= \sqrt{(x_B-x_A)^2+(y_B-y_A)^2} \\
+&= \sqrt{(-4-2)^2+(7-(-1))^2} \\
+&= \sqrt{(-6)^2+8^2} \\
+&= \sqrt{36+64} \\
+&= \sqrt{100} \\
+&= {\color{#4A5D7A}10}
+\end{aligned}$$
 
 Les différences sont élevées au carré : leur signe n'a aucune importance.
 {{< /auto2-exo >}}
@@ -230,7 +257,11 @@ La proportion d'électeurs ayant voté pour D est :
 ---CORR---
 On convertit tout en écriture décimale pour pouvoir additionner :
 
-$$\begin{aligned}\dfrac{1}{5} &= 0{,}20 \qquad 35\,\% \\ &= 0{,}35 \qquad \dfrac{1}{4} \\ &= 0{,}25\end{aligned}$$
+$$\begin{aligned}
+\dfrac{1}{5} &= 0{,}20 \\
+35\,\% &= 0{,}35 \\
+\dfrac{1}{4} &= 0{,}25
+\end{aligned}$$
 
 La somme des quatre proportions vaut $1$, puisque chaque électeur a voté pour exactement un candidat :
 
@@ -238,7 +269,10 @@ $$0{,}20+0{,}35+0{,}25=0{,}80$$
 
 D'où :
 
-$$1-0{,}80=0{,}20={\color{#4A5D7A}20\,\%}$$
+$$\begin{aligned}
+1-0{,}80 &= 0{,}20 \\
+&= {\color{#4A5D7A}20\,\%}
+\end{aligned}$$
 
 <span class="rep">Réponse : C</span>
 {{< /auto2-exo >}}

@@ -30,9 +30,17 @@ $$A=0{,}375\qquad B=\dfrac{38}{100}\qquad C=\dfrac{7}{20}$$
 Pour comparer ces trois nombres, on les écrit sous forme décimale :
 $A = 0,375$<br>
 
-$B = \dfrac{38}{100} = 0,38$<br><br>
+$$\begin{aligned}
+B &= \dfrac{38}{100} \\
+&= 0,38
+\end{aligned}$$
 
-$C = \dfrac{7}{20} = \dfrac{7 \times 5}{20\times 5} = \dfrac{35}{100}=0,35$<br><br>
+$$\begin{aligned}
+C &= \dfrac{7}{20} \\
+&= \dfrac{7 \times 5}{20\times 5} \\
+&= \dfrac{35}{100} \\
+&= 0,35
+\end{aligned}$$
 
 On a donc : $0,35 < 0,375 < 0,38$.
 Finalement : $\boldsymbol{C < A < B}$.
@@ -43,7 +51,11 @@ Simplifier $3a\times 1-a$.
 ---CORR---
 Tout nombre multiplié par $1$ est égal à lui-même : $3a\times 1=3a$.
 
-$3a\times 1-a=3a-a=\boldsymbol{2a}$
+$$\begin{aligned}
+3a\times 1-a &= 3a-a \\
+&= \boldsymbol{2a}
+\end{aligned}$$
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="04" >}}
@@ -66,9 +78,23 @@ Soit $h$ la fonction définie par $h(x)=-6x+3$.
 
 Calculer $h(-3)+h(1)$.
 ---CORR---
-On a : $h(-3)=-6\times (-3)+3=21$ et $h(1)=-6\times 1+3=-3$. <br>
 
-On en déduit que $h(-3)+h(1)=21-3=\boldsymbol{18}$.
+On a :
+
+$$\begin{aligned}
+h(-3) &= -6\times (-3)+3 \\
+&= 21 \\
+h(1) &= -6\times 1+3 \\
+&= -3
+\end{aligned}$$
+
+On en déduit que :
+
+$$\begin{aligned}
+h(-3)+h(1) &= 21-3 \\
+&= \boldsymbol{18}
+\end{aligned}$$
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="06" >}}
@@ -125,9 +151,18 @@ Ranger dans l'ordre croissant les trois nombres suivants :
 $$A=\dfrac{6}{10}\qquad B=\dfrac{31}{50}\qquad C=0{,}59$$
 ---CORR---
 Pour comparer ces trois nombres, on les écrit sous forme décimale :<br>
-$A = \dfrac{6}{10} = 0,6$
 
-$B = \dfrac{31}{50} = \dfrac{31 \times 2}{50\times 2} =  \dfrac{62}{100}=0,62$
+$$\begin{aligned}
+A &= \dfrac{6}{10} \\
+&= 0,6
+\end{aligned}$$
+
+$$\begin{aligned}
+B &= \dfrac{31}{50} \\
+&= \dfrac{31 \times 2}{50\times 2} \\
+&= \dfrac{62}{100} \\
+&= 0,62
+\end{aligned}$$
 
 $C = 0,59$
 
@@ -159,8 +194,23 @@ Soit $k$ la fonction définie par $k(x)=6x-5$.
 
 Calculer $k(0)+k(3)$.
 ---CORR---
-On a : $k(0)=6\times 0-5=-5$ et $k(3)=6\times 3-5=13$.<br>
-On en déduit que $k(0)+k(3)=-5+13=\boldsymbol{8}$.
+
+On a :
+
+$$\begin{aligned}
+k(0) &= 6\times 0-5 \\
+&= -5 \\
+k(3) &= 6\times 3-5 \\
+&= 13
+\end{aligned}$$
+
+On en déduit que :
+
+$$\begin{aligned}
+k(0)+k(3) &= -5+13 \\
+&= \boldsymbol{8}
+\end{aligned}$$
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="06" >}}

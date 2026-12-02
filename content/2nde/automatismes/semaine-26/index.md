@@ -38,7 +38,10 @@ $$\begin{aligned}& (1\,;\,6)\quad(2\,;\,5)\quad(3\,;\,4) \\ & (4\,;\,3)\quad(5\,
 
 Il y en a $6$. D'où :
 
-$$P={\dfrac{6}{36}}={\color{#4A5D7A}\dfrac{1}{6}}$$
+$$\begin{aligned}
+P &= {\dfrac{6}{36}} \\
+&= {\color{#4A5D7A}\dfrac{1}{6}}
+\end{aligned}$$
 
 Il faut bien distinguer les deux dés : $(2\,;\,5)$ et $(5\,;\,2)$ sont deux issues différentes.
 {{< /auto2-exo >}}
@@ -48,17 +51,21 @@ On tire au hasard une carte dans un jeu de $32$ cartes. Soit $A$ l'événement �
 
 Calculer $P(A)$, puis la probabilité de l'événement contraire de $A$.
 ---CORR---
-Le tirage est au hasard dans un jeu bien mélangé : on est en situation d'équiprobabilité, et
+Le tirage est au hasard dans un jeu bien mélangé : on est en situation d'équiprobabilité. Le jeu de $32$ cartes contient $8$ cœurs :
 
-$$P(A)=\dfrac{\text{nombre d'issues favorables}}{\text{nombre d'issues possibles}}$$
-
-Le jeu de $32$ cartes contient $8$ cœurs :
-
-$$P(A)=\dfrac{8}{32}={\color{#4A5D7A}\dfrac{1}{4}}$$
+$$\begin{aligned}
+P(A) &= \dfrac{\text{nombre d'issues favorables}}{\text{nombre d'issues possibles}} \\
+&= \dfrac{8}{32} \\
+&= {\color{#4A5D7A}\dfrac{1}{4}}
+\end{aligned}$$
 
 L'événement contraire, noté $\overline{A}$, est « ne pas obtenir un cœur ». Sa probabilité se déduit sans nouveau dénombrement :
 
-$$P\left(\overline{A}\right)=1-P(A)=1-\dfrac{1}{4}={\color{#4A5D7A}\dfrac{3}{4}}$$
+$$\begin{aligned}
+P\left(\overline{A}\right) &= 1-P(A) \\
+&= 1-\dfrac{1}{4} \\
+&= {\color{#4A5D7A}\dfrac{3}{4}}
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
@@ -70,7 +77,10 @@ $$a=2k \qquad\text{et}\qquad b=2k'$$
 
 On calcule le produit :
 
-$$a\times b=2k\times 2k'={\color{#4A5D7A}4kk'}$$
+$$\begin{aligned}
+a\times b &= 2k\times 2k' \\
+&= {\color{#4A5D7A}4kk'}
+\end{aligned}$$
 
 Comme $kk'$ est un entier, $ab$ s'écrit bien sous la forme $4\times\text{entier}$ : c'est un multiple de $4$.
 
@@ -116,7 +126,10 @@ La probabilité que ce soit une fille est :
 ---CORR---
 « Être une fille » est l'événement contraire de « être un garçon », puisque chaque élève est l'un ou l'autre. Les deux probabilités ont donc pour somme $1$ :
 
-$$P=1-0{,}4={\color{#4A5D7A}0{,}6}$$
+$$\begin{aligned}
+P &= 1-0{,}4 \\
+&= {\color{#4A5D7A}0{,}6}
+\end{aligned}$$
 
 La réponse C suppose qu'il y a autant de filles que de garçons, ce que l'énoncé ne dit pas.
 
@@ -168,17 +181,21 @@ On lance un dé équilibré à six faces. Soit $B$ l'événement « obtenir un n
 
 Calculer $P(B)$, puis la probabilité de l'événement contraire de $B$.
 ---CORR---
-Le dé est équilibré : on est en situation d'équiprobabilité, et
+Le dé est équilibré : on est en situation d'équiprobabilité. Les issues favorables sont $3$, $4$, $5$ et $6$, soit $4$ issues sur $6$ :
 
-$$P(B)=\dfrac{\text{nombre d'issues favorables}}{\text{nombre d'issues possibles}}$$
-
-Les issues favorables sont $3$, $4$, $5$ et $6$, soit $4$ issues sur $6$ :
-
-$$P(B)=\dfrac{4}{6}={\color{#4A5D7A}\dfrac{2}{3}}$$
+$$\begin{aligned}
+P(B) &= \dfrac{\text{nombre d'issues favorables}}{\text{nombre d'issues possibles}} \\
+&= \dfrac{4}{6} \\
+&= {\color{#4A5D7A}\dfrac{2}{3}}
+\end{aligned}$$
 
 L'événement contraire, noté $\overline{B}$, est « obtenir un nombre strictement inférieur à $3$ ». Sa probabilité se déduit sans nouveau dénombrement :
 
-$$P\left(\overline{B}\right)=1-P(B)=1-\dfrac{2}{3}={\color{#4A5D7A}\dfrac{1}{3}}$$
+$$\begin{aligned}
+P\left(\overline{B}\right) &= 1-P(B) \\
+&= 1-\dfrac{2}{3} \\
+&= {\color{#4A5D7A}\dfrac{1}{3}}
+\end{aligned}$$
 
 Le contraire de « supérieur ou égal à $3$ » est « strictement inférieur à $3$ », et non « inférieur ou égal à $3$ ».
 {{< /auto2-exo >}}
@@ -238,7 +255,10 @@ La probabilité que ce soit un garçon est :
 ---CORR---
 « Être un garçon » est l'événement contraire de « être une fille », puisque chaque élève est l'un ou l'autre. Les deux probabilités ont donc pour somme $1$ :
 
-$$P=1-0{,}55={\color{#4A5D7A}0{,}45}$$
+$$\begin{aligned}
+P &= 1-0{,}55 \\
+&= {\color{#4A5D7A}0{,}45}
+\end{aligned}$$
 
 La réponse C suppose qu'il y a autant de filles que de garçons, ce que l'énoncé ne dit pas.
 

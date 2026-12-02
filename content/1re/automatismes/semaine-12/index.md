@@ -33,11 +33,11 @@ Développer $A=(3y+1)\times 3$.
 ---CORR---
 On développe en utilisant la simple distributivité :
 
-$\begin{aligned}
+$$\begin{aligned}
 A&=(3y+1)\times3\\
 &=3\times 3y+3\times1\\
 &=\boldsymbol{9y+3}
-\end{aligned}$
+\end{aligned}$$
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="03" >}}
@@ -45,7 +45,13 @@ On considère l'égalité $\dfrac{1}{C}=4-\dfrac{9}{10}$.
 
 Déterminer $C$.
 ---CORR---
-$\dfrac{1}{C}=4-\dfrac{9}{10} = \dfrac{4 \times 10}{10} - \dfrac{9}{10} = \dfrac{40}{10} - \dfrac{9}{10} =\dfrac{31}{10}$ <br> <br>
+
+$$\begin{aligned}
+\dfrac{1}{C} &= 4-\dfrac{9}{10} \\
+&= \dfrac{4 \times 10}{10} - \dfrac{9}{10} \\
+&= \dfrac{40}{10} - \dfrac{9}{10} \\
+&= \dfrac{31}{10}
+\end{aligned}$$
 
 L'inverse de $C$ vaut $\dfrac{31}{10}$, donc $C=\boldsymbol{\dfrac{10}{31}}$.
 {{< /auto1-exo >}}
@@ -78,7 +84,13 @@ D'après le graphique, on lit :
 $f(-3) = -4$ et
 $f(-1) = -3$.
 
-Donc $f(-3) - f(-1) = -4 - (-3) = \boldsymbol{-1}$.
+Donc :
+
+$$\begin{aligned}
+f(-3) - f(-1) &= -4 - (-3) \\
+&= \boldsymbol{-1}
+\end{aligned}$$
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="06" >}}
@@ -134,7 +146,13 @@ On considère l'égalité $\dfrac{1}{z}=4+\dfrac{4}{5}$.
 
 Déterminer $z$.
 ---CORR---
-$\dfrac{1}{z}=4+\dfrac{4}{5} = \dfrac{4 \times 5}{5} + \dfrac{4}{5} = \dfrac{20}{5} + \dfrac{4}{5}  =\dfrac{24}{5}$
+
+$$\begin{aligned}
+\dfrac{1}{z} &= 4+\dfrac{4}{5} \\
+&= \dfrac{4 \times 5}{5} + \dfrac{4}{5} \\
+&= \dfrac{20}{5} + \dfrac{4}{5} \\
+&= \dfrac{24}{5}
+\end{aligned}$$
 
 L'inverse de $z$ vaut  $\dfrac{24}{5}$, donc $z=\boldsymbol{\dfrac{5}{24}}$.
 {{< /auto1-exo >}}
@@ -162,7 +180,14 @@ Calculer $f(5)-f(4)$.
 D'après le graphique, on lit :<br>
 $f(5) = 3$ et
 $f(4) = 2$.<br>
-Donc $f(5) - f(4) = 3 - 2 = \boldsymbol{1}$.
+
+Donc :
+
+$$\begin{aligned}
+f(5) - f(4) &= 3 - 2 \\
+&= \boldsymbol{1}
+\end{aligned}$$
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="06" >}}

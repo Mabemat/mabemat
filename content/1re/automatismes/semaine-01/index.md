@@ -95,7 +95,8 @@ $$
 \begin{aligned}
 f(-5)&=\left(2\times(-5)-2\right)\left(3\times(-5)+2\right)\\
 &=(-10-2)(-15+2)\\
-&= -12\times(-13)=\boldsymbol{156}
+ &= -12\times(-13) \\
+&= \boldsymbol{156}
 \end{aligned}
 $$
 

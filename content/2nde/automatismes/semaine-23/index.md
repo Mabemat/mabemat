@@ -52,7 +52,10 @@ $$a=7k \qquad\text{et}\qquad b=7k'$$
 
 On calcule la somme et on factorise par $7$ :
 
-$$a+b=7k+7k'={\color{#4A5D7A}7(k+k')}$$
+$$\begin{aligned}
+a+b &= 7k+7k' \\
+&= {\color{#4A5D7A}7(k+k')}
+\end{aligned}$$
 
 Comme $k+k'$ est un entier, $a+b$ s'écrit bien sous la forme $7\times\text{entier}$ : c'est un multiple de $7$.
 
@@ -64,13 +67,13 @@ La factorisation est le cœur de la démonstration : c'est elle qui fait appara�
 
 $$A=\dfrac{12}{\sqrt{6}}$$
 ---CORR---
-On multiplie le numérateur et le dénominateur par $\sqrt{6}$, ce qui ne change pas la valeur du quotient :
+On multiplie le numérateur et le dénominateur par $\sqrt{6}$, ce qui ne change pas la valeur du quotient. Car $\sqrt{6}\times\sqrt{6}=6$. On simplifie ensuite par $6$ :
 
-$$A=\dfrac{12\times\sqrt{6}}{\sqrt{6}\times\sqrt{6}}=\dfrac{12\sqrt{6}}{6}$$
-
-Car $\sqrt{6}\times\sqrt{6}=6$. On simplifie ensuite par $6$ :
-
-$$A={\color{#4A5D7A}2\sqrt{6}}$$
+$$\begin{aligned}
+A &= \dfrac{12\times\sqrt{6}}{\sqrt{6}\times\sqrt{6}} \\
+&= \dfrac{12\sqrt{6}}{6} \\
+&= {\color{#4A5D7A}2\sqrt{6}}
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
@@ -87,7 +90,10 @@ La somme, en euros, qu'il lui reste à rembourser en mars est :
 ---CORR---
 Attention : les deux fractions portent sur le crédit **initial**, pas sur ce qui reste. On calcule donc chaque remboursement à partir de $1\,800$ €.
 
-$$\begin{aligned}\text{janvier}:\ \dfrac{1}{3}\times 1\,800 &= 600 \\ \text{février}:\ \dfrac{1}{4}\times 1\,800 \\ &= 450\end{aligned}$$
+$$\begin{aligned}
+\text{janvier}:\ \dfrac{1}{3}\times 1\,800 &= 600 \\
+\text{février}:\ \dfrac{1}{4}\times 1\,800 &= 450
+\end{aligned}$$
 
 Il reste alors :
 
@@ -114,7 +120,10 @@ Les valeurs de $y$ sont proportionnelles à celles de $x$. Déterminer la valeur
 ---CORR---
 Dans un tableau de proportionnalité, on passe de la ligne $x$ à la ligne $y$ en multipliant par un coefficient constant. On le calcule avec la colonne complète :
 
-$$k=\dfrac{6}{4}=1{,}5$$
+$$\begin{aligned}
+k &= \dfrac{6}{4} \\
+&= 1{,}5
+\end{aligned}$$
 
 On applique ce coefficient à la seconde colonne :
 
@@ -174,7 +183,10 @@ $$a=9k \qquad\text{et}\qquad b=9k'$$
 
 On calcule la somme et on factorise par $9$ :
 
-$$a+b=9k+9k'={\color{#4A5D7A}9(k+k')}$$
+$$\begin{aligned}
+a+b &= 9k+9k' \\
+&= {\color{#4A5D7A}9(k+k')}
+\end{aligned}$$
 
 Comme $k+k'$ est un entier, $a+b$ s'écrit bien sous la forme $9\times\text{entier}$ : c'est un multiple de $9$.
 
@@ -186,13 +198,13 @@ La factorisation est le cœur de la démonstration : c'est elle qui fait appara�
 
 $$A=\dfrac{15}{\sqrt{5}}$$
 ---CORR---
-On multiplie le numérateur et le dénominateur par $\sqrt{5}$, ce qui ne change pas la valeur du quotient :
+On multiplie le numérateur et le dénominateur par $\sqrt{5}$, ce qui ne change pas la valeur du quotient. Car $\sqrt{5}\times\sqrt{5}=5$. On simplifie ensuite par $5$ :
 
-$$A=\dfrac{15\times\sqrt{5}}{\sqrt{5}\times\sqrt{5}}=\dfrac{15\sqrt{5}}{5}$$
-
-Car $\sqrt{5}\times\sqrt{5}=5$. On simplifie ensuite par $5$ :
-
-$$A={\color{#4A5D7A}3\sqrt{5}}$$
+$$\begin{aligned}
+A &= \dfrac{15\times\sqrt{5}}{\sqrt{5}\times\sqrt{5}} \\
+&= \dfrac{15\sqrt{5}}{5} \\
+&= {\color{#4A5D7A}3\sqrt{5}}
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
@@ -209,7 +221,10 @@ La somme, en euros, qu'il lui reste à rembourser en mars est :
 ---CORR---
 Attention : les deux fractions portent sur le crédit **initial**, pas sur ce qui reste. On calcule donc chaque remboursement à partir de $2\,400$ €.
 
-$$\begin{aligned}\text{janvier}:\ \dfrac{1}{4}\times 2\,400 &= 600 \\ \text{février}:\ \dfrac{1}{3}\times 2\,400 \\ &= 800\end{aligned}$$
+$$\begin{aligned}
+\text{janvier}:\ \dfrac{1}{4}\times 2\,400 &= 600 \\
+\text{février}:\ \dfrac{1}{3}\times 2\,400 &= 800
+\end{aligned}$$
 
 Il reste alors :
 
@@ -236,11 +251,17 @@ Les valeurs de $y$ sont proportionnelles à celles de $x$. Déterminer la valeur
 ---CORR---
 Dans un tableau de proportionnalité, on passe de la ligne $x$ à la ligne $y$ en multipliant par un coefficient constant. On le calcule avec la colonne complète :
 
-$$k=\dfrac{8}{6}=\dfrac{4}{3}$$
+$$\begin{aligned}
+k &= \dfrac{8}{6} \\
+&= \dfrac{4}{3}
+\end{aligned}$$
 
 On applique ce coefficient à la seconde colonne :
 
-$$15\times\dfrac{4}{3}=\dfrac{60}{3}={\color{#4A5D7A}20}$$
+$$\begin{aligned}
+15\times\dfrac{4}{3} &= \dfrac{60}{3} \\
+&= {\color{#4A5D7A}20}
+\end{aligned}$$
 
 La réponse A est l'erreur classique : ajouter $9$ à $8$ comme on ajoute $9$ à $6$. La proportionnalité se lit avec une multiplication, pas avec un écart constant.
 

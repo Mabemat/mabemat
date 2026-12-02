@@ -12,19 +12,24 @@ Résoudre dans $[0\,;\,+\infty[$ l'équation :
 
 $$3\sqrt{x}-2=10$$
 ---CORR---
-On isole d'abord la racine. On ajoute $2$ à chaque membre :
+On isole d'abord la racine. On ajoute $2$ à chaque membre. On divise par $3$. Les deux membres étant positifs, on peut élever au carré :
 
-$$3\sqrt{x}=12$$
+$$\begin{aligned}
+3\sqrt{x} &= 12 \\
+\sqrt{x} &= 4 \\
+x &= 4^2 \\
+&= {\color{#4A5D7A}16}
+\end{aligned}$$
 
-On divise par $3$ :
+Vérification :
 
-$$\sqrt{x}=4$$
+$$\begin{aligned}
+3\sqrt{16}-2 &= 3\times 4-2 \\
+&= 10
+\end{aligned}$$
 
-Les deux membres étant positifs, on peut élever au carré :
+La solution appartient bien à $[0\,;\,+\infty[$.
 
-$$x=4^2={\color{#4A5D7A}16}$$
-
-Vérification : $3\sqrt{16}-2=3\times 4-2=10$. La solution appartient bien à $[0\,;\,+\infty[$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
@@ -68,7 +73,9 @@ $$\sqrt{32}-\sqrt{8}$$
 ---CORR---
 On extrait le plus grand carré parfait de chaque racine :
 
-$$\begin{aligned}\sqrt{32} &= \sqrt{16\times 2}=4\sqrt{2} \\ \sqrt{8} &= \sqrt{4\times 2}=2\sqrt{2}\end{aligned}$$
+$$\begin{aligned}\sqrt{32} &= \sqrt{16\times 2} \\
+&= 4\sqrt{2} \\  \sqrt{8} &= \sqrt{4\times 2} \\
+&= 2\sqrt{2}\end{aligned}$$
 
 Les deux termes ont la même partie irrationnelle :
 
@@ -80,20 +87,14 @@ Une droite passe par les points $A(-1\,;\,5)$ et $B(3\,;\,3)$.
 
 Son coefficient directeur est :
 
-<div class="qcm-choix">
-<span><strong>A.</strong> $\dfrac{1}{2}$</span>
-<span><strong>B.</strong> $-\dfrac{1}{2}$</span>
-<span><strong>C.</strong> $-2$</span>
-<span><strong>D.</strong> $2$</span>
-</div>
----CORR---
-Le coefficient directeur se calcule par :
+Le coefficient directeur se calcule par la formule suivante, dans laquelle on remplace les coordonnées :
 
-$$m=\dfrac{y_B-y_A}{x_B-x_A}$$
-
-On remplace :
-
-$$m=\dfrac{3-5}{3-(-1)}=\dfrac{-2}{4}={\color{#4A5D7A}-\dfrac{1}{2}}$$
+$$\begin{aligned}
+m &= \dfrac{y_B-y_A}{x_B-x_A} \\
+&= \dfrac{3-5}{3-(-1)} \\
+&= \dfrac{-2}{4} \\
+&= {\color{#4A5D7A}-\dfrac{1}{2}}
+\end{aligned}$$
 
 La droite descend, donc le coefficient doit être négatif : cela élimine déjà les réponses A et D. La réponse C inverse la fraction.
 
@@ -130,19 +131,24 @@ Résoudre dans $[0\,;\,+\infty[$ l'équation :
 
 $$4\sqrt{x}-3=17$$
 ---CORR---
-On isole d'abord la racine. On ajoute $3$ à chaque membre :
+On isole d'abord la racine. On ajoute $3$ à chaque membre. On divise par $4$. Les deux membres étant positifs, on peut élever au carré :
 
-$$4\sqrt{x}=20$$
+$$\begin{aligned}
+4\sqrt{x} &= 20 \\
+\sqrt{x} &= 5 \\
+x &= 5^2 \\
+&= {\color{#4A5D7A}25}
+\end{aligned}$$
 
-On divise par $4$ :
+Vérification :
 
-$$\sqrt{x}=5$$
+$$\begin{aligned}
+4\sqrt{25}-3 &= 4\times 5-3 \\
+&= 17
+\end{aligned}$$
 
-Les deux membres étant positifs, on peut élever au carré :
+La solution appartient bien à $[0\,;\,+\infty[$.
 
-$$x=5^2={\color{#4A5D7A}25}$$
-
-Vérification : $4\sqrt{25}-3=4\times 5-3=17$. La solution appartient bien à $[0\,;\,+\infty[$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
@@ -186,7 +192,9 @@ $$\sqrt{45}-\sqrt{20}$$
 ---CORR---
 On extrait le plus grand carré parfait de chaque racine :
 
-$$\begin{aligned}\sqrt{45} &= \sqrt{9\times 5}=3\sqrt{5} \\ \sqrt{20} &= \sqrt{4\times 5}=2\sqrt{5}\end{aligned}$$
+$$\begin{aligned}\sqrt{45} &= \sqrt{9\times 5} \\
+&= 3\sqrt{5} \\  \sqrt{20} &= \sqrt{4\times 5} \\
+&= 2\sqrt{5}\end{aligned}$$
 
 Les deux termes ont la même partie irrationnelle :
 
@@ -198,20 +206,14 @@ Une droite passe par les points $A(2\,;\,7)$ et $B(6\,;\,1)$.
 
 Son coefficient directeur est :
 
-<div class="qcm-choix">
-<span><strong>A.</strong> $\dfrac{3}{2}$</span>
-<span><strong>B.</strong> $-\dfrac{2}{3}$</span>
-<span><strong>C.</strong> $-\dfrac{3}{2}$</span>
-<span><strong>D.</strong> $-6$</span>
-</div>
----CORR---
-Le coefficient directeur se calcule par :
+Le coefficient directeur se calcule par la formule suivante, dans laquelle on remplace les coordonnées :
 
-$$m=\dfrac{y_B-y_A}{x_B-x_A}$$
-
-On remplace :
-
-$$m=\dfrac{1-7}{6-2}=\dfrac{-6}{4}={\color{#4A5D7A}-\dfrac{3}{2}}$$
+$$\begin{aligned}
+m &= \dfrac{y_B-y_A}{x_B-x_A} \\
+&= \dfrac{1-7}{6-2} \\
+&= \dfrac{-6}{4} \\
+&= {\color{#4A5D7A}-\dfrac{3}{2}}
+\end{aligned}$$
 
 La droite descend, donc le coefficient doit être négatif : cela élimine déjà la réponse A. La réponse B inverse la fraction, et la réponse D oublie de diviser par l'écart des abscisses.
 

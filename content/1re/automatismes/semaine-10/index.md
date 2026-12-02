@@ -11,7 +11,13 @@ weight: 10
 {{< auto1-exo numero="01" >}}
 Convertir $2{,}4$ heures en minutes.
 ---CORR---
-$2{,}4\text{ h} =2 \text{ h} + 0{,}4 \text{ h}$, soit $2\text{ h} + \dfrac{2}{5} \text{ h} = 120 \text{ min} + 24\text{ min} = 144 \text{ min}$.
+
+$2{,}4\text{ h} =2 \text{ h} + 0{,}4 \text{ h}$, soit :
+
+$$\begin{aligned}
+2\text{ h} + \dfrac{2}{5} \text{ h} &= 120 \text{ min} + 24\text{ min} \\
+&= 144 \text{ min}
+\end{aligned}$$
 
 Ainsi, $2{,}4$ heures correspond à $144$ minutes.
 {{< /auto1-exo >}}
@@ -81,13 +87,33 @@ Quelle planète a la masse la plus importante ?
 ---CORR---
 On écrit les masses en écriture scientifique pour les comparer :
 
-• Planète 1 : $36{,}19\times 10^{22} = 3{,}619\times 10^{1}\times 10^{22} = 3{,}619\times 10^{23}$ kg
+• Planète 1 :
 
-• Planète 2 : $51{,}59\times 10^{20} = 5{,}159\times 10^{1}\times 10^{20} = 5{,}159\times 10^{21}$ kg
+$$\begin{aligned}
+36{,}19\times 10^{22} &= 3{,}619\times 10^{1}\times 10^{22} \\
+&= 3{,}619\times 10^{23}\ \text{kg}
+\end{aligned}$$
 
-• Planète 3 : $655{,}46\times 10^{24} = 6{,}554\ 6\times 10^{2}\times 10^{24} = 6{,}554\ 6\times 10^{26}$ kg
+• Planète 2 :
 
-• Planète 4 : $18{,}98\times 10^{25} = 1{,}898\times 10^{1}\times 10^{25} = 1{,}898\times 10^{26}$ kg
+$$\begin{aligned}
+51{,}59\times 10^{20} &= 5{,}159\times 10^{1}\times 10^{20} \\
+&= 5{,}159\times 10^{21}\ \text{kg}
+\end{aligned}$$
+
+• Planète 3 :
+
+$$\begin{aligned}
+655{,}46\times 10^{24} &= 6{,}554\ 6\times 10^{2}\times 10^{24} \\
+&= 6{,}554\ 6\times 10^{26}\ \text{kg}
+\end{aligned}$$
+
+• Planète 4 :
+
+$$\begin{aligned}
+18{,}98\times 10^{25} &= 1{,}898\times 10^{1}\times 10^{25} \\
+&= 1{,}898\times 10^{26}\ \text{kg}
+\end{aligned}$$
 
 On a donc : $6{,}554\ 6\times 10^{26}$ $>$ $1{,}898\times 10^{26}$ $>$ $3{,}619\times 10^{23}$ $>$ $5{,}159\times 10^{21}$
 
@@ -99,7 +125,12 @@ Donner un ordre de grandeur de $15+10^{-22}$.
 ---CORR---
 $10^{-22}$ est très petit devant $15$.
 
-En effet, $10^{-22}=\dfrac{1}{10^{22}}=\underbrace{0,0\ldots 0}_{22 \text{ zéros}}1$.
+En effet :
+
+$$\begin{aligned}
+10^{-22} &= \dfrac{1}{10^{22}} \\
+&= \underbrace{0,0\ldots 0}_{22 \text{ zéros}}1
+\end{aligned}$$
 
 On en déduit que $15+10^{-22}$ est environ égal à $15$.
 {{< /auto1-exo >}}
@@ -125,7 +156,14 @@ De quel pourcentage a-t-il augmenté ?
 ---CORR---
 Si un prix a doublé, cela signifie que le coefficient multiplicateur est $CM = 2$.
 
-Le taux d'évolution $T$ vérifie : $T = CM - 1 = 2 - 1 = 1 = 100\ $%.
+Le taux d'évolution $T$ vérifie :
+
+$$\begin{aligned}
+T &= CM - 1 \\
+&= 2 - 1 \\
+&= 1 \\
+&= 100\,\%
+\end{aligned}$$
 
 Le prix a donc augmenté de $100\ $%.
 {{< /auto1-exo >}}
@@ -137,7 +175,12 @@ Le prix a donc augmenté de $100\ $%.
 {{< auto1-exo numero="01" >}}
 Convertir $0{,}25$ heure en minutes.
 ---CORR---
-$0{,}25\text{ h} = \dfrac{1}{4} \text{ h} = 15 \text{ min}$.<br>
+
+$$\begin{aligned}
+0{,}25\text{ h} &= \dfrac{1}{4} \text{ h} \\
+&= 15 \text{ min}
+\end{aligned}$$
+
 Ainsi, $0{,}25$ heure correspond à $\boldsymbol{15}$ minutes.
 {{< /auto1-exo >}}
 
@@ -192,10 +235,28 @@ Quelle cellule a la plus grande taille ?
 ---CORR---
 On écrit les tailles en écriture scientifique pour les comparer :
 
-• Cellule 1 : $31{,}96\times 10^{-6} = 3{,}196\times 10^{1}\times 10^{-6} = 3{,}196\times 10^{-5}$  mm<br>
-• Cellule 2 : $367\,540\times 10^{-10} = 3{,}675\,4\times 10^{5}\times 10^{-10} = 3{,}675\,4\times 10^{-5}$  mm<br>
+• Cellule 1 :
+
+$$\begin{aligned}
+31{,}96\times 10^{-6} &= 3{,}196\times 10^{1}\times 10^{-6} \\
+&= 3{,}196\times 10^{-5}\ \text{mm}
+\end{aligned}$$
+
+• Cellule 2 :
+
+$$\begin{aligned}
+367\,540\times 10^{-10} &= 3{,}675\,4\times 10^{5}\times 10^{-10} \\
+&= 3{,}675\,4\times 10^{-5}\ \text{mm}
+\end{aligned}$$
+
 • Cellule 3 : $3{,}17\times 10^{-6}$  mm<br>
-• Cellule 4 : $44{,}63\times 10^{-10} = 4{,}463\times 10^{1}\times 10^{-10} = 4{,}463\times 10^{-9}$  mm
+
+• Cellule 4 :
+
+$$\begin{aligned}
+44{,}63\times 10^{-10} &= 4{,}463\times 10^{1}\times 10^{-10} \\
+&= 4{,}463\times 10^{-9}\ \text{mm}
+\end{aligned}$$
 
 On a donc : $3{,}675\,4\times 10^{-5}$ $>$ $3{,}196\times 10^{-5}$ $>$ $3{,}17\times 10^{-6}$ $>$ $4{,}463\times 10^{-9}$
 
@@ -226,8 +287,23 @@ Un prix a été divisé par $4$.
 
 De quel pourcentage a-t-il diminué ?
 ---CORR---
-Si un prix a été divisé par $4$, cela signifie que le coefficient multiplicateur est $CM = \dfrac{1}{4} = 0,25$.<br>
-Le taux d'évolution $T$  vérifie : $T = CM - 1 = 0,25 - 1 = -0,75 = -75\,\%$.<br>
+
+Si un prix a été divisé par $4$, cela signifie que le coefficient multiplicateur est :
+
+$$\begin{aligned}
+CM &= \dfrac{1}{4} \\
+&= 0,25
+\end{aligned}$$
+
+Le taux d'évolution $T$  vérifie :
+
+$$\begin{aligned}
+T &= CM - 1 \\
+&= 0,25 - 1 \\
+&= -0,75 \\
+&= -75\,\%
+\end{aligned}$$
+
 Le prix a donc diminué de $\boldsymbol{75\,\%}$.
 {{< /auto1-exo >}}
 

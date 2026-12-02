@@ -138,7 +138,12 @@ Les maisons  représentent $10\%$   des logements.<br>
 Il y en a donc : $0{,}1\times 2\,000=200$.<br>
 Dans cette ville, il y a  $200$ maisons.<br>
 Parmi ces maisons, il y a $80\,\%$  de T2.<br>
-$80\,\%$  de $200=0{,}8\times 200=160$.<br>
+
+$$\begin{aligned}
+80\,\%\text{ de }200 &= 0{,}8\times 200 \\
+&= 160
+\end{aligned}$$
+
 Il y a donc $\boldsymbol{160}$ maisons de type T2 dans cette ville.
 
 Mentalement : <br>

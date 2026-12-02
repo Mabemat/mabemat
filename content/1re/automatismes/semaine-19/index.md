@@ -19,13 +19,29 @@ Parmi les égalités suivantes, une seule est correcte. Laquelle ?
 
 ---CORR---
 $\bullet$ La seule égalité correcte est : $\boldsymbol{36\times\dfrac{7}{6}= 42}$.<br>
-$36\times\dfrac{7}{6}=\dfrac{36\times 7}{6}=\dfrac{252}{6}=42$<br><br>
+
+$$\begin{aligned}
+36\times\dfrac{7}{6} &= \dfrac{36\times 7}{6} \\
+&= \dfrac{252}{6} \\
+&= 42
+\end{aligned}$$
+
 $\bullet$ L'égalité $5\div \dfrac{7}{6}=\dfrac{7}{30}$ est fausse.<br>
-$5\div \dfrac{7}{6}=5\times \dfrac{6}{7}=\dfrac{5\times 6}{7}=\dfrac{30}{7}$<br><br>
+
+$$\begin{aligned}
+5\div \dfrac{7}{6} &= 5\times \dfrac{6}{7} \\
+&= \dfrac{5\times 6}{7} \\
+&= \dfrac{30}{7}
+\end{aligned}$$
+
 $\bullet$ L'égalité $\dfrac{7}{6}=\dfrac{49}{36}$ est fausse.<br>
 $\dfrac{49}{36}=\left(\dfrac{7}{6}\right)^2\neq \dfrac{7}{6}$<br><br>
 $\bullet$ L'égalité $\dfrac{\dfrac{7}{6}}{5}=\dfrac{35}{6}$ est fausse.<br>
-$\dfrac{\dfrac{7}{6}}{5}=\dfrac{7}{6\times 5}=\dfrac{7}{30}$<br><br>
+
+$$\begin{aligned}
+\dfrac{\dfrac{7}{6}}{5} &= \dfrac{7}{6\times 5} \\
+&= \dfrac{7}{30}
+\end{aligned}$$
 
 La bonne réponse est la réponse <span class="rep">B</span>.
 {{< /qcm >}}
@@ -33,7 +49,15 @@ La bonne réponse est la réponse <span class="rep">B</span>.
 {{< auto1-exo numero="02" >}}
 Simplifier $8x-\dfrac{x}{8}$.
 ---CORR---
-$8x-\dfrac{x}{8}=\dfrac{8x\times 8}{8}-\dfrac{x}{8}=\dfrac{64x}{8}-\dfrac{x}{8}=\dfrac{64x-x}{8}=\dfrac{63x}{8}=$ $\boldsymbol{\dfrac{63}{8}x}$
+
+$$\begin{aligned}
+8x-\dfrac{x}{8} &= \dfrac{8x\times 8}{8}-\dfrac{x}{8} \\
+&= \dfrac{64x}{8}-\dfrac{x}{8} \\
+&= \dfrac{64x-x}{8} \\
+&= \dfrac{63x}{8} \\
+&= \boldsymbol{\dfrac{63}{8}x}
+\end{aligned}$$
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="03" >}}
@@ -51,7 +75,14 @@ En isolant $h$, on obtient : $\boldsymbol{h = \dfrac{V}{\pi r^2}}$.
 {{< auto1-exo numero="04" >}}
 Calculer $90\ $% de $260$.
 ---CORR---
-$90\ $% de $260=\dfrac{90\times 260}{100}=\dfrac{9\times 10\times 26\times 10}{100}=9\times 26=\boldsymbol{234}$
+
+$$\begin{aligned}
+90\,\%\text{ de }260 &= \dfrac{90\times 260}{100} \\
+&= \dfrac{9\times 10\times 26\times 10}{100} \\
+&= 9\times 26 \\
+&= \boldsymbol{234}
+\end{aligned}$$
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="05" >}}
@@ -75,7 +106,6 @@ On note $A$ l'événement " choisir l'urne A " et $B$ l'événement " choisir l'
 
 On note $M$ l'événement " obtenir un numéro impair ".
 
-
 On a : $P(A) = \dfrac{1}{2}$ et $P(B) = \dfrac{1}{2}$ (les deux urnes sont choisies de manière équiprobable).
 
 Dans l'urne A, il y a $1$ issue favorable : $3$.
@@ -84,7 +114,6 @@ Dans l'urne B, il y a $3$ issues favorables : $5, 7, 9$.
 
 Donc on a :
 $P_{A}(M) = \dfrac{1}{5}$ et $P_{B}(M) = \dfrac{3}{8}$. <br><br>
-
 
 $A$ et $B$ forment une partition de l'univers, d'après la formule des probabilités totales :<br><br>
 
@@ -112,14 +141,31 @@ Parmi les égalités suivantes, une seule est correcte. Laquelle ?
 
 ---CORR---
 $\bullet$ La seule égalité correcte est : $\boldsymbol{\dfrac{1}{4}+\dfrac{17}{28}=\dfrac{6}{7}}$.<br>
-$\dfrac{1}{4}+\dfrac{17}{28}=\dfrac{6}{7}=\dfrac{6}{7}$<br>
+
+$$\begin{aligned}
+\dfrac{1}{4}+\dfrac{17}{28} &= \dfrac{7}{28}+\dfrac{17}{28} \\
+&= \dfrac{24}{28} \\
+&= \dfrac{6}{7}
+\end{aligned}$$
+
 $\bullet$ L'égalité $\dfrac{1}{4}+\dfrac{6}{7}=\dfrac{7}{11}$ est fausse.<br>
 On ne peut pas additionner directement les numérateurs et les dénominateurs. <br>
 Il faut d'abord mettre au même dénominateur : $\dfrac{1}{4}+\dfrac{6}{7}=\dfrac{31}{28}$.<br>
 $\bullet$ L'égalité $\dfrac{1}{4}-2=\dfrac{7}{4}$ est fausse.<br>
-$\dfrac{1}{4}-2=\dfrac{1}{4}-\dfrac{2}{1}=\dfrac{1-8}{4}=-\dfrac{7}{4}$<br>
+
+$$\begin{aligned}
+\dfrac{1}{4}-2 &= \dfrac{1}{4}-\dfrac{8}{4} \\
+&= \dfrac{1-8}{4} \\
+&= -\dfrac{7}{4}
+\end{aligned}$$
+
 $\bullet$ L'égalité $\dfrac{\dfrac{6}{7}}{2}=\dfrac{12}{7}$ est fausse.<br>
-$\dfrac{\dfrac{6}{7}}{2}=\dfrac{6}{7\times 2}=\dfrac{6}{14}$
+
+$$\begin{aligned}
+\dfrac{\dfrac{6}{7}}{2} &= \dfrac{6}{7\times 2} \\
+&= \dfrac{6}{14} \\
+&= \dfrac{3}{7}
+\end{aligned}$$
 
 La bonne réponse est la réponse <span class="rep">D</span>.
 {{< /qcm >}}
@@ -127,7 +173,14 @@ La bonne réponse est la réponse <span class="rep">D</span>.
 {{< auto1-exo numero="02" >}}
 Simplifier $\dfrac{1}{2}x-4x$.
 ---CORR---
-$\dfrac{1}{2}x-4x=\dfrac{1}{2}x-\dfrac{4\times2}{2}x=\dfrac{1}{2}x-\dfrac{8}{2}x=\dfrac{1-8}{2}x=$ $\boldsymbol{\dfrac{-7}{2}x}$
+
+$$\begin{aligned}
+\dfrac{1}{2}x-4x &= \dfrac{1}{2}x-\dfrac{4\times2}{2}x \\
+&= \dfrac{1}{2}x-\dfrac{8}{2}x \\
+&= \dfrac{1-8}{2}x \\
+&= \boldsymbol{\dfrac{-7}{2}x}
+\end{aligned}$$
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="03" >}}
@@ -145,7 +198,21 @@ En isolant $m$, on obtient : $\boldsymbol{m = \dfrac{2E}{v^2}}$.
 {{< auto1-exo numero="04" >}}
 Calculer $25\ $% de $600$.
 ---CORR---
-$25\,\%=\dfrac{25}{100}=\dfrac{1}{4}$, donc $25\,\%$ de $600$ est égal à $\dfrac{1}{4}\times 600=\boldsymbol{150}$.
+
+On a :
+
+$$\begin{aligned}
+25\,\% &= \dfrac{25}{100} \\
+&= \dfrac{1}{4}
+\end{aligned}$$
+
+donc :
+
+$$\begin{aligned}
+25\,\%\text{ de }600 &= \dfrac{1}{4}\times 600 \\
+&= \boldsymbol{150}
+\end{aligned}$$
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="05" >}}
@@ -169,7 +236,14 @@ On a : $P(A) = \dfrac{1}{2}$ et $P(B) = \dfrac{1}{2}$ (les deux urnes sont chois
 Dans l'urne A, il y a $1$ issue favorable : $9$.<br>
 Dans l'urne B, il y a $4$ issues favorables : $3, 6, 12, 15$.<br>
 Donc on a :
-$P_{A}(M) = \dfrac{1}{6}$ et $P_{B}(M) = \dfrac{4}{8} = \dfrac{1}{2}$. <br>
+
+$P_{A}(M) = \dfrac{1}{6}$ et :
+
+$$\begin{aligned}
+P_{B}(M) &= \dfrac{4}{8} \\
+&= \dfrac{1}{2}
+\end{aligned}$$
+
 $A$ et $B$ forment une partition de l'univers, d'après la formule des probabilités totales  :<br>
 $P(M) = P(A) \times P_{A}(M) + P(B) \times P_{B}(M)$<br>
 $P(M) = \dfrac{1}{2} \times \dfrac{1}{6} + \dfrac{1}{2} \times \dfrac{1}{2}$<br>

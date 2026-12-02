@@ -36,31 +36,31 @@ Calculer l'image de $12$ par $f$.
 ---CORR---
 $f$ est une fonction affine, elle est donc de la forme $f(x)=mx+p$.
 
-$\begin{aligned}
+$$\begin{aligned}
 m&=\dfrac{f(8)-f(4)}{8-4}\\
 &=\dfrac{-19+11}{4}\\
 &=-2
-\end{aligned}$
+\end{aligned}$$
 
 On a donc $f(x)=-2x+p$.
 
 Pour déterminer $p$, on utilise la valeur de $f(4)$ :
 
-$\begin{aligned}
+$$\begin{aligned}
 f(4)&=-2\times 4+p\\
 -11&=-8+p\\
 p&=-3
-\end{aligned}$
+\end{aligned}$$
 
 On a donc $f(x)=-2x-3$.
 
 L'image de $12$ par cette fonction est :
 
-$\begin{aligned}
+$$\begin{aligned}
 f(12)&=-2\times 12  -3
 \\&=-24-3\\
 &=-27
-\end{aligned}$
+\end{aligned}$$
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="04" >}}
@@ -68,10 +68,10 @@ Développer et réduire $(3a+2)^2$.
 ---CORR---
 On utilise l'égalité remarquable $(a+b)^2=a^2+2ab+b^2$ avec $a=3a$ et $b=2$.
 
-$\begin{aligned}
+$$\begin{aligned}
 (3a+2)^2&=(3a)^2+2 \times 3a \times 2 + 2^2\\
 &=9a^2+12a+4
-\end{aligned}$
+\end{aligned}$$
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="05" >}}

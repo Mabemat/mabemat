@@ -33,7 +33,12 @@ $4p - 2p = 12$ soit $2p=12$. <br>
 Donc le montant pour $1$ séance est : $p = 6$ €.<br>
 
 On peut alors calculer le montant de l'abonnement mensuel :
-$a = 21 - 2 \times 6 = 21 - 12 = 9$ €.<br>
+
+$$\begin{aligned}
+a &= 21 - 2 \times 6 \\
+&= 21 - 12 \\
+&= 9\ \text{€}
+\end{aligned}$$
 
 Le montant de l'abonnement mensuel est donc de **9 €**.
 {{< /auto1-exo >}}
@@ -74,9 +79,19 @@ Prendre $10\,$ % d'une valeur revient à la diviser par $10$, donc $10\,$ % de $
 
 Prendre $25\,$ % d'une valeur revient à la diviser par $4$, donc $25\,$ % de $72 = 18$.<br>
 
-Prendre $5\,$ % d'une valeur revient à en prendre la moitié de $10\,$ %, donc $5\,$ % de $390 = \dfrac{39}{2} = 19{,}5$.<br>
+Prendre $5\,\%$ d'une valeur revient à en prendre la moitié de $10\,\%$, donc :
 
-Prendre $20\,$ % d'une valeur revient à en prendre deux fois $10\,$ %, donc $20\,$ % de $115 = 2\times 11{,}5 = 23$.<br>
+$$\begin{aligned}
+5\,\%\text{ de }390 &= \dfrac{39}{2} \\
+&= 19{,}5
+\end{aligned}$$
+
+Prendre $20\,\%$ d'une valeur revient à en prendre deux fois $10\,\%$, donc :
+
+$$\begin{aligned}
+20\,\%\text{ de }115 &= 2\times 11{,}5 \\
+&= 23
+\end{aligned}$$
 
 Le plus grand résultat est donc donné par **20 % de 115** $= 23$.
 {{< /auto1-exo >}}
@@ -91,10 +106,26 @@ Les valeurs de $y$ sont proportionnelles à celles de $x$. Déterminer la valeur
 ---CORR---
 On a $y = k\times x$.<br>
 
-*Méthode 1 – avec le coefficient de proportionnalité* : on calcule $k$ avec une colonne connue : $k = \dfrac{60}{6} = 10$.<br>
-On a $? = 10\times 50 = \mathbf{500}$.<br>
+*Méthode 1 – avec le coefficient de proportionnalité* : on calcule $k$ avec une colonne connue :
 
-*Méthode 2 – les produits en croix sont égaux* : $6 \times ? = 50\times 60$, donc $? = \dfrac{50\times 60}{6} = \mathbf{500}$.<br>
+$$\begin{aligned}
+k &= \dfrac{60}{6} \\
+&= 10
+\end{aligned}$$
+
+On a :
+
+$$\begin{aligned}
+? &= 10\times 50 \\
+&= \mathbf{500}
+\end{aligned}$$
+
+*Méthode 2 – les produits en croix sont égaux* : $6 \times ? = 50\times 60$, donc :
+
+$$\begin{aligned}
+? &= \dfrac{50\times 60}{6} \\
+&= \mathbf{500}
+\end{aligned}$$
 
 Vérification : $6\times 500 = 3\,000$ et $50\times 60 = 3\,000$. ✓
 {{< /auto1-exo >}}
@@ -122,7 +153,13 @@ En faisant la différence entre ces deux montants, on obtient :<br>
 $4 p - 2  p = 12$ soit $2p=12$.<br>
 Donc le montant pour $1$ séance  est : $p = 6$\,€.<br>
 On peut alors calculer le montant de l'abonnement mensuel :<br>
-$a = 20 - 2 \times 6 = 20 - 12 = 8$\,€.<br>
+
+$$\begin{aligned}
+a &= 20 - 2 \times 6 \\
+&= 20 - 12 \\
+&= 8\ \text{€}
+\end{aligned}$$
+
 Le montant de l'abonnement mensuel est donc de $\boldsymbol{8\,\,\text{€}}$.
 {{< /auto1-exo >}}
 
@@ -162,10 +199,37 @@ $$20\ \%\text{ de }82\ ;\quad 5\ \%\text{ de }330\ ;\quad 25\ \%\text{ de }72\ ;
 • Prendre $10\,\%$ d'une valeur revient à la diviser par $10$.<br>
 • Prendre $20\,\%$ d'une valeur revient à en prendre deux fois $10\,\%$.<br>
 • Prendre $5\,\%$ d'une valeur revient à en prendre la moitié de $10\,\%$.<br>
-$25\,\%$ de $72=\dfrac{72}{4}=18$<br>
-$10\,\%$ de $160=\dfrac{160}{10}=16$<br>
-$5\,\%$ de $330=\dfrac{1}{2}\times \dfrac{330}{10}=\dfrac{33}{2}=16{,}5$<br>
-$20\,\%$ de $82=2\times \dfrac{82}{10}=2\times 8{,}2=16{,}4$<br>
+
+$25\,\%$ de :
+
+$$\begin{aligned}
+72 &= \dfrac{72}{4} \\
+&= 18
+\end{aligned}$$
+
+$10\,\%$ de :
+
+$$\begin{aligned}
+160 &= \dfrac{160}{10} \\
+&= 16
+\end{aligned}$$
+
+$5\,\%$ de :
+
+$$\begin{aligned}
+330 &= \dfrac{1}{2}\times \dfrac{330}{10} \\
+&= \dfrac{33}{2} \\
+&= 16{,}5
+\end{aligned}$$
+
+$20\,\%$ de :
+
+$$\begin{aligned}
+82 &= 2\times \dfrac{82}{10} \\
+&= 2\times 8{,}2 \\
+&= 16{,}4
+\end{aligned}$$
+
 Le plus grand résultat est donc donné par le calcul $\boldsymbol{25\,\% \textbf{ de } 72}$ $ =18$.
 {{< /auto1-exo >}}
 
@@ -179,11 +243,38 @@ Les valeurs de $y$ sont proportionnelles à celles de $x$. Déterminer la valeur
 ---CORR---
 On a $y = k\times x$.<br>
 *Méthode 1 – avec le coefficient de proportionnalité* :<br>
-On calcule $k$ avec une colonne connue : $k = \dfrac{40}{8} = 5$.<br>
-On a $? = k\times 30 = 5\times 30 = \boldsymbol{150}$<br>
+
+On calcule $k$ avec une colonne connue :
+
+$$\begin{aligned}
+k &= \dfrac{40}{8} \\
+&= 5
+\end{aligned}$$
+
+On a :
+
+$$\begin{aligned}
+? &= k\times 30 \\
+&= 5\times 30 \\
+&= \boldsymbol{150}
+\end{aligned}$$
+
 *Méthode 2 – les produits en croix sont égaux* :<br>
-On a $8 \times ? = 30\times 40$, donc $\,? = \dfrac{30\times 40}{8} = \boldsymbol{150}$.<br>
-Vérification : $8\times 150 = 1\,200 \text{ et } 30\times 40 = 1\,200$
+
+On a $8 \times ? = 30\times 40$, donc :
+
+$$\begin{aligned}
+\,? &= \dfrac{30\times 40}{8} \\
+&= \boldsymbol{150}
+\end{aligned}$$
+
+Vérification :
+
+$$\begin{aligned}
+8\times 150 &= 1\,200 \\
+30\times 40 &= 1\,200
+\end{aligned}$$
+
 {{< /auto1-exo >}}
 
 </div>

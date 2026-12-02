@@ -32,15 +32,13 @@ Développer et réduire :
 
 $$B=(2x-5)(3x+4)$$
 ---CORR---
-On utilise la double distributivité : chaque terme de la première parenthèse multiplie chaque terme de la seconde.
+On utilise la double distributivité : chaque terme de la première parenthèse multiplie chaque terme de la seconde. On réduit en regroupant les termes en $x$ :
 
-$$B=2x\times 3x+2x\times 4+(-5)\times 3x+(-5)\times 4$$
-
-$$B=6x^2+8x-15x-20$$
-
-On réduit en regroupant les termes en $x$ :
-
-$$B={\color{#4A5D7A}6x^2-7x-20}$$
+$$\begin{aligned}
+B &= 2x\times 3x+2x\times 4+(-5)\times 3x+(-5)\times 4 \\
+&= 6x^2+8x-15x-20 \\
+&= {\color{#4A5D7A}6x^2-7x-20}
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
@@ -108,15 +106,21 @@ $p\,\%$ de $80$ est égal à $6$. On a :
 <span><strong>D.</strong> $p=7{,}5$</span>
 </div>
 ---CORR---
-Prendre $p\,\%$ de $80$, c'est calculer $\dfrac{p}{100}\times 80$. On traduit l'énoncé par une égalité :
+Prendre $p\,\%$ de $80$, c'est calculer $\dfrac{p}{100}\times 80$. On traduit l'énoncé par une égalité. On isole $p$ :
 
-$$\dfrac{p}{100}\times 80=6$$
+$$\begin{aligned}
+\dfrac{p}{100}\times 80 &= 6 \\
+p\times 80 &= 6\times 100 \\
+p &= \dfrac{600}{80} \\
+&= {\color{#4A5D7A}7{,}5}
+\end{aligned}$$
 
-On isole $p$ :
+On vérifie : $7{,}5\,\%$ de $80$ vaut :
 
-$$\begin{aligned}p\times 80 &= 6\times 100 \\ \text{donc}\quad p &= \dfrac{600}{80}={\color{#4A5D7A}7{,}5}\end{aligned}$$
-
-On vérifie : $7{,}5\,\%$ de $80$ vaut $\dfrac{7{,}5\times 80}{100}=\dfrac{600}{100}=6$.
+$$\begin{aligned}
+\dfrac{7{,}5\times 80}{100} &= \dfrac{600}{100} \\
+&= 6
+\end{aligned}$$
 
 <span class="rep">Réponse : D</span>
 {{< /auto2-exo >}}
@@ -150,15 +154,13 @@ Développer et réduire :
 
 $$B=(3x-2)(5x+3)$$
 ---CORR---
-On utilise la double distributivité : chaque terme de la première parenthèse multiplie chaque terme de la seconde.
+On utilise la double distributivité : chaque terme de la première parenthèse multiplie chaque terme de la seconde. On réduit en regroupant les termes en $x$ :
 
-$$B=3x\times 5x+3x\times 3+(-2)\times 5x+(-2)\times 3$$
-
-$$B=15x^2+9x-10x-6$$
-
-On réduit en regroupant les termes en $x$ :
-
-$$B={\color{#4A5D7A}15x^2-x-6}$$
+$$\begin{aligned}
+B &= 3x\times 5x+3x\times 3+(-2)\times 5x+(-2)\times 3 \\
+&= 15x^2+9x-10x-6 \\
+&= {\color{#4A5D7A}15x^2-x-6}
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
@@ -174,13 +176,18 @@ $$\begin{aligned}(2x+5)^2 &= (2x)^2+2\times 2x\times 5+5^2 \\ &= 4x^2+20x+25\end
 
 Pour la seconde, $(a-b)(a+b)=a^2-b^2$ avec $a=3x$ et $b=2$ :
 
-$$(3x-2)(3x+2)=(3x)^2-2^2=9x^2-4$$
+$$\begin{aligned}
+(3x-2)(3x+2) &= (3x)^2-2^2 \\
+&= 9x^2-4
+\end{aligned}$$
 
 On soustrait, en faisant attention au signe devant la parenthèse :
 
-$$\begin{aligned}C &= 4x^2+20x+25-\left(9x^2-4\right) \\ &= 4x^2+20x+25-9x^2+4\end{aligned}$$
-
-$$C={\color{#4A5D7A}-5x^2+20x+29}$$
+$$\begin{aligned}
+C &= 4x^2+20x+25-\left(9x^2-4\right) \\
+&= 4x^2+20x+25-9x^2+4 \\
+&= {\color{#4A5D7A}-5x^2+20x+29}
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
@@ -232,15 +239,21 @@ $p\,\%$ de $150$ est égal à $9$. On a :
 <span><strong>D.</strong> $p=0{,}6$</span>
 </div>
 ---CORR---
-Prendre $p\,\%$ de $150$, c'est calculer $\dfrac{p}{100}\times 150$. On traduit l'énoncé par une égalité :
+Prendre $p\,\%$ de $150$, c'est calculer $\dfrac{p}{100}\times 150$. On traduit l'énoncé par une égalité. On isole $p$ :
 
-$$\dfrac{p}{100}\times 150=9$$
+$$\begin{aligned}
+\dfrac{p}{100}\times 150 &= 9 \\
+p\times 150 &= 9\times 100 \\
+p &= \dfrac{900}{150} \\
+&= {\color{#4A5D7A}6}
+\end{aligned}$$
 
-On isole $p$ :
+On vérifie : $6\,\%$ de $150$ vaut :
 
-$$\begin{aligned}p\times 150 &= 9\times 100 \\ \text{donc}\quad p &= \dfrac{900}{150}={\color{#4A5D7A}6}\end{aligned}$$
-
-On vérifie : $6\,\%$ de $150$ vaut $\dfrac{6\times 150}{100}=\dfrac{900}{100}=9$.
+$$\begin{aligned}
+\dfrac{6\times 150}{100} &= \dfrac{900}{100} \\
+&= 9
+\end{aligned}$$
 
 <span class="rep">Réponse : A</span>
 {{< /auto2-exo >}}

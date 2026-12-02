@@ -26,13 +26,20 @@ Calculer $f(-2)$ et $f(0)$.
 ---CORR---
 On remplace $x$ par $-2$, en mettant la valeur entre parenthèses :
 
-$$f(-2)=(-2)^2-3\times(-2)=4+6={\color{#4A5D7A}10}$$
+$$\begin{aligned}
+f(-2) &= (-2)^2-3\times(-2) \\
+&= 4+6 \\
+&= {\color{#4A5D7A}10}
+\end{aligned}$$
 
 Attention au double signe : $-3\times(-2)=+6$.
 
 Puis on remplace $x$ par $0$ :
 
-$$f(0)=0^2-3\times 0={\color{#4A5D7A}0}$$
+$$\begin{aligned}
+f(0) &= 0^2-3\times 0 \\
+&= {\color{#4A5D7A}0}
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
@@ -60,13 +67,21 @@ $$\dfrac{3x-12}{x+5}=0$$
 ---CORR---
 On cherche d'abord la valeur interdite, celle qui annule le dénominateur :
 
-$$x+5=0 \quad\text{donc}\quad x=-5$$
+$$\begin{aligned}
+x+5 &= 0 \\
+x &= -5
+\end{aligned}$$
 
 L'équation n'a de sens que pour $x\neq -5$.
 
 Un quotient est nul si et seulement si son numérateur est nul :
 
-$$\begin{aligned}3x-12 &= 0 \quad\text{donc}\quad 3x \\ &= 12 \quad\text{donc}\quad x \\ &= 4\end{aligned}$$
+$$\begin{aligned}
+3x-12 &= 0 \\
+3x &= 12 \\
+x &= \dfrac{12}{3} \\
+x &= 4
+\end{aligned}$$
 
 Comme $4\neq -5$, cette solution est acceptable.
 
@@ -85,13 +100,14 @@ L'image de $-2$ par la fonction $f$ est égale à :
 <span><strong>D.</strong> $-1$</span>
 </div>
 ---CORR---
-On remplace $x$ par $-2$, en mettant la valeur entre parenthèses :
+On remplace $x$ par $-2$, en mettant la valeur entre parenthèses. On calcule d'abord la puissance, puis les produits :
 
-$$f(-2)=3\times(-2)^2+2\times(-2)-1$$
-
-On calcule d'abord la puissance, puis les produits :
-
-$$f(-2)=3\times 4-4-1=12-4-1={\color{#4A5D7A}7}$$
+$$\begin{aligned}
+f(-2) &= 3\times(-2)^2+2\times(-2)-1 \\
+&= 3\times 4-4-1 \\
+&= 12-4-1 \\
+&= {\color{#4A5D7A}7}
+\end{aligned}$$
 
 La réponse A vient de l'erreur classique $(-2)^2=-4$ : le carré d'un nombre négatif est positif.
 
@@ -112,7 +128,10 @@ On calcule les quatre valeurs. Prendre $10\,\%$ c'est diviser par $10$, prendre 
 
 $$10\,\%\text{ de }190=19 \qquad 25\,\%\text{ de }72=18$$
 
-$$\begin{aligned}5\,\%\text{ de }390 &= 19{,}5 \qquad 20\,\%\text{ de }110 \\ &= {\color{#4A5D7A}22}\end{aligned}$$
+$$\begin{aligned}
+5\,\%\text{ de }390 &= 19{,}5 \\
+20\,\%\text{ de }110 &= {\color{#4A5D7A}22}
+\end{aligned}$$
 
 Le plus grand est donc $20\,\%$ de $110$. Un petit pourcentage d'un grand nombre n'est pas forcément grand : il faut comparer les résultats, pas les pourcentages.
 
@@ -130,7 +149,10 @@ $$6\overrightarrow{u}-2\overrightarrow{u}-7\overrightarrow{u}$$
 ---CORR---
 Tous les termes sont des multiples du même vecteur $\overrightarrow{u}$ : on additionne les coefficients, exactement comme avec des termes en $x$.
 
-$$6\overrightarrow{u}-2\overrightarrow{u}-7\overrightarrow{u}=(6-2-7)\,\overrightarrow{u}={\color{#4A5D7A}-3\overrightarrow{u}}$$
+$$\begin{aligned}
+6\overrightarrow{u}-2\overrightarrow{u}-7\overrightarrow{u} &= (6-2-7)\,\overrightarrow{u} \\
+&= {\color{#4A5D7A}-3\overrightarrow{u}}
+\end{aligned}$$
 
 Le vecteur obtenu a la même direction que $\overrightarrow{u}$, le sens opposé, et une longueur trois fois plus grande.
 {{< /auto2-exo >}}
@@ -142,13 +164,20 @@ Calculer $f(-3)$ et $f(0)$.
 ---CORR---
 On remplace $x$ par $-3$, en mettant la valeur entre parenthèses :
 
-$$f(-3)=(-3)^2-5\times(-3)=9+15={\color{#4A5D7A}24}$$
+$$\begin{aligned}
+f(-3) &= (-3)^2-5\times(-3) \\
+&= 9+15 \\
+&= {\color{#4A5D7A}24}
+\end{aligned}$$
 
 Attention au double signe : $-5\times(-3)=+15$.
 
 Puis on remplace $x$ par $0$ :
 
-$$f(0)=0^2-5\times 0={\color{#4A5D7A}0}$$
+$$\begin{aligned}
+f(0) &= 0^2-5\times 0 \\
+&= {\color{#4A5D7A}0}
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
@@ -176,13 +205,21 @@ $$\dfrac{5x-15}{x-2}=0$$
 ---CORR---
 On cherche d'abord la valeur interdite, celle qui annule le dénominateur :
 
-$$x-2=0 \quad\text{donc}\quad x=2$$
+$$\begin{aligned}
+x-2 &= 0 \\
+x &= 2
+\end{aligned}$$
 
 L'équation n'a de sens que pour $x\neq 2$.
 
 Un quotient est nul si et seulement si son numérateur est nul :
 
-$$\begin{aligned}5x-15 &= 0 \quad\text{donc}\quad 5x \\ &= 15 \quad\text{donc}\quad x \\ &= 3\end{aligned}$$
+$$\begin{aligned}
+5x-15 &= 0 \\
+5x &= 15 \\
+x &= \dfrac{15}{5} \\
+x &= 3
+\end{aligned}$$
 
 Comme $3\neq 2$, cette solution est acceptable.
 
@@ -201,13 +238,14 @@ L'image de $-2$ par la fonction $f$ est égale à :
 <span><strong>D.</strong> $11$</span>
 </div>
 ---CORR---
-On remplace $x$ par $-2$, en mettant la valeur entre parenthèses :
+On remplace $x$ par $-2$, en mettant la valeur entre parenthèses. On calcule d'abord la puissance, puis les produits :
 
-$$f(-2)=2\times(-2)^2-3\times(-2)+1$$
-
-On calcule d'abord la puissance, puis les produits :
-
-$$f(-2)=2\times 4+6+1=8+6+1={\color{#4A5D7A}15}$$
+$$\begin{aligned}
+f(-2) &= 2\times(-2)^2-3\times(-2)+1 \\
+&= 2\times 4+6+1 \\
+&= 8+6+1 \\
+&= {\color{#4A5D7A}15}
+\end{aligned}$$
 
 La réponse C vient de l'erreur classique $(-2)^2=-4$ : le carré d'un nombre négatif est positif.
 

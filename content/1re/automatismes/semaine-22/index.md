@@ -28,7 +28,12 @@ Quelle est la probabilité de n'obtenir aucun $6$ lors des quatre lancers ?
 On note $A$ l'événement "obtenir au moins un 6" et $B$ l'événement "n'obtenir aucun 6".<br>
 Les événements $A$ et $B$ sont contraires.<br>
 Donc : $P(B) = 1 - P(A)$.<br>
-$P(B) = 1 - 0,518 = 0,482$
+
+$$\begin{aligned}
+P(B) &= 1 - 0,518 \\
+&= 0,482
+\end{aligned}$$
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="03" >}}
@@ -78,7 +83,12 @@ On dispose d'une urne A contenant $6$ boules numérotées $6$ ; $7$ ; $9$ ; $10$
 Dans quelle urne la probabilité d'obtenir une boule portant un multiple de $3$ est-elle la plus grande ?
 ---CORR---
 Dans l'urne A, les issues favorables sont : $6, 9, 15$.<br>
-$P_A = \dfrac{3}{6} = \dfrac{1}{2}$<br>
+
+$$\begin{aligned}
+P_A &= \dfrac{3}{6} \\
+&= \dfrac{1}{2}
+\end{aligned}$$
+
 Dans l'urne B, il n'y a qu'une seule issue favorable : $12$.<br>
 $P_B = \dfrac{1}{5}$<br>
 On a $\dfrac{1}{2} = \dfrac{5}{10}$ et $\dfrac{1}{5} = \dfrac{2}{10}$ et comme $\dfrac{1}{2} > \dfrac{1}{5}$, donc :<br>
@@ -93,7 +103,12 @@ Quelle est la probabilité qu'au moins une pièce soit défectueuse ?
 On note $A$ l'événement «  au moins une pièce est défectueuse  » et $B$ l'événement «  aucune pièce n'est défectueuse  ».<br>
 Les événements $A$ et $B$ sont contraires.<br>
 Donc : $P(A) = 1 - P(B)$.<br>
-$P(A) = 1 - 0{,}656 = 0{,}344$
+
+$$\begin{aligned}
+P(A) &= 1 - 0{,}656 \\
+&= 0{,}344
+\end{aligned}$$
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="03" >}}

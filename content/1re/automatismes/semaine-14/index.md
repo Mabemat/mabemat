@@ -17,11 +17,14 @@ En février, elle rembourse $\dfrac{1}{6}$ de ce qu'elle a remboursé en janvier
 
 Elle rembourse donc $\dfrac{1}{6} \times \dfrac{5}{9} = \dfrac{5}{54}$ du crédit total.<br><br>
 
+Au total, en janvier et février, elle aura remboursé :
 
+$$\begin{aligned}
+\dfrac{5}{9} + \dfrac{5}{54} &= \dfrac{30}{54} + \dfrac{5}{54} \\
+&= \dfrac{35}{54}
+\end{aligned}$$
 
-Au total, en janvier et février, elle aura remboursé : $\dfrac{5}{9} + \dfrac{5}{54}=\dfrac{30}{54} + \dfrac{5}{54} = \dfrac{35}{54}$ du crédit. <br><br>
-
-
+du crédit.
 
 Il lui restera à rembourser en mars : $1 - \dfrac{35}{54} = \boldsymbol{\dfrac{19}{54}}$ du crédit.
 {{< /auto1-exo >}}
@@ -95,7 +98,17 @@ Quelle fraction du crédit doit-elle rembourser en mars ?
 ---CORR---
 En février, elle rembourse $\dfrac{1}{6}$ de ce qu'elle a remboursé en janvier.<br>
 Elle rembourse donc $\dfrac{1}{6} \times \dfrac{4}{7} = \dfrac{2}{21}$ du crédit total.<br>
-Au total, en janvier et février, elle aura remboursé :  $\dfrac{4}{7} + \dfrac{4}{42}=\dfrac{24}{42} + \dfrac{4}{42} = \dfrac{2}{3}$ du crédit. <br>
+
+Au total, en janvier et février, elle aura remboursé :
+
+$$\begin{aligned}
+\dfrac{4}{7} + \dfrac{4}{42} &= \dfrac{24}{42} + \dfrac{4}{42} \\
+&= \dfrac{28}{42} \\
+&= \dfrac{2}{3}
+\end{aligned}$$
+
+du crédit.
+
 Il lui restera à rembourser en mars : $1 - \dfrac{2}{3} = \boldsymbol{\dfrac{1}{3}}$ du crédit.
 {{< /auto1-exo >}}
 

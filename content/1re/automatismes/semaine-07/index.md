@@ -56,7 +56,11 @@ Le taux d'évolution $t$ est donné par la formule :
 $t = \dfrac{\text{valeur finale} - \text{valeur initiale}}{\text{valeur initiale}}$
 
 Ici :
-$t=\dfrac{900 - 600}{600}  = 0{,}5$
+
+$$\begin{aligned}
+t &= \dfrac{900 - 600}{600} \\
+&= 0{,}5
+\end{aligned}$$
 
 Le taux d'évolution est donc de $50 \ $%.
 {{< /auto1-exo >}}
@@ -72,7 +76,13 @@ L'écart interquartile est la différence entre le troisième quartile et le pre
 
 D'après le diagramme en boite, on a $Q_3 = 55$ et $Q_1 = 30$.
 
-Donc l'écart interquartile est $Q_3 - Q_1 = 55 - 30 = 25$.
+Donc l'écart interquartile est :
+
+$$\begin{aligned}
+Q_3 - Q_1 &= 55 - 30 \\
+&= 25
+\end{aligned}$$
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="05" >}}
@@ -95,10 +105,10 @@ On applique la propriété des puissances de puissances d'un réel :
 Soit $n\in \mathbb{N}$, et $p \in \mathbb{N}$, on a :
 $\left(a^{n}\right)^{p}=a^{np}$
 
-$\begin{aligned}\left(4^{n}\right)^{2}&=4^{2n}\\
+$$\begin{aligned}\left(4^{n}\right)^{2}&=4^{2n}\\
 &=\left(4^{2}\right)^{n}\\
 &=16^{n}
-\end{aligned}$
+\end{aligned}$$
 {{< /auto1-exo >}}
 
 </div>
@@ -142,7 +152,12 @@ Le taux d'évolution $t$ est donné par la formule :<br>
 $t = \dfrac{\text{valeur finale} - \text{valeur initiale}}{\text{valeur initiale}}$
 
 Ici :
-$t=\dfrac{600 - 300}{300}  = 1$<br>
+
+$$\begin{aligned}
+t &= \dfrac{600 - 300}{300} \\
+&= 1
+\end{aligned}$$
+
 Le taux d'évolution est donc de $\boldsymbol{100} \,\%$.
 {{< /auto1-exo >}}
 
@@ -155,7 +170,14 @@ Donner l'écart interquartile de cette série.
 ---CORR---
 L'écart interquartile est la différence entre le troisième quartile et le premier quartile.<br>
 D'après le diagramme en boite, on a $Q_3 = 60$ et $Q_1 = 25$.<br>
-Donc l'écart interquartile est $Q_3 - Q_1 = 60 - 25 = \boldsymbol{35}$.
+
+Donc l'écart interquartile est :
+
+$$\begin{aligned}
+Q_3 - Q_1 &= 60 - 25 \\
+&= \boldsymbol{35}
+\end{aligned}$$
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="05" >}}
@@ -164,7 +186,13 @@ Dans un lycée, un cinquième des élèves sont internes. Parmi eux, un quart so
 Quelle est la proportion de filles internes par rapport à l'ensemble des élèves du lycée ? Donner le résultat en pourcentage.
 ---CORR---
 La proportion des filles internes par rapport à l'ensemble des élèves du lycée est donnée par : <br>
-$\dfrac{1}{5}\times \dfrac{1}{4}=\dfrac{1}{20}=\dfrac{5}{100}$, soit $\boldsymbol{5\,\%}$.
+
+$$\begin{aligned}
+\dfrac{1}{5}\times \dfrac{1}{4} &= \dfrac{1}{20} \\
+&= \dfrac{5}{100} \\
+&= \boldsymbol{5\,\%}
+\end{aligned}$$
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="06" >}}

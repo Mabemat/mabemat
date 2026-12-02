@@ -70,7 +70,11 @@ Pour calculer la moyenne d'une série rangée en classes, on calcule d'abord le 
 
 On calcule ensuite la moyenne pondérée :
 
-$$\dfrac{3\times 5 + 1\times 9}{3+1} = \dfrac{15+9}{4} = \dfrac{24}{4} = 6$$
+$$\begin{aligned}
+\dfrac{3\times 5 + 1\times 9}{3+1} &= \dfrac{15+9}{4} \\
+&= \dfrac{24}{4} \\
+&= 6
+\end{aligned}$$
 
 La taille moyenne des plants est donc de $6$ cm.
 {{< /auto1-exo >}}
@@ -161,7 +165,11 @@ Pour calculer la taille d'une série rangée en classes, on calcule d'abord la v
 La première classe a pour centre $\dfrac{2 + 6}{2} = 4\text{ cm}$.<br>
 La seconde classe a pour centre $\dfrac{6 + 10}{2} = 8\text{ cm}$.<br>
 On calcule ensuite la moyenne pondérée des tailles, en multipliant chaque centre de classe par l'effectif de la classe correspondante, puis en divisant par la somme des effectifs :<br>
-$\dfrac{3 \times 4 + 1 \times 8}{3 + 1} = \dfrac{20}{4} = 5$ .
+
+$$\begin{aligned}
+\dfrac{3 \times 4 + 1 \times 8}{3 + 1} &= \dfrac{20}{4} \\
+&= 5
+\end{aligned}$$
 
 La taille moyenne des plants de cette serre est donc de $\boldsymbol{5}\text{ cm}$.
 {{< /auto1-exo >}}

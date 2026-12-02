@@ -13,7 +13,11 @@ Dans un lycée, il y a $1\ 000$ élèves inscrits. $20\ $% d'entre eux étudient
 
 Combien d'élèves étudient l'espagnol ?
 ---CORR---
-$20\ $% de $1\ 000  = 0{,}2 \times 1\ 000 = 200$
+
+$$\begin{aligned}
+20\,\%\text{ de }1\,000 &= 0{,}2 \times 1\,000 \\
+&= 200
+\end{aligned}$$
 
 Donc $200$ élèves étudient l'Espagnol.
 {{< /auto1-exo >}}
@@ -55,11 +59,11 @@ Soit $x$ un réel non nul.
 ---CORR---
 On met l'expression au même dénominateur :
 
-$\begin{aligned}
+$$\begin{aligned}
 \dfrac{1}{6}-\dfrac{5x+3}{x}&=\dfrac{x-6\times \left(5x+3\right)}{6x}\\
 &=\dfrac{x -30x -18}{6x}\\
 &=\dfrac{-29x -18}{6x}\\
-\end{aligned}$
+\end{aligned}$$
 
 $\phantom{\dfrac{1}{6}-\dfrac{5x+3}{x}}=-\dfrac{29x +18}{6x}$
 {{< /auto1-exo >}}
@@ -71,12 +75,12 @@ Exprimer $u$ en fonction de $x$ et $y$.
 ---CORR---
 On isole $u$ dans le premier membre :
 
-$\begin{aligned}
+$$\begin{aligned}
 \dfrac{x}{y}+2&= \dfrac{5}{u} \\
 \dfrac{x+2y}{y}&= \dfrac{5}{u} \\
 u&=\dfrac{5\times y}{x+2y} \\
 u&= \dfrac{5y}{x+2y}
-\end{aligned}$
+\end{aligned}$$
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="06" >}}
@@ -86,11 +90,22 @@ Une augmentation de $10\ $% est suivie d'une augmentation de $20\ $%.
 ---CORR---
 À partir des évolutions en pourcentage, on déduit les coefficients multiplicateurs :
 
-On note $CM_1 = 1 + \dfrac{10}{100}=1{,}1$ et $CM_2 = 1 + \dfrac{20}{100}=1{,}2$.
+On note :
+
+$$\begin{aligned}
+CM_1 &= 1 + \dfrac{10}{100} \\
+&= 1{,}1 \\
+CM_2 &= 1 + \dfrac{20}{100} \\
+&= 1{,}2
+\end{aligned}$$
 
 Le coefficient multiplicateur global est :
 
-$CM = CM_1 \times CM_2 = 1{,}1 \times 1{,}2 = 1{,}32$
+$$\begin{aligned}
+CM &= CM_1 \times CM_2 \\
+&= 1{,}1 \times 1{,}2 \\
+&= 1{,}32
+\end{aligned}$$
 
 Or, multiplier par $1{,}32$ revient à avoir **une** **augmentation** **de** $32\ $%.
 {{< /auto1-exo >}}
@@ -104,7 +119,12 @@ Dans un lycée, il y a $400$ élèves inscrits. $20\ $% d'entre eux étudient l'
 
 Combien d'élèves étudient l'espagnol ?
 ---CORR---
-$20\,\%$ de $400  = 0{,}2 \times 400 = \boldsymbol{80}$<br>
+
+$$\begin{aligned}
+20\,\%\text{ de }400 &= 0{,}2 \times 400 \\
+&= \boldsymbol{80}
+\end{aligned}$$
+
 Donc $\boldsymbol{80}$ élèves étudient l'Espagnol.
 {{< /auto1-exo >}}
 
@@ -116,7 +136,12 @@ Dans un repère du plan, on a représenté une droite.
 Déterminer graphiquement le coefficient directeur de cette droite.
 ---CORR---
 En prenant deux points sur la droite, on obtient :<br>
-$m=\dfrac{\boldsymbol{3}}{\boldsymbol{-2}}=\boldsymbol{-\dfrac{3}{2}}$<br>
+
+$$\begin{aligned}
+m &= \dfrac{\boldsymbol{3}}{\boldsymbol{-2}} \\
+&= \boldsymbol{-\dfrac{3}{2}}
+\end{aligned}$$
+
 <img src="corr_f07_3_devoir.svg" alt="Correction" style="display:block;margin:0.8rem auto;max-width:480px">
 {{< /auto1-exo >}}
 
@@ -179,9 +204,24 @@ Une augmentation de $20\ $% est suivie d'une augmentation de $10\ $%.
 À quelle évolution globale cela correspond-il ?
 ---CORR---
 À partir des évolutions en pourcentage, on déduit les coefficients multiplicateurs : <br>
-On note $CM_1 = 1 + \dfrac{20}{100}=1{,}2$ et $CM_2 = 1 + \dfrac{10}{100}=1{,}1$.<br>
+
+On note :
+
+$$\begin{aligned}
+CM_1 &= 1 + \dfrac{20}{100} \\
+&= 1{,}2 \\
+CM_2 &= 1 + \dfrac{10}{100} \\
+&= 1{,}1
+\end{aligned}$$
+
 Le coefficient multiplicateur global est : <br>
-$CM = CM_1 \times CM_2 = 1{,}2 \times 1{,}1 = 1{,}32$ <br>
+
+$$\begin{aligned}
+CM &= CM_1 \times CM_2 \\
+&= 1{,}2 \times 1{,}1 \\
+&= 1{,}32
+\end{aligned}$$
+
 Or, multiplier par $1{,}32$ revient à avoir une augmentation de $\boldsymbol{32\,\%}$.
 {{< /auto1-exo >}}
 

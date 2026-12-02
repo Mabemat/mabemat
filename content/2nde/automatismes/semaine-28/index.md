@@ -14,7 +14,10 @@ Le point $A(2\,;\,6)$ appartient-il à $(d)$ ?
 ---CORR---
 Un point appartient à une droite si ses coordonnées vérifient l'équation. On remplace $x$ par $2$ et $y$ par $6$ dans le membre de gauche :
 
-$$3\times 2-2\times 6+6=6-12+6=0$$
+$$\begin{aligned}
+3\times 2-2\times 6+6 &= 6-12+6 \\
+&= 0
+\end{aligned}$$
 
 On obtient bien $0$, donc l'égalité $3x-2y+6=0$ est vérifiée :
 
@@ -28,15 +31,14 @@ $$2x-4y+8=0$$
 ---CORR---
 L'équation réduite est de la forme $y=mx+p$ : il faut donc isoler $y$.
 
-On commence par isoler le terme en $y$ :
+On commence par isoler le terme en $y$. On divise chaque membre par $-4$, sans oublier de diviser **les deux** termes de droite :
 
-$$-4y=-2x-8$$
-
-On divise chaque membre par $-4$, sans oublier de diviser **les deux** termes de droite :
-
-$$y=\dfrac{-2x-8}{-4}=\dfrac{-2}{-4}x+\dfrac{-8}{-4}$$
-
-$$y={\color{#4A5D7A}0{,}5x+2}$$
+$$\begin{aligned}
+-4y &= -2x-8 \\
+y &= \dfrac{-2x-8}{-4} \\
+&= \dfrac{-2}{-4}x+\dfrac{-8}{-4} \\
+&= {\color{#4A5D7A}0{,}5x+2}
+\end{aligned}$$
 
 Le coefficient directeur vaut $0{,}5$ et l'ordonnée à l'origine $2$.
 {{< /auto2-exo >}}
@@ -48,7 +50,12 @@ La droite n'est pas verticale (les abscisses de $A$ et $B$ diffèrent) : son éq
 
 On calcule d'abord le coefficient directeur :
 
-$$m=\dfrac{y_B-y_A}{x_B-x_A}=\dfrac{-3-5}{3-(-1)}=\dfrac{-8}{4}=-2$$
+$$\begin{aligned}
+m &= \dfrac{y_B-y_A}{x_B-x_A} \\
+&= \dfrac{-3-5}{3-(-1)} \\
+&= \dfrac{-8}{4} \\
+&= -2
+\end{aligned}$$
 
 L'équation est donc $y=-2x+p$. On détermine $p$ en écrivant que $A$ appartient à la droite :
 
@@ -66,11 +73,17 @@ $$2x^2-18=0$$
 ---CORR---
 On isole $x^2$ :
 
-$$2x^2=18 \qquad\text{donc}\qquad x^2=9$$
+$$\begin{aligned}
+2x^2 &= 18 \\
+x^2 &= 9
+\end{aligned}$$
 
 Comme $9>0$, l'équation $x^2=9$ admet deux solutions opposées :
 
-$$x=\sqrt{9}=3 \qquad\text{ou}\qquad x=-\sqrt{9}=-3$$
+$$\begin{alignedat}{2}
+x &= \sqrt{9} &\qquad\text{ou}\qquad x &= -\sqrt{9} \\
+x &= 3 & x &= -3
+\end{alignedat}$$
 
 $$S={\color{#4A5D7A}\lbrace -3\,;\,3\rbrace}$$
 
@@ -110,7 +123,10 @@ La moyenne de la série $4\ ;\ 8\ ;\ 8\ ;\ 12$ est :
 ---CORR---
 On additionne les valeurs, puis on divise par leur nombre :
 
-$$\dfrac{4+8+8+12}{4}=\dfrac{32}{4}={\color{#4A5D7A}8}$$
+$$\begin{aligned}
+\dfrac{4+8+8+12}{4} &= \dfrac{32}{4} \\
+&= {\color{#4A5D7A}8}
+\end{aligned}$$
 
 La réponse A est la somme, pas la moyenne. Un contrôle rapide : la moyenne est toujours comprise entre la plus petite et la plus grande valeur, donc entre $4$ et $12$ ici, ce qui élimine déjà B.
 
@@ -128,7 +144,10 @@ Le point $B(1\,;\,2)$ appartient-il à $(d)$ ?
 ---CORR---
 Un point appartient à une droite si ses coordonnées vérifient l'équation. On remplace $x$ par $1$ et $y$ par $2$ dans le membre de gauche :
 
-$$4\times 1-3\times 2-12=4-6-12=-14$$
+$$\begin{aligned}
+4\times 1-3\times 2-12 &= 4-6-12 \\
+&= -14
+\end{aligned}$$
 
 On n'obtient pas $0$, donc l'égalité $4x-3y-12=0$ n'est pas vérifiée :
 
@@ -142,15 +161,14 @@ $$3x-6y-18=0$$
 ---CORR---
 L'équation réduite est de la forme $y=mx+p$ : il faut donc isoler $y$.
 
-On commence par isoler le terme en $y$ :
+On commence par isoler le terme en $y$. On divise chaque membre par $-6$, sans oublier de diviser **les deux** termes de droite :
 
-$$-6y=-3x+18$$
-
-On divise chaque membre par $-6$, sans oublier de diviser **les deux** termes de droite :
-
-$$y=\dfrac{-3x+18}{-6}=\dfrac{-3}{-6}x+\dfrac{18}{-6}$$
-
-$$y={\color{#4A5D7A}0{,}5x-3}$$
+$$\begin{aligned}
+-6y &= -3x+18 \\
+y &= \dfrac{-3x+18}{-6} \\
+&= \dfrac{-3}{-6}x+\dfrac{18}{-6} \\
+&= {\color{#4A5D7A}0{,}5x-3}
+\end{aligned}$$
 
 Le coefficient directeur vaut $0{,}5$ et l'ordonnée à l'origine $-3$.
 {{< /auto2-exo >}}
@@ -162,7 +180,12 @@ La droite n'est pas verticale (les abscisses de $A$ et $B$ diffèrent) : son éq
 
 On calcule d'abord le coefficient directeur :
 
-$$m=\dfrac{y_B-y_A}{x_B-x_A}=\dfrac{7-1}{5-2}=\dfrac{6}{3}=2$$
+$$\begin{aligned}
+m &= \dfrac{y_B-y_A}{x_B-x_A} \\
+&= \dfrac{7-1}{5-2} \\
+&= \dfrac{6}{3} \\
+&= 2
+\end{aligned}$$
 
 L'équation est donc $y=2x+p$. On détermine $p$ en écrivant que $A$ appartient à la droite :
 
@@ -180,11 +203,17 @@ $$3x^2-75=0$$
 ---CORR---
 On isole $x^2$ :
 
-$$3x^2=75 \qquad\text{donc}\qquad x^2=25$$
+$$\begin{aligned}
+3x^2 &= 75 \\
+x^2 &= 25
+\end{aligned}$$
 
 Comme $25>0$, l'équation $x^2=25$ admet deux solutions opposées :
 
-$$\begin{aligned}x &= \sqrt{25}=5 \\ \text{ou}\quad x &= -\sqrt{25}=-5\end{aligned}$$
+$$\begin{alignedat}{2}
+x &= \sqrt{25} &\qquad\text{ou}\qquad x &= -\sqrt{25} \\
+x &= 5 & x &= -5
+\end{alignedat}$$
 
 $$S={\color{#4A5D7A}\lbrace -5\,;\,5\rbrace}$$
 
@@ -224,7 +253,10 @@ La moyenne de la série $5\ ;\ 9\ ;\ 9\ ;\ 13$ est :
 ---CORR---
 On additionne les valeurs, puis on divise par leur nombre :
 
-$$\dfrac{5+9+9+13}{4}=\dfrac{36}{4}={\color{#4A5D7A}9}$$
+$$\begin{aligned}
+\dfrac{5+9+9+13}{4} &= \dfrac{36}{4} \\
+&= {\color{#4A5D7A}9}
+\end{aligned}$$
 
 La réponse A est la somme, pas la moyenne. Un contrôle rapide : la moyenne est toujours comprise entre la plus petite et la plus grande valeur, donc entre $5$ et $13$ ici, ce qui élimine déjà A.
 

@@ -23,7 +23,13 @@ Quelle est la probabilité de son événement contraire ?
 ---CORR---
 La relation entre la probabilité d'un événement $A$ et celle de son contraire $\overline{A}$ est : $P(\overline{A})=1-P(A)$.
 
-Ainsi : $P(\overline{A})=1-\dfrac{5}{8}=\dfrac{3}{8}$.
+Ainsi :
+
+$$\begin{aligned}
+P(\overline{A}) &= 1-\dfrac{5}{8} \\
+&= \dfrac{3}{8}
+\end{aligned}$$
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="03" >}}
@@ -76,15 +82,31 @@ On donne l'arbre de probabilités ci-dessous.
 
 On sait que $P(A\cap C)=\dfrac{6}{25}$. Calculer $P_A(\overline{C})$.
 ---CORR---
-On déduit de l'arbre : $P(A)=1-P(\overline{A})=1-\dfrac{2}{5}=\dfrac{3}{5}$.
+
+On déduit de l'arbre :
+
+$$\begin{aligned}
+P(A) &= 1-P(\overline{A}) \\
+&= 1-\dfrac{2}{5} \\
+&= \dfrac{3}{5}
+\end{aligned}$$
 
 Avec $P(A \cap C)=\dfrac{6}{25}$, on calcule :
 
-$$P_A(C)=\dfrac{P(A \cap C)}{P(A)}=\dfrac{\dfrac{6}{25}}{\dfrac{3}{5}}=\dfrac{6}{25}\times\dfrac{5}{3}=\dfrac{2}{5}$$
+$$\begin{aligned}
+P_A(C) &= \dfrac{P(A \cap C)}{P(A)} \\
+&= \dfrac{\dfrac{6}{25}}{\dfrac{3}{5}} \\
+&= \dfrac{6}{25}\times\dfrac{5}{3} \\
+&= \dfrac{2}{5}
+\end{aligned}$$
 
 On obtient alors :
 
-$$P_A(\overline{C})=1-P_A(C)=1-\dfrac{2}{5}=\dfrac{3}{5}$$
+$$\begin{aligned}
+P_A(\overline{C}) &= 1-P_A(C) \\
+&= 1-\dfrac{2}{5} \\
+&= \dfrac{3}{5}
+\end{aligned}$$
 {{< /auto1-exo >}}
 
 </div>
@@ -106,7 +128,14 @@ La probabilité d'un événement $A$ est $\dfrac{8}{9}$.
 Quelle est la probabilité de son événement contraire ?
 ---CORR---
 La relation entre la probabilité d'un événement $A$ et celle de son contraire $\overline{A}$ est :  $P(\overline{A})=1-P(A)$.<br>
-Ainsi : $P(\overline{A})=1-\dfrac{8}{9}=\dfrac{1}{9}$.
+
+Ainsi :
+
+$$\begin{aligned}
+P(\overline{A}) &= 1-\dfrac{8}{9} \\
+&= \dfrac{1}{9}
+\end{aligned}$$
+
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="03" >}}

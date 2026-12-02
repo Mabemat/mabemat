@@ -34,13 +34,25 @@ Lire graphiquement son ordonnée à l'origine et son coefficient directeur, puis
 
 **Coefficient directeur** : on part d'un point de la droite, on avance de $1$ vers la droite, et on lit de combien on monte. En partant de $(0\,;\,-1)$ et en avançant de $1$, on arrive en $(1\,;\,1)$ : on est monté de $2$.
 
-$$m=\dfrac{\text{déplacement vertical}}{\text{déplacement horizontal}}=\dfrac{2}{1}=2$$
+$$\begin{aligned}
+m &= \dfrac{\text{déplacement vertical}}{\text{déplacement horizontal}} \\
+&= \dfrac{2}{1} \\
+&= 2
+\end{aligned}$$
 
 D'où :
 
 $$f(x)={\color{#4A5D7A}2x-1}$$
 
-Vérification avec un autre point de la droite : $f(2)=2\times 2-1=3$, et la droite passe bien par $(2\,;\,3)$.
+Vérification avec un autre point de la droite :
+
+$$\begin{aligned}
+f(2) &= 2\times 2-1 \\
+&= 3
+\end{aligned}$$
+
+La droite passe bien par $(2\,;\,3)$.
+
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
@@ -52,7 +64,11 @@ On considère la série statistique : $6\ ;\ 8\ ;\ 11\ ;\ 12\ ;\ 13$.
 ---CORR---
 **a.** La moyenne est la somme des valeurs divisée par leur nombre :
 
-$$\overline{x}=\dfrac{6+8+11+12+13}{5}=\dfrac{50}{5}={\color{#4A5D7A}10}$$
+$$\begin{aligned}
+\overline{x} &= \dfrac{6+8+11+12+13}{5} \\
+&= \dfrac{50}{5} \\
+&= {\color{#4A5D7A}10}
+\end{aligned}$$
 
 **b.** L'écart-type mesure la dispersion : plus il est grand, plus les valeurs sont éloignées de la moyenne.
 
@@ -160,7 +176,15 @@ D'où :
 
 $$f(x)={\color{#4A5D7A}-x+2}$$
 
-Vérification avec un autre point de la droite : $f(2)=-2+2=0$, et la droite coupe bien l'axe des abscisses en $2$.
+Vérification avec un autre point de la droite :
+
+$$\begin{aligned}
+f(2) &= -2+2 \\
+&= 0
+\end{aligned}$$
+
+La droite coupe bien l'axe des abscisses en $2$.
+
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
@@ -172,7 +196,11 @@ On considère la série statistique : $5\ ;\ 9\ ;\ 10\ ;\ 14\ ;\ 22$.
 ---CORR---
 **a.** La moyenne est la somme des valeurs divisée par leur nombre :
 
-$$\overline{x}=\dfrac{5+9+10+14+22}{5}=\dfrac{60}{5}={\color{#4A5D7A}12}$$
+$$\begin{aligned}
+\overline{x} &= \dfrac{5+9+10+14+22}{5} \\
+&= \dfrac{60}{5} \\
+&= {\color{#4A5D7A}12}
+\end{aligned}$$
 
 **b.** L'écart-type mesure la dispersion : plus il est **petit**, plus les valeurs sont regroupées autour de la moyenne.
 

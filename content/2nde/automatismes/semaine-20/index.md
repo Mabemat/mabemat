@@ -22,7 +22,11 @@ $$\begin{aligned}BC^2 &= (0-7)^2+(2-1)^2 \\ &= (-7)^2+1^2 \\ &= 49+1 \\ &= 50\en
 
 Le plus grand est $BC^2$ : si le triangle est rectangle, c'est en $A$, le sommet opposé à $[BC]$.
 
-$$AB^2+AC^2=40+10=50=BC^2$$
+$$\begin{aligned}
+AB^2+AC^2 &= 40+10 \\
+&= 50 \\
+&= BC^2
+\end{aligned}$$
 
 D'après la réciproque du théorème de Pythagore, le triangle $ABC$ est ${\color{#4A5D7A}\text{rectangle en }A}$.
 {{< /auto2-exo >}}
@@ -36,13 +40,21 @@ Soit $f$ la fonction carrée, définie sur $\mathbb{R}$ par $f(x)=x^2$.
 ---CORR---
 **a.** On remplace $x$ par la valeur demandée, entre parenthèses :
 
-$$\begin{aligned}f(-7) &= (-7)^2 \\ &= {\color{#4A5D7A}49} \qquad f(0{,}5) \\ &= 0{,}5^2 \\ &= {\color{#4A5D7A}0{,}25}\end{aligned}$$
+$$\begin{aligned}
+f(-7) &= (-7)^2 \\
+&= {\color{#4A5D7A}49} \\
+f(0{,}5) &= 0{,}5^2 \\
+&= {\color{#4A5D7A}0{,}25}
+\end{aligned}$$
 
 Le carré d'un nombre négatif est positif, et le carré d'un nombre entre $0$ et $1$ est plus petit que lui.
 
 **b.** Un point appartient à la courbe si son ordonnée est l'image de son abscisse. On calcule donc $f(-3)$ :
 
-$$f(-3)=(-3)^2=9$$
+$$\begin{aligned}
+f(-3) &= (-3)^2 \\
+&= 9
+\end{aligned}$$
 
 C'est bien l'ordonnée de $A$, donc ${\color{#4A5D7A}A\ \text{appartient à la parabole}}$.
 {{< /auto2-exo >}}
@@ -54,7 +66,11 @@ $$(-3)^2 \qquad 2^2 \qquad (-1{,}5)^2$$
 ---CORR---
 On calcule chaque carré. Le carré d'un nombre négatif est positif :
 
-$$\begin{aligned}(-3)^2 &= 9 \qquad 2^2 \\ &= 4 \qquad (-1{,}5)^2 \\ &= 2{,}25\end{aligned}$$
+$$\begin{aligned}
+(-3)^2 &= 9 \\
+2^2 &= 4 \\
+(-1{,}5)^2 &= 2{,}25
+\end{aligned}$$
 
 On range ensuite les résultats :
 
@@ -70,13 +86,26 @@ $$A=\dfrac{3^{5}\times 3^{-2}}{3^{4}}$$
 ---CORR---
 On regroupe d'abord le numérateur, avec $a^m\times a^n=a^{m+n}$ :
 
-$$3^{5}\times 3^{-2}=3^{5+(-2)}=3^{3}$$
+$$\begin{aligned}
+3^{5}\times 3^{-2} &= 3^{5+(-2)} \\
+&= 3^{3}
+\end{aligned}$$
 
 On divise ensuite, avec $\dfrac{a^m}{a^n}=a^{m-n}$ :
 
-$$A=\dfrac{3^{3}}{3^{4}}=3^{3-4}={\color{#4A5D7A}3^{-1}}$$
+$$\begin{aligned}
+A &= \dfrac{3^{3}}{3^{4}} \\
+&= 3^{3-4} \\
+&= {\color{#4A5D7A}3^{-1}}
+\end{aligned}$$
 
-Vérification : $3^{-1}=\dfrac{1}{3}$, et $\dfrac{243\times\frac{1}{9}}{81}=\dfrac{27}{81}=\dfrac{1}{3}$.
+Vérification : $3^{-1}=\dfrac{1}{3}$, et :
+
+$$\begin{aligned}
+\dfrac{243\times\frac{1}{9}}{81} &= \dfrac{27}{81} \\
+&= \dfrac{1}{3}
+\end{aligned}$$
+
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
@@ -91,7 +120,10 @@ Combien de solutions réelles possède l'équation $6=-x^2+31$ ?
 ---CORR---
 On isole $x^2$. On ajoute $x^2$ à chaque membre, puis on retranche $6$ :
 
-$$x^2+6=31 \qquad\text{donc}\qquad x^2=25$$
+$$\begin{aligned}
+x^2+6 &= 31 \\
+x^2 &= 25
+\end{aligned}$$
 
 Comme $25$ est strictement positif, l'équation admet deux solutions opposées, $-5$ et $5$.
 
@@ -140,7 +172,11 @@ Comme $BA^2=BC^2$, les deux longueurs sont égales : le triangle est ${\color{#4
 
 Le plus grand carré est $AC^2$, et :
 
-$$BA^2+BC^2=20+20=40=AC^2$$
+$$\begin{aligned}
+BA^2+BC^2 &= 20+20 \\
+&= 40 \\
+&= AC^2
+\end{aligned}$$
 
 D'après la réciproque du théorème de Pythagore, le triangle est aussi ${\color{#4A5D7A}\text{rectangle en }B}$.
 {{< /auto2-exo >}}
@@ -154,13 +190,21 @@ Soit $f$ la fonction carrée, définie sur $\mathbb{R}$ par $f(x)=x^2$.
 ---CORR---
 **a.** On remplace $x$ par la valeur demandée, entre parenthèses :
 
-$$\begin{aligned}f(-1{,}5) &= (-1{,}5)^2 \\ &= {\color{#4A5D7A}2{,}25} \qquad f(6) \\ &= 6^2 \\ &= {\color{#4A5D7A}36}\end{aligned}$$
+$$\begin{aligned}
+f(-1{,}5) &= (-1{,}5)^2 \\
+&= {\color{#4A5D7A}2{,}25} \\
+f(6) &= 6^2 \\
+&= {\color{#4A5D7A}36}
+\end{aligned}$$
 
 Le carré d'un nombre négatif est positif : $f(-1{,}5)$ n'est pas $-2{,}25$.
 
 **b.** Un point appartient à la courbe si son ordonnée est l'image de son abscisse. On calcule donc $f(4)$ :
 
-$$f(4)=4^2=16 \neq -16$$
+$$\begin{aligned}
+f(4) &= 4^2 \\
+&= 16 \neq -16
+\end{aligned}$$
 
 Donc ${\color{#4A5D7A}B\ \text{n'appartient pas à la parabole}}$. On pouvait conclure sans calcul : un carré n'est jamais négatif, aucun point de la parabole n'a une ordonnée négative.
 {{< /auto2-exo >}}
@@ -172,7 +216,11 @@ $$(-4)^2 \qquad 3^2 \qquad (-2{,}5)^2$$
 ---CORR---
 On calcule chaque carré. Le carré d'un nombre négatif est positif :
 
-$$\begin{aligned}(-4)^2 &= 16 \qquad 3^2 \\ &= 9 \qquad (-2{,}5)^2 \\ &= 6{,}25\end{aligned}$$
+$$\begin{aligned}
+(-4)^2 &= 16 \\
+3^2 &= 9 \\
+(-2{,}5)^2 &= 6{,}25
+\end{aligned}$$
 
 On range ensuite les résultats :
 
@@ -188,11 +236,18 @@ $$A=\dfrac{5^{-3}\times 5^{6}}{5^{5}}$$
 ---CORR---
 On regroupe d'abord le numérateur, avec $a^m\times a^n=a^{m+n}$ :
 
-$$5^{-3}\times 5^{6}=5^{-3+6}=5^{3}$$
+$$\begin{aligned}
+5^{-3}\times 5^{6} &= 5^{-3+6} \\
+&= 5^{3}
+\end{aligned}$$
 
 On divise ensuite, avec $\dfrac{a^m}{a^n}=a^{m-n}$ :
 
-$$A=\dfrac{5^{3}}{5^{5}}=5^{3-5}={\color{#4A5D7A}5^{-2}}$$
+$$\begin{aligned}
+A &= \dfrac{5^{3}}{5^{5}} \\
+&= 5^{3-5} \\
+&= {\color{#4A5D7A}5^{-2}}
+\end{aligned}$$
 
 Vérification : $5^{-2}=\dfrac{1}{25}$, et $\dfrac{125}{3125}=\dfrac{1}{25}$.
 {{< /auto2-exo >}}
@@ -209,7 +264,10 @@ Combien de solutions réelles possède l'équation $9=-x^2+58$ ?
 ---CORR---
 On isole $x^2$. On ajoute $x^2$ à chaque membre, puis on retranche $9$ :
 
-$$x^2+9=58 \qquad\text{donc}\qquad x^2=49$$
+$$\begin{aligned}
+x^2+9 &= 58 \\
+x^2 &= 49
+\end{aligned}$$
 
 Comme $49$ est strictement positif, l'équation admet deux solutions opposées, $-7$ et $7$.
 

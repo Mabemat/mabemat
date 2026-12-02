@@ -52,13 +52,13 @@ Calculer l'image de $-\dfrac{3}{5}$ par $f$.
 On remplace $x$ par $-\dfrac{3}{5}$ dans l'expression de $f$ :
 
 
-$\begin{aligned}
+$$\begin{aligned}
 f\left(-\dfrac{3}{5}\right)&=-2\times \left(-\dfrac{3}{5}\right)^2-4\times \left(-\dfrac{3}{5}\right)-1\\
 &=-2\times\dfrac{9}{25}+\dfrac{12}{5}-1\\
 &=-\dfrac{18}{25}+\dfrac{12}{5}-1\\
 &=\dfrac{-18+60-25}{25}\\
 &=\dfrac{17}{25}
-\end{aligned}$
+\end{aligned}$$
 
 
 L'image de $-\dfrac{3}{5}$ par la fonction $f$ est : $\boldsymbol{\dfrac{17}{25}}$.
@@ -70,8 +70,8 @@ Soient $a$ et $b$ deux réels non nuls.
 Écrire $a^4\times b^4$ sous la forme d'une seule puissance.
 ---CORR---
 Les deux exposants sont égaux, ainsi :
-$\begin{aligned}
-a^4\times b^4&=\boldsymbol{\left(ab\right)^4}\end{aligned}$
+$$\begin{aligned}
+a^4\times b^4&=\boldsymbol{\left(ab\right)^4}\end{aligned}$$
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="06" >}}

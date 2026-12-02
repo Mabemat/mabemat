@@ -30,11 +30,19 @@ $$\dfrac{2x-6}{x+1}\geqslant 0$$
 ---CORR---
 On repère la valeur interdite, qui annule le dénominateur :
 
-$$x+1=0 \quad\Longrightarrow\quad x=-1$$
+$$\begin{aligned}
+x+1 &= 0 \\
+x &= -1
+\end{aligned}$$
 
 On cherche ensuite la racine du numérateur :
 
-$$2x-6=0 \quad\Longrightarrow\quad x=3$$
+$$\begin{aligned}
+2x-6 &= 0 \\
+2x &= 6 \\
+x &= \dfrac{6}{2} \\
+x &= 3
+\end{aligned}$$
 
 Les deux expressions sont affines de coefficient positif : chacune est négative avant sa racine et positive après. On dresse le tableau de signes du quotient :
 
@@ -54,7 +62,12 @@ Déterminer l'équation réduite de la droite passant par $A(-2\,;\,5)$ et $B(4\
 ---CORR---
 On calcule d'abord le coefficient directeur :
 
-$$m=\dfrac{y_B-y_A}{x_B-x_A}=\dfrac{-7-5}{4-(-2)}=\dfrac{-12}{6}=-2$$
+$$\begin{aligned}
+m &= \dfrac{y_B-y_A}{x_B-x_A} \\
+&= \dfrac{-7-5}{4-(-2)} \\
+&= \dfrac{-12}{6} \\
+&= -2
+\end{aligned}$$
 
 L'équation est donc de la forme $y=-2x+p$. On détermine $p$ en utilisant les coordonnées de $A$ :
 
@@ -72,7 +85,8 @@ Quelle est la probabilité de ne pas obtenir une boule rouge ?
 ---CORR---
 « Ne pas obtenir une rouge » est l'événement contraire de « obtenir une rouge ».
 
-$$\begin{aligned}P(\text{rouge}) &= \dfrac{3}{8} \\ \text{donc}\quad P(\text{pas rouge}) &= 1-\dfrac{3}{8}={\color{#4A5D7A}\dfrac{5}{8}}\end{aligned}$$
+$$\begin{aligned}P(\text{rouge}) &= \dfrac{3}{8} \\  \text{donc}\quad P(\text{pas rouge}) &= 1-\dfrac{3}{8} \\
+&= {\color{#4A5D7A}\dfrac{5}{8}}\end{aligned}$$
 
 On retrouve le même résultat en comptant directement les $8-3=5$ boules non rouges.
 {{< /auto2-exo >}}
@@ -110,7 +124,8 @@ Après une hausse de $25\,\%$, quelle baisse faut-il appliquer pour retrouver le
 ---CORR---
 La hausse correspond au coefficient $1{,}25$. Pour revenir au prix de départ, le coefficient de la baisse doit annuler cet effet, c'est-à-dire que le produit des deux doit valoir $1$ :
 
-$$\begin{aligned}1{,}25\times k &= 1 \\ \text{donc}\quad k &= \dfrac{1}{1{,}25}=0{,}8\end{aligned}$$
+$$\begin{aligned}1{,}25\times k &= 1 \\  \text{donc}\quad k &= \dfrac{1}{1{,}25} \\
+&= 0{,}8\end{aligned}$$
 
 Un coefficient de $0{,}8$ correspond à une baisse de ${\color{#4A5D7A}20\,\%}$.
 
@@ -146,11 +161,19 @@ $$\dfrac{3x-12}{x+2}\geqslant 0$$
 ---CORR---
 On repère la valeur interdite, qui annule le dénominateur :
 
-$$x+2=0 \quad\Longrightarrow\quad x=-2$$
+$$\begin{aligned}
+x+2 &= 0 \\
+x &= -2
+\end{aligned}$$
 
 On cherche ensuite la racine du numérateur :
 
-$$3x-12=0 \quad\Longrightarrow\quad x=4$$
+$$\begin{aligned}
+3x-12 &= 0 \\
+3x &= 12 \\
+x &= \dfrac{12}{3} \\
+x &= 4
+\end{aligned}$$
 
 Les deux expressions sont affines de coefficient positif : chacune est négative avant sa racine et positive après. On dresse le tableau de signes du quotient :
 
@@ -170,7 +193,12 @@ Déterminer l'équation réduite de la droite passant par $A(-1\,;\,6)$ et $B(3\
 ---CORR---
 On calcule d'abord le coefficient directeur :
 
-$$m=\dfrac{y_B-y_A}{x_B-x_A}=\dfrac{-2-6}{3-(-1)}=\dfrac{-8}{4}=-2$$
+$$\begin{aligned}
+m &= \dfrac{y_B-y_A}{x_B-x_A} \\
+&= \dfrac{-2-6}{3-(-1)} \\
+&= \dfrac{-8}{4} \\
+&= -2
+\end{aligned}$$
 
 L'équation est donc de la forme $y=-2x+p$. On détermine $p$ en utilisant les coordonnées de $A$ :
 
@@ -188,7 +216,9 @@ Quelle est la probabilité de ne pas obtenir une boule verte ?
 ---CORR---
 « Ne pas obtenir une verte » est l'événement contraire de « obtenir une verte ».
 
-$$\begin{aligned}P(\text{verte}) &= \dfrac{4}{10} \\ \text{donc}\quad P(\text{pas verte}) &= 1-\dfrac{4}{10}=\dfrac{6}{10}={\color{#4A5D7A}\dfrac{3}{5}}\end{aligned}$$
+$$\begin{aligned}P(\text{verte}) &= \dfrac{4}{10} \\  \text{donc}\quad P(\text{pas verte}) &= 1-\dfrac{4}{10} \\
+&= \dfrac{6}{10} \\
+&= {\color{#4A5D7A}\dfrac{3}{5}}\end{aligned}$$
 
 On retrouve le même résultat en comptant directement les $10-4=6$ boules non vertes.
 {{< /auto2-exo >}}
@@ -226,7 +256,8 @@ Après une baisse de $20\,\%$, quelle hausse faut-il appliquer pour retrouver le
 ---CORR---
 La baisse correspond au coefficient $0{,}8$. Pour revenir au prix de départ, le coefficient de la hausse doit annuler cet effet, c'est-à-dire que le produit des deux doit valoir $1$ :
 
-$$\begin{aligned}0{,}8\times k &= 1 \\ \text{donc}\quad k &= \dfrac{1}{0{,}8}=1{,}25\end{aligned}$$
+$$\begin{aligned}0{,}8\times k &= 1 \\  \text{donc}\quad k &= \dfrac{1}{0{,}8} \\
+&= 1{,}25\end{aligned}$$
 
 Un coefficient de $1{,}25$ correspond à une hausse de ${\color{#4A5D7A}25\,\%}$.
 

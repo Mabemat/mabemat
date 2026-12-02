@@ -68,11 +68,11 @@ $$(2x-7)(x+3)=0$$
 ---CORR---
 Un produit est nul si et seulement si l'un au moins de ses facteurs est nul :
 
-$$2x-7=0 \qquad\text{ou}\qquad x+3=0$$
-
-On résout chaque équation séparément :
-
-$$\begin{aligned}2x &= 7 \quad\text{donc}\quad x=\dfrac{7}{2} \\ \text{ou}\quad x &= -3\end{aligned}$$
+$$\begin{alignedat}{2}
+2x-7 &= 0 &\qquad\text{ou}\qquad x+3 &= 0 \\
+2x &= 7 & x &= -3 \\
+x &= \dfrac{7}{2} & &
+\end{alignedat}$$
 
 $$S={\color{#4A5D7A}\left\lbrace -3\,;\,\dfrac{7}{2}\right\rbrace}$$
 
@@ -91,7 +91,11 @@ On sait que $P(A)=0{,}35$. La probabilité de l'événement contraire $\overline
 ---CORR---
 Un événement et son contraire se partagent la totalité des issues : leurs probabilités ont donc pour somme $1$.
 
-$$P\left(\overline{A}\right)=1-P(A)=1-0{,}35={\color{#4A5D7A}0{,}65}$$
+$$\begin{aligned}
+P\left(\overline{A}\right) &= 1-P(A) \\
+&= 1-0{,}35 \\
+&= {\color{#4A5D7A}0{,}65}
+\end{aligned}$$
 
 Les réponses C et D sont impossibles : une probabilité est toujours comprise entre $0$ et $1$.
 
@@ -112,7 +116,11 @@ Le tirage est au hasard, donc il y a équiprobabilité : chaque carte a une chan
 
 Un jeu de $32$ cartes contient $4$ rois, un par couleur. D'où :
 
-$$P=\dfrac{4}{32}=\dfrac{1\times \cancel{4}}{8\times \cancel{4}}={\color{#4A5D7A}\dfrac{1}{8}}$$
+$$\begin{aligned}
+P &= \dfrac{4}{32} \\
+&= \dfrac{1\times \cancel{4}}{8\times \cancel{4}} \\
+&= {\color{#4A5D7A}\dfrac{1}{8}}
+\end{aligned}$$
 
 La réponse A correspondrait à une seule carte précise, et la réponse B à un jeu de $16$ cartes.
 
@@ -184,11 +192,11 @@ $$(3x+4)(x-5)=0$$
 ---CORR---
 Un produit est nul si et seulement si l'un au moins de ses facteurs est nul :
 
-$$3x+4=0 \qquad\text{ou}\qquad x-5=0$$
-
-On résout chaque équation séparément :
-
-$$\begin{aligned}3x &= -4 \quad\text{donc}\quad x=-\dfrac{4}{3} \\ \text{ou}\quad x &= 5\end{aligned}$$
+$$\begin{alignedat}{2}
+3x+4 &= 0 &\qquad\text{ou}\qquad x-5 &= 0 \\
+3x &= -4 & x &= 5 \\
+x &= -\dfrac{4}{3} & &
+\end{alignedat}$$
 
 $$S={\color{#4A5D7A}\left\lbrace -\dfrac{4}{3}\,;\,5\right\rbrace}$$
 
@@ -207,7 +215,11 @@ On sait que $P(A)=0{,}28$. La probabilité de l'événement contraire $\overline
 ---CORR---
 Un événement et son contraire se partagent la totalité des issues : leurs probabilités ont donc pour somme $1$.
 
-$$P\left(\overline{A}\right)=1-P(A)=1-0{,}28={\color{#4A5D7A}0{,}72}$$
+$$\begin{aligned}
+P\left(\overline{A}\right) &= 1-P(A) \\
+&= 1-0{,}28 \\
+&= {\color{#4A5D7A}0{,}72}
+\end{aligned}$$
 
 Les réponses C et A sont impossibles : une probabilité est toujours comprise entre $0$ et $1$.
 
@@ -228,7 +240,11 @@ Le tirage est au hasard, donc il y a équiprobabilité : chaque carte a une chan
 
 Un jeu de $52$ cartes contient $4$ couleurs de $13$ cartes chacune, donc $13$ cœurs. D'où :
 
-$$P=\dfrac{13}{52}=\dfrac{1\times \cancel{13}}{4\times \cancel{13}}={\color{#4A5D7A}\dfrac{1}{4}}$$
+$$\begin{aligned}
+P &= \dfrac{13}{52} \\
+&= \dfrac{1\times \cancel{13}}{4\times \cancel{13}} \\
+&= {\color{#4A5D7A}\dfrac{1}{4}}
+\end{aligned}$$
 
 La réponse D est impossible : une probabilité ne dépasse jamais $1$.
 

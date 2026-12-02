@@ -31,10 +31,10 @@ Démontrer que $-8x^2-16x-6=(-4x-2)(2x+3)$.
 ---CORR---
 On développe le membre de droite :
 
-$\begin{aligned}
+$$\begin{aligned}
 \left (-4x-2\right)\left(2x+3\right)&=-8x^2-12x-4x-6\\
 &=-8x^2-16x-6\\
-\end{aligned}$
+\end{aligned}$$
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="03" >}}
@@ -83,12 +83,12 @@ Déterminer $x$.
 La somme des probabilités doit être égale à 1.
 Comme $0{,}3=\dfrac{3}{10}$, on a :
 
-$\begin{aligned}
+$$\begin{aligned}
 x&=1-\left(\dfrac{1}{6}+\dfrac{3}{10}+\dfrac{1}{5}\right)\\
 x&=1-\left(\dfrac{5}{30}+\dfrac{9}{30}+\dfrac{6}{30}\right)\\
 x&=1-\dfrac{2}{3}\\
 x&=\boldsymbol{\dfrac{1}{3}}
-\end{aligned}$
+\end{aligned}$$
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="06" >}}

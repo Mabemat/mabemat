@@ -34,7 +34,10 @@ $$x^2=49 \qquad\text{et}\qquad x^2=-9$$
 ---CORR---
 **Première équation.** $49$ est positif, donc l'équation $x^2=49$ admet deux solutions opposées :
 
-$$\begin{aligned}x &= -\sqrt{49}=-7 \\ \text{ou}\quad x &= \sqrt{49}=7\end{aligned}$$
+$$\begin{alignedat}{2}
+x &= -\sqrt{49} &\qquad\text{ou}\qquad x &= \sqrt{49} \\
+x &= -7 & x &= 7
+\end{alignedat}$$
 
 $$S_1={\color{#4A5D7A}\lbrace -7\,;\,7\rbrace}$$
 
@@ -50,13 +53,12 @@ Résoudre dans $\mathbb{R}$ l'équation :
 
 $$3x^2-5=43$$
 ---CORR---
-On isole d'abord $x^2$. On ajoute $5$ à chaque membre :
+On isole d'abord $x^2$. On ajoute $5$ à chaque membre. On divise par $3$ :
 
-$$3x^2=48$$
-
-On divise par $3$ :
-
-$$x^2=16$$
+$$\begin{aligned}
+3x^2 &= 48 \\
+x^2 &= 16
+\end{aligned}$$
 
 Comme $16>0$, il y a deux solutions opposées :
 
@@ -76,7 +78,10 @@ $$xy'-yx'=0$$
 
 On calcule :
 
-$$4\times 9-(-6)\times(-6)=36-36={\color{#4A5D7A}0}$$
+$$\begin{aligned}
+4\times 9-(-6)\times(-6) &= 36-36 \\
+&= {\color{#4A5D7A}0}
+\end{aligned}$$
 
 Le déterminant est nul, donc les deux vecteurs sont ${\color{#4A5D7A}\text{colinéaires}}$.
 
@@ -156,7 +161,10 @@ $$x^2=64 \qquad\text{et}\qquad x^2=-16$$
 ---CORR---
 **Première équation.** $64$ est positif, donc l'équation $x^2=64$ admet deux solutions opposées :
 
-$$\begin{aligned}x &= -\sqrt{64}=-8 \\ \text{ou}\quad x &= \sqrt{64}=8\end{aligned}$$
+$$\begin{alignedat}{2}
+x &= -\sqrt{64} &\qquad\text{ou}\qquad x &= \sqrt{64} \\
+x &= -8 & x &= 8
+\end{alignedat}$$
 
 $$S_1={\color{#4A5D7A}\lbrace -8\,;\,8\rbrace}$$
 
@@ -172,13 +180,12 @@ Résoudre dans $\mathbb{R}$ l'équation :
 
 $$5x^2-7=38$$
 ---CORR---
-On isole d'abord $x^2$. On ajoute $7$ à chaque membre :
+On isole d'abord $x^2$. On ajoute $7$ à chaque membre. On divise par $5$ :
 
-$$5x^2=45$$
-
-On divise par $5$ :
-
-$$x^2=9$$
+$$\begin{aligned}
+5x^2 &= 45 \\
+x^2 &= 9
+\end{aligned}$$
 
 Comme $9>0$, il y a deux solutions opposées :
 
@@ -198,7 +205,10 @@ $$xy'-yx'=0$$
 
 On calcule :
 
-$$3\times 16-(-5)\times(-9)=48-45={\color{#4A5D7A}3}$$
+$$\begin{aligned}
+3\times 16-(-5)\times(-9) &= 48-45 \\
+&= {\color{#4A5D7A}3}
+\end{aligned}$$
 
 Le déterminant n'est pas nul, donc les deux vecteurs ${\color{#4A5D7A}\text{ne sont pas colinéaires}}$.
 

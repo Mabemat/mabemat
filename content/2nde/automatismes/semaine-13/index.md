@@ -38,17 +38,14 @@ L'effectif total est la somme des effectifs :
 
 $$4+6+5+5=20$$
 
-La moyenne est la somme de toutes les valeurs, chacune comptée autant de fois que son effectif, divisée par l'effectif total :
+La moyenne est la somme de toutes les valeurs, chacune comptée autant de fois que son effectif, divisée par l'effectif total. On calcule d'abord le numérateur :
 
-$$\overline{x}=\dfrac{2\times 4+3\times 6+5\times 5+8\times 5}{20}$$
-
-On calcule le numérateur :
-
-$$8+18+25+40=91$$
-
-D'où :
-
-$$\overline{x}=\dfrac{91}{20}={\color{#4A5D7A}4{,}55}$$
+$$\begin{aligned}
+\overline{x} &= \dfrac{2\times 4+3\times 6+5\times 5+8\times 5}{20} \\
+&= \dfrac{8+18+25+40}{20} \\
+&= \dfrac{91}{20} \\
+&= {\color{#4A5D7A}4{,}55}
+\end{aligned}$$
 
 On divise bien par l'effectif total $20$, et non par le nombre de valeurs différentes.
 {{< /auto2-exo >}}
@@ -86,15 +83,22 @@ Soit $f$ la fonction définie sur $\mathbb{R}$ par $f(x)=3x-7$.
 
 Déterminer l'antécédent de $-1$ par $f$.
 ---CORR---
-On résout l'équation $f(x)=-1$ :
+On résout l'équation $f(x)=-1$. On ajoute $7$ à chaque membre, puis on divise par $3$ :
 
-$$3x-7=-1$$
+$$\begin{aligned}
+3x-7 &= -1 \\
+3x &= 6 \\
+x &= \dfrac{6}{3} \\
+x &= {\color{#4A5D7A}2}
+\end{aligned}$$
 
-On ajoute $7$ à chaque membre, puis on divise par $3$ :
+Vérification :
 
-$$3x=6 \qquad\text{donc}\qquad x={\color{#4A5D7A}2}$$
+$$\begin{aligned}
+f(2) &= 3\times 2-7 \\
+&= -1
+\end{aligned}$$
 
-Vérification : $f(2)=3\times 2-7=-1$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
@@ -111,7 +115,10 @@ La moyenne de la nouvelle série est :
 ---CORR---
 Si on ajoute la même quantité à chaque valeur, la somme totale augmente de cette quantité autant de fois qu'il y a de valeurs. En divisant par l'effectif, la moyenne augmente donc exactement de la même quantité.
 
-$$\overline{x}_\text{nouvelle}=12+3={\color{#4A5D7A}15}$$
+$$\begin{aligned}
+\overline{x}_\text{nouvelle} &= 12+3 \\
+&= {\color{#4A5D7A}15}
+\end{aligned}$$
 
 La réponse C multiplierait la moyenne par $3$ au lieu de lui ajouter $3$.
 
@@ -142,7 +149,11 @@ $$8\times 9=72$$
 
 On divise la somme totale par l'effectif total, soit $12+8=20$ élèves :
 
-$$\overline{x}=\dfrac{168+72}{20}=\dfrac{240}{20}={\color{#4A5D7A}12}$$
+$$\begin{aligned}
+\overline{x} &= \dfrac{168+72}{20} \\
+&= \dfrac{240}{20} \\
+&= {\color{#4A5D7A}12}
+\end{aligned}$$
 
 La réponse B est le piège : c'est $\dfrac{14+9}{2}$, la moyenne des deux moyennes, qui ne tient pas compte du fait qu'il y a plus de filles que de garçons.
 
@@ -184,17 +195,14 @@ L'effectif total est la somme des effectifs :
 
 $$5+5+4+6=20$$
 
-La moyenne est la somme de toutes les valeurs, chacune comptée autant de fois que son effectif, divisée par l'effectif total :
+La moyenne est la somme de toutes les valeurs, chacune comptée autant de fois que son effectif, divisée par l'effectif total. On calcule d'abord le numérateur :
 
-$$\overline{x}=\dfrac{1\times 5+4\times 5+6\times 4+9\times 6}{20}$$
-
-On calcule le numérateur :
-
-$$5+20+24+54=103$$
-
-D'où :
-
-$$\overline{x}=\dfrac{103}{20}={\color{#4A5D7A}5{,}15}$$
+$$\begin{aligned}
+\overline{x} &= \dfrac{1\times 5+4\times 5+6\times 4+9\times 6}{20} \\
+&= \dfrac{5+20+24+54}{20} \\
+&= \dfrac{103}{20} \\
+&= {\color{#4A5D7A}5{,}15}
+\end{aligned}$$
 
 On divise bien par l'effectif total $20$, et non par le nombre de valeurs différentes.
 {{< /auto2-exo >}}
@@ -232,15 +240,22 @@ Soit $f$ la fonction définie sur $\mathbb{R}$ par $f(x)=4x+5$.
 
 Déterminer l'antécédent de $-3$ par $f$.
 ---CORR---
-On résout l'équation $f(x)=-3$ :
+On résout l'équation $f(x)=-3$. On retranche $5$ à chaque membre, puis on divise par $4$ :
 
-$$4x+5=-3$$
+$$\begin{aligned}
+4x+5 &= -3 \\
+4x &= -8 \\
+x &= \dfrac{-8}{4} \\
+x &= {\color{#4A5D7A}-2}
+\end{aligned}$$
 
-On retranche $5$ à chaque membre, puis on divise par $4$ :
+Vérification :
 
-$$4x=-8 \qquad\text{donc}\qquad x={\color{#4A5D7A}-2}$$
+$$\begin{aligned}
+f(-2) &= 4\times(-2)+5 \\
+&= -3
+\end{aligned}$$
 
-Vérification : $f(-2)=4\times(-2)+5=-3$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
@@ -257,7 +272,10 @@ La moyenne de la nouvelle série est :
 ---CORR---
 Si on retranche la même quantité à chaque valeur, la somme totale diminue de cette quantité autant de fois qu'il y a de valeurs. En divisant par l'effectif, la moyenne diminue donc exactement de la même quantité.
 
-$$\overline{x}_\text{nouvelle}=21-5={\color{#4A5D7A}16}$$
+$$\begin{aligned}
+\overline{x}_\text{nouvelle} &= 21-5 \\
+&= {\color{#4A5D7A}16}
+\end{aligned}$$
 
 La réponse D multiplierait la moyenne par $5$ au lieu de lui retrancher $5$.
 
@@ -288,7 +306,11 @@ $$5\times 16=80$$
 
 On divise la somme totale par l'effectif total, soit $15+5=20$ élèves :
 
-$$\overline{x}=\dfrac{180+80}{20}=\dfrac{260}{20}={\color{#4A5D7A}13}$$
+$$\begin{aligned}
+\overline{x} &= \dfrac{180+80}{20} \\
+&= \dfrac{260}{20} \\
+&= {\color{#4A5D7A}13}
+\end{aligned}$$
 
 La réponse B est le piège : c'est $\dfrac{12+16}{2}$, la moyenne des deux moyennes, qui ne tient pas compte du fait qu'il y a trois fois plus de filles que de garçons.
 

@@ -12,17 +12,22 @@ Résoudre le système suivant par substitution :
 
 $$\begin{cases} y=2x-1 \\ 3x+y=9 \end{cases}$$
 ---CORR---
-La première équation donne déjà $y$ en fonction de $x$ : on remplace $y$ par $2x-1$ dans la seconde.
+La première équation donne déjà $y$ en fonction de $x$ : on remplace $y$ par $2x-1$ dans la seconde. On réduit puis on résout :
 
-$$3x+(2x-1)=9$$
-
-On réduit puis on résout :
-
-$$\begin{aligned}5x-1 &= 9 \\ \text{donc}\quad 5x &= 10 \\ \text{donc}\quad x &= 2\end{aligned}$$
+$$\begin{aligned}
+3x+(2x-1) &= 9 \\
+5x-1 &= 9 \\
+5x &= 10 \\
+x &= \dfrac{10}{5} \\
+x &= 2
+\end{aligned}$$
 
 On remonte dans la première équation pour obtenir $y$ :
 
-$$y=2\times 2-1=3$$
+$$\begin{aligned}
+y &= 2\times 2-1 \\
+&= 3
+\end{aligned}$$
 
 $$S={\color{#4A5D7A}\lbrace (2\,;\,3)\rbrace}$$
 
@@ -36,9 +41,13 @@ $$\begin{cases} 2x+3y=13 \\ 2x-y=1 \end{cases}$$
 ---CORR---
 Les deux équations ont le même coefficient devant $x$ : en les soustrayant, ce terme disparaît.
 
-$$(2x+3y)-(2x-y)=13-1$$
-
-$$\begin{aligned}2x+3y-2x+y &= 12 \\ \text{soit}\quad 4y &= 12 \\ \text{donc}\quad y &= 3\end{aligned}$$
+$$\begin{aligned}
+(2x+3y)-(2x-y) &= 13-1 \\
+2x+3y-2x+y &= 12 \\
+4y &= 12 \\
+y &= \dfrac{12}{4} \\
+y &= 3
+\end{aligned}$$
 
 On remplace $y$ par $3$ dans la seconde équation :
 
@@ -72,7 +81,10 @@ Déterminer sa médiane et sa moyenne.
 ---CORR---
 La série compte $8$ valeurs, un effectif pair : la médiane est la moyenne des valeurs de rang $4$ et $5$.
 
-$$\text{Médiane}=\dfrac{8+9}{2}={\color{#4A5D7A}8{,}5}$$
+$$\begin{aligned}
+\text{Médiane} &= \dfrac{8+9}{2} \\
+&= {\color{#4A5D7A}8{,}5}
+\end{aligned}$$
 
 Pour la moyenne, on additionne toutes les valeurs et on divise par $8$ :
 
@@ -93,7 +105,10 @@ On lance un dé équilibré à six faces. La probabilité d'obtenir au moins $5$
 ---CORR---
 « Au moins $5$ » signifie $5$ ou $6$ : l'événement compte $2$ issues favorables sur $6$ issues équiprobables.
 
-$$P=\dfrac{2}{6}={\color{#4A5D7A}\dfrac{1}{3}}$$
+$$\begin{aligned}
+P &= \dfrac{2}{6} \\
+&= {\color{#4A5D7A}\dfrac{1}{3}}
+\end{aligned}$$
 
 La réponse A ne compte qu'une seule issue, en oubliant que $6$ est aussi « au moins $5$ ».
 
@@ -112,11 +127,18 @@ Le nombre $\dfrac{\left(10^{3}\right)^{2}}{10^{-2}}$ est égal à :
 ---CORR---
 Pour une puissance de puissance, on **multiplie** les exposants :
 
-$$\left(10^{3}\right)^{2}=10^{3\times 2}=10^{6}$$
+$$\begin{aligned}
+\left(10^{3}\right)^{2} &= 10^{3\times 2} \\
+&= 10^{6}
+\end{aligned}$$
 
 Pour un quotient de puissances de même base, on soustrait les exposants :
 
-$$\dfrac{10^{6}}{10^{-2}}=10^{6-(-2)}=10^{6+2}={\color{#4A5D7A}10^{8}}$$
+$$\begin{aligned}
+\dfrac{10^{6}}{10^{-2}} &= 10^{6-(-2)} \\
+&= 10^{6+2} \\
+&= {\color{#4A5D7A}10^{8}}
+\end{aligned}$$
 
 La réponse A additionne les exposants du carré au lieu de les multiplier, et la réponse B oublie le dénominateur.
 
@@ -132,17 +154,22 @@ Résoudre le système suivant par substitution :
 
 $$\begin{cases} y=3x+2 \\ 2x+y=12 \end{cases}$$
 ---CORR---
-La première équation donne déjà $y$ en fonction de $x$ : on remplace $y$ par $3x+2$ dans la seconde.
+La première équation donne déjà $y$ en fonction de $x$ : on remplace $y$ par $3x+2$ dans la seconde. On réduit puis on résout :
 
-$$2x+(3x+2)=12$$
-
-On réduit puis on résout :
-
-$$\begin{aligned}5x+2 &= 12 \\ \text{donc}\quad 5x &= 10 \\ \text{donc}\quad x &= 2\end{aligned}$$
+$$\begin{aligned}
+2x+(3x+2) &= 12 \\
+5x+2 &= 12 \\
+5x &= 10 \\
+x &= \dfrac{10}{5} \\
+x &= 2
+\end{aligned}$$
 
 On remonte dans la première équation pour obtenir $y$ :
 
-$$y=3\times 2+2=8$$
+$$\begin{aligned}
+y &= 3\times 2+2 \\
+&= 8
+\end{aligned}$$
 
 $$S={\color{#4A5D7A}\lbrace (2\,;\,8)\rbrace}$$
 
@@ -156,9 +183,13 @@ $$\begin{cases} 3x+2y=17 \\ 3x-y=5 \end{cases}$$
 ---CORR---
 Les deux équations ont le même coefficient devant $x$ : en les soustrayant, ce terme disparaît.
 
-$$(3x+2y)-(3x-y)=17-5$$
-
-$$\begin{aligned}3x+2y-3x+y &= 12 \\ \text{soit}\quad 3y &= 12 \\ \text{donc}\quad y &= 4\end{aligned}$$
+$$\begin{aligned}
+(3x+2y)-(3x-y) &= 17-5 \\
+3x+2y-3x+y &= 12 \\
+3y &= 12 \\
+y &= \dfrac{12}{3} \\
+y &= 4
+\end{aligned}$$
 
 On remplace $y$ par $4$ dans la seconde équation :
 
@@ -192,7 +223,10 @@ Déterminer sa médiane et sa moyenne.
 ---CORR---
 La série compte $8$ valeurs, un effectif pair : la médiane est la moyenne des valeurs de rang $4$ et $5$.
 
-$$\text{Médiane}=\dfrac{9+11}{2}={\color{#4A5D7A}10}$$
+$$\begin{aligned}
+\text{Médiane} &= \dfrac{9+11}{2} \\
+&= {\color{#4A5D7A}10}
+\end{aligned}$$
 
 Pour la moyenne, on additionne toutes les valeurs et on divise par $8$ :
 
@@ -213,7 +247,10 @@ On lance un dé équilibré à six faces. La probabilité d'obtenir au moins $3$
 ---CORR---
 « Au moins $3$ » signifie $3$, $4$, $5$ ou $6$ : l'événement compte $4$ issues favorables sur $6$ issues équiprobables.
 
-$$P=\dfrac{4}{6}={\color{#4A5D7A}\dfrac{2}{3}}$$
+$$\begin{aligned}
+P &= \dfrac{4}{6} \\
+&= {\color{#4A5D7A}\dfrac{2}{3}}
+\end{aligned}$$
 
 On peut aussi passer par l'événement contraire, « obtenir au plus $2$ », de probabilité $\dfrac{2}{6}=\dfrac{1}{3}$, puis calculer $1-\dfrac{1}{3}=\dfrac{2}{3}$.
 
@@ -232,11 +269,18 @@ Le nombre $\dfrac{\left(10^{4}\right)^{2}}{10^{-3}}$ est égal à :
 ---CORR---
 Pour une puissance de puissance, on **multiplie** les exposants :
 
-$$\left(10^{4}\right)^{2}=10^{4\times 2}=10^{8}$$
+$$\begin{aligned}
+\left(10^{4}\right)^{2} &= 10^{4\times 2} \\
+&= 10^{8}
+\end{aligned}$$
 
 Pour un quotient de puissances de même base, on soustrait les exposants :
 
-$$\dfrac{10^{8}}{10^{-3}}=10^{8-(-3)}=10^{8+3}={\color{#4A5D7A}10^{11}}$$
+$$\begin{aligned}
+\dfrac{10^{8}}{10^{-3}} &= 10^{8-(-3)} \\
+&= 10^{8+3} \\
+&= {\color{#4A5D7A}10^{11}}
+\end{aligned}$$
 
 La réponse B additionne les exposants du carré au lieu de les multiplier, et la réponse C oublie le dénominateur.
 

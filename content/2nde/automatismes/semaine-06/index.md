@@ -12,13 +12,13 @@ Après une hausse de $25\,\%$, un article coûte $75$ €.
 
 Quel était son prix avant la hausse ?
 ---CORR---
-On note $P$ le prix avant la hausse. Une hausse de $25\,\%$ revient à multiplier par $1{,}25$ :
+On note $P$ le prix avant la hausse. Une hausse de $25\,\%$ revient à multiplier par $1{,}25$. Pour revenir en arrière, on **divise** par le coefficient multiplicateur :
 
-$$P\times 1{,}25=75$$
-
-Pour revenir en arrière, on **divise** par le coefficient multiplicateur :
-
-$$P=\dfrac{75}{1{,}25}={\color{#4A5D7A}60}$$
+$$\begin{aligned}
+P\times 1{,}25 &= 75 \\
+P &= \dfrac{75}{1{,}25} \\
+&= {\color{#4A5D7A}60}
+\end{aligned}$$
 
 Le prix avant la hausse était donc de $60$ €.
 
@@ -38,11 +38,20 @@ $$30+50=80$$
 
 Il s'agit d'une fréquence marginale : on divise l'effectif marginal par l'effectif total du groupe.
 
-$$f(\text{lunettes})=\dfrac{80}{200}=0{,}4={\color{#4A5D7A}40\,\%}$$
+$$\begin{aligned}
+f(\text{lunettes}) &= \dfrac{80}{200} \\
+&= 0{,}4 \\
+&= {\color{#4A5D7A}40\,\%}
+\end{aligned}$$
 
 **b.** Il s'agit d'une fréquence conditionnelle : la population de référence change, ce sont les $120$ femmes.
 
-$$f_{\text{femmes}}(\text{lunettes})=\dfrac{30}{120}=\dfrac{1}{4}=0{,}25={\color{#4A5D7A}25\,\%}$$
+$$\begin{aligned}
+f_{\text{femmes}}(\text{lunettes}) &= \dfrac{30}{120} \\
+&= \dfrac{1}{4} \\
+&= 0{,}25 \\
+&= {\color{#4A5D7A}25\,\%}
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
@@ -103,9 +112,12 @@ $$\text{CM}=1+\dfrac{t}{100}$$
 
 Ici $\text{CM}=0{,}25$, donc :
 
-$$\begin{aligned}0{,}25 &= 1+\dfrac{t}{100} \\ \text{d'où}\quad \dfrac{t}{100} &= 0{,}25-1=-0{,}75\end{aligned}$$
-
-$$t={\color{#4A5D7A}-75}$$
+$$\begin{aligned}
+0{,}25 &= 1+\dfrac{t}{100} \\
+\dfrac{t}{100} &= 0{,}25-1 \\
+&= -0{,}75 \\
+t &= {\color{#4A5D7A}-75}
+\end{aligned}$$
 
 Le coefficient étant inférieur à $1$, il s'agit bien d'une baisse. Multiplier par $0{,}25$, c'est diviser par $4$ : on ne garde qu'un quart de la valeur, on en perd donc les trois quarts.
 
@@ -122,13 +134,15 @@ $20\,\%$ de $N$ est égal à $14$. On a :
 <span><strong>D.</strong> $N=0{,}7$</span>
 </div>
 ---CORR---
-On traduit l'énoncé par une égalité :
+On traduit l'énoncé par une égalité. On divise chaque membre par $0{,}2$ :
 
-$$\begin{aligned}\dfrac{20}{100}\times N &= 14 \\ \text{soit}\quad 0{,}2\times N &= 14\end{aligned}$$
-
-On divise chaque membre par $0{,}2$ :
-
-$$N=\dfrac{14}{0{,}2}=\dfrac{140}{2}={\color{#4A5D7A}70}$$
+$$\begin{aligned}
+\dfrac{20}{100}\times N &= 14 \\
+0{,}2\times N &= 14 \\
+N &= \dfrac{14}{0{,}2} \\
+&= \dfrac{140}{2} \\
+&= {\color{#4A5D7A}70}
+\end{aligned}$$
 
 Vérification : $20\,\%$ de $70$ vaut $\dfrac{20\times 70}{100}=14$.
 
@@ -144,13 +158,13 @@ Après une baisse de $20\,\%$, un article coûte $96$ €.
 
 Quel était son prix avant la baisse ?
 ---CORR---
-On note $P$ le prix avant la baisse. Une baisse de $20\,\%$ revient à multiplier par $0{,}80$ :
+On note $P$ le prix avant la baisse. Une baisse de $20\,\%$ revient à multiplier par $0{,}80$. Pour revenir en arrière, on **divise** par le coefficient multiplicateur :
 
-$$P\times 0{,}80=96$$
-
-Pour revenir en arrière, on **divise** par le coefficient multiplicateur :
-
-$$P=\dfrac{96}{0{,}80}={\color{#4A5D7A}120}$$
+$$\begin{aligned}
+P\times 0{,}80 &= 96 \\
+P &= \dfrac{96}{0{,}80} \\
+&= {\color{#4A5D7A}120}
+\end{aligned}$$
 
 Le prix avant la baisse était donc de $120$ €.
 
@@ -170,11 +184,20 @@ $$45+40=85$$
 
 Il s'agit d'une fréquence marginale : on divise l'effectif marginal par l'effectif total du groupe.
 
-$$f(\text{lunettes})=\dfrac{85}{250}=0{,}34={\color{#4A5D7A}34\,\%}$$
+$$\begin{aligned}
+f(\text{lunettes}) &= \dfrac{85}{250} \\
+&= 0{,}34 \\
+&= {\color{#4A5D7A}34\,\%}
+\end{aligned}$$
 
 **b.** Il s'agit d'une fréquence conditionnelle : la population de référence change, ce sont les $150$ femmes.
 
-$$f_{\text{femmes}}(\text{lunettes})=\dfrac{45}{150}=\dfrac{3}{10}=0{,}3={\color{#4A5D7A}30\,\%}$$
+$$\begin{aligned}
+f_{\text{femmes}}(\text{lunettes}) &= \dfrac{45}{150} \\
+&= \dfrac{3}{10} \\
+&= 0{,}3 \\
+&= {\color{#4A5D7A}30\,\%}
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
@@ -235,9 +258,12 @@ $$\text{CM}=1+\dfrac{t}{100}$$
 
 Ici $\text{CM}=1{,}08$, donc :
 
-$$\begin{aligned}1{,}08 &= 1+\dfrac{t}{100} \\ \text{d'où}\quad \dfrac{t}{100} &= 1{,}08-1=0{,}08\end{aligned}$$
-
-$$t={\color{#4A5D7A}+8}$$
+$$\begin{aligned}
+1{,}08 &= 1+\dfrac{t}{100} \\
+\dfrac{t}{100} &= 1{,}08-1 \\
+&= 0{,}08 \\
+t &= {\color{#4A5D7A}+8}
+\end{aligned}$$
 
 Le coefficient étant supérieur à $1$, il s'agit bien d'une hausse. La réponse D confond le coefficient exprimé en pourcentage avec le taux d'évolution.
 
@@ -254,13 +280,15 @@ $25\,\%$ de $N$ est égal à $18$. On a :
 <span><strong>D.</strong> $N=72$</span>
 </div>
 ---CORR---
-On traduit l'énoncé par une égalité :
+On traduit l'énoncé par une égalité. Prendre $25\,\%$, c'est prendre le quart : on retrouve $N$ en multipliant par $4$.
 
-$$\begin{aligned}\dfrac{25}{100}\times N &= 18 \\ \text{soit}\quad 0{,}25\times N &= 18\end{aligned}$$
-
-Prendre $25\,\%$, c'est prendre le quart : on retrouve $N$ en multipliant par $4$.
-
-$$N=\dfrac{18}{0{,}25}=18\times 4={\color{#4A5D7A}72}$$
+$$\begin{aligned}
+\dfrac{25}{100}\times N &= 18 \\
+0{,}25\times N &= 18 \\
+N &= \dfrac{18}{0{,}25} \\
+&= 18\times 4 \\
+&= {\color{#4A5D7A}72}
+\end{aligned}$$
 
 Vérification : $25\,\%$ de $72$ vaut $\dfrac{72}{4}=18$.
 

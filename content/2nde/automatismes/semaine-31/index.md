@@ -23,7 +23,10 @@ $$\dfrac{3}{4}=0{,}75 \qquad\text{et}\qquad \dfrac{7}{100}=0{,}07$$
 
 On additionne :
 
-$$A=0{,}75+0{,}07={\color{#4A5D7A}0{,}82}$$
+$$\begin{aligned}
+A &= 0{,}75+0{,}07 \\
+&= {\color{#4A5D7A}0{,}82}
+\end{aligned}$$
 
 La réponse A additionne numérateurs et dénominateurs, ce qui n'est jamais une addition de fractions.
 
@@ -88,7 +91,10 @@ $$(x-4)(x+2)=0$$
 
 Un produit est nul si et seulement si l'un de ses facteurs est nul :
 
-$$\begin{aligned}x-4 &= 0 \quad\text{donc}\quad x=4 \\ \text{ou}\quad x+2 &= 0 \quad\text{donc}\quad x=-2\end{aligned}$$
+$$\begin{alignedat}{2}
+x-4 &= 0 &\qquad\text{ou}\qquad x+2 &= 0 \\
+x &= 4 & x &= -2
+\end{alignedat}$$
 
 $${\color{#4A5D7A}\lbrace 4\,;\,-2\rbrace}$$
 
@@ -163,7 +169,10 @@ $$\dfrac{2}{5}=0{,}4 \qquad\text{et}\qquad \dfrac{9}{100}=0{,}09$$
 
 On additionne :
 
-$$A=0{,}4+0{,}09={\color{#4A5D7A}0{,}49}$$
+$$\begin{aligned}
+A &= 0{,}4+0{,}09 \\
+&= {\color{#4A5D7A}0{,}49}
+\end{aligned}$$
 
 La réponse A additionne numérateurs et dénominateurs, ce qui n'est jamais une addition de fractions.
 
@@ -228,7 +237,10 @@ $$(x+5)(x-3)=0$$
 
 Un produit est nul si et seulement si l'un de ses facteurs est nul :
 
-$$\begin{aligned}x+5 &= 0 \quad\text{donc}\quad x=-5 \\ \text{ou}\quad x-3 &= 0 \quad\text{donc}\quad x=3\end{aligned}$$
+$$\begin{alignedat}{2}
+x+5 &= 0 &\qquad\text{ou}\qquad x-3 &= 0 \\
+x &= -5 & x &= 3
+\end{alignedat}$$
 
 $${\color{#4A5D7A}\lbrace -5\,;\,3\rbrace}$$
 
@@ -276,7 +288,11 @@ $$13+4-1=16$$
 
 D'où :
 
-$$P=\dfrac{16}{52}=\dfrac{4\times \cancel{4}}{13\times \cancel{4}}={\color{#4A5D7A}\dfrac{4}{13}}$$
+$$\begin{aligned}
+P &= \dfrac{16}{52} \\
+&= \dfrac{4\times \cancel{4}}{13\times \cancel{4}} \\
+&= {\color{#4A5D7A}\dfrac{4}{13}}
+\end{aligned}$$
 
 C'est la formule $P(A\cup B)=P(A)+P(B)-P(A\cap B)$. La réponse A oublie de retrancher l'intersection.
 

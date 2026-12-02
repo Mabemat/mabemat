@@ -24,13 +24,14 @@ Calculer et donner le résultat sous forme d'une fraction irréductible :
 
 $$\dfrac{-14}{15}\times\dfrac{25}{21}$$
 ---CORR---
-Le produit d'un nombre négatif par un nombre positif est négatif :
+Le produit d'un nombre négatif par un nombre positif est négatif. On décompose numérateur et dénominateur en facteurs, puis on simplifie :
 
-$$\dfrac{-14}{15}\times\dfrac{25}{21}=-\dfrac{14\times 25}{15\times 21}$$
-
-On décompose numérateur et dénominateur en facteurs, puis on simplifie :
-
-$$-\dfrac{2\times \cancel{7}\times 5\times \cancel{5}}{3\times \cancel{5}\times 3\times \cancel{7}}=-\dfrac{2\times 5}{3\times 3}={\color{#4A5D7A}-\dfrac{10}{9}}$$
+$$\begin{aligned}
+\dfrac{-14}{15}\times\dfrac{25}{21} &= -\dfrac{14\times 25}{15\times 21} \\
+&= -\dfrac{2\times \cancel{7}\times 5\times \cancel{5}}{3\times \cancel{5}\times 3\times \cancel{7}} \\
+&= -\dfrac{2\times 5}{3\times 3} \\
+&= {\color{#4A5D7A}-\dfrac{10}{9}}
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
@@ -40,7 +41,8 @@ $$A=-3\times\Bigl((-2)^3+5\times(-2)\Bigr)$$
 ---CORR---
 On calcule d'abord ce qui est entre parenthèses, en respectant les priorités (la puissance avant la multiplication) :
 
-$$\begin{aligned}(-2)^3 &= (-2)\times(-2)\times(-2)=-8 \\ \text{et}\quad 5\times(-2) &= -10\end{aligned}$$
+$$\begin{aligned}(-2)^3 &= (-2)\times(-2)\times(-2) \\
+&= -8 \\ \text{et}\quad 5\times(-2) &= -10\end{aligned}$$
 
 Donc :
 
@@ -56,7 +58,11 @@ Combien de garçons étudient l'allemand ?
 ---CORR---
 Nombre de filles :
 
-$$\dfrac{2}{5}\times 30=\dfrac{2\times 30}{5}=\dfrac{60}{5}=12$$
+$$\begin{aligned}
+\dfrac{2}{5}\times 30 &= \dfrac{2\times 30}{5} \\
+&= \dfrac{60}{5} \\
+&= 12
+\end{aligned}$$
 
 Il y a donc $30-12=18$ garçons dans la classe.
 
@@ -81,7 +87,10 @@ $$\dfrac{43}{1\,000}=0{,}043 \qquad\text{et}\qquad \dfrac{351}{100}=3{,}51$$
 
 Donc :
 
-$$A=0{,}043+3{,}51={\color{#4A5D7A}3{,}553}$$
+$$\begin{aligned}
+A &= 0{,}043+3{,}51 \\
+&= {\color{#4A5D7A}3{,}553}
+\end{aligned}$$
 
 <span class="rep">Réponse : A</span>
 {{< /auto2-exo >}}
@@ -100,7 +109,11 @@ Le nombre de demi-pensionnaires est :
 ---CORR---
 Prendre $24\,\%$ d'une quantité, c'est la multiplier par $\dfrac{24}{100}=0{,}24$ :
 
-$$\dfrac{24}{100}\times 750=\dfrac{24\times 750}{100}=\dfrac{18\,000}{100}={\color{#4A5D7A}180}$$
+$$\begin{aligned}
+\dfrac{24}{100}\times 750 &= \dfrac{24\times 750}{100} \\
+&= \dfrac{18\,000}{100} \\
+&= {\color{#4A5D7A}180}
+\end{aligned}$$
 
 <span class="rep">Réponse : D</span>
 {{< /auto2-exo >}}
@@ -126,13 +139,14 @@ Calculer et donner le résultat sous forme d'une fraction irréductible :
 
 $$\dfrac{-12}{35}\times\dfrac{21}{16}$$
 ---CORR---
-Le produit d'un nombre négatif par un nombre positif est négatif :
+Le produit d'un nombre négatif par un nombre positif est négatif. On décompose numérateur et dénominateur en facteurs, puis on simplifie :
 
-$$\dfrac{-12}{35}\times\dfrac{21}{16}=-\dfrac{12\times 21}{35\times 16}$$
-
-On décompose numérateur et dénominateur en facteurs, puis on simplifie :
-
-$$-\dfrac{\cancel{4}\times 3\times 3\times \cancel{7}}{5\times \cancel{7}\times \cancel{4}\times 4}=-\dfrac{3\times 3}{5\times 4}={\color{#4A5D7A}-\dfrac{9}{20}}$$
+$$\begin{aligned}
+\dfrac{-12}{35}\times\dfrac{21}{16} &= -\dfrac{12\times 21}{35\times 16} \\
+&= -\dfrac{\cancel{4}\times 3\times 3\times \cancel{7}}{5\times \cancel{7}\times \cancel{4}\times 4} \\
+&= -\dfrac{3\times 3}{5\times 4} \\
+&= {\color{#4A5D7A}-\dfrac{9}{20}}
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
@@ -142,11 +156,16 @@ $$A=-4\times\Bigl((-3)^2+7\times(-3)\Bigr)$$
 ---CORR---
 On calcule d'abord ce qui est entre parenthèses, en respectant les priorités (la puissance avant la multiplication) :
 
-$$\begin{aligned}(-3)^2 &= (-3)\times(-3)=9 \\ \text{et}\quad 7\times(-3) &= -21\end{aligned}$$
+$$\begin{aligned}(-3)^2 &= (-3)\times(-3) \\
+&= 9 \\ \text{et}\quad 7\times(-3) &= -21\end{aligned}$$
 
 Donc :
 
-$$A=-4\times\bigl(9+(-21)\bigr)=-4\times(-12)={\color{#4A5D7A}48}$$
+$$\begin{aligned}
+A &= -4\times\bigl(9+(-21)\bigr) \\
+&= -4\times(-12) \\
+&= {\color{#4A5D7A}48}
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
@@ -158,7 +177,11 @@ Combien de garçons étudient l'allemand ?
 ---CORR---
 Nombre de filles :
 
-$$\dfrac{3}{7}\times 28=\dfrac{3\times 28}{7}=\dfrac{84}{7}=12$$
+$$\begin{aligned}
+\dfrac{3}{7}\times 28 &= \dfrac{3\times 28}{7} \\
+&= \dfrac{84}{7} \\
+&= 12
+\end{aligned}$$
 
 Il y a donc $28-12=16$ garçons dans la classe.
 
@@ -183,7 +206,10 @@ $$\dfrac{57}{1\,000}=0{,}057 \qquad\text{et}\qquad \dfrac{264}{100}=2{,}64$$
 
 Donc :
 
-$$A=0{,}057+2{,}64={\color{#4A5D7A}2{,}697}$$
+$$\begin{aligned}
+A &= 0{,}057+2{,}64 \\
+&= {\color{#4A5D7A}2{,}697}
+\end{aligned}$$
 
 <span class="rep">Réponse : B</span>
 {{< /auto2-exo >}}
@@ -202,7 +228,11 @@ Le nombre d'externes est :
 ---CORR---
 Prendre $35\,\%$ d'une quantité, c'est la multiplier par $\dfrac{35}{100}=0{,}35$ :
 
-$$\dfrac{35}{100}\times 840=\dfrac{35\times 840}{100}=\dfrac{29\,400}{100}={\color{#4A5D7A}294}$$
+$$\begin{aligned}
+\dfrac{35}{100}\times 840 &= \dfrac{35\times 840}{100} \\
+&= \dfrac{29\,400}{100} \\
+&= {\color{#4A5D7A}294}
+\end{aligned}$$
 
 <span class="rep">Réponse : C</span>
 {{< /auto2-exo >}}

@@ -52,7 +52,10 @@ $$\overrightarrow{AD}=\overrightarrow{BC}$$
 
 On peut alors appliquer Chasles :
 
-$$\overrightarrow{AB}+\overrightarrow{AD}=\overrightarrow{AB}+\overrightarrow{BC}={\color{#4A5D7A}\overrightarrow{AC}}$$
+$$\begin{aligned}
+\overrightarrow{AB}+\overrightarrow{AD} &= \overrightarrow{AB}+\overrightarrow{BC} \\
+&= {\color{#4A5D7A}\overrightarrow{AC}}
+\end{aligned}$$
 
 La somme de deux vecteurs partant du même sommet d'un parallélogramme est la diagonale issue de ce sommet.
 {{< /auto2-exo >}}
@@ -112,7 +115,11 @@ La probabilité qu'il soit demi-pensionnaire est :
 ---CORR---
 Chaque élève a la même chance d'être interrogé : il y a équiprobabilité. La probabilité est donc le nombre de cas favorables divisé par l'effectif total.
 
-$$P=\dfrac{10}{25}=\dfrac{2}{5}={\color{#4A5D7A}0{,}4}$$
+$$\begin{aligned}
+P &= \dfrac{10}{25} \\
+&= \dfrac{2}{5} \\
+&= {\color{#4A5D7A}0{,}4}
+\end{aligned}$$
 
 La réponse B est la probabilité de l'événement contraire, et la réponse D divise par le nombre d'externes au lieu de l'effectif total.
 
@@ -168,7 +175,10 @@ $$\overrightarrow{EH}=\overrightarrow{FG}$$
 
 On peut alors appliquer Chasles :
 
-$$\overrightarrow{EF}+\overrightarrow{EH}=\overrightarrow{EF}+\overrightarrow{FG}={\color{#4A5D7A}\overrightarrow{EG}}$$
+$$\begin{aligned}
+\overrightarrow{EF}+\overrightarrow{EH} &= \overrightarrow{EF}+\overrightarrow{FG} \\
+&= {\color{#4A5D7A}\overrightarrow{EG}}
+\end{aligned}$$
 
 La somme de deux vecteurs partant du même sommet d'un parallélogramme est la diagonale issue de ce sommet.
 {{< /auto2-exo >}}
@@ -228,7 +238,11 @@ La probabilité qu'il soit externe est :
 ---CORR---
 Chaque élève a la même chance d'être interrogé : il y a équiprobabilité. La probabilité est donc le nombre de cas favorables divisé par l'effectif total.
 
-$$P=\dfrac{18}{30}=\dfrac{3}{5}={\color{#4A5D7A}0{,}6}$$
+$$\begin{aligned}
+P &= \dfrac{18}{30} \\
+&= \dfrac{3}{5} \\
+&= {\color{#4A5D7A}0{,}6}
+\end{aligned}$$
 
 La réponse C est la probabilité de l'événement contraire, et la réponse D divise par le nombre de non-externes au lieu de l'effectif total.
 

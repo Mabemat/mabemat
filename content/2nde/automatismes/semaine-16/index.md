@@ -16,13 +16,29 @@ On utilise deux règles : pour un produit de puissances de même base, on additi
 
 Au numérateur :
 
-$$2^{7}\times 2^{-3}=2^{7+(-3)}=2^{4}$$
+$$\begin{aligned}
+2^{7}\times 2^{-3} &= 2^{7+(-3)} \\
+&= 2^{4}
+\end{aligned}$$
 
 Puis le quotient :
 
-$$A=\dfrac{2^{4}}{2^{-2}}=2^{4-(-2)}=2^{4+2}={\color{#4A5D7A}2^{6}}$$
+$$\begin{aligned}
+A &= \dfrac{2^{4}}{2^{-2}} \\
+&= 2^{4-(-2)} \\
+&= 2^{4+2} \\
+&= {\color{#4A5D7A}2^{6}}
+\end{aligned}$$
 
-Attention à la double soustraction : $4-(-2)=4+2=6$. On peut vérifier : $2^6=64$.
+Attention à la double soustraction :
+
+$$\begin{aligned}
+4-(-2) &= 4+2 \\
+&= 6
+\end{aligned}$$
+
+On peut vérifier : $2^6=64$.
+
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
@@ -30,15 +46,30 @@ Déterminer la fonction affine $f$ telle que $f(2)=1$ et $f(5)=10$.
 ---CORR---
 Une fonction affine s'écrit $f(x)=mx+p$. On calcule d'abord le coefficient directeur :
 
-$$m=\dfrac{f(5)-f(2)}{5-2}=\dfrac{10-1}{3}=\dfrac{9}{3}=3$$
+$$\begin{aligned}
+m &= \dfrac{f(5)-f(2)}{5-2} \\
+&= \dfrac{10-1}{3} \\
+&= \dfrac{9}{3} \\
+&= 3
+\end{aligned}$$
 
 On a donc $f(x)=3x+p$. Pour trouver $p$, on utilise l'une des deux informations, par exemple $f(2)=1$ :
 
-$$\begin{aligned}3\times 2+p &= 1 \quad\Longrightarrow\quad 6+p \\ &= 1 \quad\Longrightarrow\quad p \\ &= -5\end{aligned}$$
+$$\begin{aligned}
+3\times 2+p &= 1 \\
+6+p &= 1 \\
+p &= -5
+\end{aligned}$$
 
 $$f(x)={\color{#4A5D7A}3x-5}$$
 
-Vérification avec l'autre donnée : $f(5)=3\times 5-5=10$.
+Vérification avec l'autre donnée :
+
+$$\begin{aligned}
+f(5) &= 3\times 5-5 \\
+&= 10
+\end{aligned}$$
+
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
@@ -50,11 +81,18 @@ On sépare les nombres et les puissances de dix.
 
 Pour les nombres :
 
-$$\dfrac{6\times 4}{3}=\dfrac{24}{3}=8$$
+$$\begin{aligned}
+\dfrac{6\times 4}{3} &= \dfrac{24}{3} \\
+&= 8
+\end{aligned}$$
 
 Pour les puissances de dix :
 
-$$\dfrac{10^{5}\times 10^{-8}}{10^{-2}}=\dfrac{10^{-3}}{10^{-2}}=10^{-3-(-2)}=10^{-1}$$
+$$\begin{aligned}
+\dfrac{10^{5}\times 10^{-8}}{10^{-2}} &= \dfrac{10^{-3}}{10^{-2}} \\
+&= 10^{-3-(-2)} \\
+&= 10^{-1}
+\end{aligned}$$
 
 D'où :
 
@@ -68,7 +106,12 @@ Dresser le tableau de signes de la fonction $f$ définie sur $\mathbb{R}$ par $f
 ---CORR---
 On cherche la racine :
 
-$$\begin{aligned}5x-15 &= 0 \quad\Longrightarrow\quad 5x \\ &= 15 \quad\Longrightarrow\quad x \\ &= 3\end{aligned}$$
+$$\begin{aligned}
+5x-15 &= 0 \\
+5x &= 15 \\
+x &= \dfrac{15}{5} \\
+x &= 3
+\end{aligned}$$
 
 Le coefficient directeur $5$ est positif, donc $f$ est croissante : négative avant sa racine, positive après.
 
@@ -91,15 +134,21 @@ On considère le nombre $N=\dfrac{10^{6}}{5^{3}}$. On a :
 ---CORR---
 On décompose $10$ en produit de facteurs premiers pour faire apparaître le $5$ du dénominateur :
 
-$$10^{6}=(2\times 5)^{6}=2^{6}\times 5^{6}$$
+$$\begin{aligned}
+10^{6} &= (2\times 5)^{6} \\
+&= 2^{6}\times 5^{6}
+\end{aligned}$$
 
-On simplifie :
+On simplifie. On regroupe ensuite $2^3$ avec $5^3$ pour reformer une puissance de dix :
 
-$$N=\dfrac{2^{6}\times 5^{6}}{5^{3}}=2^{6}\times 5^{6-3}=2^{6}\times 5^{3}$$
-
-On regroupe ensuite $2^3$ avec $5^3$ pour reformer une puissance de dix :
-
-$$\begin{aligned}N &= 2^{3}\times 2^{3}\times 5^{3} \\ &= 8\times(2\times 5)^{3} \\ &= {\color{#4A5D7A}8\times 10^{3}}\end{aligned}$$
+$$\begin{aligned}
+N &= \dfrac{2^{6}\times 5^{6}}{5^{3}} \\
+&= 2^{6}\times 5^{6-3} \\
+&= 2^{6}\times 5^{3} \\
+&= 2^{3}\times 2^{3}\times 5^{3} \\
+&= 8\times(2\times 5)^{3} \\
+&= {\color{#4A5D7A}8\times 10^{3}}
+\end{aligned}$$
 
 On peut vérifier : $\dfrac{1\,000\,000}{125}=8\,000$.
 
@@ -140,13 +189,29 @@ On utilise deux règles : pour un produit de puissances de même base, on additi
 
 Au numérateur :
 
-$$3^{8}\times 3^{-5}=3^{8+(-5)}=3^{3}$$
+$$\begin{aligned}
+3^{8}\times 3^{-5} &= 3^{8+(-5)} \\
+&= 3^{3}
+\end{aligned}$$
 
 Puis le quotient :
 
-$$A=\dfrac{3^{3}}{3^{-1}}=3^{3-(-1)}=3^{3+1}={\color{#4A5D7A}3^{4}}$$
+$$\begin{aligned}
+A &= \dfrac{3^{3}}{3^{-1}} \\
+&= 3^{3-(-1)} \\
+&= 3^{3+1} \\
+&= {\color{#4A5D7A}3^{4}}
+\end{aligned}$$
 
-Attention à la double soustraction : $3-(-1)=3+1=4$. On peut vérifier : $3^4=81$.
+Attention à la double soustraction :
+
+$$\begin{aligned}
+3-(-1) &= 3+1 \\
+&= 4
+\end{aligned}$$
+
+On peut vérifier : $3^4=81$.
+
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
@@ -154,15 +219,30 @@ Déterminer la fonction affine $f$ telle que $f(1)=-1$ et $f(5)=7$.
 ---CORR---
 Une fonction affine s'écrit $f(x)=mx+p$. On calcule d'abord le coefficient directeur :
 
-$$m=\dfrac{f(5)-f(1)}{5-1}=\dfrac{7-(-1)}{4}=\dfrac{8}{4}=2$$
+$$\begin{aligned}
+m &= \dfrac{f(5)-f(1)}{5-1} \\
+&= \dfrac{7-(-1)}{4} \\
+&= \dfrac{8}{4} \\
+&= 2
+\end{aligned}$$
 
 On a donc $f(x)=2x+p$. Pour trouver $p$, on utilise l'une des deux informations, par exemple $f(1)=-1$ :
 
-$$\begin{aligned}2\times 1+p &= -1 \quad\Longrightarrow\quad 2+p \\ &= -1 \quad\Longrightarrow\quad p \\ &= -3\end{aligned}$$
+$$\begin{aligned}
+2\times 1+p &= -1 \\
+2+p &= -1 \\
+p &= -3
+\end{aligned}$$
 
 $$f(x)={\color{#4A5D7A}2x-3}$$
 
-Vérification avec l'autre donnée : $f(5)=2\times 5-3=7$.
+Vérification avec l'autre donnée :
+
+$$\begin{aligned}
+f(5) &= 2\times 5-3 \\
+&= 7
+\end{aligned}$$
+
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
@@ -174,11 +254,18 @@ On sépare les nombres et les puissances de dix.
 
 Pour les nombres :
 
-$$\dfrac{8\times 3}{4}=\dfrac{24}{4}=6$$
+$$\begin{aligned}
+\dfrac{8\times 3}{4} &= \dfrac{24}{4} \\
+&= 6
+\end{aligned}$$
 
 Pour les puissances de dix :
 
-$$\dfrac{10^{7}\times 10^{-9}}{10^{-3}}=\dfrac{10^{-2}}{10^{-3}}=10^{-2-(-3)}=10^{1}$$
+$$\begin{aligned}
+\dfrac{10^{7}\times 10^{-9}}{10^{-3}} &= \dfrac{10^{-2}}{10^{-3}} \\
+&= 10^{-2-(-3)} \\
+&= 10^{1}
+\end{aligned}$$
 
 D'où :
 
@@ -192,7 +279,12 @@ Dresser le tableau de signes de la fonction $f$ définie sur $\mathbb{R}$ par $f
 ---CORR---
 On cherche la racine :
 
-$$\begin{aligned}6x-24 &= 0 \quad\Longrightarrow\quad 6x \\ &= 24 \quad\Longrightarrow\quad x \\ &= 4\end{aligned}$$
+$$\begin{aligned}
+6x-24 &= 0 \\
+6x &= 24 \\
+x &= \dfrac{24}{6} \\
+x &= 4
+\end{aligned}$$
 
 Le coefficient directeur $6$ est positif, donc $f$ est croissante : négative avant sa racine, positive après.
 
@@ -215,15 +307,20 @@ On considère le nombre $N=\dfrac{10^{5}}{2^{3}}$. On a :
 ---CORR---
 On décompose $10$ en produit de facteurs premiers pour faire apparaître le $2$ du dénominateur :
 
-$$10^{5}=(2\times 5)^{5}=2^{5}\times 5^{5}$$
+$$\begin{aligned}
+10^{5} &= (2\times 5)^{5} \\
+&= 2^{5}\times 5^{5}
+\end{aligned}$$
 
-On simplifie :
+On simplifie, puis on écrit le résultat en écriture scientifique :
 
-$$\begin{aligned}N &= \dfrac{2^{5}\times 5^{5}}{2^{3}} \\ &= 2^{5-3}\times 5^{5} \\ &= 4\times 3\,125 \\ &= 12\,500\end{aligned}$$
-
-En écriture scientifique :
-
-$$N={\color{#4A5D7A}1{,}25\times 10^{4}}$$
+$$\begin{aligned}
+N &= \dfrac{2^{5}\times 5^{5}}{2^{3}} \\
+&= 2^{5-3}\times 5^{5} \\
+&= 4\times 3\,125 \\
+&= 12\,500 \\
+&= {\color{#4A5D7A}1{,}25\times 10^{4}}
+\end{aligned}$$
 
 La réponse C est le résultat divisé par mille : l'ordre de grandeur ne colle pas.
 

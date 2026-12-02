@@ -15,11 +15,11 @@ Calculer $F$ lorsque $a=2$, $b=\dfrac{1}{7}$, $c=4$ et $d=\dfrac{3}{5}$.
 ---CORR---
 On remplace $a$, $b$, $c$ et $d$ par les valeurs données :
 
-$\begin{aligned}
+$$\begin{aligned}
 F &= \dfrac{2}{\dfrac{1}{7}} +4 \times \dfrac{3}{5} \\
 &= 14 +\dfrac{12}{5}\\
 &= \boldsymbol{\dfrac{82}{5}}
-\end{aligned}$
+\end{aligned}$$
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="02" >}}
@@ -32,15 +32,14 @@ Lesquelles de ces fonctions sont affines ?
 On cherche si les fonctions $f$ peuvent s'écrire sous la forme $f(x)=mx+p$.
 $\bullet$ En développant, on obtient :
 
-$\begin{aligned}
+$$\begin{aligned}
 f_1(x)&=x^2-(x+3)(x-5)\\
 &=x^2-(x^2-5x+3x-15)\\
 &=x^2-x^2+5x-3x+15\\
 &=2x+15
-\end{aligned}$
+\end{aligned}$$
 
 On retrouve une forme $mx+p$, donc $f_1$ est une fonction affine.
-
 
 $\bullet$ $f_2(x)=5\sqrt{x}+3$
 
@@ -57,10 +56,10 @@ Soit $n$ un entier non nul.
 
 Simplifier $\left(-1\right)^{n+4}$.
 ---CORR---
-$\begin{aligned} \left(-1\right)^{n+4}&=\left(-1\right)^{4} \times \left(-1\right)^{n} \\
+$$\begin{aligned} \left(-1\right)^{n+4}&=\left(-1\right)^{4} \times \left(-1\right)^{n} \\
 &=1\times \left(-1\right)^{n} \\
 &=\boldsymbol{\left(-1\right)^{n}}
-\end{aligned}$
+\end{aligned}$$
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="04" >}}
@@ -102,9 +101,7 @@ Comme cette moyenne vaut $10$ d'après l'énoncé, il faut alors résoudre l'éq
 
 $\dfrac{45 + x}{6} = 10$
 
-
 $45 + x = 10 \times 6$
-
 
 $x = 10 \times 6 - 45$
 
@@ -119,7 +116,14 @@ Combien d'élèves sont inscrits dans ce lycée ?
 En notant $N$ le nombre total d'élèves,
 $25\ $% de $N$ est égal à $160$ élèves.
 
-Puisque $25\ $%$ =\dfrac{25}{100}=\dfrac{1}{4}$, alors $N$ est $4$ fois plus grand que $160$.
+On a :
+
+$$\begin{aligned}
+25\,\% &= \dfrac{25}{100} \\
+&= \dfrac{1}{4}
+\end{aligned}$$
+
+Alors $N$ est $4$ fois plus grand que $160$.
 
 Ainsi, $N=4\times 160$ élèves soit
 $\boldsymbol{640}$ élèves au total.
@@ -230,7 +234,16 @@ Combien d'élèves sont inscrits dans ce lycée ?
 ---CORR---
 En notant $N$ le nombre total d'élèves,
 $4\,\%$ de $N$ est égal à $40$ élèves.<br>
-Puisque $4\,\% =\dfrac{4}{100}=\dfrac{1}{25}$, alors $N$ est $25$ fois plus grand que $40$.<br>
+
+On a :
+
+$$\begin{aligned}
+4\,\% &= \dfrac{4}{100} \\
+&= \dfrac{1}{25}
+\end{aligned}$$
+
+Alors $N$ est $25$ fois plus grand que $40$.<br>
+
 Ainsi,  $N=25\times 40$ élèves soit
 $\boldsymbol{1\,000}$ élèves au total.
 {{< /auto1-exo >}}
