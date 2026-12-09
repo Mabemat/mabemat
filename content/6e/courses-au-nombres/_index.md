@@ -23,7 +23,7 @@ courses:
     has_correction: true
   - num: 7
     date: "2026-12-07"
-    has_correction: false
+    has_correction: true
   - num: 8
     date: "2027-01-04"
     has_correction: false
