@@ -2340,12 +2340,11 @@ function nextQuestion(){
     <div class="clock"><span class="sec" id="sec">${G.T||0}</span><div class="timer"${G.T?'':' style="visibility:hidden"'}><i id="tb"></i></div><span class="cnt" id="cnt">0 / ${present().length} réponses</span></div>
     ${choicesHTML(q)}
     <div class="answered" id="ans"></div>
-    <div class="count" id="cdw"><div class="cq">Question ${G.idx+1} / ${G.qs.length}</div><div class="cn" id="cd">3</div><p class="cl">Cartons baissés</p></div>
   </div><div class="next"><button class="btn sm" id="g-skip">Passer la question</button><button class="btn fill" id="g-stop">Fermer la question</button></div>`;
   math($('#g-stage'));renderAnswered();
   $('#g-stop').onclick=()=>{if(G.phase==='open')closeQuestion();else if(G.phase==='count')G.openAt=performance.now()};
   $('#g-skip').onclick=skipQuestion;
-  G.phase='count';G.openAt=performance.now()+3000;linkSend();
+  G.phase='count';G.openAt=performance.now();linkSend();
 }
 function renderAnswered(){
   const el=$('#ans');if(!el)return;
