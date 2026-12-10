@@ -114,7 +114,16 @@ label.eyebrow{margin-top:16px}
         <label><input type="radio" name="dur" value="45"><span>45 s</span></label>
         <label><input type="radio" name="dur" value="60"><span>60 s</span></label>
         <label><input type="radio" name="dur" value="90"><span>90 s</span></label>
+        <label><input type="radio" name="dur" value="0"><span>Sans limite</span></label>
       </div>
+      <div class="eyebrow" style="margin:16px 0 6px">Précision du chrono</div>
+      <div class="opts" id="s-step">
+        <label><input type="radio" name="step" value="0.1"><span>Au dixième</span></label>
+        <label><input type="radio" name="step" value="1"><span>À la seconde</span></label>
+        <label><input type="radio" name="step" value="3"><span>Par 3 s</span></label>
+        <label><input type="radio" name="step" value="5"><span>Par 5 s</span></label>
+      </div>
+      <p class="small" style="margin:6px 0 0">Les réponses lues dans la même tranche de temps sont ex æquo. Par 3 ou 5 s, un balayage de la classe ne départage pas les élèves au hasard.</p>
       <label class="chk"><input type="checkbox" id="s-shuffle"> Mélanger l'ordre des questions</label>
       <label class="chk"><input type="checkbox" id="s-auto"> Fermer la question dès que tout le monde a répondu</label>
       <label class="chk"><input type="checkbox" id="s-sim"> Simulation sans caméra, pour essayer</label>
@@ -136,7 +145,7 @@ label.eyebrow{margin-top:16px}
   <div class="steps">
     <div><b>1</b>Chaque élève a un numéro de carton dans sa classe. Les mêmes 30 cartons servent à toutes les classes.</div>
     <div><b>2</b>En équipe, un seul carton par équipe : tu choisis au lancement qui est avec qui.</div>
-    <div><b>3</b>On tourne le carton pour mettre la lettre choisie en haut, puis on le lève face à la caméra.</div>
+    <div><b>3</b>On tourne le carton pour mettre la lettre choisie en haut et on le lève. Une fois lu, il peut être baissé : la réponse est gardée.</div>
     <div><b>4</b>Bonne réponse : de 1000 points (immédiate) à 500 points (à la dernière seconde).</div>
   </div>
   <div class="foot">
@@ -346,6 +355,7 @@ table.full .num{text-align:right;white-space:nowrap}
 .tile i{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;color:#fff;font:italic 400 15px var(--font-serif);border:1px solid var(--rule)}
 .tile.on{background:color-mix(in oklab,var(--accent) 9%,var(--paper))}
 .tile.on b{color:var(--accent)}
+.tile.live i{box-shadow:0 0 0 3px color-mix(in oklab,var(--accent) 35%,transparent)}
 .tile.off span{text-decoration:line-through;color:var(--ink-4)}
 #lob-c{width:100%;height:auto;display:block;border-radius:12px;background:#000}
 .note{font-size:14.5px;color:var(--ink-2);border-left:2px solid var(--rule);padding:4px 0 4px 14px;margin-top:14px}
@@ -381,6 +391,7 @@ table.full .num{text-align:right;white-space:nowrap}
 .sc-bot{padding:12px 16px 16px;background:var(--paper);color:var(--ink);border-top:1px solid var(--rule)}
 .sc-bot .big{font:italic 300 30px/1.1 var(--font-serif)}
 .sc-bot .big em{color:var(--accent)}
+.sc-act{display:flex;gap:8px;margin-top:10px}.sc-act .btn{flex:1;min-height:52px;font-size:16px}
 .sc-start{flex:1;display:grid;place-items:center;text-align:center;padding:24px;background:var(--paper);color:var(--ink)}
 .sc-start h1{font-weight:300;font-size:44px;margin-bottom:12px}
 </style>
@@ -388,7 +399,7 @@ table.full .num{text-align:right;white-space:nowrap}
   <div class="sc-top"><span class="dot" id="sc-dot"></span><span class="t" id="sc-t">Connexion à l'ordinateur...</span><span class="eyebrow" id="sc-fps"></span></div>
   <div class="sc-start" id="sc-start"><div><div class="eyebrow">MaBémat · scanner</div><h1>Cartons <em>réponses</em></h1><p class="small" style="max-width:320px;margin:0 auto 20px">Le téléphone lit les cartons et envoie les réponses à l'ordinateur. Garde cette page ouverte pendant toute la partie.</p><button class="btn fill" id="sc-go">Démarrer la caméra</button></div></div>
   <canvas id="sc-c" width="720" height="1280" hidden></canvas>
-  <div class="sc-bot"><div class="eyebrow" id="sc-step">En attente</div><div class="big" id="sc-big">Vise la classe</div><div class="small" id="sc-tip" style="margin-top:4px">Tiens le téléphone en hauteur, balaie lentement les rangs.</div></div>
+  <div class="sc-bot"><div class="eyebrow" id="sc-step">En attente</div><div class="big" id="sc-big">Vise la classe</div><div class="small" id="sc-tip" style="margin-top:4px">Tiens le téléphone en hauteur, balaie lentement les rangs.</div><div class="sc-act"><button class="btn" id="sc-skip" hidden>Passer</button><button class="btn fill" id="sc-next" hidden></button></div></div>
 </section>
 
 <div id="pv" hidden><canvas id="pv-c" width="340" height="191"></canvas><div class="st" id="pv-st"></div></div>
@@ -1607,6 +1618,10 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const uid=()=>Math.random().toString(36).slice(2,10);
 const fmtS=t=>t.toFixed(1).replace('.',',')+' s';
+const quant=(t,st)=>st>=1?Math.floor(t/st+1e-9)*st:Math.round(t*10)/10;
+const fmtT=(t,st)=>st>=1?(st===1?'':'de ')+t+(st===1?' s':' à '+(t+st)+' s'):fmtS(t);
+function tieRanks(arr,key){const r=[];arr.forEach((p,i)=>{r[i]=i&&key(p)===key(arr[i-1])?r[i-1]:i+1});return r}
+const pkey=p=>p.score+'|'+p.tOk.toFixed(2);
 const fmtN=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,' ');
 const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 const radio=(name,v)=>{const e=document.querySelector(`input[name="${name}"][value="${v}"]`);if(e)e.checked=true};
@@ -1651,7 +1666,7 @@ const SAMPLE=`# Exemple : quelques automatismes
 const DEF={
   classes:[{id:'test',name:'Classe test',level:'2nde',students:['Alice','Bilal','Chloé','Dylan','Emma','Farah','Gabin','Hugo','Inès','Jade','Kenzo','Léa','Malik','Nina','Oscar','Paul','Rose','Sacha','Tom','Yanis'],teams:{}}],
   quizzes:[{id:'ex',title:'Automatismes (exemple)',src:SAMPLE}],history:[],
-  settings:{duration:20,team:1,src:'phone',res:1080,orient:0,camId:'',shuffle:false,auto:true,sim:false,lastClass:'test',lastQuiz:'ex',cardsN:30,cardsSize:2}};
+  settings:{duration:20,team:1,src:'phone',step:3,res:1080,orient:0,camId:'',shuffle:false,auto:true,sim:false,lastClass:'test',lastQuiz:'ex',cardsN:30,cardsSize:2}};
 let S=null;
 try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
 if(!S||!Array.isArray(S.classes))S=JSON.parse(JSON.stringify(DEF));
@@ -1708,7 +1723,7 @@ function home(){
   $('#s-class').value=S.classes.some(c=>c.id===st.lastClass)?st.lastClass:'';
   $('#s-quiz').innerHTML=S.quizzes.map(q=>`<option value="${esc(q.id)}">${esc(q.title)} · ${parseQuiz(q.src).length} questions</option>`).join('');
   if(S.quizzes.some(q=>q.id===st.lastQuiz))$('#s-quiz').value=st.lastQuiz;
-  radio('team',st.team);radio('dur',st.duration);radio('src',st.src);
+  radio('team',st.team);radio('dur',st.duration);radio('src',st.src);radio('step',st.step);
   $('#s-shuffle').checked=st.shuffle;$('#s-auto').checked=st.auto;$('#s-sim').checked=st.sim;
   const cl=S.classes.find(c=>c.id===$('#s-class').value);setAccent(cl&&cl.level);
   $('#s-team').style.opacity=cl?1:.4;
@@ -1720,7 +1735,7 @@ const activeIdx=c=>c.students.map((n,i)=>n&&n!=='-'?i:-1).filter(i=>i>=0);
 function readSettings(){
   const st=S.settings;
   st.lastClass=$('#s-class').value;st.lastQuiz=$('#s-quiz').value;
-  st.team=radioVal('team')||1;{const e=document.querySelector('input[name="src"]:checked');st.src=e?e.value:'phone'}st.duration=radioVal('dur')||20;
+  st.team=radioVal('team')||1;{const e=document.querySelector('input[name="src"]:checked');st.src=e?e.value:'phone'}{const e=document.querySelector('input[name="dur"]:checked');st.duration=e?+e.value:20}{const e=document.querySelector('input[name="step"]:checked');st.step=e?+e.value:3}
   st.shuffle=$('#s-shuffle').checked;st.auto=$('#s-auto').checked;st.sim=$('#s-sim').checked;
   save();
 }
@@ -2031,7 +2046,7 @@ function linkStart(){
   p.on('open',pid=>{Link.id=pid;Link.tries=0;refreshLink()});
   p.on('connection',c=>{
     c.on('open',()=>{if(Link.conn&&Link.conn!==c){try{Link.conn.close()}catch(e){}}Link.conn=c;Link.state='on';refreshLink();linkSend()});
-    c.on('data',d=>{if(d&&d.t==='d'&&Link.conn===c)ingest(d.l.map(x=>({card:x[0],raw:x[1]})),performance.now())});
+    c.on('data',d=>{if(!d||Link.conn!==c)return;if(d.t==='d')ingest(d.l.map(x=>({card:x[0],raw:x[1]})),performance.now());else if(d.t==='cmd'&&G){if(d.a==='skip')skipQuestion();else if(d.a==='next'&&d.phase===G.phase)primaryAction()}});
     c.on('close',()=>{if(Link.conn===c){Link.conn=null;Link.state='wait';refreshLink()}});
     c.on('error',()=>{});
   });
@@ -2055,7 +2070,7 @@ function linkPanel(){
 function refreshLink(){const el=$('#lk');if(el)el.innerHTML=linkPanel()}
 function linkSend(){
   if(!Link.conn||!Link.conn.open)return;
-  try{Link.conn.send(G?{t:'s',title:G.quizTitle,cls:G.className,lvl:G.cls?G.cls.level:'',phase:G.phase,idx:G.idx,n:G.qs.length,ans:[...G.ans.keys()],tot:present().length}:{t:'s',phase:'idle'})}catch(e){}
+  try{Link.conn.send(G?{t:'s',title:G.quizTitle,cls:G.className,lvl:G.cls?G.cls.level:'',phase:G.phase,test:G.test,idx:G.idx,n:G.qs.length,ans:[...G.ans.keys()],tot:present().length}:{t:'s',phase:'idle'})}catch(e){}
 }
 
 /* ---------- liaison téléphone : côté téléphone ---------- */
@@ -2068,6 +2083,8 @@ function scanMode(){
     $('#sc-start').hidden=true;$('#sc-c').hidden=false;wake();
   };
   scanConnect();
+  const cmd=a=>{if(SC.conn&&SC.conn.open)try{SC.conn.send({t:'cmd',a,phase:SC.phase})}catch(e){}};
+  $('#sc-next').onclick=()=>cmd('next');$('#sc-skip').onclick=()=>cmd('skip');
 }
 let WL=null;
 async function wake(){try{WL=await navigator.wakeLock.request('screen')}catch(e){}}
@@ -2100,6 +2117,8 @@ function scanState(d){
   const M={idle:['En attente','Aucune partie ouverte'],lobby:['Avant de commencer','Levez vos <em>cartons</em>'],count:[q,'Cartons <em>baissés</em>'],
     open:[q+' · chrono en cours',`<em>${SC.ans.size}</em> / ${d.tot} réponses`],closed:[q+' · terminée','Correction'],board:[q+' · terminée','Classement'],final:['Partie terminée','Bravo à <em>tous</em>']}[d.phase]||['',''];
   $('#sc-step').textContent=M[0];$('#sc-big').innerHTML=M[1];
+  const lab={lobby:d.test?'':'Commencer',count:'Ouvrir tout de suite',open:'Fermer la question',closed:'Classement',board:d.idx>=d.n-1?'Résultats finaux':'Question suivante'}[d.phase]||'';
+  $('#sc-next').hidden=!lab;$('#sc-next').textContent=lab;$('#sc-skip').hidden=!(d.phase==='open'||d.phase==='count');
   $('#sc-tip').textContent=d.phase==='open'?'Balaie lentement les rangs. Un carton déjà lu est entouré de vert.':d.phase==='lobby'?'Vérifie que chaque carton s\'allume sur l\'écran projeté.':'';
 }
 function scanSend(list){
@@ -2125,7 +2144,7 @@ async function newGame(test,teams){
   if(st.shuffle)qs=shuffle(qs);
   const size=teams&&cl?st.team:1;
   G={test,sim:st.sim&&!test,cls:cl,size,className:cl?cl.name:'Sans liste',quizTitle:test?'Test de la caméra':qz.title,qs,idx:-1,phase:'lobby',
-     players:new Map(),ans:new Map(),blocked:new Set(),openAt:0,T:st.duration,simPlan:[],calib:false,startedAt:today()};
+     players:new Map(),ans:new Map(),blocked:new Set(),openAt:0,lobbyAt:performance.now(),step:+st.step||3,T:st.duration,simPlan:[],calib:false,startedAt:today()};
   if(cl&&teams)teams.forEach((t,i)=>{const m=t.map(j=>cl.students[j]);G.players.set(i+1,newPlayer(i+1,m.join(' & '),m))});
   else if(cl)cl.students.forEach((n,i)=>{if(n!=='-')G.players.set(i+1,newPlayer(i+1,n))});
   else if(G.sim)for(let i=1;i<=24;i++)G.players.set(i,newPlayer(i,'Carton '+i));
@@ -2156,14 +2175,15 @@ function gameDetect(list){
   const q=G.qs[G.idx];
   for(const m of list){
     if(G.blocked.has(m.card))continue;
-    const s=seen.get(m.card);if(!s||s.n<2)continue;
+    const s=seen.get(m.card);if(!s||s.n<3||s.last-s.since<300)continue;
     commit(m.card,letterOf(s.raw),s.since,q);
   }
 }
 function commit(card,L,since,q){
   const p=ensurePlayer(card);if(!p||p.absent)return;
   if(LET.indexOf(L)>=q.choices.length)return;
-  const t=Math.max(0,(since-G.openAt)/1000);if(t>G.T)return;
+  const t0=Math.max(0,(since-G.openAt)/1000);if(G.T&&t0>G.T)return;
+  const t=quant(t0,G.step);
   const prev=G.ans.get(card);if(prev&&prev.L===L)return;
   G.ans.set(card,{L,t});
   const el=document.querySelector(`#ans [data-c="${card}"]`);
@@ -2186,9 +2206,9 @@ function tick(){
     if(now>=G.openAt)openQuestion();
   }
   if(G.phase==='open'){
-    const left=Math.max(0,G.T-(now-G.openAt)/1000);
-    $('#tb').style.transform=`scaleX(${left/G.T})`;
-    $('#sec').textContent=Math.ceil(left);$('#sec').classList.toggle('low',left<=5);
+    const el=(now-G.openAt)/1000,left=G.T?Math.max(0,G.T-el):1;
+    if(G.T){$('#tb').style.transform=`scaleX(${left/G.T})`;$('#sec').textContent=Math.ceil(left);$('#sec').classList.toggle('low',left<=5)}
+    else $('#sec').textContent=Math.floor(el);
     for(const c of G.blocked){const s=seen.get(c);if(!s||now-s.last>700){G.blocked.delete(c);const e=document.querySelector(`#ans [data-c="${c}"]`);if(e)e.classList.remove('blk')}}
     if(G.sim)for(const a of G.simPlan)if(!a.done&&now>=a.at){a.done=true;commit(a.card,a.L,a.at,G.qs[G.idx])}
     if(left<=0||(G.autoAt&&now>=G.autoAt))closeQuestion();
@@ -2203,7 +2223,7 @@ function renderLobby(){
   <h2 class="btitle" style="text-align:left;margin-top:4px">${G.test?'Test de la <em>caméra</em>':'Levez vos <em>cartons</em>'}</h2>
   <div class="lobby">
     <div><div class="tiles" id="tiles"></div>
-      <p class="small" style="margin-top:12px">${G.sim?'Simulation : les réponses seront tirées au hasard.':'Chaque carton levé allume sa ligne, avec la lettre lue. Une ligne reste éteinte : rapprocher le carton ou le tenir plus droit.'}${G.cls&&!G.test?' Clique sur un nom pour le marquer absent.':''}</p></div>
+      <p class="small" style="margin-top:12px">${G.sim?'Simulation : les réponses seront tirées au hasard.':'Chaque carton lu allume sa ligne et la garde allumée, avec la dernière lettre lue (cerclée tant que le carton est devant la caméra). Une ligne reste éteinte : rapprocher le carton ou le tenir plus droit.'}${G.cls&&!G.test?' Clique sur un nom pour le marquer absent.':''}</p></div>
     <div>
       ${G.sim?'':`${G.phone?'<div id="lk"></div>':'<canvas id="lob-c" width="500" height="281"></canvas><label class="eyebrow" for="lob-sel">Caméra</label><select id="lob-sel"><option>Caméra par défaut</option></select>'}
       <div class="note">${G.calib?'<b>Calibrage.</b> Montre un seul carton, la lettre A en haut, face à la caméra.':'Les lettres lues ne sont pas les bonnes ? Calibre une fois : un carton, A en haut.'}
@@ -2233,8 +2253,8 @@ function updateLobbyTiles(full){
   if(full||t.children.length!==ps.length)
     t.innerHTML=ps.map(p=>`<div class="tile${p.absent?' off':''}" data-c="${p.card}"><b>${p.card}</b><span title="${esc(pname(p))}">${esc(pname(p))}</span><i></i></div>`).join('')||'<p class="small">Aucun carton vu pour l\'instant.</p>';
   for(const el of t.children){
-    const c=+el.dataset.c;if(!c)continue;const s=seen.get(c),on=G.sim||(s&&now-s.last<900);
-    el.classList.toggle('on',!!on);
+    const c=+el.dataset.c;if(!c)continue;const s=seen.get(c),on=G.sim||(s&&s.last>=G.lobbyAt),live=s&&now-s.last<900;
+    el.classList.toggle('on',!!on);el.classList.toggle('live',!!live);
     const i=el.querySelector('i'),L=s&&on&&!G.sim?letterOf(s.raw):'';
     i.textContent=L;i.style.background=L?`var(--${L})`:'transparent';i.style.borderColor=L?'transparent':'';
   }
@@ -2252,17 +2272,18 @@ function nextQuestion(){
   G.idx++;
   if(G.idx>=G.qs.length){finishGame();return}
   const q=G.qs[G.idx];
-  G.T=q.time||S.settings.duration;G.ans=new Map();G.autoAt=0;G.lastLeft=null;
+  G.T=q.time||S.settings.duration||0;G.ans=new Map();G.autoAt=0;G.lastLeft=null;
   $('#g-step').textContent=G.className+(G.size>1?' · par '+G.size:'')+' · question '+(G.idx+1)+' / '+G.qs.length;
   $('#g-stage').innerHTML=`<div class="stageWrap">
     <div class="qtext">${esc(q.q)}</div>
-    <div class="clock"><span class="sec" id="sec">${G.T}</span><div class="timer"><i id="tb"></i></div><span class="cnt" id="cnt">0 / ${present().length} réponses</span></div>
+    <div class="clock"><span class="sec" id="sec">${G.T||0}</span><div class="timer"${G.T?'':' style="visibility:hidden"'}><i id="tb"></i></div><span class="cnt" id="cnt">0 / ${present().length} réponses</span></div>
     ${choicesHTML(q)}
     <div class="answered" id="ans"></div>
     <div class="count" id="cdw"><div id="cd">3</div><p>Cartons baissés</p></div>
-  </div><div class="next"><button class="btn sm" id="g-stop">Arrêter le chrono</button></div>`;
+  </div><div class="next"><button class="btn sm" id="g-skip">Passer la question</button><button class="btn fill" id="g-stop">Fermer la question</button></div>`;
   math($('#g-stage'));renderAnswered();
   $('#g-stop').onclick=()=>{if(G.phase==='open')closeQuestion();else if(G.phase==='count')G.openAt=performance.now()};
+  $('#g-skip').onclick=skipQuestion;
   G.phase='count';G.openAt=performance.now()+3000;linkSend();
 }
 function renderAnswered(){
@@ -2278,20 +2299,20 @@ function openQuestion(){
     const q=G.qs[G.idx],wrong=[...Array(q.choices.length).keys()].filter(x=>!q.correct.includes(x));
     G.simPlan=present().filter(()=>Math.random()<.92).map(p=>{
       const good=Math.random()<.68||!wrong.length,j=good?q.correct[0]:wrong[Math.floor(Math.random()*wrong.length)];
-      return{card:p.card,L:LET[j],at:now+(1.2+Math.random()*Math.random()*G.T*.85)*1000,done:false};
+      return{card:p.card,L:LET[j],at:now+(1.2+Math.random()*Math.random()*(G.T||20)*.85)*1000,done:false};
     });
   }
 }
 function closeQuestion(){
   if(G.phase!=='open')return;
   G.phase='closed';chime();
-  const q=G.qs[G.idx];ranked().forEach((p,i)=>p.prevRank=i+1);
+  const q=G.qs[G.idx];{const rr=ranked(),tr=tieRanks(rr,pkey);rr.forEach((p,i)=>p.prevRank=tr[i])}
   const count=q.choices.map(()=>0);let total=0;
   for(const p of G.players.values()){
     const a=p.absent?null:G.ans.get(p.card);let rec={L:'',t:0,pts:0,ok:false};
     if(a){
       const j=LET.indexOf(a.L);count[j]++;total++;
-      const ok=q.correct.includes(j),pts=ok?Math.round(1000-500*Math.min(a.t,G.T)/G.T):0;
+      const ok=q.correct.includes(j),ref=G.T||60,pts=ok?Math.round(1000-500*Math.min(a.t,ref)/ref):0;
       rec={L:a.L,t:a.t,pts,ok};
       if(ok){p.score+=pts;p.ok++;p.tOk+=a.t}
     }
@@ -2299,14 +2320,27 @@ function closeQuestion(){
   }
   renderResults(q,{count,total});linkSend();
 }
+function skipQuestion(){
+  if(!G||(G.phase!=='open'&&G.phase!=='count'))return;
+  for(const p of G.players.values())p.hist[G.idx]={L:'',t:0,pts:0,ok:false,neut:true};
+  G.phase='skipped';nextQuestion();
+}
+function primaryAction(){
+  if(!G)return;
+  if(G.phase==='open')closeQuestion();
+  else if(G.phase==='count')G.openAt=performance.now();
+  else if(G.phase==='closed')renderBoard();
+  else if(G.phase==='board')nextQuestion();
+  else if(G.phase==='lobby'&&!G.test)nextQuestion();
+}
 function renderResults(q,res){
   const good=present().filter(p=>p.hist[G.idx]&&p.hist[G.idx].ok).sort((a,b)=>a.hist[G.idx].t-b.hist[G.idx].t);
   const avg=good.length?good.reduce((s,p)=>s+p.hist[G.idx].t,0)/good.length:0,miss=present().length-res.total;
   $('#g-stage').innerHTML=`<div class="qtext" style="font-size:clamp(24px,2.9vw,44px)">${esc(q.q)}</div>
   <div class="res">${choicesHTML(q,res)}
     <div class="fast"><div class="eyebrow">Question ${G.idx+1}</div><h3>Les plus <em>rapides</em></h3>
-      <div class="stat">${good.length} juste${good.length>1?'s':''} sur ${res.total} réponse${res.total>1?'s':''}${miss?' · '+miss+' sans réponse':''}${good.length?' · moyenne '+fmtS(avg):''}</div>
-      ${good.slice(0,5).map((p,i)=>`<div class="fr"><span class="r">${i+1}</span><span class="n">${esc(p.name)}</span><span class="t">${fmtS(p.hist[G.idx].t)}</span><span class="p">+${p.hist[G.idx].pts}</span></div>`).join('')||'<p class="small">Personne n\'a trouvé cette fois.</p>'}
+      <div class="stat">${good.length} juste${good.length>1?'s':''} sur ${res.total} réponse${res.total>1?'s':''}${miss?' · '+miss+' sans réponse':''}${good.length?' · moyenne '+fmtS(avg):''}${G.step>=1?' · temps par tranches de '+G.step+' s':''}</div>
+      ${(gr=>good.slice(0,Math.max(5,gr.filter(x=>x<=5).length)).map((p,i)=>`<div class="fr"><span class="r">${gr[i]}</span><span class="n">${esc(p.name)}</span><span class="t">${fmtT(p.hist[G.idx].t,G.step)}</span><span class="p">+${p.hist[G.idx].pts}</span></div>`).join(''))(tieRanks(good,p=>p.hist[G.idx].t))||'<p class="small">Personne n\'a trouvé cette fois.</p>'}
     </div></div>
   <div class="next"><button class="btn sm" id="g-neut">Neutraliser la question</button><button class="btn fill" id="g-board">Classement</button></div>`;
   math($('#g-stage'));
@@ -2320,11 +2354,11 @@ function renderResults(q,res){
 }
 function renderBoard(){
   G.phase='board';
-  const r=ranked(),last=G.idx>=G.qs.length-1;
+  const r=ranked(),tr=tieRanks(r,pkey),last=G.idx>=G.qs.length-1;
   $('#g-stage').innerHTML=`<div class="eyebrow" style="text-align:center">Après ${G.idx+1} question${G.idx?'s':''} sur ${G.qs.length}</div><h2 class="btitle">Le <em>classement</em></h2>
-  <div class="board">${r.slice(0,10).map((p,i)=>{
-    const d=p.prevRank?p.prevRank-(i+1):0,h=p.hist[G.idx]||{};
-    return `<div class="br" style="animation-delay:${(9-i)*.06}s"><span class="rk">${i+1}</span><span class="n">${esc(p.members.length>1?'Carton '+p.card:p.name)}${p.members.length>1?`<small>${esc(pname(p))}</small>`:''}</span>
+  <div class="board">${r.slice(0,Math.max(10,tr.filter(x=>x<=10).length)).map((p,i)=>{
+    const d=p.prevRank?p.prevRank-tr[i]:0,h=p.hist[G.idx]||{};
+    return `<div class="br" style="animation-delay:${(9-i)*.06}s"><span class="rk">${tr[i]}</span><span class="n">${esc(p.members.length>1?'Carton '+p.card:p.name)}${p.members.length>1?`<small>${esc(pname(p))}</small>`:''}</span>
       <span class="mv ${d>0?'up':d<0?'dn':'eq'}">${d>0?'▲ '+d:d<0?'▼ '+(-d):'='}</span><span class="add">${h.pts?'+'+h.pts:''}</span><span class="sc">${fmtN(p.score)}</span></div>`;
   }).join('')}</div>
   <div class="next"><button class="btn fill" id="g-next">${last?'Résultats finaux':'Question suivante'}</button></div>`;
@@ -2339,12 +2373,12 @@ function finishGame(){
   renderFinal(h,false);linkSend();
 }
 function renderFinal(h,fromHist){
-  const r=h.players.slice().sort(rankCmp),n=h.questions.length,team=(h.size||1)>1;
+  const r=h.players.slice().sort(rankCmp),tr=tieRanks(r,pkey),n=h.questions.length,team=(h.size||1)>1;
   const lbl=p=>team?'Carton '+p.card:p.name;
   $('#g-stage').innerHTML=`<div class="eyebrow" style="text-align:center">${esc(h.className)} · ${esc(h.date)}</div><h2 class="btitle">${fromHist?esc(h.quizTitle):'Bravo à <em>tous</em>'}</h2>
-  <div class="podium">${r.slice(0,3).map((p,i)=>`<div class="pd p${i+1}"><div class="rk">${i+1}</div><div class="nm">${esc(lbl(p))}</div>${team?`<div class="who">${esc((p.members||[]).join(', '))}</div>`:''}<div class="pt">${fmtN(p.score)} pts · ${p.ok}/${n}</div></div>`).join('')}</div>
+  <div class="podium">${r.slice(0,3).map((p,i)=>`<div class="pd p${i+1}"><div class="rk">${tr[i]}</div><div class="nm">${esc(lbl(p))}</div>${team?`<div class="who">${esc((p.members||[]).join(', '))}</div>`:''}<div class="pt">${fmtN(p.score)} pts · ${p.ok}/${n}</div></div>`).join('')}</div>
   <table class="full"><thead><tr><th>Rang</th><th>${team?'Équipe':'Élève'}</th><th class="num">Points</th><th class="num">Justes</th><th class="num">Temps moyen</th></tr></thead>
-  <tbody>${r.map((p,i)=>`<tr><td>${i+1}</td><td>${esc(team?(p.members||[]).join(', '):p.name)} <span class="small">· carton ${p.card}</span></td><td class="num">${fmtN(p.score)}</td><td class="num">${p.ok} / ${n}</td><td class="num">${p.ok?fmtS(p.tOk/p.ok):'-'}</td></tr>`).join('')}</tbody></table>
+  <tbody>${r.map((p,i)=>`<tr><td>${tr[i]}${tr[i]===tr[i-1]||tr[i]===tr[i+1]?' <span class="small">ex æquo</span>':''}</td><td>${esc(team?(p.members||[]).join(', '):p.name)} <span class="small">· carton ${p.card}</span></td><td class="num">${fmtN(p.score)}</td><td class="num">${p.ok} / ${n}</td><td class="num">${p.ok?fmtS(p.tOk/p.ok):'-'}</td></tr>`).join('')}</tbody></table>
   <div class="next"><button class="btn" id="f-csv">Exporter en CSV</button><button class="btn fill" id="f-home">Accueil</button></div>`;
   $('#f-csv').onclick=()=>exportCSV(h);
   $('#f-home').onclick=()=>{G=null;linkSend();camStop();if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});home()};
@@ -2363,6 +2397,7 @@ document.addEventListener('keydown',e=>{
     if(b){e.preventDefault();b.click()}
   }
   if(e.key==='Escape'&&G.phase==='open'){e.preventDefault();closeQuestion()}
+  if((e.key==='p'||e.key==='P')&&(G.phase==='open'||G.phase==='count')){e.preventDefault();skipQuestion()}
 });
 
 if(SCAN)scanMode();else home();
