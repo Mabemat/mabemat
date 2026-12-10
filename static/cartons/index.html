@@ -154,7 +154,7 @@ label.eyebrow{margin-top:16px}
   <div class="foot">
     <span class="small">Quiz, classes et équipes sont gardés dans ce navigateur, sur cet ordinateur. Une sauvegarde de temps en temps évite les mauvaises surprises.</span>
     <button class="btn sm" id="b-export">Sauvegarder (.json)</button>
-    <button class="btn sm" id="b-import">Restaurer</button>
+    <button class="btn sm" id="b-import">Restaurer ou importer des classes</button>
     <input type="file" id="f-import" accept=".json,application/json" hidden>
   </div>
 </section>
@@ -1834,6 +1834,16 @@ $('#f-import').onchange=async e=>{
   const f=e.target.files[0];e.target.value='';if(!f)return;
   try{
     const d=JSON.parse(await f.text());
+    if(d&&d.type==='cartons-classes'&&Array.isArray(d.classes)){
+      let add=0,upd=0;
+      for(const c of d.classes){
+        if(!c||!c.name||!Array.isArray(c.students))continue;
+        const students=c.students.map(s=>String(s).trim()||'-').slice(0,40),ex=S.classes.find(x=>x.name===c.name);
+        if(ex){if(!await ask('La classe « '+c.name+' » existe déjà. Remplacer sa liste d\'élèves par celle du fichier ?'))continue;cleanTeams(ex,students);ex.students=students;ex.level=c.level||ex.level;upd++}
+        else{S.classes.push({id:uid(),name:String(c.name),level:c.level||guessLevel(c.name),students,teams:{}});add++}
+      }
+      save();home();info(add+' classe'+(add>1?'s':'')+' ajoutée'+(add>1?'s':'')+(upd?', '+upd+' mise'+(upd>1?'s':'')+' à jour':'')+'.');return;
+    }
     if(!Array.isArray(d.classes)||!Array.isArray(d.quizzes))throw 0;
     if(!await ask('Remplacer les quiz, classes, équipes et l\'historique actuels par ceux de la sauvegarde ?'))return;
     S=d;S.settings=Object.assign({},DEF.settings,d.settings||{});S.history=d.history||[];S.classes.forEach(c=>{c.teams=c.teams||{}});save();home();
