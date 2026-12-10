@@ -1815,7 +1815,7 @@ function home(){
   else if(qlist.length){st.lastQuiz=qlist[0].id;$('#s-quiz').value=st.lastQuiz}
   $('#s-quiz').previousElementSibling.textContent=cl0&&cl0.level&&qlist!==S.quizzes?'Quiz · niveau '+cl0.level:'Quiz';
   {const sq=S.quizzes.find(q=>q.id===st.lastQuiz),ex=sq&&EXCL[sq.id]||[],m=sq&&qinfo(sq);
-   $('#s-qinfo').innerHTML=sq?`${m.kept} question${m.kept>1?'s':''}${ex.length?` (${ex.length} exclue${ex.length>1?'s':''} pour cette séance)`:''} · ≈ ${m.min} min${m.last?' · joué le '+dmy(m.last)+' avec '+esc(m.cl.name):''} · <button class="lnk" id="s-prev">Aperçu</button>`:'';
+   $('#s-qinfo').innerHTML=sq?`${m.kept} question${m.kept>1?'s':''}${ex.length?` (${ex.length} exclue${ex.length>1?'s':''} pour cette séance)`:''}${m.last?' · joué le '+dmy(m.last)+' avec '+esc(m.cl.name):''} · <button class="lnk" id="s-prev">Aperçu</button>`:'';
    const b=$('#s-prev');if(b)b.onclick=()=>previewView(sq.id)}
   radio('team',st.team);radio('dur',st.duration);radio('src',st.src);radio('step',st.step);
   $('#s-shuffle').checked=st.shuffle;$('#s-auto').checked=st.auto;$('#s-sim').checked=st.sim;
@@ -1860,7 +1860,7 @@ function renderQuizList(){
   const list=inLvl.filter(q=>(QF.cat==='*'||qcat(q)===QF.cat)&&words.every(w=>norm(q.title+' '+q.src).includes(w)));
   $('#l-quiz').innerHTML=list.map(q=>{const m=qinfo(q),sel=q.id===S.settings.lastQuiz;
     return `<li class="qrow${sel?' sel':''}" style="--lc:${LVL[q.level]||'var(--ink-4)'}"><span class="num">${esc(q.level||'·')}</span><span><span class="nm">${esc(q.title)}</span>
-    <span class="meta">${CATS[qcat(q)]} · ${m.kept<m.n?m.kept+'/'+m.n:m.n} questions · ≈ ${m.min} min${m.fig?' · <span class="figtag">figures</span>':''}</span>
+    <span class="meta">${CATS[qcat(q)]} · ${m.kept<m.n?m.kept+'/'+m.n:m.n} questions${m.fig?' · <span class="figtag">figures</span>':''}</span>
     ${m.cl?`<span class="meta last">${m.last?'Joué le '+dmy(m.last)+' avec '+esc(m.cl.name):'Jamais joué avec '+esc(m.cl.name)}</span>`:''}</span>
     <span class="b"><button class="btn sm fill" data-pq="${esc(q.id)}">${sel?'Sélectionné':'Jouer'}</button><button class="btn sm" data-vq="${esc(q.id)}">Aperçu</button><button class="btn sm ghost" data-eq="${esc(q.id)}">Modifier</button></span></li>`}).join('')||`<li class="small">${S.quizzes.length?'Aucun quiz ne correspond.':'Aucun quiz'}</li>`;
 }
@@ -1938,7 +1938,7 @@ function previewView(id){
 }
 function pvInfo(){
   const q=S.quizzes.find(x=>x.id===PVID);if(!q)return;const m=qinfo(q),ex=EXCL[PVID]||[];
-  $('#p-info').textContent=`${m.kept} question${m.kept>1?'s':''} sur ${m.n} pour cette séance · ≈ ${m.min} min avec ${S.settings.duration||30} s par question. Décoche une question pour la retirer de la prochaine partie, sans modifier le quiz.`+(ex.length?' Les questions retirées restent retirées jusqu\'au rechargement de la page.':'');
+  $('#p-info').textContent=`${m.kept} question${m.kept>1?'s':''} sur ${m.n} pour cette séance. Décoche une question pour la retirer de la prochaine partie, sans modifier le quiz.`+(ex.length?' Les questions retirées restent retirées jusqu\'au rechargement de la page.':'');
   $('#p-play').disabled=!m.kept;
 }
 $('#p-list').addEventListener('change',e=>{
