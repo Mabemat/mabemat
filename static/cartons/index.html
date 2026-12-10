@@ -380,6 +380,9 @@ table.full .num{text-align:right;white-space:nowrap}
 .note{font-size:14.5px;color:var(--ink-2);border-left:2px solid var(--rule);padding:4px 0 4px 14px;margin-top:14px}
 .note.warn{border-color:var(--A)}
 /* liste des quiz */
+.idx li.qrow{grid-template-columns:minmax(44px,auto) minmax(0,1fr);row-gap:8px}
+.idx li.qrow .b{grid-column:2;justify-content:flex-start}
+.idx li.qrow .nm{overflow-wrap:normal;word-break:normal;hyphens:manual}
 .qrow.sel{background:color-mix(in oklab,var(--accent) 7%,var(--paper))}
 .idx .meta.last{text-transform:none;letter-spacing:0;font-family:var(--font-sans);font-size:12.5px;color:var(--ink-3)}
 .figtag{border:1px solid var(--rule);border-radius:999px;padding:0 6px}
@@ -1859,7 +1862,7 @@ function renderQuizList(){
     return `<li class="qrow${sel?' sel':''}" style="--lc:${LVL[q.level]||'var(--ink-4)'}"><span class="num">${esc(q.level||'·')}</span><span><span class="nm">${esc(q.title)}</span>
     <span class="meta">${CATS[qcat(q)]} · ${m.kept<m.n?m.kept+'/'+m.n:m.n} questions · ≈ ${m.min} min${m.fig?' · <span class="figtag">figures</span>':''}</span>
     ${m.cl?`<span class="meta last">${m.last?'Joué le '+dmy(m.last)+' avec '+esc(m.cl.name):'Jamais joué avec '+esc(m.cl.name)}</span>`:''}</span>
-    <span class="b"><button class="btn sm fill" data-pq="${esc(q.id)}">${sel?'Sélectionné':'Jouer'}</button><button class="btn sm" data-vq="${esc(q.id)}">Aperçu</button><button class="btn sm ghost" data-eq="${esc(q.id)}">Modifier</button><button class="btn sm ghost" data-dq="${esc(q.id)}">Copier</button></span></li>`}).join('')||`<li class="small">${S.quizzes.length?'Aucun quiz ne correspond.':'Aucun quiz'}</li>`;
+    <span class="b"><button class="btn sm fill" data-pq="${esc(q.id)}">${sel?'Sélectionné':'Jouer'}</button><button class="btn sm" data-vq="${esc(q.id)}">Aperçu</button><button class="btn sm ghost" data-eq="${esc(q.id)}">Modifier</button></span></li>`}).join('')||`<li class="small">${S.quizzes.length?'Aucun quiz ne correspond.':'Aucun quiz'}</li>`;
 }
 $('#q-flt').addEventListener('change',e=>{QF.lvl=e.target.value;renderQuizList()});
 $('#q-cflt').addEventListener('change',e=>{QF.cat=e.target.value;renderQuizList()});
