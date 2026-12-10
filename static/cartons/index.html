@@ -305,9 +305,11 @@ label.eyebrow{margin-top:16px}
 .answered span{min-width:42px;height:36px;padding:0 6px;border-radius:999px;display:grid;place-items:center;font:500 16px var(--font-mono);border:1px solid var(--rule);color:var(--ink-4);background:var(--surface);transition:all .2s}
 .answered span.on{background:var(--ink);border-color:var(--ink);color:#fff}
 .answered span.blk{border:2px dashed var(--A)}
-.count{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;background:color-mix(in oklab,var(--paper) 55%,transparent)}
-.count div{font:italic 300 min(38vh,280px)/1 var(--font-serif);color:var(--accent)}
-.count p{position:absolute;bottom:12vh;margin:0;font:500 clamp(13px,1.2vw,17px) var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);background:var(--surface);border:1px solid var(--rule);padding:10px 20px;border-radius:999px}
+.count{position:fixed;inset:0;z-index:6;background:var(--paper);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(12px,3vh,36px);padding:24px;text-align:center}
+.count .cq{font:500 clamp(13px,1.3vw,18px) var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+.count .cn{font:italic 300 clamp(120px,min(42vh,30vw),340px)/1 var(--font-serif);color:var(--accent);min-width:1ch;animation:pop .9s var(--ease) both}
+.count .cl{margin:0;font:500 clamp(13px,1.2vw,17px) var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);background:var(--surface);border:1px solid var(--rule);padding:10px 20px;border-radius:999px}
+@keyframes pop{from{opacity:0;transform:scale(.85)}}
 .stageWrap{position:relative;flex:1;display:flex;flex-direction:column}
 .next{display:flex;justify-content:flex-end;gap:10px;margin-top:18px;flex-wrap:wrap}
 #pv{position:fixed;right:16px;bottom:16px;width:min(340px,30vw);border-radius:12px;background:#000;box-shadow:0 10px 30px rgba(26,23,19,.25);z-index:5;overflow:hidden}
@@ -2261,7 +2263,7 @@ function tick(){
   if(now-(G.fpsT||0)>1000){G.fpsT=now;const f=$('#g-fps');f.textContent=G.sim?'Simulation':G.phone?(Link.state==='on'?'Téléphone relié':'Téléphone non relié'):(Cam.stream?Math.round(Cam.frames.length/2)+' images/s':'');f.style.color=G.phone&&Link.state!=='on'?'var(--A)':''}
   if(G.phase==='count'){
     const left=Math.ceil((G.openAt-now)/1000);
-    if(left!==G.lastLeft){G.lastLeft=left;if(left>0){$('#cd').textContent=left;beep(440,.1,.06)}}
+    if(left!==G.lastLeft){G.lastLeft=left;if(left>0){const c=$('#cd');if(c){c.textContent=left;c.style.animation='none';void c.offsetWidth;c.style.animation=''}beep(440,.1,.06)}}
     if(now>=G.openAt)openQuestion();
   }
   if(G.phase==='open'){
@@ -2338,7 +2340,7 @@ function nextQuestion(){
     <div class="clock"><span class="sec" id="sec">${G.T||0}</span><div class="timer"${G.T?'':' style="visibility:hidden"'}><i id="tb"></i></div><span class="cnt" id="cnt">0 / ${present().length} réponses</span></div>
     ${choicesHTML(q)}
     <div class="answered" id="ans"></div>
-    <div class="count" id="cdw"><div id="cd">3</div><p>Cartons baissés</p></div>
+    <div class="count" id="cdw"><div class="cq">Question ${G.idx+1} / ${G.qs.length}</div><div class="cn" id="cd">3</div><p class="cl">Cartons baissés</p></div>
   </div><div class="next"><button class="btn sm" id="g-skip">Passer la question</button><button class="btn fill" id="g-stop">Fermer la question</button></div>`;
   math($('#g-stage'));renderAnswered();
   $('#g-stop').onclick=()=>{if(G.phase==='open')closeQuestion();else if(G.phase==='count')G.openAt=performance.now()};
