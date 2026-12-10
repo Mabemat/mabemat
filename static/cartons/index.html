@@ -1666,11 +1666,12 @@ const SAMPLE=`# Exemple : quelques automatismes
 const DEF={
   classes:[{id:'test',name:'Classe test',level:'2nde',students:['Alice','Bilal','Chloé','Dylan','Emma','Farah','Gabin','Hugo','Inès','Jade','Kenzo','Léa','Malik','Nina','Oscar','Paul','Rose','Sacha','Tom','Yanis'],teams:{}}],
   quizzes:[{id:'ex',title:'Automatismes (exemple)',src:SAMPLE}],history:[],
-  settings:{duration:20,team:1,src:'phone',step:3,res:1080,orient:0,camId:'',shuffle:false,auto:true,sim:false,lastClass:'test',lastQuiz:'ex',cardsN:30,cardsSize:2}};
+  settings:{duration:20,team:1,src:'phone',step:1,stepV:2,res:1080,orient:0,camId:'',shuffle:false,auto:true,sim:false,lastClass:'test',lastQuiz:'ex',cardsN:30,cardsSize:2}};
 let S=null;
 try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
 if(!S||!Array.isArray(S.classes))S=JSON.parse(JSON.stringify(DEF));
 S.settings=Object.assign({},DEF.settings,S.settings||{});
+if(S.settings.stepV!==2){S.settings.step=1;S.settings.stepV=2}
 S.history=S.history||[];
 S.classes.forEach(c=>{c.teams=c.teams||{};if(c.level===undefined)c.level=guessLevel(c.name)});
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
@@ -1735,7 +1736,7 @@ const activeIdx=c=>c.students.map((n,i)=>n&&n!=='-'?i:-1).filter(i=>i>=0);
 function readSettings(){
   const st=S.settings;
   st.lastClass=$('#s-class').value;st.lastQuiz=$('#s-quiz').value;
-  st.team=radioVal('team')||1;{const e=document.querySelector('input[name="src"]:checked');st.src=e?e.value:'phone'}{const e=document.querySelector('input[name="dur"]:checked');st.duration=e?+e.value:20}{const e=document.querySelector('input[name="step"]:checked');st.step=e?+e.value:3}
+  st.team=radioVal('team')||1;{const e=document.querySelector('input[name="src"]:checked');st.src=e?e.value:'phone'}{const e=document.querySelector('input[name="dur"]:checked');st.duration=e?+e.value:20}{const e=document.querySelector('input[name="step"]:checked');st.step=e?+e.value:1}
   st.shuffle=$('#s-shuffle').checked;st.auto=$('#s-auto').checked;st.sim=$('#s-sim').checked;
   save();
 }
@@ -2144,7 +2145,7 @@ async function newGame(test,teams){
   if(st.shuffle)qs=shuffle(qs);
   const size=teams&&cl?st.team:1;
   G={test,sim:st.sim&&!test,cls:cl,size,className:cl?cl.name:'Sans liste',quizTitle:test?'Test de la caméra':qz.title,qs,idx:-1,phase:'lobby',
-     players:new Map(),ans:new Map(),blocked:new Set(),openAt:0,lobbyAt:performance.now(),step:+st.step||3,T:st.duration,simPlan:[],calib:false,startedAt:today()};
+     players:new Map(),ans:new Map(),blocked:new Set(),openAt:0,lobbyAt:performance.now(),step:+st.step||1,T:st.duration,simPlan:[],calib:false,startedAt:today()};
   if(cl&&teams)teams.forEach((t,i)=>{const m=t.map(j=>cl.students[j]);G.players.set(i+1,newPlayer(i+1,m.join(' & '),m))});
   else if(cl)cl.students.forEach((n,i)=>{if(n!=='-')G.players.set(i+1,newPlayer(i+1,n))});
   else if(G.sim)for(let i=1;i<=24;i++)G.players.set(i,newPlayer(i,'Carton '+i));
