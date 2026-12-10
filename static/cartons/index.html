@@ -137,6 +137,8 @@ label.eyebrow{margin-top:16px}
       </div>
       <div class="sec" style="margin-top:36px">
         <div class="eyebrow">Quiz</div>
+        <input id="q-search" type="search" placeholder="Rechercher un quiz (titre ou contenu)" style="margin:10px 0 8px" aria-label="Rechercher un quiz">
+        <div class="opts" id="q-flt"></div>
         <ul class="idx" id="l-quiz"></ul>
         <button class="btn sm" id="b-newquiz">Nouveau quiz</button>
       </div>
@@ -185,7 +187,10 @@ label.eyebrow{margin-top:16px}
   <div class="ehead"><div><div class="eyebrow">Quiz</div><h1>Questions</h1></div><div class="sp"></div><button class="btn ghost" data-home>Retour</button><button class="btn" id="q-del">Supprimer</button><button class="btn fill" id="q-save">Enregistrer</button></div>
   <div class="ed">
     <div>
-      <label class="eyebrow" for="q-title">Titre</label><input id="q-title">
+      <div class="rowf" style="margin-top:0;align-items:flex-end">
+        <div style="flex:2 1 220px"><label class="eyebrow" for="q-title">Titre</label><input id="q-title"></div>
+        <div style="flex:1 1 140px"><label class="eyebrow" for="q-lvl">Niveau</label><select id="q-lvl"><option value="6e">6e</option><option value="3e">3e</option><option value="2nde">2nde</option><option value="1re">1re</option><option value="">Tous niveaux</option></select></div>
+      </div>
       <label class="eyebrow" for="q-src">Questions</label><textarea id="q-src" spellcheck="false"></textarea>
       <div class="help">
         <code>?</code> ouvre une question, <code>+</code> une bonne réponse, <code>-</code> une mauvaise, de 2 à 4 réponses dans l'ordre A, B, C, D.
@@ -1677,11 +1682,16 @@ S.classes.forEach(c=>{c.teams=c.teams||{};if(c.level===undefined)c.level=guessLe
 /* quiz fournis avec l'outil : ajoutés une seule fois, jamais remis s'ils ont été supprimés */
 const LIBQ=[{"id": "lib-1re-auto-1", "title": "Automatismes 1re · QCM type bac n°1", "src": "# Automatismes 1re · QCM type bac (environ 10 min, sans calculatrice)\n\n? Diminuer une quantité de 15 % revient à la multiplier par : @20\n- $0{,}15$\n- $1{,}15$\n+ $0{,}85$\n- $0{,}015$\n\n? Un article passe de 80 € à 100 €. Son taux d'évolution est : @20\n- $+20\\,\\%$\n+ $+25\\,\\%$\n- $+80\\,\\%$\n- $+125\\,\\%$\n\n? Un prix augmente de 20 %, puis baisse de 20 %. Au total, le prix :\n+ baisse de 4 %\n- revient au prix de départ\n- augmente de 4 %\n- baisse de 40 %\n\n? Dans une classe, 40 % des élèves sont des filles et 25 % de ces filles font du football. Quelle proportion des élèves de la classe sont des filles qui font du football ?\n- $65\\,\\%$\n- $15\\,\\%$\n- $1\\,\\%$\n+ $10\\,\\%$\n\n? $\\dfrac{2}{3}+\\dfrac{1}{6}=$\n- $\\dfrac{3}{9}$\n- $\\dfrac{1}{2}$\n+ $\\dfrac{5}{6}$\n- $\\dfrac{3}{6}$\n\n? $\\dfrac{10^{5}\\times 10^{-2}}{10^{4}}=$\n- $10^{3}$\n- $10^{-10}$\n- $10^{7}$\n+ $10^{-1}$\n\n? Pour tout réel $x$, $(2x-3)^2=$\n- $4x^2-9$\n+ $4x^2-12x+9$\n- $2x^2-12x+9$\n- $4x^2+9$\n\n? La droite d'équation $y=-2x+3$ passe par le point :\n- $(0\\,;-2)$\n+ $(1\\,;1)$\n- $(2\\,;1)$\n- $(1\\,;-1)$\n\n? Quelle est la médiane de la série : $2$ ; $5$ ; $7$ ; $8$ ; $13$ ?\n+ $7$\n- $7{,}5$\n- $8$\n- $5$\n\n? On lance un dé équilibré à 6 faces. Quelle est la probabilité d'obtenir un nombre pair strictement supérieur à 2 ?\n- $\\dfrac{1}{2}$\n- $\\dfrac{2}{3}$\n- $\\dfrac{1}{6}$\n+ $\\dfrac{1}{3}$"}, {"id": "lib-1re-auto-2", "title": "Automatismes 1re · QCM type bac n°2", "src": "# Automatismes 1re · QCM type bac n°2 (environ 10 min, sans calculatrice)\n\n? Augmenter une quantité de 5 % revient à la multiplier par : @20\n- $1{,}5$\n- $0{,}05$\n+ $1{,}05$\n- $0{,}95$\n\n? $30\\,\\%$ de $60$ est égal à : @20\n+ $18$\n- $20$\n- $30$\n- $2$\n\n? Après une baisse de 25 %, un prix vaut 60 €. Avant la baisse, il valait :\n- 75 €\n+ 80 €\n- 85 €\n- 45 €\n\n? Une population passe de 200 à 150 individus. Son taux d'évolution est :\n+ $-25\\,\\%$\n- $-33\\,\\%$\n- $+25\\,\\%$\n- $-50\\,\\%$\n\n? $\\dfrac{3}{4}\\times\\dfrac{8}{9}=$\n- $\\dfrac{11}{13}$\n- $\\dfrac{27}{32}$\n- $\\dfrac{3}{2}$\n+ $\\dfrac{2}{3}$\n\n? $\\sqrt{50}=$\n- $25$\n+ $5\\sqrt{2}$\n- $2\\sqrt{5}$\n- $10\\sqrt{5}$\n\n? Une forme factorisée de $x^2-16$ est :\n- $(x-4)^2$\n- $(x-8)(x+8)$\n+ $(x-4)(x+4)$\n- $x(x-16)$\n\n? On considère $f(x)=x^2-3x$. Alors $f(-2)=$\n- $-2$\n- $2$\n- $-10$\n+ $10$\n\n? Quelle est la moyenne de la série : $8$ ; $12$ ; $10$ ; $14$ ?\n- $10$\n- $12$\n+ $11$\n- $44$\n\n? Une urne contient 3 boules rouges, 5 vertes et 2 bleues. On tire une boule au hasard. Quelle est la probabilité qu'elle ne soit pas verte ?\n+ $\\dfrac{1}{2}$\n- $\\dfrac{3}{10}$\n- $\\dfrac{1}{5}$\n- $\\dfrac{2}{5}$"}, {"id": "lib-1re-auto-3", "title": "Automatismes 1re · QCM type bac n°3", "src": "# Automatismes 1re · QCM type bac n°3 (environ 10 min, sans calculatrice)\n\n? Le prix d'un livre passe de 20 € à 23 €. Il a augmenté de : @20\n- $3\\,\\%$\n- $13\\,\\%$\n+ $15\\,\\%$\n- $23\\,\\%$\n\n? Une quantité est multipliée par $0{,}7$. Elle a : @20\n- augmenté de 70 %\n- baissé de 70 %\n- augmenté de 30 %\n+ baissé de 30 %\n\n? Un prix subit deux hausses successives de 10 %. Au total, il a augmenté de :\n- $20\\,\\%$\n+ $21\\,\\%$\n- $11\\,\\%$\n- $100\\,\\%$\n\n? Dans une classe, 18 élèves sur 24 sont demi-pensionnaires. Cela représente :\n+ $75\\,\\%$\n- $60\\,\\%$\n- $18\\,\\%$\n- $80\\,\\%$\n\n? $2^{3}\\times 2^{4}=$\n- $2^{12}$\n- $4^{7}$\n+ $2^{7}$\n- $4^{12}$\n\n? $\\dfrac{1}{2}-\\dfrac{1}{3}=$\n- $0$\n- $-\\dfrac{1}{6}$\n- $\\dfrac{1}{5}$\n+ $\\dfrac{1}{6}$\n\n? Les solutions de l'équation $(x-2)(x+5)=0$ sont :\n- $-2$ et $5$\n+ $2$ et $-5$\n- $2$ et $5$\n- $10$ seulement\n\n? Si $y=3x-6$, alors :\n- $x=3y+6$\n- $x=\\dfrac{y-6}{3}$\n+ $x=\\dfrac{y+6}{3}$\n- $x=\\dfrac{y}{3}-6$\n\n? La fonction $f$ définie sur $\\mathbb{R}$ par $f(x)=-3x+1$ est :\n+ décroissante sur $\\mathbb{R}$\n- croissante sur $\\mathbb{R}$\n- constante sur $\\mathbb{R}$\n- croissante puis décroissante\n\n? Sur 200 lancers d'une pièce, on obtient 96 fois « pile ». La fréquence de « pile » est :\n- $0{,}96$\n+ $0{,}48$\n- $0{,}5$\n- $48$"}, {"id": "lib-1re-ch2", "title": "1re · Ch 2 · Suites numériques", "src": "# Ch 2 · Suites numériques · application directe (sans calculatrice)\n\n? Les premiers termes d'une suite $(v_n)$ sont $4$ ; $7$ ; $9$ ; $2$ ; $5$, le premier terme étant $v_1$. Alors $v_4=$\n- $9$\n- $5$\n+ $2$\n- $4$\n\n? Le terme initial d'une suite est $u_0$. Son cinquième terme est : @20\n- $u_5$\n+ $u_4$\n- $u_6$\n- $u_3$\n\n? Soit $u_n=n^2-3n+1$ pour tout $n\\in\\mathbb{N}$. Alors $u_{10}=$ @45\n+ $71$\n- $69$\n- $131$\n- $61$\n\n? Soit $u_0=2$ et $u_{n+1}=3u_n-2$ pour tout $n\\in\\mathbb{N}$. Alors $u_2=$ @45\n- $4$\n+ $10$\n- $16$\n- $28$\n\n? Soit $u_n=2n$ pour tout $n\\in\\mathbb{N}$. Alors $u_{n+1}=$ @20\n- $2n+1$\n- $4n$\n- $n+2$\n+ $2n+2$\n\n? Laquelle de ces suites est définie par récurrence ?\n- $u_n=5n-2$\n- $v_n=2^n$\n+ $v_0=3$ et $v_{n+1}=\\dfrac{v_n}{2}$\n- $w_n=\\dfrac{n}{n+1}$\n\n? Soit $u_n=3n^2-1$ pour tout $n\\in\\mathbb{N}$. Alors $u_{n+1}=$ @45\n- $3n^2$\n+ $3n^2+6n+2$\n- $3n^2+2$\n- $9n^2+6n$\n\n? Pour tout $n\\in\\mathbb{N}$, $u_{n+1}-u_n=n-5$. La suite $(u_n)$ est :\n- croissante sur $\\mathbb{N}$\n- décroissante sur $\\mathbb{N}$\n+ croissante à partir du rang $5$\n- décroissante à partir du rang $5$\n\n? $(u_n)$ est une suite à termes strictement positifs et, pour tout $n\\in\\mathbb{N}$, $\\dfrac{u_{n+1}}{u_n}=0{,}9$. La suite $(u_n)$ est :\n+ décroissante\n- croissante\n- constante\n- on ne peut pas conclure\n\n? Soit $v_n=5-\\dfrac{1}{n+1}$ pour tout $n\\in\\mathbb{N}$. Quand $n$ devient grand, $v_n$ se rapproche de :\n- $0$\n- $4$\n- $+\\infty$\n+ $5$"}, {"id": "lib-1re-ch4", "title": "1re · Ch 4 · Probabilités conditionnelles", "src": "# Ch 4 · Probabilités conditionnelles · application directe (sans calculatrice)\n\n? $P(A)=0{,}4$. Alors $P(\\overline{A})=$ @20\n- $0{,}4$\n+ $0{,}6$\n- $-0{,}4$\n- $1{,}4$\n\n? $P(A)=0{,}4$, $P(B)=0{,}3$ et $P(A\\cap B)=0{,}1$. Alors $P(A\\cup B)=$\n- $0{,}7$\n- $0{,}12$\n+ $0{,}6$\n- $0{,}8$\n\n? $P(A)=0{,}5$ et $P(A\\cap B)=0{,}2$. Alors $P_A(B)=$\n- $0{,}1$\n- $0{,}7$\n- $0{,}25$\n+ $0{,}4$\n\n? $P(B)=0{,}4$ et $P_B(A)=0{,}25$. Alors $P(A\\cap B)=$\n+ $0{,}1$\n- $0{,}65$\n- $0{,}625$\n- $1{,}6$\n\n? $F$ : « l'élève est une fille », $S$ : « l'élève fait un sport en club ». La phrase « parmi les filles, la moitié fait un sport en club » se traduit par : @20\n- $P(F\\cap S)=0{,}5$\n- $P_S(F)=0{,}5$\n+ $P_F(S)=0{,}5$\n- $P(S)=0{,}5$\n\n? Dans un club, 70 % des adhérents sont des adultes ($A$) et 80 % des adultes ont choisi la formule annuelle ($F$). Alors $P(A\\cap F)=$\n- $1{,}5$\n+ $0{,}56$\n- $0{,}8$\n- $0{,}1$\n\n? $P(A)=0{,}3$, $P_A(B)=0{,}5$ et $P_{\\overline{A}}(B)=0{,}2$. Alors $P(B)=$ @45\n- $0{,}7$\n- $0{,}35$\n- $0{,}21$\n+ $0{,}29$\n\n? $P(A)=0{,}4$, $P(B)=0{,}5$ et $P(A\\cap B)=0{,}2$. Les événements $A$ et $B$ sont :\n+ indépendants\n- incompatibles\n- contraires\n- ni indépendants ni incompatibles\n\n? On lance un dé équilibré à six faces. Quels événements forment une partition de l'univers ?\n- $\\{1;2;3\\}$, $\\{3;4\\}$ et $\\{5;6\\}$\n+ $\\{1;2\\}$, $\\{3;4\\}$ et $\\{5;6\\}$\n- $\\{1;2\\}$ et $\\{4;5;6\\}$\n- $\\{1\\}$ et $\\{2;3\\}$\n\n? Une joueuse réussit son service avec une probabilité de $0{,}6$. Elle sert 3 fois, de façon indépendante. La probabilité de réussir les 3 services est : @45\n- $1{,}8$\n- $0{,}064$\n+ $0{,}216$\n- $0{,}36$"}, {"id": "lib-1re-ch6", "title": "1re · Ch 6 · Suites arithmétiques et géométriques", "src": "# Ch 6 · Suites arithmétiques et géométriques · application directe (sans calculatrice)\n\n? $(u_n)$ est arithmétique de premier terme $u_0=3$ et de raison $r=5$. Alors $u_3=$ @20\n- $15$\n+ $18$\n- $375$\n- $8$\n\n? Laquelle de ces listes peut être le début d'une suite arithmétique ?\n- $1$ ; $2$ ; $4$ ; $8$\n- $1$ ; $4$ ; $9$ ; $16$\n+ $20$ ; $15$ ; $10$ ; $5$\n- $4$ ; $12$ ; $36$ ; $108$\n\n? $(u_n)$ est arithmétique avec $u_0=2$ et $r=6$. Alors $u_{15}=$\n+ $92$\n- $90$\n- $98$\n- $32$\n\n? $(u_n)$ est arithmétique de raison $r=4$ avec $u_3=10$. Alors $u_{20}=$ @45\n- $90$\n- $82$\n- $74$\n+ $78$\n\n? $(u_n)$ est arithmétique avec $u_0=-1$ et $r=5$. Pour tout $n\\in\\mathbb{N}$, $u_n=$\n- $-1\\times 5^n$\n+ $-1+5n$\n- $5-n$\n- $-5n+1$\n\n? Une suite arithmétique de raison $r=2-\\sqrt{5}$ est :\n+ décroissante\n- croissante\n- constante\n- ni croissante ni décroissante\n\n? $1+2+3+\\ldots+100=$\n- $5\\,000$\n- $10\\,100$\n+ $5\\,050$\n- $10\\,000$\n\n? $(u_n)$ est géométrique avec $u_0=5$ et $q=-2$. Alors $u_3=$\n- $40$\n- $-30$\n- $-1$\n+ $-40$\n\n? $(u_n)$ est géométrique avec $u_1=3$ et $q=4$. Pour tout $n\\geq 1$, $u_n=$\n- $3\\times 4^{n}$\n- $4\\times 3^{n-1}$\n+ $3\\times 4^{n-1}$\n- $3+4(n-1)$\n\n? $(u_n)$ est géométrique avec $u_0=5$ et $q=0{,}4$. La suite $(u_n)$ est :\n- croissante\n+ décroissante\n- ni croissante ni décroissante\n- constante"}, {"id": "lib-2nde-can-1", "title": "2nde · Course aux nombres n°1", "src": "# Course aux nombres n°1 · calcul mental, 20 s par question\n\n? $8\\times\\ldots=24$ @20\n- $4$\n+ $3$\n- $16$\n- $6$\n\n? $\\ldots+134=140$ @20\n- $16$\n- $4$\n+ $6$\n- $274$\n\n? Quel nombre obtient-on en ajoutant $4$ dizaines à $434$ ? @20\n- $438$\n- $834$\n- $4\\,340$\n+ $474$\n\n? $3\\,000$ grammes, c'est : @20\n+ $3$ kg\n- $9\\,000$ g\n- $300$ kg\n- $30$ kg\n\n? La moitié de $60$ est : @20\n- $120$\n- $20$\n+ $30$\n- $3$\n\n? J'ai $12$ billets de $10$ € et une pièce de $2$ €. Combien ai-je en tout ? @20\n- $24$ €\n+ $122$ €\n- $140$ €\n- $120$ €\n\n? On part de $127$ et on ajoute $9$, puis encore $9$. On obtient : @20\n- $136$\n- $146$\n- $144$\n+ $145$\n\n? Dans $36$, combien de fois $6$ ? @20\n+ $6$\n- $30$\n- $5$\n- $7$\n\n? $940+\\ldots=1\\,000$ @20\n- $160$\n+ $60$\n- $40$\n- $70$\n\n? $2\\,007+8=$ @20\n- $2\\,087$\n- $2\\,005$\n+ $2\\,015$\n- $2\\,078$\n\n? Un cube a : @20\n- $8$ faces et $6$ arêtes\n- $6$ faces et $8$ arêtes\n- $12$ faces et $6$ arêtes\n+ $6$ faces et $12$ arêtes\n\n? Quel nombre est égal à $\\dfrac{3}{5}$ ? @20\n- $0{,}35$\n- $3{,}5$\n+ $0{,}6$\n- $0{,}53$\n\n? Je paie avec $2$ billets de $20$ € un article qui coûte $33$ €. Combien doit-on me rendre ? @20\n- $13$ €\n+ $7$ €\n- $17$ €\n- $3$ €\n\n? Un rectangle est partagé en $6$ cases égales, dont $3$ sont coloriées. Quelle part est coloriée ? @20\n+ $\\dfrac{1}{2}$\n- $\\dfrac{1}{3}$\n- $\\dfrac{3}{4}$\n- $\\dfrac{1}{6}$\n\n? $78$, c'est : @20\n- $7$ et $8\\times 10$\n- $70$ fois $10$ et j'ajoute $8$\n+ $8$ fois $10$ et j'enlève $2$\n- $7$ fois $10$ et j'enlève $8$\n\n? J'enlève $6$ centaines à $628$. J'obtiens : @20\n- $622$\n- $568$\n- $22$\n+ $28$\n\n? $20\\times\\ldots=140$ @20\n+ $7$\n- $120$\n- $70$\n- $6$\n\n? Le double de $17$ est : @20\n- $19$\n+ $34$\n- $27$\n- $8{,}5$\n\n? $103+120+101=$ @20\n- $224$\n- $314$\n+ $324$\n- $334$\n\n? Je retire $13$ dizaines à $132$. J'obtiens : @20\n+ $2$\n- $119$\n- $12$\n- $32$"}];
 S.libSeen=S.libSeen||[];
+for(const q of LIBQ)q.level=q.id.startsWith('lib-1re')?'1re':q.id.startsWith('lib-2nde')?'2nde':q.id.startsWith('lib-3e')?'3e':q.id.startsWith('lib-6e')?'6e':'';
 {const q=LIBQ.find(x=>x.id==='lib-2nde-can-1'),ex=S.quizzes.find(x=>x.id==='lib-2nde-can-1');if(q&&ex&&ex.src.includes('@15')&&ex.src.split('@15').join('@20').replace('15 s par question','20 s par question')===q.src)ex.src=q.src}
-for(const q of LIBQ)if(!S.libSeen.includes(q.id)){if(!S.quizzes.some(x=>x.id===q.id))S.quizzes.push({id:q.id,title:q.title,src:q.src});S.libSeen.push(q.id)}
+for(const q of LIBQ)if(!S.libSeen.includes(q.id)){if(!S.quizzes.some(x=>x.id===q.id))S.quizzes.push({id:q.id,title:q.title,src:q.src,level:q.level});S.libSeen.push(q.id)}
+S.quizzes.forEach(q=>{if(q.level===undefined){const l=LIBQ.find(x=>x.id===q.id);q.level=l?l.level:guessQLevel(q.title)}});
 save();
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 function guessLevel(n){n=String(n).toLowerCase();return /^6/.test(n)?'6e':/^3/.test(n)?'3e':/2nde|seconde|^2/.test(n)?'2nde':/1(re|ère)|premi/.test(n)?'1re':''}
+function guessQLevel(n){n=' '+String(n).toLowerCase()+' ';return /\W6(e|ème)\W/.test(n)?'6e':/\W3(e|ème)\W/.test(n)?'3e':/2nde|seconde/.test(n)?'2nde':/\W1(re|ère)\W|premi/.test(n)?'1re':''}
+const LVL={'6e':'#D36740','3e':'#8B3C52','2nde':'#4A5D7A','1re':'#758467'};
+const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 function setAccent(lvl){document.body.className=lvl?'lvl-'+lvl:''}
 
 function parseQuiz(src){
@@ -1728,16 +1738,32 @@ function home(){
   show('home');const st=S.settings;
   $('#s-class').innerHTML=S.classes.map(c=>`<option value="${esc(c.id)}">${esc(c.name)} · ${activeIdx(c).length} élèves</option>`).join('')+'<option value="">Sans liste (numéros seuls)</option>';
   $('#s-class').value=S.classes.some(c=>c.id===st.lastClass)?st.lastClass:'';
-  $('#s-quiz').innerHTML=S.quizzes.map(q=>`<option value="${esc(q.id)}">${esc(q.title)} · ${parseQuiz(q.src).length} questions</option>`).join('');
-  if(S.quizzes.some(q=>q.id===st.lastQuiz))$('#s-quiz').value=st.lastQuiz;
+  const cl0=S.classes.find(c=>c.id===$('#s-class').value);
+  let qlist=cl0&&cl0.level?S.quizzes.filter(q=>q.level===cl0.level||!q.level):S.quizzes;
+  if(!qlist.length)qlist=S.quizzes;
+  $('#s-quiz').innerHTML=qlist.map(q=>`<option value="${esc(q.id)}">${esc(q.title)} · ${parseQuiz(q.src).length} questions</option>`).join('');
+  if(qlist.some(q=>q.id===st.lastQuiz))$('#s-quiz').value=st.lastQuiz;
+  else if(qlist.length){st.lastQuiz=qlist[0].id;$('#s-quiz').value=st.lastQuiz}
+  $('#s-quiz').previousElementSibling.textContent=cl0&&cl0.level&&qlist!==S.quizzes?'Quiz · niveau '+cl0.level:'Quiz';
   radio('team',st.team);radio('dur',st.duration);radio('src',st.src);radio('step',st.step);
   $('#s-shuffle').checked=st.shuffle;$('#s-auto').checked=st.auto;$('#s-sim').checked=st.sim;
   const cl=S.classes.find(c=>c.id===$('#s-class').value);setAccent(cl&&cl.level);
   $('#s-team').style.opacity=cl?1:.4;
-  const lc={'6e':'#D36740','3e':'#8B3C52','2nde':'#4A5D7A','1re':'#758467'};
+  const lc=LVL;
   $('#l-class').innerHTML=S.classes.map(c=>`<li style="--lc:${lc[c.level]||'var(--ink-4)'}"><span class="num">${esc(c.level||'·')}</span><span><span class="nm">${esc(c.name)}</span><span class="meta">${activeIdx(c).length} élèves${Object.keys(c.teams||{}).length?' · équipes enregistrées':''}</span></span><span class="b"><button class="btn sm" data-ec="${esc(c.id)}">Modifier</button></span></li>`).join('')||'<li class="small">Aucune classe</li>';
-  $('#l-quiz').innerHTML=S.quizzes.map((q,i)=>`<li><span class="num">${i+1}</span><span><span class="nm">${esc(q.title)}</span><span class="meta">${parseQuiz(q.src).length} questions</span></span><span class="b"><button class="btn sm" data-eq="${esc(q.id)}">Modifier</button><button class="btn sm" data-dq="${esc(q.id)}">Copier</button></span></li>`).join('')||'<li class="small">Aucun quiz</li>';
+  renderQuizList();
 }
+let QF={lvl:'*',txt:''};
+function renderQuizList(){
+  const lv=['*','6e','3e','2nde','1re',''],lab={'*':'Tous','':'Sans niveau'};
+  const used=new Set(S.quizzes.map(q=>q.level||''));
+  $('#q-flt').innerHTML=lv.filter(l=>l==='*'||used.has(l)).map(l=>`<label><input type="radio" name="qflt" value="${l}"${QF.lvl===l?' checked':''}><span>${lab[l]??l} · ${l==='*'?S.quizzes.length:S.quizzes.filter(q=>(q.level||'')===l).length}</span></label>`).join('');
+  const words=norm(QF.txt).split(/\s+/).filter(Boolean);
+  const list=S.quizzes.filter(q=>(QF.lvl==='*'||(q.level||'')===QF.lvl)&&words.every(w=>norm(q.title+' '+q.src).includes(w)));
+  $('#l-quiz').innerHTML=list.map(q=>`<li style="--lc:${LVL[q.level]||'var(--ink-4)'}"><span class="num">${esc(q.level||'·')}</span><span><span class="nm">${esc(q.title)}</span><span class="meta">${parseQuiz(q.src).length} questions</span></span><span class="b"><button class="btn sm" data-eq="${esc(q.id)}">Modifier</button><button class="btn sm" data-dq="${esc(q.id)}">Copier</button></span></li>`).join('')||`<li class="small">${S.quizzes.length?'Aucun quiz ne correspond.':'Aucun quiz'}</li>`;
+}
+$('#q-flt').addEventListener('change',e=>{QF.lvl=e.target.value;renderQuizList()});
+$('#q-search').addEventListener('input',e=>{QF.txt=e.target.value;renderQuizList()});
 const activeIdx=c=>c.students.map((n,i)=>n&&n!=='-'?i:-1).filter(i=>i>=0);
 function readSettings(){
   const st=S.settings;
@@ -1750,7 +1776,7 @@ $('#launch').addEventListener('change',()=>{readSettings();home()});
 $('#l-quiz').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
   if(b.dataset.eq)editQuiz(b.dataset.eq);
-  if(b.dataset.dq){const q=S.quizzes.find(x=>x.id===b.dataset.dq);S.quizzes.push({id:uid(),title:q.title+' (copie)',src:q.src});save();home()}
+  if(b.dataset.dq){const q=S.quizzes.find(x=>x.id===b.dataset.dq);S.quizzes.push({id:uid(),title:q.title+' (copie)',src:q.src,level:q.level||''});save();home()}
 });
 $('#l-class').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&b.dataset.ec)editClass(b.dataset.ec)});
 $('#b-newquiz').onclick=()=>editQuiz(null);
@@ -1785,6 +1811,7 @@ let editId=null,pvT=0;
 function editQuiz(id){
   editId=id;const q=id?S.quizzes.find(x=>x.id===id):{title:'',src:'? \n+ \n- \n- \n- '};
   $('#q-title').value=q.title;$('#q-src').value=q.src;$('#q-del').hidden=!id;
+  $('#q-lvl').value=id?(q.level||''):(QF.lvl!=='*'?QF.lvl:(S.classes.find(c=>c.id===S.settings.lastClass)||{}).level||'');
   show('quiz');previewQuiz();
 }
 function previewQuiz(){
@@ -1797,8 +1824,9 @@ function previewQuiz(){
 $('#q-src').addEventListener('input',()=>{clearTimeout(pvT);pvT=setTimeout(previewQuiz,300)});
 $('#q-save').onclick=()=>{
   const title=$('#q-title').value.trim()||'Quiz sans titre',src=$('#q-src').value;
-  if(editId){const q=S.quizzes.find(x=>x.id===editId);q.title=title;q.src=src}
-  else{editId=uid();S.quizzes.push({id:editId,title,src})}
+  const level=$('#q-lvl').value;
+  if(editId){const q=S.quizzes.find(x=>x.id===editId);q.title=title;q.src=src;q.level=level}
+  else{editId=uid();S.quizzes.push({id:editId,title,src,level})}
   S.settings.lastQuiz=editId;save();home();
 };
 $('#q-del').onclick=async()=>{if(await ask('Supprimer ce quiz ?')){S.quizzes=S.quizzes.filter(x=>x.id!==editId);save();home()}};
