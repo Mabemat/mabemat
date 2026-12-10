@@ -375,6 +375,15 @@ table.full .num{text-align:right;white-space:nowrap}
 .corr ul{margin:0 0 .7em;padding-left:1.2em}
 .corr .rep{margin:.4em 0 0;font:500 13px var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
 .corr .katex-display{margin:.5em 0;overflow-x:auto;overflow-y:hidden}
+.qnav{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:0 auto clamp(10px,1.6vh,18px);max-width:1200px}
+.qn{min-width:40px;height:36px;padding:0 8px;border-radius:999px;border:1px solid var(--rule);background:var(--surface);font:500 15px var(--font-mono);cursor:pointer;color:var(--ink-2)}
+.qn.hi{border-color:color-mix(in oklab,var(--D) 60%,var(--rule));background:color-mix(in oklab,var(--D) 12%,var(--surface))}
+.qn.mid{border-color:color-mix(in oklab,var(--C) 40%,var(--rule));background:color-mix(in oklab,var(--C) 8%,var(--surface))}
+.qn.lo{border-color:color-mix(in oklab,var(--A) 60%,var(--rule));background:color-mix(in oklab,var(--A) 14%,var(--surface))}
+.qn.cur{background:var(--ink);border-color:var(--ink);color:#fff}
+.qn:hover{transform:translateY(-1px)}
+.qleg{display:flex;gap:14px;justify-content:center;font-size:13px;color:var(--ink-3);margin:-6px 0 12px}
+.qleg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle}
 .pcorr{font-size:14.5px;padding:10px 14px;margin-top:8px;box-shadow:none;background:var(--paper-2)}
 .corrv{grid-template-columns:1fr 1.2fr}
 @media(max-width:860px){.corrv{grid-template-columns:1fr}}
@@ -2456,7 +2465,11 @@ function renderCorr(h,i,fromHist){
   for(const p of h.players){const a=p.hist[i];if(a&&a.L){const j=LET.indexOf(a.L);if(j>=0&&j<count.length){count[j]++;total++}}}
   const good=h.players.filter(p=>p.hist[i]&&p.hist[i].ok).length;
   if(G){G.phase='corr';G.corrI=i;G.corrN=n}
-  $('#g-stage').innerHTML=`<div class="eyebrow" style="text-align:center">Correction · question ${i+1} / ${n} · ${good} juste${good>1?'s':''} sur ${total}</div>
+  const rate=k=>{const a=h.players.filter(p=>p.hist[k]&&p.hist[k].L).length,o=h.players.filter(p=>p.hist[k]&&p.hist[k].ok).length;return a?o/a:null};
+  const nav=h.qs.map((_,k)=>{const r=rate(k),c=r===null?'':r>=.75?'hi':r>=.4?'mid':'lo';return `<button class="qn ${c}${k===i?' cur':''}" data-k="${k}" title="Question ${k+1}${r===null?'':' · '+Math.round(r*100)+' % de réussite'}">${k+1}</button>`}).join('');
+  $('#g-stage').innerHTML=`<div class="qnav" id="c-nav">${nav}</div>
+  <div class="qleg"><span><i style="background:var(--D)"></i>75 % et plus de réussite</span><span><i style="background:var(--C)"></i>de 40 à 75 %</span><span><i style="background:var(--A)"></i>moins de 40 %</span></div>
+  <div class="eyebrow" style="text-align:center">Correction · question ${i+1} / ${n} · ${good} juste${good>1?'s':''} sur ${total}</div>
   <div class="qtext" style="font-size:clamp(24px,2.7vw,42px)">${esc(q.q)}</div>
   <div class="res corrv">${choicesHTML(q,{count,total})}
     <div class="corr">${q.corr?corrHTML(q.corr):'<p class="small">Pas de correction détaillée pour cette question.</p>'}${q.correct.some(j=>/^aucune r[ée]ponse$/i.test(q.choices[j].trim()))?'<p><strong>Aucune des propositions ne donne ce résultat : la bonne réponse est « Aucune réponse ».</strong></p>':''}<p class="rep">Réponse : ${q.correct.map(j=>LET[j]).join(' et ')}</p></div></div>
@@ -2464,6 +2477,7 @@ function renderCorr(h,i,fromHist){
   math($('#g-stage'));$('#g-stage').scrollTop=0;
   requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('.ch .bar').forEach(b=>b.style.width=b.dataset.w+'%')));
   $('#c-prev').onclick=()=>renderCorr(h,i-1,fromHist);
+  $('#c-nav').onclick=e=>{const b=e.target.closest('[data-k]');if(b)renderCorr(h,+b.dataset.k,fromHist)};
   $('#c-next').onclick=()=>i<n-1?renderCorr(h,i+1,fromHist):corrBack();
   $('#c-back').onclick=corrBack;
   linkSend();
