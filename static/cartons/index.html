@@ -2418,9 +2418,9 @@ function renderBoard(){
   G.phase='board';
   const r=ranked(),tr=tieRanks(r,pkey),last=G.idx>=G.qs.length-1;
   $('#g-stage').innerHTML=`<div class="eyebrow" style="text-align:center">Après ${G.idx+1} question${G.idx?'s':''} sur ${G.qs.length}</div><h2 class="btitle">Le <em>classement</em></h2>
-  <div class="board">${r.slice(0,Math.max(10,tr.filter(x=>x<=10).length)).map((p,i)=>{
+  <div class="board">${r.slice(0,tr.filter(x=>x<=4).length).map((p,i)=>{
     const d=p.prevRank?p.prevRank-tr[i]:0,h=p.hist[G.idx]||{};
-    return `<div class="br" style="animation-delay:${(9-i)*.06}s"><span class="rk">${tr[i]}</span><span class="n">${esc(p.members.length>1?'Carton '+p.card:p.name)}${p.members.length>1?`<small>${esc(pname(p))}</small>`:''}</span>
+    return `<div class="br" style="animation-delay:${(3-Math.min(i,3))*.12}s"><span class="rk">${tr[i]}</span><span class="n">${esc(p.members.length>1?'Carton '+p.card:p.name)}${p.members.length>1?`<small>${esc(pname(p))}</small>`:''}</span>
       <span class="mv ${d>0?'up':d<0?'dn':'eq'}">${d>0?'▲ '+d:d<0?'▼ '+(-d):'='}</span><span class="add">${h.pts?'+'+h.pts:''}</span><span class="sc">${fmtN(p.score)}</span></div>`;
   }).join('')}</div>
   <div class="next"><button class="btn fill" id="g-next">${last?'Résultats finaux':'Question suivante'}</button></div>`;
@@ -2440,7 +2440,8 @@ function renderFinal(h,fromHist){
   $('#g-stage').innerHTML=`<div class="eyebrow" style="text-align:center">${esc(h.className)} · ${esc(h.date)}</div><h2 class="btitle">${fromHist?esc(h.quizTitle):'Bravo à <em>tous</em>'}</h2>
   <div class="podium">${r.slice(0,3).map((p,i)=>`<div class="pd p${i+1}"><div class="rk">${tr[i]}</div><div class="nm">${esc(lbl(p))}</div>${team?`<div class="who">${esc((p.members||[]).join(', '))}</div>`:''}<div class="pt">${fmtN(p.score)} pts · ${p.ok}/${n}</div></div>`).join('')}</div>
   <table class="full"><thead><tr><th>Rang</th><th>${team?'Équipe':'Élève'}</th><th class="num">Points</th><th class="num">Justes</th><th class="num">Temps moyen</th></tr></thead>
-  <tbody>${r.map((p,i)=>`<tr><td>${tr[i]}${tr[i]===tr[i-1]||tr[i]===tr[i+1]?' <span class="small">ex æquo</span>':''}</td><td>${esc(team?(p.members||[]).join(', '):p.name)} <span class="small">· carton ${p.card}</span></td><td class="num">${fmtN(p.score)}</td><td class="num">${p.ok} / ${n}</td><td class="num">${p.ok?fmtS(p.tOk/p.ok):'-'}</td></tr>`).join('')}</tbody></table>
+  <tbody>${r.map((p,i)=>fromHist||tr[i]<=4?`<tr><td>${tr[i]}${tr[i]===tr[i-1]||tr[i]===tr[i+1]?' <span class="small">ex æquo</span>':''}</td><td>${esc(team?(p.members||[]).join(', '):p.name)} <span class="small">· carton ${p.card}</span></td><td class="num">${fmtN(p.score)}</td><td class="num">${p.ok} / ${n}</td><td class="num">${p.ok?fmtS(p.tOk/p.ok):'-'}</td></tr>`:'').join('')}</tbody></table>
+  ${fromHist?'':`<p class="small" style="text-align:center;margin-top:10px">Seuls les 4 premiers sont affichés. Le classement complet est dans l'historique et dans l'export CSV.</p>`}
   <div class="next"><button class="btn" id="f-csv">Exporter en CSV</button>${hasCorr(h)?'<button class="btn" id="f-corr">Corrections détaillées</button>':''}<button class="btn fill" id="f-home">Accueil</button></div>`;
   $('#f-csv').onclick=()=>exportCSV(h);
   if(hasCorr(h))$('#f-corr').onclick=()=>renderCorr(h,0,fromHist);
