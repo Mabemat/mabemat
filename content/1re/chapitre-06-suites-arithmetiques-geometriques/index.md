@@ -7,6 +7,8 @@ show_lecon : true
 has_cours: true
 has_exercices: true
 has_qcm: false
+has_revisions: true
+lien_revisions: "revision.pdf"
 competences:
   - "Calculer la somme des $n$ premiers termes d'une suite arithmétique"
   - "Calculer la somme des $n$ premiers termes d'une suite géométrique"
