@@ -7,6 +7,8 @@ show_lecon: true
 has_cours: true
 has_exercices: true
 has_qcm: false
+has_revisions: true
+lien_revisions: "revision.pdf"
 competences:
   - "Calculer moyenne, médiane, quartiles d'une série"
   - "Construire et lire une boîte à moustaches"
