@@ -216,7 +216,7 @@ Déterminer $I\cap J$ puis $I\cup J$.
 ---CORR---
 On traduit par des inégalités : $x\in I$ signifie $-5\leqslant x<4$, et $x\in J$ signifie $x>1$.
 
-**Intersection** : les réels qui vérifient les deux conditions à la fois, donc $1<x<4$. Les deux bornes sont exclues, l'une parce que l'inégalité de $J$ est stricte, l'autre parce que celle de $I$ l'est aussi.
+**Intersection** : les réels qui vérifient les deux conditions à la fois, donc $1 &lt; x &lt; 4$. Les deux bornes sont exclues, l'une parce que l'inégalité de $J$ est stricte, l'autre parce que celle de $I$ l'est aussi.
 
 $$I\cap J={\color{#4A5D7A}\left]1\,;\,4\right[}$$
 

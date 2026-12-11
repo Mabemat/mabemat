@@ -42,7 +42,7 @@ Sur la figure ci-dessous, $C_f$ et $C_g$ représentent les fonctions $f$ et $g$ 
 
 <img src="graphe_f04_5.svg" alt="Graphique" style="display:block;margin:1rem auto;max-width:360px">
 
-Résoudre graphiquement l'inéquation $f(x)<g(x)$.
+Résoudre graphiquement l'inéquation $f(x) &lt; g(x)$.
 ---CORR---
 Les solutions de l'inéquation sont les abscisses des points de $C_f$ qui se situent en dessous de $C_g$, soit $]-1\,;\,1[\cup ]2\,;\,3]$.
 <img src="corrige-q03.svg" alt="Parties de Cf sous Cg" style="display:block;margin:1rem auto;width:100%;max-width:324px">

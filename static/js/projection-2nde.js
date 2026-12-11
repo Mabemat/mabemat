@@ -6,6 +6,23 @@
 (function () {
   'use strict';
 
+  /* Les flèches des tableaux de variations sont des <marker> SVG repérés par un id.
+     Une copie garde le même id que l'original (caché) : la pointe disparaît.
+     On renomme donc les ids des marqueurs dans chaque copie. */
+  var _uidCopie = 0;
+  function fixMarkers(root) {
+    if (!root) return;
+    _uidCopie++;
+    [].forEach.call(root.querySelectorAll('marker[id]'), function (m) {
+      var ancien = m.id, nouveau = ancien + '-p' + _uidCopie;
+      m.id = nouveau;
+      [].forEach.call(root.querySelectorAll('[marker-end="url(#' + ancien + ')"]'), function (el) {
+        el.setAttribute('marker-end', 'url(#' + nouveau + ')');
+      });
+    });
+  }
+
+
   var btn = document.getElementById('btn-project');
   var panelSeance = document.getElementById('panel-seance');
   var panelDevoir = document.getElementById('panel-devoir');
@@ -153,9 +170,10 @@
     numElOv.textContent = ex.numEl ? ex.numEl.textContent.trim() : '';
     tagEl.textContent = panels[panel].titre + ' · Question ' + (q + 1) + ' / ' + panels[panel].data.length;
     qEl.innerHTML = ex.qNode ? ex.qNode.innerHTML : '';
+    fixMarkers(qEl);
     var key = panel + '-' + q;
     var isRev = !!revealed[key];
-    if (isRev && corrHtml) { cBody.innerHTML = corrHtml; cEl.hidden = false; }
+    if (isRev && corrHtml) { cBody.innerHTML = corrHtml; fixMarkers(cBody); cEl.hidden = false; }
     else { cEl.hidden = true; cBody.innerHTML = ''; }
     focusEl.style.cursor = corrHtml ? 'pointer' : 'default';
     pills.forEach(function (p, i) { p.classList.toggle('active', i === panel); });

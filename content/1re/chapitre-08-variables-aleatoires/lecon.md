@@ -25,7 +25,7 @@ Soit $X$ une variable aléatoire et $a$ un réel.
 <li>$\{X=a\}$ désigne l'<strong>événement</strong> « $X$ prend la valeur $a$ », c'est-à-dire l'ensemble des issues $\omega$ telles que $X(\omega)=a$. Sa probabilité se note $P(X=a)$.</li>
 <li>$\{X\leq a\}$ désigne l'événement « $X$ prend une valeur inférieure ou égale à $a$ ». Sa probabilité se note $P(X\leq a)$.</li>
 </ul>
-On définit de même $\{X<a\}$, $\{X\geq a\}$, $\{X>a\}$.
+On définit de même $\{X &lt; a\}$, $\{X\geq a\}$, $\{X>a\}$.
 </div>
 </div>
 

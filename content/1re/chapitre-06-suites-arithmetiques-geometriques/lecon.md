@@ -248,7 +248,7 @@ Une diminution de $4\%$ revient à multiplier par le coefficient multiplicateur 
 Donc, pour tout entier naturel $n$, $p_{n+1}=0,96\,p_n$ : la suite $(p_n)$ est géométrique de raison $q=0,96$ et de premier terme $p_0=45$.</li>
 <li>Exprimer $p_n$ en fonction de $n$ et donner le sens de variation de la suite.<br>
 On a $p_n=45\times 0,96^n$ pour tout entier naturel $n$.<br>
-Comme $0<q<1$ et $p_0>0$, la suite $(p_n)$ est décroissante et tend vers $0$ : la décroissance est exponentielle.</li>
+Comme $0 &lt; q &lt; 1$ et $p_0>0$, la suite $(p_n)$ est décroissante et tend vers $0$ : la décroissance est exponentielle.</li>
 <li>Justifier qu'entre $2016$ et $2027$ inclus, l'entreprise a produit plus de $400$ tonnes de déchets non recyclables.<br>
 L'année $2027$ correspond à $n=2027-2016=11$. La masse totale produite est donc la somme des termes de $p_0$ à $p_{11}$, soit $12$ termes :
 $$\sum_{k=0}^{11}p_k=p_0\times \dfrac{1-q^{12}}{1-q}=45\times \dfrac{1-0,96^{12}}{1-0,96}\approx 435,7\text{ tonnes.}$$

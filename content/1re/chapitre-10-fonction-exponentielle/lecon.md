@@ -238,7 +238,7 @@ La fonction exponentielle est donc le <strong>prolongement continu</strong> d'un
 <li>la fonction $t\mapsto A\,e^{kt}$ modélise la même évolution en <strong>temps continu</strong> (à tout instant).</li>
 </ul>
 Les points de la suite sont exactement les points de la courbe d'abscisses entières.<br>
-Comme $e^k>0$, on retrouve aussi les variations : si $k>0$ alors $q=e^k>1$ et la suite croît ; si $k<0$ alors $0<q<1$ et la suite décroît vers $0$.
+Comme $e^k>0$, on retrouve aussi les variations : si $k>0$ alors $q=e^k>1$ et la suite croît ; si $k<0$ alors $0 &lt; q &lt; 1$ et la suite décroît vers $0$.
 </div>
 
 <div class="environment exemple">
