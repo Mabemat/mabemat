@@ -6,7 +6,7 @@ weight: 4
 domaine: "Nombres et calculs"
 niveau_origine: "4e"
 nb_exercices: 17
-has_livretCorr: false
+has_livretCorr: true
 corrections_actives: [7,8,9,10,11]
 fiche_pdf: "fiche_puissances.pdf"
 coming_soon: false
