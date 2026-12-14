@@ -1,8 +1,10 @@
 ---
-title: "Semaine 11 - Séances 31 à 33"
+title: "Semaine 11 - Séances 31 à 32"
 layout: "automatismes-6e"
 level: "6e"
 auto_number: 11
+seance_debut: 31
+seance_fin: 32
 weight: 11
 ---
 
@@ -86,48 +88,6 @@ $5 + 6 + 8 + 3 = {\color{#D36740}\boldsymbol{22}}$ élèves.
 Calculer : $\dfrac{1}{2} + \dfrac{1}{4} = \ldots$
 ---CORR---
 $\dfrac{1}{2} + \dfrac{1}{4} = \dfrac{2}{4} + \dfrac{1}{4} = {\color{#D36740}\boldsymbol{\dfrac{3}{4}}}$
-{{< /auto6-exo >}}
-
-{{< /auto6-seance >}}
-
-{{< auto6-seance titre="Séance 33" >}}
-
-{{< auto6-exo num="Question 1" >}}
----Q---
-Un cercle a pour centre $O$ et pour rayon $4$ cm.<br>
-On place $M$ tel que $OM = 4$ cm.<br>
-Où se trouve $M$ ?
----CORR---
-<span class="rep">Sur le cercle</span> : tous ses points sont à $4$ cm de $O$.
-{{< /auto6-exo >}}
-
-{{< auto6-exo num="Question 2" >}}
----Q---
-À l'aide du compas, déterminer quel segment est le plus long.<br>
-<img src="6auto-segments-ab-cd.svg" alt="Deux segments [AB] et [CD]" style="display:block;margin:0.8rem auto;max-width:100%;--fw:14em">
----CORR---
-On reporte la longueur $AB$ sur $[CD]$ au compas : $AB > CD$, le segment ${\color{#D36740}\boldsymbol{[AB]}}$ est le plus long.
-{{< /auto6-exo >}}
-
-{{< auto6-exo num="Question 3" >}}
----Q---
-Comment note-t-on la droite qui passe par les points $A$ et $B$ ?
----CORR---
-On la note ${\color{#D36740}\boldsymbol{(AB)}}$ (ou $(BA)$).
-{{< /auto6-exo >}}
-
-{{< auto6-exo num="Question 4" >}}
----Q---
-Dans le calcul $6 \times 8$, comment s'appellent les nombres $6$ et $8$ ?
----CORR---
-Ce sont les <span class="rep">facteurs</span> du produit.
-{{< /auto6-exo >}}
-
-{{< auto6-exo num="Question 5" >}}
----Q---
-Décomposer avec des fractions décimales : $0{,}706 = \ldots$
----CORR---
-$0{,}706 = {\color{#D36740}\boldsymbol{\dfrac{7}{10} + \dfrac{6}{1000}}}$
 {{< /auto6-exo >}}
 
 {{< /auto6-seance >}}

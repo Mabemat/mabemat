@@ -51,6 +51,8 @@
   {{ $n := .Params.auto_number | default 0 }}
   {{ $start := add (mul (sub $n 1) 3) 1 }}
   {{ $end := mul $n 3 }}
+  {{ with .Params.seance_debut }}{{ $start = . }}{{ end }}
+  {{ with .Params.seance_fin }}{{ $end = . }}{{ end }}
   <a class="week-card" href="{{ .RelPermalink }}">
     <div class="wk-label">Semaine</div>
     <div class="wk-num">{{ printf "%02d" $n }}</div>
