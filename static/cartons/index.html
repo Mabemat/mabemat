@@ -132,6 +132,7 @@ label.eyebrow{margin-top:16px}
       <label class="chk"><input type="checkbox" id="s-auto"> Fermer la question dès que tout le monde a répondu</label>
       <label class="chk"><input type="checkbox" id="s-sim"> Simulation sans caméra, pour essayer</label>
       </details>
+      <div class="sess" id="s-sess" hidden></div>
       <div class="rowf"><button class="btn fill" id="b-play">Ouvrir la partie</button><button class="btn" id="b-test">Tester la caméra</button></div>
     </div>
     <div>
@@ -396,6 +397,8 @@ table.full .num{text-align:right;white-space:nowrap}
 #l-quiz{max-height:min(520px,62vh);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--rule) transparent;border-bottom:1px solid var(--rule)}
 #l-quiz li:last-child{border-bottom:0}
 .qmore{font-size:12.5px;color:var(--ink-3);margin:6px 0 10px}
+.sess{margin:18px 0 0;padding:12px 14px;border:1px solid var(--rule);border-left:3px solid var(--accent);border-radius:6px;background:var(--surface);font-size:14px;line-height:1.5}
+.sess .eyebrow{display:block;margin-bottom:2px}
 .qrow .acts{display:flex;gap:14px;margin-top:3px;font-size:13px}
 .qrow .acts .lnk{color:var(--ink-3);text-decoration-color:var(--rule)}
 .qrow .acts .lnk:hover{color:var(--accent)}
@@ -1841,6 +1844,11 @@ function home(){
   {const sl={phone:'téléphone',local:'webcam'}[st.src]||'téléphone',pl={0.1:'au dixième',1:'à la seconde',3:'par 3 s',5:'par 5 s'}[st.step]||'à la seconde';
    $('#s-msum').textContent=[sl,'chrono '+pl,st.shuffle?'ordre mélangé':'',st.sim?'simulation':''].filter(Boolean).join(' · ')}
   {const id=cl?cl.id:'';if(QF.auto!==id){QF.auto=id;QF.lvl=cl&&cl.level&&S.quizzes.some(q=>q.level===cl.level)?cl.level:'*';QF.cat='*'}}
+  {const el=$('#s-sess'),cn=cl?cl.name:'Sans liste',gs=sessGames(cn);
+   el.hidden=!gs.length;
+   if(gs.length)el.innerHTML=`<span class="eyebrow">Séance en cours</span> <span>${gs.length} quiz joué${gs.length>1?'s':''} aujourd'hui avec ${esc(cn)}. Les points s'additionnent.</span> <button class="lnk" id="s-sv">Voir le total</button> · <button class="lnk" id="s-sr">Recommencer à zéro</button>`;
+   const v=$('#s-sv');if(v){v.onclick=()=>sessionView(cn,false);
+     $('#s-sr').onclick=async()=>{if(await ask('Recommencer le total de la séance à zéro ? Les parties restent dans l\'historique.','Recommencer')){S.sessReset=S.sessReset||{};S.sessReset[cn]=Date.now();save();home()}}}}
   renderQuizList();
 }
 let QF={lvl:'*',txt:'',cat:'*',auto:null};
@@ -2567,7 +2575,7 @@ function renderBoard(){
 }
 function finishGame(){
   G.phase='final';
-  const h={id:uid(),quizId:G.quizId,date:G.startedAt,className:G.className,size:G.size,quizTitle:G.quizTitle+(G.sim?' (simulation)':''),
+  const h={id:uid(),at:Date.now(),quizId:G.quizId,date:G.startedAt,className:G.className,size:G.size,quizTitle:G.quizTitle+(G.sim?' (simulation)':''),
     questions:G.qs.map(q=>q.q),qs:G.qs.map(q=>({q:q.q,choices:q.choices,correct:q.correct,corr:q.corr||'',fig:q.fig||''})),players:present().map(p=>({card:p.card,name:p.name,members:p.members,score:p.score,ok:p.ok,tOk:p.tOk,hist:p.hist}))};
   if(!G.sim){S.history.push(h);if(S.history.length>200)S.history.shift();save()}
   camStop();$('#pv').hidden=true;
@@ -2581,13 +2589,50 @@ function renderFinal(h,fromHist){
   <table class="full"><thead><tr><th>Rang</th><th>${team?'Équipe':'Élève'}</th><th class="num">Points</th><th class="num">Justes</th><th class="num">Temps moyen</th></tr></thead>
   <tbody>${r.map((p,i)=>fromHist||(tr[i]<=4&&p.score>0&&r.slice(0,i).filter(x=>x.score>0).length<4)?`<tr><td>${tr[i]}${tr[i]===tr[i-1]||tr[i]===tr[i+1]?' <span class="small">ex æquo</span>':''}</td><td>${esc(team?(p.members||[]).join(', '):p.name)} <span class="small">· carton ${p.card}</span></td><td class="num">${fmtN(p.score)}</td><td class="num">${p.ok} / ${n}</td><td class="num">${p.ok?fmtS(p.tOk/p.ok):'-'}</td></tr>`:'').join('')}</tbody></table>
   ${fromHist?'':`<p class="small" style="text-align:center;margin-top:10px">Seuls les 4 premiers sont affichés. Le classement complet est dans l'historique et dans l'export CSV.</p>`}
-  <div class="next"><button class="btn" id="f-csv">Exporter en CSV</button>${hasCorr(h)?'<button class="btn" id="f-corr">Corrections détaillées</button>':''}<button class="btn fill" id="f-home">Accueil</button></div>`;
+  <div class="next"><button class="btn" id="f-csv">Exporter en CSV</button>${hasCorr(h)?'<button class="btn" id="f-corr">Corrections détaillées</button>':''}${!fromHist&&sessGames(h.className).length>1?`<button class="btn" id="f-sess">Total de la séance · ${sessGames(h.className).length} quiz</button>`:''}<button class="btn fill" id="f-home">Accueil</button></div>`;
+  {const b=$('#f-sess');if(b)b.onclick=()=>sessionView(h.className,true)}
   $('#f-csv').onclick=()=>exportCSV(h);
   if(hasCorr(h))$('#f-corr').onclick=()=>renderCorr(h,0,fromHist);
   LASTH={h,fromHist};
   $('#f-home').onclick=()=>{G=null;CORR=null;linkSend();camStop();if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});home()};
 }
 let LASTH=null,CORR=null;
+/* ---------- séance : total de plusieurs quiz du jour ---------- */
+function sessGames(cn){
+  const r=(S.sessReset||{})[cn]||0,t=today();
+  return S.history.filter(h=>h.className===cn&&h.date===t&&(h.at||0)>=r&&!/\(simulation\)$/.test(h.quizTitle));
+}
+function sessTotals(gs){
+  const m=new Map();
+  for(const h of gs){const team=(h.size||1)>1;
+    for(const p of h.players){
+      const k=team?'T:'+(p.members||[]).slice().sort().join('|'):'P:'+p.name;
+      let a=m.get(k);
+      if(!a){a={card:p.card,name:p.name,members:p.members||[p.name],team,score:0,ok:0,tOk:0,n:0,games:0};m.set(k,a)}
+      a.score+=p.score;a.ok+=p.ok;a.tOk+=p.tOk;a.n+=h.questions.length;a.games++;a.card=p.card;
+    }}
+  return[...m.values()].sort(rankCmp);
+}
+function sessionView(cn,fromFinal){
+  const gs=sessGames(cn);if(!gs.length)return;
+  if(!fromFinal){G=null;show('game')}
+  $('#g-title').textContent='Séance';$('#g-step').textContent=(cn||'Sans liste')+' · '+dmy(today());
+  const r=sessTotals(gs),tr=tieRanks(r,pkey),lbl=p=>p.team?'Carton '+p.card:p.name,t4=top4(r,tr);
+  $('#g-stage').innerHTML=`<div class="eyebrow" style="text-align:center">${esc(cn||'Sans liste')} · séance du ${dmy(today())} · ${gs.length} quiz</div><h2 class="btitle">Le classement de la <em>séance</em></h2>
+  <div class="podium">${r.slice(0,3).map((p,i)=>p.score>0?`<div class="pd p${i+1}"><div class="rk">${tr[i]}</div><div class="nm">${esc(lbl(p))}</div>${p.team?`<div class="who">${esc(p.members.join(', '))}</div>`:''}<div class="pt">${fmtN(p.score)} pts · ${p.ok}/${p.n}</div></div>`:'<div></div>').join('')}</div>
+  <table class="full"><thead><tr><th>Rang</th><th>${r.some(p=>p.team)?'Équipe':'Élève'}</th><th class="num">Points</th><th class="num">Justes</th><th class="num">Quiz joués</th></tr></thead>
+  <tbody>${t4.rows.map(p=>{const i=r.indexOf(p);return `<tr><td>${tr[i]}${tr[i]===tr[i-1]||tr[i]===tr[i+1]?' <span class="small">ex æquo</span>':''}</td><td>${esc(p.team?p.members.join(', '):p.name)} <span class="small">· carton ${p.card}</span></td><td class="num">${fmtN(p.score)}</td><td class="num">${p.ok} / ${p.n}</td><td class="num">${p.games} / ${gs.length}</td></tr>`}).join('')}</tbody></table>
+  <p class="small" style="text-align:center;margin-top:10px">Total des quiz : ${gs.map(h=>esc(h.quizTitle)).join(' · ')}.<br>Seuls les 4 premiers sont affichés. Le classement complet est dans l'export CSV.</p>
+  <div class="next"><button class="btn" id="ss-csv">Exporter en CSV</button>${fromFinal?'<button class="btn" id="ss-back">Retour au dernier quiz</button>':''}<button class="btn fill" id="ss-home">Accueil</button></div>`;
+  $('#ss-csv').onclick=()=>{
+    const q=v=>/[;"\n]/.test(String(v))?'"'+String(v).replace(/"/g,'""')+'"':v;
+    const head=['Rang','Carton',r.some(p=>p.team)?'Équipe':'Élève','Points','Bonnes réponses','Questions','Quiz joués'];
+    const rows=r.map((p,i)=>[tr[i],p.card,p.team?p.members.join(', '):p.name,p.score,p.ok,p.n,p.games]);
+    download(`seance-${cn}-${today()}.csv`.replace(/[^\w.\-]+/g,'_'),'\ufeff'+[head].concat(rows).map(x=>x.map(q).join(';')).join('\n'),'text/csv');
+  };
+  {const b=$('#ss-back');if(b)b.onclick=()=>{if(LASTH)renderFinal(LASTH.h,LASTH.fromHist)}}
+  $('#ss-home').onclick=()=>{G=null;CORR=null;linkSend();camStop();if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});home()};
+}
 const hasCorr=h=>Array.isArray(h.qs)&&h.qs.some(q=>q.corr);
 function renderCorr(h,i,fromHist){
   const n=h.qs.length;i=Math.max(0,Math.min(n-1,i));CORR={h,i,fromHist};
