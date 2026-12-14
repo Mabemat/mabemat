@@ -52,17 +52,19 @@ De gauche à droite : $A = 17 + 7 - 2 = 24 - 2 = {\color{#D36740}\boldsymbol{22}
 
 {{< auto6-exo num="Question 1" >}}
 ---Q---
-Comparer : $\dfrac{8}{9} \ldots \dfrac{5}{9}$
+Un cercle a pour centre $O$ et pour rayon $4$ cm.<br>
+On place $M$ tel que $OM = 4$ cm.<br>
+Où se trouve $M$ ?
 ---CORR---
-$\dfrac{8}{9} {\color{#D36740}\boldsymbol{>}} \dfrac{5}{9}$ : même dénominateur, on compare les numérateurs.
+<span class="rep">Sur le cercle</span> : tous ses points sont à $4$ cm de $O$.
 {{< /auto6-exo >}}
 
 {{< auto6-exo num="Question 2" >}}
 ---Q---
-Quelle fraction de la figure est colorée ?<br>
-<img src="6auto-frac-disque-5-8.svg" alt="Disque partagé en 8 parts égales, 5 colorées" style="display:block;margin:0.8rem auto;max-width:100%;--fw:6em">
+À l'aide du compas, déterminer quel segment est le plus long.<br>
+<img src="6auto-segments-ab-cd.svg" alt="Deux segments [AB] et [CD]" style="display:block;margin:0.8rem auto;max-width:100%;--fw:14em">
 ---CORR---
-${\color{#D36740}\boldsymbol{\dfrac{5}{8}}}$
+On reporte la longueur $AB$ sur $[CD]$ au compas : $AB > CD$, le segment ${\color{#D36740}\boldsymbol{[AB]}}$ est le plus long.
 {{< /auto6-exo >}}
 
 {{< auto6-exo num="Question 3" >}}
@@ -76,18 +78,16 @@ Que représente le nombre $33$ ?
 
 {{< auto6-exo num="Question 4" >}}
 ---Q---
-Modes de transport des élèves (effectifs).<br>
-Combien d'élèves ont répondu à l'enquête ?<br>
-<img src="6auto-barres-transport.svg" alt="Diagramme en barres : à pied 5, bus 6, vélo 8, trottinette 3" style="display:block;margin:0.8rem auto;max-width:100%;--fw:20em">
+Calculer astucieusement : $46 \times 5 = \ldots$ et $0{,}7 \times 0{,}01 = \ldots$
 ---CORR---
-$5 + 6 + 8 + 3 = {\color{#D36740}\boldsymbol{22}}$ élèves.
+$46 \times 5 = 46 \times 10 \div 2 = 460 \div 2 = {\color{#D36740}\boldsymbol{230}}$<br>$0{,}7 \times 0{,}01 = {\color{#D36740}\boldsymbol{0{,}007}}$ (chaque chiffre prend une valeur 100 fois plus petite)
 {{< /auto6-exo >}}
 
 {{< auto6-exo num="Question 5" >}}
 ---Q---
-Calculer : $\dfrac{1}{2} + \dfrac{1}{4} = \ldots$
+Comparer : $\dfrac{8}{9} \ldots \dfrac{5}{9}$
 ---CORR---
-$\dfrac{1}{2} + \dfrac{1}{4} = \dfrac{2}{4} + \dfrac{1}{4} = {\color{#D36740}\boldsymbol{\dfrac{3}{4}}}$
+$\dfrac{8}{9} {\color{#D36740}\boldsymbol{>}} \dfrac{5}{9}$ : même dénominateur, on compare les numérateurs.
 {{< /auto6-exo >}}
 
 {{< /auto6-seance >}}
