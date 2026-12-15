@@ -9,6 +9,7 @@ has_exercices: true
 has_qcm: false
 has_revisions: true
 lien_revisions: "revision.pdf"
+has_fiche_methode: true
 competences:
   - "Calculer la somme des $n$ premiers termes d'une suite arithmétique"
   - "Calculer la somme des $n$ premiers termes d'une suite géométrique"

@@ -10,6 +10,8 @@
 {{ with .Resources.GetMatch "Leçon Eleve (glissés).pdf" }}{{ $coursPDF = (. | fingerprint "md5").RelPermalink }}{{ else }}{{ with .Resources.GetMatch "Polycopie Eleves (glissés).pdf" }}{{ $coursPDF = (. | fingerprint "md5").RelPermalink }}{{ else }}{{ with .Resources.GetMatch "Polycopie Eleve (glissées).pdf" }}{{ $coursPDF = (. | fingerprint "md5").RelPermalink }}{{ else }}{{ with .Resources.GetMatch "Polycopie Eleves (glissées).pdf" }}{{ $coursPDF = (. | fingerprint "md5").RelPermalink }}{{ else }}{{ with .Resources.GetMatch "cours.pdf" }}{{ $coursPDF = (. | fingerprint "md5").RelPermalink }}{{ end }}{{ end }}{{ end }}{{ end }}{{ end }}
 {{ $exercicesPDF := "" }}
 {{ with .Resources.GetMatch "exercices.pdf" }}{{ $exercicesPDF = (. | fingerprint "md5").RelPermalink }}{{ end }}
+{{ $ficheMethodePDF := "" }}
+{{ with .Resources.GetMatch "fiche-methode.pdf" }}{{ $ficheMethodePDF = (. | fingerprint "md5").RelPermalink }}{{ end }}
 {{ $pixelartPDF := "" }}
 {{ with .Resources.GetMatch "pixelart.pdf" }}{{ $pixelartPDF = (. | fingerprint "md5").RelPermalink }}{{ end }}
 
@@ -516,6 +518,18 @@ async function runPython() {
       <div class="res-kind">Exercices</div>
       <h3>S'entraîner</h3>
       <p class="res-desc">Exercices progressifs faits en classe.</p>
+    </div>
+    <div class="res-open">Télécharger le PDF <span class="res-arrow">→</span></div>
+  </a>
+  {{ end }}
+  {{ if and .Params.has_fiche_methode $ficheMethodePDF }}
+  <a class="res-card fade-up d3" href="{{ $ficheMethodePDF }}" target="_blank">
+    <div class="res-corner">PDF</div>
+    <div>
+      <div class="res-ico">≡</div>
+      <div class="res-kind">Fiche méthode</div>
+      <h3>Les <em>méthodes</em></h3>
+      <p class="res-desc">Les méthodes du chapitre, étape par étape, avec des exercices corrigés.</p>
     </div>
     <div class="res-open">Télécharger le PDF <span class="res-arrow">→</span></div>
   </a>
