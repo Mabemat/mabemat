@@ -2231,7 +2231,7 @@ function onDetect(d){
   const list=[];
   for(const m of d.list){const card=m.id+1;if(card>40)continue;list.push({card,raw:rawOrient(m.c),c:m.c})}
   Cam.last={w:d.w,h:d.h,list,ts:d.ts};
-  if(SCAN){scanSend(list);return}
+  if(SCAN){scanSend(list,d.ts);return}
   ingest(list,d.ts);
 }
 const seenSrc=new Map();
@@ -2275,8 +2275,10 @@ function linkStart(){
   const p=new Peer(id,{debug:0});Link.peer=p;Link.state='wait';Link.err='';
   p.on('open',pid=>{Link.id=pid;Link.tries=0;refreshLink()});
   p.on('connection',c=>{
-    c.on('open',()=>{for(const o of[...Link.conns])if(!o.open)Link.conns.delete(o);Link.conns.add(c);Link.conn=c;Link.state='on';refreshLink();linkSend()});
-    c.on('data',d=>{if(!d||!Link.conns.has(c))return;if(d.t==='d')ingest(d.l.map(x=>({card:x[0],raw:x[1]})),performance.now(),c.connectionId||c.peer);else if(d.t==='cmd'&&G&&d.phase===G.phase){if(d.a==='skip')skipQuestion();else if(d.a==='next')primaryAction()}});
+    c.on('open',()=>{for(const o of[...Link.conns])if(!o.open)Link.conns.delete(o);Link.conns.add(c);Link.conn=c;Link.state='on';refreshLink();linkSend();syncStart(c)});
+    c.on('data',d=>{if(!d||!Link.conns.has(c))return;
+      if(d.t==='P'){syncSample(c,d);return}
+      if(d.t==='d')ingest(d.l.map(x=>({card:x[0],raw:x[1]})),remoteTime(c,d.ts),c.connectionId||c.peer);else if(d.t==='cmd'&&G&&d.phase===G.phase){if(d.a==='skip')skipQuestion();else if(d.a==='next')primaryAction()}});
     c.on('close',()=>{Link.conns.delete(c);if(Link.conn===c)Link.conn=[...Link.conns].pop()||null;if(!Link.conns.size)Link.state='wait';refreshLink()});
     c.on('error',()=>{});
   });
@@ -2297,6 +2299,26 @@ function linkPanel(){
   if(Link.state==='on')return `<div class="lk-on"><span class="dot ok"></span>${n>1?n+' appareils reliés':'Téléphone relié'}</div><p class="small">Vise la classe ${n>1?'avec les appareils : chacun peut couvrir une moitié de la salle.':'avec le téléphone'} Chaque carton lu s'allume dans la liste.</p>
   <details class="lk-more"><summary class="small">Relier un autre appareil (iPad, 2e téléphone)</summary><div class="qr">${qrSVG(url)}</div><p class="small">Scanne ce QR code avec l'autre appareil, puis touche « Démarrer la caméra ». Les deux appareils lisent les cartons en même temps.</p></details>`;
   return `<div class="qr">${qrSVG(url)}</div><p class="small">Ouvre l'appareil photo du téléphone, vise ce QR code, puis touche « Démarrer la caméra ». Le lien reste le même d'une séance à l'autre : tu peux le garder en favori sur le téléphone.</p><p class="small" style="overflow-wrap:anywhere"><a href="${esc(url)}" target="_blank" rel="noopener">${esc(url)}</a></p>`;
+}
+/* horloge de chaque appareil : l'heure de prise de vue est ramenée à l'horloge de l'ordinateur,
+   pour que le délai de transmission (différent d'un appareil à l'autre) ne compte pas dans le temps de réponse */
+function syncStart(c){
+  c.sync={samples:[],off:null};
+  const ping=()=>{if(!c.open||!Link.conns.has(c)){clearInterval(c.syncT);return}try{c.send({t:'p',a:performance.now()})}catch(e){}};
+  for(let i=0;i<6;i++)setTimeout(ping,150*i);
+  c.syncT=setInterval(ping,3000);
+}
+function syncSample(c,d){
+  if(!c.sync||typeof d.a!=='number'||typeof d.b!=='number')return;
+  const now=performance.now(),rtt=now-d.a;if(rtt<0||rtt>3000)return;
+  c.sync.samples.push({rtt,off:d.b-(d.a+rtt/2)});if(c.sync.samples.length>12)c.sync.samples.shift();
+  c.sync.off=c.sync.samples.reduce((m,x)=>x.rtt<m.rtt?x:m).off;
+}
+function remoteTime(c,ts){
+  const now=performance.now();
+  if(typeof ts!=='number'||!c.sync||c.sync.off===null)return now;
+  const t=ts-c.sync.off;
+  return t>now||t<now-2000?now:t;
 }
 function refreshLink(){const el=$('#lk');if(el)el.innerHTML=linkPanel()}
 function linkSend(){
@@ -2331,7 +2353,7 @@ function scanConnect(){
     if(SC.peer!==p)return;
     const c=p.connect(SCAN,{reliable:true});SC.conn=c;
     c.on('open',()=>{if(SC.conn===c)scanStatus(true)});
-    c.on('data',d=>{if(d&&d.t==='s')scanState(d)});
+    c.on('data',d=>{if(!d)return;if(d.t==='s')scanState(d);else if(d.t==='p'){try{c.send({t:'P',a:d.a,b:performance.now()})}catch(e){}}});
     c.on('close',()=>{if(SC.conn===c){scanStatus(false);scanRetry(2000)}});
     c.on('error',()=>{});
     setTimeout(()=>{if(SC.conn===c&&!c.open){scanStatus(false);scanRetry(100)}},9000);
@@ -2354,9 +2376,9 @@ function scanState(d){
   $('#sc-next').hidden=!lab;$('#sc-next').textContent=lab;$('#sc-skip').hidden=!(d.phase==='open'||d.phase==='count');
   $('#sc-tip').textContent=d.phase==='open'?'Balaie lentement les rangs. Un carton déjà lu est entouré de vert.':d.phase==='lobby'?'Vérifie que chaque carton s\'allume sur l\'écran projeté.':'';
 }
-function scanSend(list){
+function scanSend(list,ts){
   if(!list.length||!SC.conn||!SC.conn.open)return;
-  try{SC.conn.send({t:'d',l:list.map(m=>[m.card,m.raw])})}catch(e){}
+  try{SC.conn.send({t:'d',l:list.map(m=>[m.card,m.raw]),ts})}catch(e){}
 }
 
 /* ---------- son ---------- */
