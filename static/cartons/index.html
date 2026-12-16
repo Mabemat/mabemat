@@ -2267,12 +2267,21 @@ function drawPreview(){
 /* ---------- liaison téléphone : côté ordinateur ---------- */
 const Link={peer:null,conn:null,conns:new Set(),warn:'',id:'',state:'off',err:'',tries:0};
 const PKEY='cartons-reponses-peer';
+/* serveurs de liaison : liaison directe d'abord ; si le réseau la bloque (réseau d'établissement),
+   relais Metered (compte gratuit de Mathilde) par les ports 80 et 443, ceux du web */
+const TURN_U='417556f265a5b7f6b9d678d0',TURN_P='dnN1gV7o7Og9mhrh';
+const PEERCFG={debug:0,config:{iceServers:[
+  {urls:'stun:stun.l.google.com:19302'},{urls:'stun:stun.relay.metered.ca:80'},
+  {urls:'turn:standard.relay.metered.ca:80',username:TURN_U,credential:TURN_P},
+  {urls:'turn:standard.relay.metered.ca:80?transport=tcp',username:TURN_U,credential:TURN_P},
+  {urls:'turn:standard.relay.metered.ca:443',username:TURN_U,credential:TURN_P},
+  {urls:'turns:standard.relay.metered.ca:443?transport=tcp',username:TURN_U,credential:TURN_P}]}};
 function linkStart(){
   if(Link.peer&&!Link.peer.destroyed)return;
   if(!window.Peer){Link.state='err';Link.err='La liaison avec le téléphone ne s\'est pas chargée : vérifie la connexion internet puis recharge la page.';return}
   let id='';try{id=localStorage.getItem(PKEY)||''}catch(e){}
   if(!id||Link.tries>=3){id='mabemat-cartons-'+uid();Link.tries=0;try{localStorage.setItem(PKEY,id)}catch(e){}}
-  const p=new Peer(id,{debug:0});Link.peer=p;Link.state='wait';Link.err='';
+  const p=new Peer(id,PEERCFG);Link.peer=p;Link.state='wait';Link.err='';
   p.on('open',pid=>{Link.id=pid;Link.tries=0;refreshLink()});
   p.on('connection',c=>{
     setTimeout(()=>{if(!c.open&&!Link.conns.size){Link.warn='Un appareil a essayé de se relier, mais le réseau empêche la liaison. Mets l\'ordinateur et le téléphone sur le même réseau (partage de connexion du téléphone en wifi ou par câble USB).';refreshLink()}},12000);
@@ -2349,7 +2358,7 @@ function scanRetry(ms){clearTimeout(SC.rt);SC.rt=setTimeout(scanConnect,ms)}
 function scanConnect(){
   if(!window.Peer){SC.wait=(SC.wait||0)+1;if(SC.wait===20)scanDiag('Le module de liaison ne se charge pas sur ce téléphone.','Vérifie que le téléphone a bien internet, puis recharge la page.');scanRetry(500);return}
   const old=SC.peer;SC.conn=null;SC.peer=null;if(old){try{old.destroy()}catch(e){}}
-  const p=new Peer({debug:0});SC.peer=p;
+  const p=new Peer(PEERCFG);SC.peer=p;
   p.on('open',()=>{
     if(SC.peer!==p)return;
     const c=p.connect(SCAN,{reliable:true});SC.conn=c;
