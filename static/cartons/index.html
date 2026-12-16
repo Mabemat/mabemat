@@ -465,7 +465,9 @@ table.full .num{text-align:right;white-space:nowrap}
 .sc-bot .big{font:italic 300 30px/1.1 var(--font-serif)}
 .sc-bot .big em{color:var(--accent)}
 .lk-more{margin-top:8px}.lk-more summary{cursor:pointer;text-decoration:underline;text-decoration-color:var(--rule)}.lk-more .qr{margin-top:10px}
-.lensw{display:flex;gap:4px;flex:none}.lens{font:500 14px var(--font-sans);min-width:46px;height:34px;border-radius:17px;border:1px solid var(--rule);background:var(--paper);color:var(--ink)}.lens.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.lensw{display:flex;gap:4px;flex:none}.lens{font:500 14px var(--font-sans);min-width:46px;height:34px;border-radius:17px;border:1px solid var(--rule);background:var(--paper);color:var(--ink)}.lens.flip{padding:0 12px 0 30px;background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232A2A2A' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 11a8 8 0 0 0-14.3-4.9L4 8'/%3E%3Cpath d='M4 3v5h5'/%3E%3Cpath d='M4 13a8 8 0 0 0 14.3 4.9L20 16'/%3E%3Cpath d='M20 21v-5h-5'/%3E%3C/svg%3E") no-repeat 9px center/16px}
+@media(max-width:440px){#sc-fps{display:none}}
+.lens.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .sc-act{display:flex;gap:8px;margin-top:10px}.sc-act .btn{flex:1;min-height:52px;font-size:16px}
 .sc-start{flex:1;display:grid;place-items:center;text-align:center;padding:24px;background:var(--paper);color:var(--ink)}
 .sc-start h1{font-weight:300;font-size:44px;margin-bottom:12px}
@@ -2150,7 +2152,7 @@ async function camStart(){
   if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){Cam.err='Ce navigateur ne donne pas accès à la caméra. Ouvre le fichier avec Chrome.';return false}
   const hi=S.settings.res!==720;
   const c={audio:false,video:{width:{ideal:hi?1920:1280},height:{ideal:hi?1080:720}}};
-  if(SCAN){const id=lensGet();if(id)c.video.deviceId={exact:id};else c.video.facingMode={ideal:'environment'}}
+  if(SCAN){const id=lensGet();if(id==='front')c.video.facingMode={ideal:'user'};else if(id)c.video.deviceId={exact:id};else c.video.facingMode={ideal:'environment'}}
   else if(S.settings.camId)c.video.deviceId={exact:S.settings.camId};
   try{Cam.stream=await navigator.mediaDevices.getUserMedia(c)}
   catch(e){
@@ -2174,13 +2176,17 @@ function lensGet(){try{return localStorage.getItem(LKEY)||''}catch(e){return''}}
 function lensSet(v){try{v?localStorage.setItem(LKEY,v):localStorage.removeItem(LKEY)}catch(e){}}
 async function lensUI(){
   const el=$('#sc-lens');if(!el)return;
-  const cams=(await camList()).filter(d=>!/avant|front|facetime|user/i.test(d.label));
+  const all=await camList(),isFront=d=>/avant|front|facetime|user/i.test(d.label);
+  const front=lensGet()==='front',hasFront=all.some(isFront)||(all.length>1&&!all.some(d=>d.label));
+  const cams=all.filter(d=>!isFront(d));
   const ultra=cams.find(d=>/ultra/i.test(d.label));
-  if(!ultra){el.innerHTML='';return}
   const wide=cams.find(d=>/arri|back|rear/i.test(d.label)&&!/ultra|t[ée]l[ée]|double|dual|triple/i.test(d.label));
   const tr=Cam.stream&&Cam.stream.getVideoTracks()[0],cur=tr&&tr.getSettings?tr.getSettings().deviceId:'';
-  const isU=cur?cur===ultra.deviceId:lensGet()===ultra.deviceId;
-  el.innerHTML=`<button class="lens${isU?' on':''}" data-l="${esc(ultra.deviceId)}">0,5×</button><button class="lens${isU?'':' on'}" data-l="${esc(wide?wide.deviceId:'')}">1×</button>`;
+  const isU=!!ultra&&(cur?cur===ultra.deviceId:lensGet()===ultra.deviceId);
+  let h='';
+  if(ultra&&!front)h+=`<button class="lens${isU?' on':''}" data-l="${esc(ultra.deviceId)}">0,5×</button><button class="lens${isU?'':' on'}" data-l="${esc(wide?wide.deviceId:'')}">1×</button>`;
+  if(hasFront||front)h+=`<button class="lens flip" data-l="${front?'':'front'}" title="Retourner la caméra" aria-label="Retourner la caméra">${front?'Arrière':'Avant'}</button>`;
+  el.innerHTML=h;
   el.onclick=async e=>{const b=e.target.closest('[data-l]');if(!b||b.classList.contains('on'))return;
     lensSet(b.dataset.l);camStop();el.innerHTML='';
     if(!await camStart()){$('#sc-big').textContent='Caméra refusée';$('#sc-tip').textContent=Cam.err}

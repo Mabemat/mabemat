@@ -44,8 +44,8 @@ Le <strong>centre de classe</strong> d'une classe $[a\,;\,b[$ est la valeur $c_i
 <div class="environment exemple">
 <div class="environment-title">Exemple</div>
 <div class="environment-content">
-On mesure la taille (en cm) des 30 élèves de 2<sup>nde</sup>2. On regroupe les données par classes de longueur 10 cm.<br>
-Compléter le tableau de distribution, avec les ECC et les FCC, puis interpréter.
+On a mesuré la taille (en cm) des 12 élèves de la classe. On regroupe les données par classes de longueur 10 cm.<br>
+Compléter le tableau de distribution, avec les ECC et les FCC (arrondies au dixième), puis interpréter.
 
 <div style="overflow-x:auto; margin:0.8rem 0;">
 <table style="border-collapse:collapse; width:100%; text-align:center;">
@@ -69,45 +69,45 @@ Compléter le tableau de distribution, avec les ECC et les FCC, puis interpréte
 </tr>
 <tr>
 <td style="border:1px solid #888; padding:6px;">Effectif $n_i$</td>
-<td style="border:1px solid #888; padding:6px;">$3$</td>
+<td style="border:1px solid #888; padding:6px;">$2$</td>
+<td style="border:1px solid #888; padding:6px;">$1$</td>
+<td style="border:1px solid #888; padding:6px;">$1$</td>
 <td style="border:1px solid #888; padding:6px;">$6$</td>
-<td style="border:1px solid #888; padding:6px;">$12$</td>
-<td style="border:1px solid #888; padding:6px;">$6$</td>
-<td style="border:1px solid #888; padding:6px;">$3$</td>
-<td style="border:1px solid #888; padding:6px;">$0$</td>
+<td style="border:1px solid #888; padding:6px;">$1$</td>
+<td style="border:1px solid #888; padding:6px;">$1$</td>
 </tr>
 <tr>
 <td style="border:1px solid #888; padding:6px;">ECC</td>
+<td style="border:1px solid #888; padding:6px;">$2$</td>
 <td style="border:1px solid #888; padding:6px;">$3$</td>
-<td style="border:1px solid #888; padding:6px;">$9$</td>
-<td style="border:1px solid #888; padding:6px;">$21$</td>
-<td style="border:1px solid #888; padding:6px;">$27$</td>
-<td style="border:1px solid #888; padding:6px;">$30$</td>
-<td style="border:1px solid #888; padding:6px;">$30$</td>
+<td style="border:1px solid #888; padding:6px;">$4$</td>
+<td style="border:1px solid #888; padding:6px;">$10$</td>
+<td style="border:1px solid #888; padding:6px;">$11$</td>
+<td style="border:1px solid #888; padding:6px;">$12$</td>
 </tr>
 <tr>
 <td style="border:1px solid #888; padding:6px;">Fréquence $f_i$ (en $\%$)</td>
-<td style="border:1px solid #888; padding:6px;">$10$</td>
-<td style="border:1px solid #888; padding:6px;">$20$</td>
-<td style="border:1px solid #888; padding:6px;">$40$</td>
-<td style="border:1px solid #888; padding:6px;">$20$</td>
-<td style="border:1px solid #888; padding:6px;">$10$</td>
-<td style="border:1px solid #888; padding:6px;">$0$</td>
+<td style="border:1px solid #888; padding:6px;">$16{,}7$</td>
+<td style="border:1px solid #888; padding:6px;">$8{,}3$</td>
+<td style="border:1px solid #888; padding:6px;">$8{,}3$</td>
+<td style="border:1px solid #888; padding:6px;">$50$</td>
+<td style="border:1px solid #888; padding:6px;">$8{,}3$</td>
+<td style="border:1px solid #888; padding:6px;">$8{,}3$</td>
 </tr>
 <tr>
 <td style="border:1px solid #888; padding:6px;">FCC (en $\%$)</td>
-<td style="border:1px solid #888; padding:6px;">$10$</td>
-<td style="border:1px solid #888; padding:6px;">$30$</td>
-<td style="border:1px solid #888; padding:6px;">$70$</td>
-<td style="border:1px solid #888; padding:6px;">$90$</td>
-<td style="border:1px solid #888; padding:6px;">$100$</td>
+<td style="border:1px solid #888; padding:6px;">$16{,}7$</td>
+<td style="border:1px solid #888; padding:6px;">$25$</td>
+<td style="border:1px solid #888; padding:6px;">$33{,}3$</td>
+<td style="border:1px solid #888; padding:6px;">$83{,}3$</td>
+<td style="border:1px solid #888; padding:6px;">$91{,}7$</td>
 <td style="border:1px solid #888; padding:6px;">$100$</td>
 </tr>
 </table>
 </div>
 
-La FCC de $70\,\%$ pour la classe $[170\,;\,180[$ signifie que $70\,\%$ des élèves mesurent moins de $180$ cm.<br>
-La classe la plus représentée est $[170\,;\,180[$ avec $40\,\%$ des élèves.
+La FCC de $83{,}3\,\%$ pour la classe $[180\,;\,190[$ signifie qu'environ $83{,}3\,\%$ des élèves mesurent moins de $190$ cm.<br>
+La classe la plus représentée est $[180\,;\,190[$ avec $50\,\%$ des élèves.
 </div>
 </div>
 
@@ -173,7 +173,7 @@ L'ECC de $14$ pour $8$ km signifie que $14$ courses (soit $\approx 67\,\%$) font
 <div class="environment-title">Exemple</div>
 <div class="environment-content">
 <strong>Retour sur les tailles.</strong><br>
-Représenter la distribution des tailles des élèves de 2<sup>nde</sup>2 par un histogramme.
+Représenter la distribution des tailles des élèves de la classe par un histogramme.
 <div style="text-align:center; margin:0.8rem 0;">
 <img src="/mabemat/figures/2nde/chapitre-07-statistiques/histo-tailles.svg" alt="Histogramme des tailles" style="max-height:300px; max-width:100%;">
 </div>
@@ -211,9 +211,9 @@ Pour des données regroupées par classes, on utilise les <strong>centres de cla
 <div class="environment-content">
 <strong>Retour sur les tailles.</strong><br>
 On utilise les centres de classe $c_i$ et les effectifs $n_i$ :
-$$\overline{x} = \dfrac{3 \times 155 + 6 \times 165 + 12 \times 175 + 6 \times 185 + 3 \times 195}{30}$$
-$$\overline{x} = \dfrac{465 + 990 + 2100 + 1110 + 585}{30} = \dfrac{5250}{30} = 175 \text{ cm}$$
-En moyenne, les élèves de 2<sup>nde</sup>2 mesurent $175$ cm.
+$$\overline{x} = \dfrac{2 \times 155 + 1 \times 165 + 1 \times 175 + 6 \times 185 + 1 \times 195 + 1 \times 205}{12}$$
+$$\overline{x} = \dfrac{310 + 165 + 175 + 1110 + 195 + 205}{12} = \dfrac{2160}{12} = 180 \text{ cm}$$
+En moyenne, les élèves de la classe mesurent $180$ cm.
 </div>
 </div>
 
@@ -278,8 +278,8 @@ Pour déterminer la médiane d'une série de $N$ valeurs rangées dans l'ordre c
 <div class="environment-content">
 <strong>Retour sur les tailles.</strong><br>
 Déterminer la médiane de la distribution des tailles.<br><br>
-On a $N = 30$ (pair) : on cherche la moyenne des valeurs de rangs $15$ et $16$.<br>
-D'après l'ECC, les rangs $15$ et $16$ se trouvent tous les deux dans la classe $[170\,;\,180[$. C'est la <strong>classe médiane</strong>.
+On a $N = 12$ (pair) : on cherche la moyenne des valeurs de rangs $6$ et $7$.<br>
+D'après l'ECC, les rangs $6$ et $7$ se trouvent tous les deux dans la classe $[180\,;\,190[$. C'est la <strong>classe médiane</strong>.
 </div>
 </div>
 
@@ -339,7 +339,7 @@ L'écart interquartile contient au moins $50\,\%$ des valeurs et n'est <strong>p
 <div class="environment-content">
 <strong>Retour sur les tailles.</strong><br>
 Dans quelles classes se trouvent les quartiles $Q_1$ et $Q_3$ ?<br>
-On utilise les ECC ($N = 30$) :
+On utilise les ECC ($N = 12$) :
 
 <div style="overflow-x:auto; margin:0.8rem 0;">
 <table style="border-collapse:collapse; width:100%; text-align:center;">
@@ -354,19 +354,19 @@ On utilise les ECC ($N = 30$) :
 </tr>
 <tr>
 <td style="border:1px solid #888; padding:6px;">ECC</td>
-<td style="border:1px solid #888; padding:6px;">$3$</td>
-<td style="border:1px solid #888; padding:6px;"><strong>$9$</strong></td>
-<td style="border:1px solid #888; padding:6px;">$21$</td>
-<td style="border:1px solid #888; padding:6px;"><strong>$27$</strong></td>
-<td style="border:1px solid #888; padding:6px;">$30$</td>
-<td style="border:1px solid #888; padding:6px;">$30$</td>
+<td style="border:1px solid #888; padding:6px;">$2$</td>
+<td style="border:1px solid #888; padding:6px;"><strong>$3$</strong></td>
+<td style="border:1px solid #888; padding:6px;">$4$</td>
+<td style="border:1px solid #888; padding:6px;"><strong>$10$</strong></td>
+<td style="border:1px solid #888; padding:6px;">$11$</td>
+<td style="border:1px solid #888; padding:6px;">$12$</td>
 </tr>
 </table>
 </div>
 
-<strong>Calcul de $Q_1$ :</strong> Comme $\dfrac{30}{4} = 7{,}5$, on prend la 8<sup>e</sup> valeur.<br>
+<strong>Calcul de $Q_1$ :</strong> Comme $\dfrac{12}{4} = 3$, on prend la 3<sup>e</sup> valeur.<br>
 $Q_1$ se trouve donc dans $[160\,;\,170[$.<br><br>
-<strong>Calcul de $Q_3$ :</strong> Comme $\dfrac{3 \times 30}{4} = 22{,}5$, on prend la 23<sup>e</sup> valeur.<br>
+<strong>Calcul de $Q_3$ :</strong> Comme $\dfrac{3 \times 12}{4} = 9$, on prend la 9<sup>e</sup> valeur.<br>
 $Q_3$ se trouve donc dans $[180\,;\,190[$.
 </div>
 </div>
@@ -415,11 +415,11 @@ Contrairement à l'écart interquartile, l'écart-type est <strong>sensible aux 
 <div class="environment-content">
 <strong>Retour sur les tailles.</strong><br>
 Calculer la variance et l'écart-type de la distribution des tailles.<br><br>
-On utilise les centres de classe et $\overline{x} = 175$ cm.
-$$V = \dfrac{3(155-175)^2 + 6(165-175)^2 + 12(175-175)^2 + 6(185-175)^2 + 3(195-175)^2}{30}$$
-$$V = \dfrac{3 \times 400 + 6 \times 100 + 12 \times 0 + 6 \times 100 + 3 \times 400}{30} = \dfrac{3600}{30} = 120$$
-$$\sigma = \sqrt{120} \approx 11 \text{ cm}$$
-Les tailles s'écartent en moyenne de $11$ cm de la moyenne de $175$ cm.
+On utilise les centres de classe et $\overline{x} = 180$ cm.
+$$V = \dfrac{2(155-180)^2 + 1(165-180)^2 + 1(175-180)^2 + 6(185-180)^2 + 1(195-180)^2 + 1(205-180)^2}{12}$$
+$$V = \dfrac{2 \times 625 + 1 \times 225 + 1 \times 25 + 6 \times 25 + 1 \times 225 + 1 \times 625}{12} = \dfrac{2500}{12} \approx 208{,}3$$
+$$\sigma = \sqrt{\dfrac{2500}{12}} \approx 14{,}4 \text{ cm}$$
+Les tailles s'écartent en moyenne d'environ $14{,}4$ cm de la moyenne de $180$ cm.
 </div>
 </div>
 
