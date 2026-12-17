@@ -2151,10 +2151,10 @@ function cardBackSVG(n,W,H,m){
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}">${g}<rect x=".2" y=".2" width="${W-.4}" height="${H-.4}" fill="none" stroke="#D9D2C3" stroke-width=".3" stroke-dasharray="2 2"/></svg>`;
 }
 function cardSVG(n,W,H,m){
-  const code=CODES[n-1],s=6*m,x0=(W-s)/2,y0=(H-s)/2,cx=W/2,cy=y0+s/2,fs=m*.6,g=m*.78;
+  const code=CODES[n-1],s=6*m,x0=(W-s)/2,y0=(H-s)/2,cx=W/2,cy=y0+s/2,fs=m*.3,g=m*.55;
   let r=`<rect x="${x0}" y="${y0}" width="${s}" height="${s}" fill="#000"/>`;
   for(let i=0;i<16;i++)if((code>>(15-i))&1){const yy=Math.floor(i/4),xx=i%4;r+=`<rect x="${(x0+m*(xx+1)).toFixed(2)}" y="${(y0+m*(yy+1)).toFixed(2)}" width="${(m+.06).toFixed(2)}" height="${(m+.06).toFixed(2)}" fill="#fff"/>`}
-  const t=(x,y,rot,l)=>`<text x="${x}" y="${y}" transform="rotate(${rot} ${x} ${y})" font-family="Fraunces,Georgia,serif" font-style="italic" font-size="${fs}" fill="${LCOL[l]}" text-anchor="middle" dominant-baseline="central">${l}</text>`;
+  const t=(x,y,rot,l)=>`<text x="${x}" y="${y}" transform="rotate(${rot} ${x} ${y})" font-family="Fraunces,Georgia,serif" font-style="italic" font-size="${fs}" fill="#B5AC9E" text-anchor="middle" dominant-baseline="central">${l}</text>`;
   r+=t(cx,y0-g,0,'A')+t(x0+s+g,cy,90,'B')+t(cx,y0+s+g,180,'C')+t(x0-g,cy,-90,'D');
   r+=`<text x="${m*.6}" y="${m*.55}" font-family="Fraunces,Georgia,serif" font-weight="300" font-size="${m*.95}" fill="#2A2A2A" dominant-baseline="hanging">${n}</text>`;
   r+=`<text x="${W-m*.6}" y="${H-m*.5}" font-family="JetBrains Mono,monospace" font-size="${m*.2}" letter-spacing="${m*.03}" fill="#9A9084" text-anchor="end">MABÉMAT · CARTON ${n}</text>`;
