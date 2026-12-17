@@ -1,5 +1,5 @@
 ---
-title: "Semaine 22 - Fonction inverse et valeur absolue"
+title: "Semaine 22 - Équations avec x² et fonction inverse"
 layout: "automatismes-2nde"
 auto_number: 22
 weight: 22
@@ -8,133 +8,127 @@ weight: 22
 {{< auto2-seance type="classique" >}}
 
 {{< auto2-exo numero="01" >}}
-Résoudre dans $\left]0\,;\,+\infty\right[$ l'inéquation :
+Comparer, sans calculatrice :
 
-$$\dfrac{1}{x}\geqslant 4$$
+**a.** $\dfrac{1}{5}$ et $\dfrac{1}{8}$ &emsp;&emsp; **b.** $\dfrac{1}{-8}$ et $\dfrac{1}{-5}$
 ---CORR---
-Sur $\left]0\,;\,+\infty\right[$, la fonction inverse est **décroissante** : passer aux inverses renverse le sens de l'inégalité.
+La fonction inverse est décroissante sur $\left]0\,;\,+\infty\right[$ et décroissante sur $\left]-\infty\,;\,0\right[$, mais **pas** sur $\mathbb{R}$ tout entier : il faut donc travailler intervalle par intervalle.
 
-$$\dfrac{1}{x}\geqslant 4 \iff x\leqslant \dfrac{1}{4}$$
+**a.** $5$ et $8$ sont tous deux positifs. Comme $5 < 8$ et que la fonction inverse renverse l'ordre sur les positifs :
 
-Il ne faut pas oublier la condition de départ $x>0$. On garde donc les réels strictement positifs et inférieurs ou égaux à $\dfrac{1}{4}$ :
+$${\color{#4A5D7A}\dfrac{1}{5}>\dfrac{1}{8}}$$
 
-$$S={\color{#4A5D7A}\left]0\,;\,\dfrac{1}{4}\right]}$$
+Autrement dit, plus on divise $1$ par un grand nombre, plus le résultat est petit.
 
-Vérification : pour $x=\dfrac{1}{4}$, $\dfrac{1}{x}=4$, l'inégalité large est vérifiée ; pour $x=1$, $\dfrac{1}{x}=1<4$, ce qui ne convient pas.
+**b.** $-8$ et $-5$ sont tous deux négatifs. Comme $-8 < -5$ et que la fonction inverse renverse aussi l'ordre sur les négatifs :
+
+$${\color{#4A5D7A}\dfrac{1}{-8}>\dfrac{1}{-5}}$$
+
+On vérifie : $-0{,}125>-0{,}2$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-Calculer :
+Résoudre dans $\mathbb{R}$ les deux équations suivantes :
 
-$$\left|-7\right| \qquad \left|3-11\right| \qquad \left|4-4\right|$$
+$$x^2=49 \qquad\text{et}\qquad x^2=-9$$
 ---CORR---
-La valeur absolue d'un nombre est sa distance à zéro : elle est toujours positive ou nulle.
+**Première équation.** $49$ est positif, donc l'équation $x^2=49$ admet deux solutions opposées :
 
-$$\left|-7\right|={\color{#4A5D7A}7}$$
+$$\begin{alignedat}{2}
+x &= -\sqrt{49} &\qquad\text{ou}\qquad x &= \sqrt{49} \\
+x &= -7 & x &= 7
+\end{alignedat}$$
 
-Pour les deux autres, on calcule d'abord ce qui est à l'intérieur :
+$$S_1={\color{#4A5D7A}\lbrace -7\,;\,7\rbrace}$$
 
-$$\begin{aligned}
-\left|3-11\right| &= \left|-8\right| \\
-&= {\color{#4A5D7A}8}
-\end{aligned}$$
+**Seconde équation.** Le carré d'un nombre réel est toujours positif ou nul, il ne peut donc jamais valoir $-9$ :
 
-$$\begin{aligned}
-\left|4-4\right| &= \left|0\right| \\
-&= {\color{#4A5D7A}0}
-\end{aligned}$$
+$$S_2={\color{#4A5D7A}\varnothing}$$
 
-Attention : on ne « supprime » pas les barres, on prend la distance à zéro du résultat obtenu à l'intérieur.
+Retenir : $x^2=k$ a deux solutions si $k>0$, une seule ($0$) si $k=0$, aucune si $k<0$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
 Résoudre dans $\mathbb{R}$ l'équation :
 
-$$\left|x-3\right|=5$$
+$$3x^2-5=43$$
 ---CORR---
-On traduit par une distance : $\left|x-3\right|$ est la distance entre $x$ et $3$. On cherche donc les réels situés à une distance de $5$ du nombre $3$.
-
-Il y en a deux, un de chaque côté :
+On isole d'abord $x^2$ : on ajoute $5$ à chaque membre, puis on divise par $3$. Comme $16>0$, il y a ensuite deux solutions opposées :
 
 $$\begin{alignedat}{2}
-x-3 &= 5 &\qquad\text{ou}\qquad x-3 &= -5 \\
-x &= 8 & x &= -2
+3x^2-5 &= 43 && \\
+3x^2 &= 48 && \\
+x^2 &= 16 && \\
+x &= -\sqrt{16} &\qquad\text{ou}\qquad x &= \sqrt{16} \\
+x &= -4 & x &= 4
 \end{alignedat}$$
 
-$$S={\color{#4A5D7A}\lbrace -2\,;\,8\rbrace}$$
+$$S=\textcolor{#4A5D7A}{\lbrace -4\,;\,4\rbrace}$$
 
-On peut le lire directement sur une droite graduée : en partant de $3$, on avance de $5$ puis on recule de $5$.
+Erreur fréquente : n'écrire que $x=4$. La solution négative compte autant.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
-On considère la série statistique, rangée dans l'ordre croissant :
+On donne les vecteurs $\overrightarrow{u}\,(4\,;\,-6)$ et $\overrightarrow{v}\,(-6\,;\,9)$.
 
-$$4\ ;\ 7\ ;\ 9\ ;\ 9\ ;\ 11$$
-
-Déterminer sa moyenne et sa médiane.
+Ces deux vecteurs sont-ils colinéaires ?
 ---CORR---
-La moyenne est la somme des valeurs divisée par leur nombre :
+Deux vecteurs $\overrightarrow{u}\,(x\,;\,y)$ et $\overrightarrow{v}\,(x'\,;\,y')$ sont colinéaires si et seulement si leur déterminant est nul :
+
+$$xy'-yx'=0$$
+
+On calcule :
 
 $$\begin{aligned}
-\overline{x} &= \dfrac{4+7+9+9+11}{5} \\
-&= \dfrac{40}{5} \\
-&= {\color{#4A5D7A}8}
+4\times 9-(-6)\times(-6) &= 36-36 \\
+&= {\color{#4A5D7A}0}
 \end{aligned}$$
 
-La série compte $5$ valeurs, un effectif impair : la médiane est la valeur centrale, celle de rang $3$.
+Le déterminant est nul, donc les deux vecteurs sont ${\color{#4A5D7A}\text{colinéaires}}$.
 
-$$\text{Médiane}={\color{#4A5D7A}9}$$
-
-Moyenne et médiane sont deux indicateurs différents : ici, la médiane est plus grande que la moyenne, tirée vers le bas par la valeur $4$.
+On le voit aussi directement : $\overrightarrow{v}=-\dfrac{3}{2}\,\overrightarrow{u}$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-Le prix d'un article passe de $80$ € à $60$ €.
-
-Le taux d'évolution de ce prix est :
+Dans une série de $10$ valeurs rangées dans l'ordre croissant, la médiane est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $-20\,\%$</span>
-<span><strong>B.</strong> $+25\,\%$</span>
-<span><strong>C.</strong> $-33\,\%$</span>
-<span><strong>D.</strong> $-25\,\%$</span>
+<span><strong>A.</strong> la $5^\text{e}$ valeur</span>
+<span><strong>B.</strong> la $6^\text{e}$ valeur</span>
+<span><strong>C.</strong> la moyenne des $5^\text{e}$ et $6^\text{e}$ valeurs</span>
+<span><strong>D.</strong> la moyenne de toutes les valeurs</span>
 </div>
 ---CORR---
-Le taux d'évolution se calcule toujours par rapport à la valeur de **départ** :
+L'effectif $10$ est **pair** : il n'y a pas de valeur unique au milieu, mais deux valeurs centrales, celles de rang $5$ et $6$. La médiane est leur moyenne.
 
-$$\begin{aligned}
-t &= \dfrac{60-80}{80} \\
-&= \dfrac{-20}{80} \\
-&= -0{,}25
-\end{aligned}$$
+$${\color{#4A5D7A}\text{Médiane}=\dfrac{5^\text{e}+6^\text{e}}{2}}$$
 
-Il s'agit donc d'une baisse de ${\color{#4A5D7A}25\,\%}$.
+Il y a bien $5$ valeurs de chaque côté. La réponse D confond médiane et moyenne : ce sont deux indicateurs différents.
 
-La réponse A confond le taux avec la baisse en euros, et la réponse C divise par $60$, c'est-à-dire par la valeur d'arrivée au lieu de la valeur de départ.
-
-<span class="rep">Réponse : D</span>
+<span class="rep">Réponse : C</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-La solution de l'équation $\dfrac{x}{8}=112$ est :
+Dans une commune, le tarif de l'eau comprend un abonnement annuel de $48$ € et $3{,}50$ € par mètre cube consommé.
+
+Le prix payé, en euros, pour $x$ mètres cubes est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $x=14$</span>
-<span><strong>B.</strong> $x=-896$</span>
-<span><strong>C.</strong> $x=896$</span>
-<span><strong>D.</strong> $x=\dfrac{8}{112}$</span>
+<span><strong>A.</strong> $48x+3{,}5$</span>
+<span><strong>B.</strong> $3{,}5x+48$</span>
+<span><strong>C.</strong> $51{,}5x$</span>
+<span><strong>D.</strong> $\dfrac{48}{x}+3{,}5$</span>
 </div>
 ---CORR---
-$x$ est divisé par $8$ : pour l'isoler, on multiplie chaque membre par $8$.
+L'abonnement est payé une seule fois, quelle que soit la consommation : c'est un terme constant.
 
-$$\begin{aligned}
-x &= 112\times 8 \\
-&= {\color{#4A5D7A}896}
-\end{aligned}$$
+Le prix au mètre cube est multiplié par le nombre de mètres cubes consommés :
 
-La réponse A divise au lieu de multiplier. Un réflexe de contrôle : $x$ vaut le huitième de quelque chose valant $112$, il doit donc être bien plus grand que $112$.
+$$\text{prix}={\color{#4A5D7A}3{,}5x+48}$$
 
-<span class="rep">Réponse : C</span>
+La réponse A intervertit les deux rôles, et la réponse C additionne l'abonnement et le tarif au mètre cube, ce qui reviendrait à repayer l'abonnement à chaque mètre cube.
+
+<span class="rep">Réponse : B</span>
 {{< /auto2-exo >}}
 
 {{< /auto2-seance >}}
@@ -142,133 +136,127 @@ La réponse A divise au lieu de multiplier. Un réflexe de contrôle : $x$ vaut 
 {{< auto2-seance type="devoir" >}}
 
 {{< auto2-exo numero="01" >}}
-Résoudre dans $\left]0\,;\,+\infty\right[$ l'inéquation :
+Comparer, sans calculatrice :
 
-$$\dfrac{1}{x}<2$$
+**a.** $\dfrac{1}{4}$ et $\dfrac{1}{9}$ &emsp;&emsp; **b.** $\dfrac{1}{-9}$ et $\dfrac{1}{-4}$
 ---CORR---
-Sur $\left]0\,;\,+\infty\right[$, la fonction inverse est **décroissante** : passer aux inverses renverse le sens de l'inégalité.
+La fonction inverse est décroissante sur $\left]0\,;\,+\infty\right[$ et décroissante sur $\left]-\infty\,;\,0\right[$, mais **pas** sur $\mathbb{R}$ tout entier : il faut donc travailler intervalle par intervalle.
 
-$$\dfrac{1}{x}<2 \iff x>\dfrac{1}{2}$$
+**a.** $4$ et $9$ sont tous deux positifs. Comme $4 < 9$ et que la fonction inverse renverse l'ordre sur les positifs :
 
-La condition de départ $x>0$ est alors automatiquement vérifiée, puisque $\dfrac{1}{2}>0$.
+$${\color{#4A5D7A}\dfrac{1}{4}>\dfrac{1}{9}}$$
 
-$$S={\color{#4A5D7A}\left]\dfrac{1}{2}\,;\,+\infty\right[}$$
+Autrement dit, plus on divise $1$ par un grand nombre, plus le résultat est petit.
 
-Vérification : pour $x=1$, $\dfrac{1}{x}=1<2$, ce qui convient ; pour $x=\dfrac{1}{4}$, $\dfrac{1}{x}=4$, ce qui ne convient pas.
+**b.** $-9$ et $-4$ sont tous deux négatifs. Comme $-9 < -4$ et que la fonction inverse renverse aussi l'ordre sur les négatifs :
+
+$${\color{#4A5D7A}\dfrac{1}{-9}>\dfrac{1}{-4}}$$
+
+On vérifie : $-0{,}111\ldots>-0{,}25$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-Calculer :
+Résoudre dans $\mathbb{R}$ les deux équations suivantes :
 
-$$\left|-12\right| \qquad \left|5-14\right| \qquad \left|6-6\right|$$
+$$x^2=64 \qquad\text{et}\qquad x^2=-16$$
 ---CORR---
-La valeur absolue d'un nombre est sa distance à zéro : elle est toujours positive ou nulle.
+**Première équation.** $64$ est positif, donc l'équation $x^2=64$ admet deux solutions opposées :
 
-$$\left|-12\right|={\color{#4A5D7A}12}$$
+$$\begin{alignedat}{2}
+x &= -\sqrt{64} &\qquad\text{ou}\qquad x &= \sqrt{64} \\
+x &= -8 & x &= 8
+\end{alignedat}$$
 
-Pour les deux autres, on calcule d'abord ce qui est à l'intérieur :
+$$S_1={\color{#4A5D7A}\lbrace -8\,;\,8\rbrace}$$
 
-$$\begin{aligned}
-\left|5-14\right| &= \left|-9\right| \\
-&= {\color{#4A5D7A}9}
-\end{aligned}$$
+**Seconde équation.** Le carré d'un nombre réel est toujours positif ou nul, il ne peut donc jamais valoir $-16$ :
 
-$$\begin{aligned}
-\left|6-6\right| &= \left|0\right| \\
-&= {\color{#4A5D7A}0}
-\end{aligned}$$
+$$S_2={\color{#4A5D7A}\varnothing}$$
 
-Attention : on ne « supprime » pas les barres, on prend la distance à zéro du résultat obtenu à l'intérieur.
+Retenir : $x^2=k$ a deux solutions si $k>0$, une seule ($0$) si $k=0$, aucune si $k<0$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
 Résoudre dans $\mathbb{R}$ l'équation :
 
-$$\left|x-2\right|=6$$
+$$5x^2-7=38$$
 ---CORR---
-On traduit par une distance : $\left|x-2\right|$ est la distance entre $x$ et $2$. On cherche donc les réels situés à une distance de $6$ du nombre $2$.
-
-Il y en a deux, un de chaque côté :
+On isole d'abord $x^2$ : on ajoute $7$ à chaque membre, puis on divise par $5$. Comme $9>0$, il y a ensuite deux solutions opposées :
 
 $$\begin{alignedat}{2}
-x-2 &= 6 &\qquad\text{ou}\qquad x-2 &= -6 \\
-x &= 8 & x &= -4
+5x^2-7 &= 38 && \\
+5x^2 &= 45 && \\
+x^2 &= 9 && \\
+x &= -\sqrt{9} &\qquad\text{ou}\qquad x &= \sqrt{9} \\
+x &= -3 & x &= 3
 \end{alignedat}$$
 
-$$S={\color{#4A5D7A}\lbrace -4\,;\,8\rbrace}$$
+$$S=\textcolor{#4A5D7A}{\lbrace -3\,;\,3\rbrace}$$
 
-On peut le lire directement sur une droite graduée : en partant de $2$, on avance de $6$ puis on recule de $6$.
+Erreur fréquente : n'écrire que $x=3$. La solution négative compte autant.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
-On considère la série statistique, rangée dans l'ordre croissant :
+On donne les vecteurs $\overrightarrow{u}\,(3\,;\,-5)$ et $\overrightarrow{v}\,(-9\,;\,16)$.
 
-$$3\ ;\ 6\ ;\ 8\ ;\ 12\ ;\ 16$$
-
-Déterminer sa moyenne et sa médiane.
+Ces deux vecteurs sont-ils colinéaires ?
 ---CORR---
-La moyenne est la somme des valeurs divisée par leur nombre :
+Deux vecteurs $\overrightarrow{u}\,(x\,;\,y)$ et $\overrightarrow{v}\,(x'\,;\,y')$ sont colinéaires si et seulement si leur déterminant est nul :
+
+$$xy'-yx'=0$$
+
+On calcule :
 
 $$\begin{aligned}
-\overline{x} &= \dfrac{3+6+8+12+16}{5} \\
-&= \dfrac{45}{5} \\
-&= {\color{#4A5D7A}9}
+3\times 16-(-5)\times(-9) &= 48-45 \\
+&= {\color{#4A5D7A}3}
 \end{aligned}$$
 
-La série compte $5$ valeurs, un effectif impair : la médiane est la valeur centrale, celle de rang $3$.
+Le déterminant n'est pas nul, donc les deux vecteurs ${\color{#4A5D7A}\text{ne sont pas colinéaires}}$.
 
-$$\text{Médiane}={\color{#4A5D7A}8}$$
-
-Moyenne et médiane sont deux indicateurs différents : ici, la moyenne est plus grande que la médiane, tirée vers le haut par la valeur $16$.
+Attention au piège : $-9=3\times(-3)$ mais $16\neq -5\times(-3)=15$. Il suffit d'un écart sur une seule coordonnée.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-Le prix d'un article passe de $150$ € à $120$ €.
-
-Le taux d'évolution de ce prix est :
+Dans une série de $14$ valeurs rangées dans l'ordre croissant, la médiane est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $-30\,\%$</span>
-<span><strong>B.</strong> $-20\,\%$</span>
-<span><strong>C.</strong> $-25\,\%$</span>
-<span><strong>D.</strong> $+20\,\%$</span>
+<span><strong>A.</strong> la moyenne des $7^\text{e}$ et $8^\text{e}$ valeurs</span>
+<span><strong>B.</strong> la $8^\text{e}$ valeur</span>
+<span><strong>C.</strong> la $7^\text{e}$ valeur</span>
+<span><strong>D.</strong> la moyenne de toutes les valeurs</span>
 </div>
 ---CORR---
-Le taux d'évolution se calcule toujours par rapport à la valeur de **départ** :
+L'effectif $14$ est **pair** : il n'y a pas de valeur unique au milieu, mais deux valeurs centrales, celles de rang $7$ et $8$. La médiane est leur moyenne.
 
-$$\begin{aligned}
-t &= \dfrac{120-150}{150} \\
-&= \dfrac{-30}{150} \\
-&= -0{,}2
-\end{aligned}$$
+$${\color{#4A5D7A}\text{Médiane}=\dfrac{7^\text{e}+8^\text{e}}{2}}$$
 
-Il s'agit donc d'une baisse de ${\color{#4A5D7A}20\,\%}$.
+Il y a bien $7$ valeurs de chaque côté. La réponse D confond médiane et moyenne : ce sont deux indicateurs différents.
 
-La réponse A confond le taux avec la baisse en euros, et la réponse C divise par $120$, c'est-à-dire par la valeur d'arrivée au lieu de la valeur de départ.
-
-<span class="rep">Réponse : B</span>
+<span class="rep">Réponse : A</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-La solution de l'équation $\dfrac{x}{6}=132$ est :
+Dans une commune, le tarif de l'eau comprend un abonnement annuel de $62$ € et $2{,}80$ € par mètre cube consommé.
+
+Le prix payé, en euros, pour $x$ mètres cubes est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $x=792$</span>
-<span><strong>B.</strong> $x=22$</span>
-<span><strong>C.</strong> $x=-792$</span>
-<span><strong>D.</strong> $x=\dfrac{6}{132}$</span>
+<span><strong>A.</strong> $\dfrac{62}{x}+2{,}8$</span>
+<span><strong>B.</strong> $64{,}8x$</span>
+<span><strong>C.</strong> $62x+2{,}8$</span>
+<span><strong>D.</strong> $2{,}8x+62$</span>
 </div>
 ---CORR---
-$x$ est divisé par $6$ : pour l'isoler, on multiplie chaque membre par $6$.
+L'abonnement est payé une seule fois, quelle que soit la consommation : c'est un terme constant.
 
-$$\begin{aligned}
-x &= 132\times 6 \\
-&= {\color{#4A5D7A}792}
-\end{aligned}$$
+Le prix au mètre cube est multiplié par le nombre de mètres cubes consommés :
 
-La réponse B divise au lieu de multiplier. Un réflexe de contrôle : $x$ vaut le sixième de quelque chose valant $132$, il doit donc être bien plus grand que $132$.
+$$\text{prix}={\color{#4A5D7A}2{,}8x+62}$$
 
-<span class="rep">Réponse : A</span>
+La réponse C intervertit les deux rôles, et la réponse B additionne l'abonnement et le tarif au mètre cube, ce qui reviendrait à repayer l'abonnement à chaque mètre cube.
+
+<span class="rep">Réponse : D</span>
 {{< /auto2-exo >}}
 
 {{< /auto2-seance >}}

@@ -1,5 +1,5 @@
 ---
-title: "Semaine 15 - Signe et inéquations produit ou quotient"
+title: "Semaine 15 - Quartiles, fonctions affines et révisions"
 layout: "automatismes-2nde"
 auto_number: 15
 weight: 15
@@ -8,156 +8,160 @@ weight: 15
 {{< auto2-seance type="classique" >}}
 
 {{< auto2-exo numero="01" >}}
-Dresser le tableau de signes de la fonction $f$ définie sur $\mathbb{R}$ par $f(x)=-2x+6$.
+On considère la série suivante, rangée dans l'ordre croissant :
+
+$$\begin{aligned}& 2\ ;\ 4\ ;\ 5\ ;\ 5\ ;\ 7 \\ & 8\ ;\ 10\ ;\ 11\ ;\ 13\ ;\ 15\end{aligned}$$
+
+Déterminer le premier quartile $Q_1$, le troisième quartile $Q_3$, puis l'écart interquartile.
 ---CORR---
-On cherche d'abord la valeur qui annule $f$ :
+La série compte $10$ valeurs.
+
+Pour $Q_1$, on calcule le quart de l'effectif :
+
+$$\dfrac{10}{4}=2{,}5$$
+
+Ce nombre n'est pas entier, on prend l'entier immédiatement supérieur : $Q_1$ est la valeur de rang $3$.
+
+$$Q_1={\color{#4A5D7A}5}$$
+
+Pour $Q_3$, on calcule les trois quarts de l'effectif :
+
+$$\dfrac{3\times 10}{4}=7{,}5$$
+
+Ce nombre n'est pas entier, on prend l'entier immédiatement supérieur : $Q_3$ est la valeur de rang $8$.
+
+$$Q_3={\color{#4A5D7A}11}$$
+
+L'écart interquartile est la différence entre les deux quartiles :
 
 $$\begin{aligned}
--2x+6 &= 0 \\
--2x &= -6 \\
-x &= \dfrac{-6}{-2} \\
-x &= 3
+Q_3-Q_1 &= 11-5 \\
+&= {\color{#4A5D7A}6}
 \end{aligned}$$
 
-Le coefficient directeur vaut $-2$, il est négatif : la fonction est décroissante. Elle est donc positive **avant** sa racine et négative **après**.
-
-{{< tableau >}}
-x : -\infty 3 +\infty
-f(x) : + 0 -
-{{< /tableau >}}
-
-$$\begin{aligned}{\color{#4A5D7A}f(x)>0} &\ {\color{#4A5D7A}\text{sur}\ \left]-\infty\,;\,3\right[} \\ {\color{#4A5D7A}f(x)<0} &\ {\color{#4A5D7A}\text{sur}\ \left]3\,;\,+\infty\right[}\end{aligned}$$
-
-Retenir : le signe d'une fonction affine est celui de $m$ **après** la racine, et l'opposé avant.
+Attention : on ne prend pas la moyenne des valeurs de rangs $2$ et $3$, comme on le ferait pour une médiane.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-Résoudre dans $\mathbb{R}$ l'inéquation :
+Soit $f$ la fonction affine définie sur $\mathbb{R}$ par $f(x)=-2x+7$.
 
-$$(x-2)(3x+9)\geqslant 0$$
+**a.** Calculer l'image de $-3$ par $f$.
+
+**b.** Déterminer l'antécédent de $1$ par $f$.
 ---CORR---
-On cherche les racines de chaque facteur :
+**a.** On remplace $x$ par $-3$, sans oublier les parenthèses :
 
-$$\begin{alignedat}{2}
-x-2 &= 0 &\qquad\qquad 3x+9 &= 0 \\
-x &= 2 & 3x &= -9 \\
-& & x &= \dfrac{-9}{3} \\
-& & x &= -3
-\end{alignedat}$$
+$$\begin{aligned}
+f(-3) &= -2\times(-3)+7 \\
+&= 6+7 \\
+&= {\color{#4A5D7A}13}
+\end{aligned}$$
 
-Les deux facteurs ont un coefficient directeur positif : chacun est négatif avant sa racine et positif après. On dresse le tableau de signes du produit :
+**b.** On résout l'équation $f(x)=1$. On retranche $7$ à chaque membre, puis on divise par $-2$ :
 
-{{< tableau >}}
-x : -\infty -3 2 +\infty
-x-2 : - | - 0 +
-3x+9 : - 0 + | +
-\text{produit} : + 0 - 0 +
-{{< /tableau >}}
+$$\begin{aligned}
+-2x+7 &= 1 \\
+-2x &= -6 \\
+x &= \dfrac{-6}{-2} \\
+x &= {\color{#4A5D7A}3}
+\end{aligned}$$
 
-L'inégalité est large, donc les racines sont incluses :
+Vérification :
 
-$$S={\color{#4A5D7A}\left]-\infty\,;\,-3\right]\cup\left[2\,;\,+\infty\right[}$$
+$$\begin{aligned}
+f(3) &= -2\times 3+7 \\
+&= 1
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
-Résoudre dans $\mathbb{R}$ l'inéquation :
+Soit $g$ la fonction définie sur $\mathbb{R}$ par $g(x)=3(x-2)+5$.
 
-$$\dfrac{x-4}{2x+6}\leqslant 0$$
+Montrer que $g$ est une fonction affine, donner son coefficient directeur et son ordonnée à l'origine.\
+En déduire son sens de variation.
 ---CORR---
-On cherche d'abord la valeur interdite, celle qui annule le dénominateur :
+On développe puis on réduit l'expression :
 
 $$\begin{aligned}
-2x+6 &= 0 \\
-2x &= -6 \\
-x &= \dfrac{-6}{2} \\
-x &= -3
+g(x) &= 3(x-2)+5 \\
+&= 3x-6+5 \\
+&= {\color{#4A5D7A}3x-1}
 \end{aligned}$$
 
-On étudie ensuite le signe de chaque facteur. $x-4$ s'annule en $4$ et, son coefficient étant positif, il est négatif avant et positif après. De même $2x+6$ s'annule en $-3$, négatif avant, positif après.
+$g(x)$ s'écrit sous la forme $mx+p$ : $g$ est une fonction affine, avec
 
-{{< tableau >}}
-x : -\infty -3 4 +\infty
-x-4 : - | - 0 +
-2x+6 : - 0 + | +
-\text{quotient} : + || - 0 +
-{{< /tableau >}}
+$$m={\color{#4A5D7A}3} \qquad\text{et}\qquad p={\color{#4A5D7A}-1}$$
 
-Le quotient est négatif ou nul entre $-3$ et $4$. La borne $4$ est incluse (elle annule le quotient), la borne $-3$ est exclue (valeur interdite).
+Comme $m=3>0$ :
 
-$$S={\color{#4A5D7A}\left]-3\,;\,4\right]}$$
+$$g\ \text{est}\ {\color{#4A5D7A}\text{croissante}}\ \text{sur}\ \mathbb{R}$$
+
+Attention : l'ordonnée à l'origine n'est pas $5$. Il faut d'abord développer pour lire $m$ et $p$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
-Soit $f$ la fonction définie sur $\mathbb{R}$ par $f(x)=x^2-5x$.
+Résoudre dans $\mathbb{R}$ l'équation :
 
-**a.** Calculer $f(-2)$.
-
-**b.** Déterminer les antécédents de $0$ par $f$.
+$$(2x-8)(3x+6)=0$$
 ---CORR---
-**a.** On remplace $x$ par $-2$, sans oublier les parenthèses :
-
-$$\begin{aligned}
-f(-2) &= (-2)^2-5\times(-2) \\
-&= 4+10 \\
-&= \textcolor{#4A5D7A}{14}
-\end{aligned}$$
-
-**b.** Chercher les antécédents de $0$, c'est résoudre $f(x)=0$. On factorise par $\textcolor{#D36740}{x}$ pour se ramener à une équation produit, puis on utilise : un produit est nul si et seulement si l'un de ses facteurs est nul.
+Un produit de facteurs est nul si et seulement si l'un au moins de ses facteurs est nul :
 
 $$\begin{alignedat}{2}
-x^2-5x &= 0 && \\
-\textcolor{#D36740}{x}(x-5) &= 0 && \\
-\textcolor{#D36740}{x} &= 0 &\qquad\text{ou}\qquad x-5 &= 0 \\
-& & x &= 5
+2x-8 &= 0 &\qquad\text{ou}\qquad 3x+6 &= 0 \\
+2x &= 8 & 3x &= -6 \\
+x &= \dfrac{8}{2} & x &= \dfrac{-6}{3} \\
+x &= 4 & x &= -2
 \end{alignedat}$$
 
-Les antécédents de $0$ par $f$ sont $\textcolor{#4A5D7A}{0\ \text{et}\ 5}$.
+$$S={\color{#4A5D7A}\left\lbrace -2\,;\,4\right\rbrace}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-L'ensemble des solutions dans $\mathbb{R}$ de l'inéquation $-2(x+5)(x-1)>0$ est :
+Le prix d'un article augmente de $20\,\%$, puis baisse de $20\,\%$.
+
+Au total, le prix de l'article a :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $\left[-5\,;\,1\right]$</span>
-<span><strong>B.</strong> $\left]-\infty\,;\,-5\right[\cup\left]1\,;\,+\infty\right[$</span>
-<span><strong>C.</strong> $\left]-5\,;\,1\right[$</span>
-<span><strong>D.</strong> $\varnothing$</span>
+<span><strong>A.</strong> retrouvé sa valeur de départ</span>
+<span><strong>B.</strong> baissé de $4\,\%$</span>
+<span><strong>C.</strong> augmenté de $4\,\%$</span>
+<span><strong>D.</strong> baissé de $40\,\%$</span>
 </div>
 ---CORR---
-Le facteur constant $-2$ est strictement négatif. On peut diviser les deux membres par $-2$, à condition de changer le sens de l'inégalité :
+Une hausse de $20\,\%$ revient à multiplier par $\textcolor{#D36740}{1{,}2}$, et une baisse de $20\,\%$ à multiplier par $\textcolor{#5E9B4B}{0{,}8}$. Pour des évolutions successives, on multiplie les coefficients multiplicateurs :
 
-$$(x+5)(x-1)<0$$
+$$\begin{aligned}
+\text{CM} &= \textcolor{#D36740}{1{,}2}\times\textcolor{#5E9B4B}{0{,}8} \\
+&= 0{,}96 \\
+&= 1-0{,}04 \\
+&= 1-\dfrac{\color{#4A5D7A}4}{100}
+\end{aligned}$$
 
-Les racines sont $-5$ et $1$. Un produit de deux facteurs affines croissants est négatif **entre** ses racines.
+Le prix a donc baissé de ${\color{#4A5D7A}4\,\%}$.
 
-$$S={\color{#4A5D7A}\left]-5\,;\,1\right[}$$
+La réponse A est le piège : la baisse de $20\,\%$ porte sur un prix plus grand que le prix de départ, elle fait donc perdre plus que ce que la hausse avait fait gagner.
 
-La réponse B est celle qu'on obtiendrait en oubliant de changer le sens de l'inégalité à cause du $-2$, et la réponse A oublie que l'inégalité est stricte.
-
-<span class="rep">Réponse : C</span>
+<span class="rep">Réponse : B</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-On lance deux fois de suite une pièce équilibrée.
-
-La probabilité d'obtenir deux fois pile est :
+La représentation graphique de la fonction $f$ définie sur $\mathbb{R}$ par $f(x)=-2x+3$ passe par le point de coordonnées :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $\dfrac{1}{2}$</span>
-<span><strong>B.</strong> $\dfrac{1}{4}$</span>
-<span><strong>C.</strong> $\dfrac{1}{3}$</span>
-<span><strong>D.</strong> $\dfrac{3}{4}$</span>
+<span><strong>A.</strong> $(0\,;\,-2)$</span>
+<span><strong>B.</strong> $(1\,;\,1)$</span>
+<span><strong>C.</strong> $(2\,;\,1)$</span>
+<span><strong>D.</strong> $(3\,;\,0)$</span>
 </div>
 ---CORR---
-On énumère les issues possibles, en distinguant les deux lancers :
+Un point appartient à la représentation graphique de $f$ si son ordonnée est l'image de son abscisse. On calcule l'image de l'abscisse de chaque point :
 
-$$\begin{aligned}& (P\,;\,P) \qquad (P\,;\,F) \\ & (F\,;\,P) \qquad (F\,;\,F)\end{aligned}$$
+$$\begin{aligned}
+f(1) &= -2\times 1+3 \\
+&= {\color{#4A5D7A}1}
+\end{aligned}$$
 
-Ces $4$ issues sont équiprobables, et une seule convient.
-
-$$P={\color{#4A5D7A}\dfrac{1}{4}}$$
-
-La réponse C vient de l'erreur classique consistant à ne compter que trois cas, « deux piles, deux faces, un de chaque », en oubliant que « un de chaque » se produit de deux façons.
+Le point de coordonnées $(1\,;\,1)$ est donc sur la droite. Pour les autres : $f(0)=3$, $f(2)=-1$ et $f(3)=-3$, aucun ne convient. La réponse A confond l'ordonnée à l'origine avec le coefficient directeur.
 
 <span class="rep">Réponse : B</span>
 {{< /auto2-exo >}}
@@ -167,158 +171,162 @@ La réponse C vient de l'erreur classique consistant à ne compter que trois cas
 {{< auto2-seance type="devoir" >}}
 
 {{< auto2-exo numero="01" >}}
-Dresser le tableau de signes de la fonction $f$ définie sur $\mathbb{R}$ par $f(x)=-3x+12$.
+On considère la série suivante, rangée dans l'ordre croissant :
+
+$$\begin{aligned}& 3\ ;\ 6\ ;\ 6\ ;\ 8\ ;\ 9 \\ & 12\ ;\ 14\ ;\ 14\ ;\ 17\ ;\ 20\end{aligned}$$
+
+Déterminer le premier quartile $Q_1$, le troisième quartile $Q_3$, puis l'écart interquartile.
 ---CORR---
-On cherche d'abord la valeur qui annule $f$ :
+La série compte $10$ valeurs.
+
+Pour $Q_1$, on calcule le quart de l'effectif :
+
+$$\dfrac{10}{4}=2{,}5$$
+
+Ce nombre n'est pas entier, on prend l'entier immédiatement supérieur : $Q_1$ est la valeur de rang $3$.
+
+$$Q_1={\color{#4A5D7A}6}$$
+
+Pour $Q_3$, on calcule les trois quarts de l'effectif :
+
+$$\dfrac{3\times 10}{4}=7{,}5$$
+
+Ce nombre n'est pas entier, on prend l'entier immédiatement supérieur : $Q_3$ est la valeur de rang $8$.
+
+$$Q_3={\color{#4A5D7A}14}$$
+
+L'écart interquartile est la différence entre les deux quartiles :
 
 $$\begin{aligned}
--3x+12 &= 0 \\
--3x &= -12 \\
-x &= \dfrac{-12}{-3} \\
-x &= 4
+Q_3-Q_1 &= 14-6 \\
+&= {\color{#4A5D7A}8}
 \end{aligned}$$
 
-Le coefficient directeur vaut $-3$, il est négatif : la fonction est décroissante. Elle est donc positive **avant** sa racine et négative **après**.
-
-{{< tableau >}}
-x : -\infty 4 +\infty
-f(x) : + 0 -
-{{< /tableau >}}
-
-$$\begin{aligned}{\color{#4A5D7A}f(x)>0} &\ {\color{#4A5D7A}\text{sur}\ \left]-\infty\,;\,4\right[} \\ {\color{#4A5D7A}f(x)<0} &\ {\color{#4A5D7A}\text{sur}\ \left]4\,;\,+\infty\right[}\end{aligned}$$
-
-Retenir : le signe d'une fonction affine est celui de $m$ **après** la racine, et l'opposé avant.
+Attention : on ne prend pas la moyenne des valeurs de rangs $2$ et $3$, comme on le ferait pour une médiane.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-Résoudre dans $\mathbb{R}$ l'inéquation :
+Soit $f$ la fonction affine définie sur $\mathbb{R}$ par $f(x)=-3x+4$.
 
-$$(x-1)(2x+8)\geqslant 0$$
+**a.** Calculer l'image de $-2$ par $f$.
+
+**b.** Déterminer l'antécédent de $-5$ par $f$.
 ---CORR---
-On cherche les racines de chaque facteur :
+**a.** On remplace $x$ par $-2$, sans oublier les parenthèses :
 
-$$\begin{alignedat}{2}
-x-1 &= 0 &\qquad\qquad 2x+8 &= 0 \\
-x &= 1 & 2x &= -8 \\
-& & x &= \dfrac{-8}{2} \\
-& & x &= -4
-\end{alignedat}$$
+$$\begin{aligned}
+f(-2) &= -3\times(-2)+4 \\
+&= 6+4 \\
+&= {\color{#4A5D7A}10}
+\end{aligned}$$
 
-Les deux facteurs ont un coefficient directeur positif : chacun est négatif avant sa racine et positif après. On dresse le tableau de signes du produit :
+**b.** On résout l'équation $f(x)=-5$. On retranche $4$ à chaque membre, puis on divise par $-3$ :
 
-{{< tableau >}}
-x : -\infty -4 1 +\infty
-x-1 : - | - 0 +
-2x+8 : - 0 + | +
-\text{produit} : + 0 - 0 +
-{{< /tableau >}}
+$$\begin{aligned}
+-3x+4 &= -5 \\
+-3x &= -9 \\
+x &= \dfrac{-9}{-3} \\
+x &= {\color{#4A5D7A}3}
+\end{aligned}$$
 
-L'inégalité est large, donc les racines sont incluses :
+Vérification :
 
-$$S={\color{#4A5D7A}\left]-\infty\,;\,-4\right]\cup\left[1\,;\,+\infty\right[}$$
+$$\begin{aligned}
+f(3) &= -3\times 3+4 \\
+&= -5
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
-Résoudre dans $\mathbb{R}$ l'inéquation :
+Soit $g$ la fonction définie sur $\mathbb{R}$ par $g(x)=-2(x+1)+7$.
 
-$$\dfrac{x+2}{3x-9}\geqslant 0$$
+Montrer que $g$ est une fonction affine, donner son coefficient directeur et son ordonnée à l'origine.\
+En déduire son sens de variation.
 ---CORR---
-On cherche d'abord la valeur interdite, celle qui annule le dénominateur :
+On développe puis on réduit l'expression :
 
 $$\begin{aligned}
-3x-9 &= 0 \\
-3x &= 9 \\
-x &= \dfrac{9}{3} \\
-x &= 3
+g(x) &= -2(x+1)+7 \\
+&= -2x-2+7 \\
+&= {\color{#4A5D7A}-2x+5}
 \end{aligned}$$
 
-On étudie ensuite le signe de chaque facteur. $x+2$ s'annule en $-2$ et, son coefficient étant positif, il est négatif avant et positif après. De même $3x-9$ s'annule en $3$, négatif avant, positif après.
+$g(x)$ s'écrit sous la forme $mx+p$ : $g$ est une fonction affine, avec
 
-{{< tableau >}}
-x : -\infty -2 3 +\infty
-x+2 : - 0 + | +
-3x-9 : - | - 0 +
-\text{quotient} : + 0 - || +
-{{< /tableau >}}
+$$m={\color{#4A5D7A}-2} \qquad\text{et}\qquad p={\color{#4A5D7A}5}$$
 
-Le quotient est positif ou nul avant $-2$ et après $3$. La borne $-2$ est incluse (elle annule le quotient), la borne $3$ est exclue (valeur interdite).
+Comme $m=-2<0$ :
 
-$$S={\color{#4A5D7A}\left]-\infty\,;\,-2\right]\cup\left]3\,;\,+\infty\right[}$$
+$$g\ \text{est}\ {\color{#4A5D7A}\text{décroissante}}\ \text{sur}\ \mathbb{R}$$
+
+Attention : l'ordonnée à l'origine n'est pas $7$. Il faut d'abord développer pour lire $m$ et $p$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
-Soit $f$ la fonction définie sur $\mathbb{R}$ par $f(x)=x^2+3x$.
+Résoudre dans $\mathbb{R}$ l'équation :
 
-**a.** Calculer $f(-4)$.
-
-**b.** Déterminer les antécédents de $0$ par $f$.
+$$(3x-9)(2x+10)=0$$
 ---CORR---
-**a.** On remplace $x$ par $-4$, sans oublier les parenthèses :
-
-$$\begin{aligned}
-f(-4) &= (-4)^2+3\times(-4) \\
-&= 16-12 \\
-&= \textcolor{#4A5D7A}{4}
-\end{aligned}$$
-
-**b.** Chercher les antécédents de $0$, c'est résoudre $f(x)=0$. On factorise par $\textcolor{#D36740}{x}$ pour se ramener à une équation produit, puis on utilise : un produit est nul si et seulement si l'un de ses facteurs est nul.
+Un produit de facteurs est nul si et seulement si l'un au moins de ses facteurs est nul :
 
 $$\begin{alignedat}{2}
-x^2+3x &= 0 && \\
-\textcolor{#D36740}{x}(x+3) &= 0 && \\
-\textcolor{#D36740}{x} &= 0 &\qquad\text{ou}\qquad x+3 &= 0 \\
-& & x &= -3
+3x-9 &= 0 &\qquad\text{ou}\qquad 2x+10 &= 0 \\
+3x &= 9 & 2x &= -10 \\
+x &= \dfrac{9}{3} & x &= \dfrac{-10}{2} \\
+x &= 3 & x &= -5
 \end{alignedat}$$
 
-Les antécédents de $0$ par $f$ sont $\textcolor{#4A5D7A}{-3\ \text{et}\ 0}$.
+$$S={\color{#4A5D7A}\left\lbrace -5\,;\,3\right\rbrace}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-L'ensemble des solutions dans $\mathbb{R}$ de l'inéquation $-3(x+2)(x-4)>0$ est :
+Le prix d'un article augmente de $10\,\%$, puis baisse de $10\,\%$.
+
+Au total, le prix de l'article a :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $\left]-\infty\,;\,-2\right[\cup\left]4\,;\,+\infty\right[$</span>
-<span><strong>B.</strong> $\varnothing$</span>
-<span><strong>C.</strong> $\left[-2\,;\,4\right]$</span>
-<span><strong>D.</strong> $\left]-2\,;\,4\right[$</span>
+<span><strong>A.</strong> retrouvé sa valeur de départ</span>
+<span><strong>B.</strong> augmenté de $1\,\%$</span>
+<span><strong>C.</strong> baissé de $1\,\%$</span>
+<span><strong>D.</strong> baissé de $20\,\%$</span>
 </div>
 ---CORR---
-Le facteur constant $-3$ est strictement négatif. On peut diviser les deux membres par $-3$, à condition de changer le sens de l'inégalité :
+Une hausse de $10\,\%$ revient à multiplier par $\textcolor{#D36740}{1{,}1}$, et une baisse de $10\,\%$ à multiplier par $\textcolor{#5E9B4B}{0{,}9}$. Pour des évolutions successives, on multiplie les coefficients multiplicateurs :
 
-$$(x+2)(x-4)<0$$
+$$\begin{aligned}
+\text{CM} &= \textcolor{#D36740}{1{,}1}\times\textcolor{#5E9B4B}{0{,}9} \\
+&= 0{,}99 \\
+&= 1-0{,}01 \\
+&= 1-\dfrac{\color{#4A5D7A}1}{100}
+\end{aligned}$$
 
-Les racines sont $-2$ et $4$. Un produit de deux facteurs affines croissants est négatif **entre** ses racines.
+Le prix a donc baissé de ${\color{#4A5D7A}1\,\%}$.
 
-$$S={\color{#4A5D7A}\left]-2\,;\,4\right[}$$
+La réponse A est le piège : la baisse de $10\,\%$ porte sur un prix plus grand que le prix de départ, elle fait donc perdre plus que ce que la hausse avait fait gagner.
 
-La réponse A est celle qu'on obtiendrait en oubliant de changer le sens de l'inégalité à cause du $-3$, et la réponse C oublie que l'inégalité est stricte.
-
-<span class="rep">Réponse : D</span>
+<span class="rep">Réponse : C</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-On lance deux fois de suite une pièce équilibrée.
-
-La probabilité d'obtenir au moins une fois pile est :
+La représentation graphique de la fonction $f$ définie sur $\mathbb{R}$ par $f(x)=4x-5$ passe par le point de coordonnées :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $\dfrac{3}{4}$</span>
-<span><strong>B.</strong> $\dfrac{1}{4}$</span>
-<span><strong>C.</strong> $\dfrac{1}{2}$</span>
-<span><strong>D.</strong> $\dfrac{2}{3}$</span>
+<span><strong>A.</strong> $(0\,;\,5)$</span>
+<span><strong>B.</strong> $(2\,;\,4)$</span>
+<span><strong>C.</strong> $(1\,;\,-1)$</span>
+<span><strong>D.</strong> $(-1\,;\,-1)$</span>
 </div>
 ---CORR---
-On énumère les issues possibles, en distinguant les deux lancers :
+Un point appartient à la représentation graphique de $f$ si son ordonnée est l'image de son abscisse. On calcule l'image de l'abscisse de chaque point :
 
-$$\begin{aligned}& (P\,;\,P) \qquad (P\,;\,F) \\ & (F\,;\,P) \qquad (F\,;\,F)\end{aligned}$$
+$$\begin{aligned}
+f(1) &= 4\times 1-5 \\
+&= {\color{#4A5D7A}-1}
+\end{aligned}$$
 
-Ces $4$ issues sont équiprobables. « Au moins une fois pile » en exclut une seule, $(F\,;\,F)$ : il reste $3$ cas favorables.
+Le point de coordonnées $(1\,;\,-1)$ est donc sur la droite. Pour les autres : $f(0)=-5$, $f(2)=3$ et $f(-1)=-9$, aucun ne convient. La réponse A oublie le signe de l'ordonnée à l'origine.
 
-$$P={\color{#4A5D7A}\dfrac{3}{4}}$$
-
-On peut aussi passer par l'événement contraire : $1-\dfrac{1}{4}=\dfrac{3}{4}$.
-
-<span class="rep">Réponse : A</span>
+<span class="rep">Réponse : C</span>
 {{< /auto2-exo >}}
 
 {{< /auto2-seance >}}

@@ -1,5 +1,5 @@
 ---
-title: "Semaine 29 - Systèmes et positions relatives de droites"
+title: "Semaine 29 - Équations cartésienne et réduite d'une droite"
 layout: "automatismes-2nde"
 auto_number: 29
 weight: 29
@@ -8,136 +8,125 @@ weight: 29
 {{< auto2-seance type="classique" >}}
 
 {{< auto2-exo numero="01" >}}
-Résoudre le système suivant par substitution :
+La droite $(d)$ a pour équation cartésienne $3x-2y+6=0$.
 
-$$\begin{cases} y=2x-1 \\ 3x+y=9 \end{cases}$$
+Le point $A(2\,;\,6)$ appartient-il à $(d)$ ?
 ---CORR---
-La première équation donne déjà $y$ en fonction de $x$ : on remplace $y$ par $2x-1$ dans la seconde. On réduit puis on résout :
+Un point appartient à une droite si ses coordonnées vérifient l'équation. On remplace $x$ par $2$ et $y$ par $6$ dans le membre de gauche :
 
 $$\begin{aligned}
-3x+(2x-1) &= 9 \\
-5x-1 &= 9 \\
-5x &= 10 \\
-x &= \dfrac{10}{5} \\
-x &= 2
+3\times 2-2\times 6+6 &= 6-12+6 \\
+&= 0
 \end{aligned}$$
 
-On remonte dans la première équation pour obtenir $y$ :
+On obtient bien $0$, donc l'égalité $3x-2y+6=0$ est vérifiée :
 
-$$\begin{aligned}
-y &= 2\times 2-1 \\
-&= 3
-\end{aligned}$$
-
-$$S={\color{#4A5D7A}\lbrace (2\,;\,3)\rbrace}$$
-
-Vérification dans la seconde équation : $3\times 2+3=9$.
+$${\color{#4A5D7A}A\ \text{appartient à}\ (d)}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-Résoudre le système suivant par combinaison linéaire :
+Donner l'équation réduite de la droite dont une équation cartésienne est :
 
-$$\begin{cases} 2x+3y=13 \\ 2x-y=1 \end{cases}$$
+$$2x-4y+8=0$$
 ---CORR---
-Les deux équations ont le même coefficient devant $x$ : en les soustrayant, ce terme disparaît.
+L'équation réduite est de la forme $y=mx+p$ : il faut donc isoler $y$.
+
+On commence par isoler le terme en $y$. On divise chaque membre par $-4$, sans oublier de diviser **les deux** termes de droite :
 
 $$\begin{aligned}
-(2x+3y)-(2x-y) &= 13-1 \\
-2x+3y-2x+y &= 12 \\
-4y &= 12 \\
-y &= \dfrac{12}{4} \\
-y &= 3
+-4y &= -2x-8 \\
+y &= \dfrac{-2x-8}{-4} \\
+&= \dfrac{-2}{-4}x+\dfrac{-8}{-4} \\
+&= {\color{#4A5D7A}0{,}5x+2}
 \end{aligned}$$
 
-On remplace $y$ par $3$ dans la seconde équation :
-
-$$\begin{aligned}2x-3 &= 1 \\ \text{donc}\quad 2x &= 4 \\ \text{donc}\quad x &= 2\end{aligned}$$
-
-$$S={\color{#4A5D7A}\lbrace (2\,;\,3)\rbrace}$$
-
-Attention au signe lors de la soustraction : $-(-y)=+y$.
+Le coefficient directeur vaut $0{,}5$ et l'ordonnée à l'origine $2$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
-Les droites $(d)\,:\ y=3x-5$ et $(d')\,:\ 6x-2y+7=0$ sont-elles parallèles ?
+Déterminer l'équation réduite de la droite passant par les points $A(-1\,;\,5)$ et $B(3\,;\,-3)$.
 ---CORR---
-Pour comparer, il faut écrire les deux droites sous la même forme. On met $(d')$ sous forme réduite en isolant $y$ :
+La droite n'est pas verticale (les abscisses de $A$ et $B$ diffèrent) : son équation réduite est de la forme $y=mx+p$.
 
-$$\begin{aligned}-2y &= -6x-7 \\ \text{donc}\quad y &= 3x+3{,}5\end{aligned}$$
+On calcule d'abord le coefficient directeur :
 
-Les deux droites ont le même coefficient directeur $3$, mais des ordonnées à l'origine différentes ($-5$ et $3{,}5$) :
+$$\begin{aligned}
+m &= \dfrac{y_B-y_A}{x_B-x_A} \\
+&= \dfrac{-3-5}{3-(-1)} \\
+&= \dfrac{-8}{4} \\
+&= -2
+\end{aligned}$$
 
-$${\color{#4A5D7A}(d)\ \text{et}\ (d')\ \text{sont parallèles et distinctes}}$$
+L'équation est donc $y=-2x+p$. On détermine $p$ en écrivant que $A$ appartient à la droite :
 
-Si les ordonnées à l'origine avaient été égales, les droites auraient été confondues.
+$$\begin{aligned}5 &= -2\times(-1)+p \\ \text{soit}\quad 5 &= 2+p \\ \text{donc}\quad p &= 3\end{aligned}$$
+
+$${\color{#4A5D7A}y=-2x+3}$$
+
+Vérification avec le point $B$, qui n'a pas servi au calcul de $p$ : $-2\times 3+3=-3$, c'est bien l'ordonnée de $B$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
-On considère la série statistique suivante, rangée dans l'ordre croissant :
+Résoudre dans $\mathbb{R}$ l'équation :
 
-$$3\ ;\ 5\ ;\ 5\ ;\ 8\ ;\ 9\ ;\ 12\ ;\ 15\ ;\ 15$$
-
-Déterminer sa médiane et sa moyenne.
+$$2x^2-18=0$$
 ---CORR---
-La série compte $8$ valeurs, un effectif pair : la médiane est la moyenne des valeurs de rang $4$ et $5$.
+On isole $x^2$ : on ajoute $18$ à chaque membre, puis on divise par $2$. Comme $9>0$, l'équation $x^2=9$ admet ensuite deux solutions opposées :
 
-$$\begin{aligned}
-\text{Médiane} &= \dfrac{8+9}{2} \\
-&= {\color{#4A5D7A}8{,}5}
-\end{aligned}$$
+$$\begin{alignedat}{2}
+2x^2-18 &= 0 && \\
+2x^2 &= 18 && \\
+x^2 &= 9 && \\
+x &= \sqrt{9} &\qquad\text{ou}\qquad x &= -\sqrt{9} \\
+x &= 3 & x &= -3
+\end{alignedat}$$
 
-Pour la moyenne, on additionne toutes les valeurs et on divise par $8$ :
+$$S=\textcolor{#4A5D7A}{\lbrace -3\,;\,3\rbrace}$$
 
-$$\begin{aligned}\dfrac{3+5+5+8+9+12+15+15}{8} &= \dfrac{72}{8} \\ &= {\color{#4A5D7A}9}\end{aligned}$$
-
-Moyenne et médiane sont deux indicateurs différents : ici la moyenne est tirée vers le haut par les deux valeurs $15$.
+L'erreur classique est de n'en donner qu'une : $(-3)^2$ vaut aussi $9$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-On lance un dé équilibré à six faces. La probabilité d'obtenir au moins $5$ est :
+Les droites d'équations $y=-2x+1$ et $4x+2y-9=0$ sont :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $\dfrac{1}{6}$</span>
-<span><strong>B.</strong> $\dfrac{1}{3}$</span>
-<span><strong>C.</strong> $\dfrac{5}{6}$</span>
-<span><strong>D.</strong> $\dfrac{2}{3}$</span>
+<span><strong>A.</strong> sécantes</span>
+<span><strong>B.</strong> confondues</span>
+<span><strong>C.</strong> parallèles et distinctes</span>
+<span><strong>D.</strong> perpendiculaires</span>
 </div>
 ---CORR---
-« Au moins $5$ » signifie $5$ ou $6$ : l'événement compte $2$ issues favorables sur $6$ issues équiprobables.
+On met la seconde équation sous forme réduite :
 
-$$\begin{aligned}
-P &= \dfrac{2}{6} \\
-&= {\color{#4A5D7A}\dfrac{1}{3}}
-\end{aligned}$$
+$$\begin{aligned}2y &= -4x+9 \\ \text{donc}\quad y &= -2x+4{,}5\end{aligned}$$
 
-La réponse A ne compte qu'une seule issue, en oubliant que $6$ est aussi « au moins $5$ ».
+Les deux coefficients directeurs valent $-2$ : les droites ont la même inclinaison. Les ordonnées à l'origine, $1$ et $4{,}5$, sont différentes : les droites ne se confondent pas.
 
-<span class="rep">Réponse : B</span>
+$${\color{#4A5D7A}\text{Elles sont parallèles et distinctes.}}$$
+
+<span class="rep">Réponse : C</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-Le nombre $\dfrac{\left(10^{3}\right)^{2}}{10^{-2}}$ est égal à :
+La moyenne de la série $4\ ;\ 8\ ;\ 8\ ;\ 12$ est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $10^{4}$</span>
-<span><strong>B.</strong> $10^{6}$</span>
-<span><strong>C.</strong> $10^{8}$</span>
-<span><strong>D.</strong> $10^{-8}$</span>
+<span><strong>A.</strong> $32$</span>
+<span><strong>B.</strong> $8$</span>
+<span><strong>C.</strong> $6$</span>
+<span><strong>D.</strong> $10$</span>
 </div>
 ---CORR---
-Pour une puissance de puissance, on **multiplie** les exposants (en orange) ; pour un quotient de puissances de même base, on les **soustrait** (en vert). Tout tient dans le même calcul :
+On additionne les valeurs, puis on divise par leur nombre :
 
 $$\begin{aligned}
-\dfrac{\left(10^{3}\right)^{2}}{10^{-2}} &= \dfrac{10^{\textcolor{#D36740}{3\times 2}}}{10^{-2}} \\
-&= \dfrac{10^{6}}{10^{-2}} \\
-&= 10^{\textcolor{#5E9B4B}{6-(-2)}} \\
-&= 10^{\textcolor{#5E9B4B}{6+2}} \\
-&= \textcolor{#4A5D7A}{10^{8}}
+\dfrac{4+8+8+12}{4} &= \dfrac{32}{4} \\
+&= {\color{#4A5D7A}8}
 \end{aligned}$$
 
-La réponse A additionne les exposants du carré au lieu de les multiplier, et la réponse B oublie le dénominateur.
+La réponse A est la somme, pas la moyenne. Un contrôle rapide : la moyenne est toujours comprise entre la plus petite et la plus grande valeur, donc entre $4$ et $12$ ici, ce qui élimine déjà B.
 
-<span class="rep">Réponse : C</span>
+<span class="rep">Réponse : B</span>
 {{< /auto2-exo >}}
 
 {{< /auto2-seance >}}
@@ -145,136 +134,125 @@ La réponse A additionne les exposants du carré au lieu de les multiplier, et l
 {{< auto2-seance type="devoir" >}}
 
 {{< auto2-exo numero="01" >}}
-Résoudre le système suivant par substitution :
+La droite $(d)$ a pour équation cartésienne $4x-3y-12=0$.
 
-$$\begin{cases} y=3x+2 \\ 2x+y=12 \end{cases}$$
+Le point $B(1\,;\,2)$ appartient-il à $(d)$ ?
 ---CORR---
-La première équation donne déjà $y$ en fonction de $x$ : on remplace $y$ par $3x+2$ dans la seconde. On réduit puis on résout :
+Un point appartient à une droite si ses coordonnées vérifient l'équation. On remplace $x$ par $1$ et $y$ par $2$ dans le membre de gauche :
 
 $$\begin{aligned}
-2x+(3x+2) &= 12 \\
-5x+2 &= 12 \\
-5x &= 10 \\
-x &= \dfrac{10}{5} \\
-x &= 2
+4\times 1-3\times 2-12 &= 4-6-12 \\
+&= -14
 \end{aligned}$$
 
-On remonte dans la première équation pour obtenir $y$ :
+On n'obtient pas $0$, donc l'égalité $4x-3y-12=0$ n'est pas vérifiée :
 
-$$\begin{aligned}
-y &= 3\times 2+2 \\
-&= 8
-\end{aligned}$$
-
-$$S={\color{#4A5D7A}\lbrace (2\,;\,8)\rbrace}$$
-
-Vérification dans la seconde équation : $2\times 2+8=12$.
+$${\color{#4A5D7A}B\ \text{n'appartient pas à}\ (d)}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-Résoudre le système suivant par combinaison linéaire :
+Donner l'équation réduite de la droite dont une équation cartésienne est :
 
-$$\begin{cases} 3x+2y=17 \\ 3x-y=5 \end{cases}$$
+$$3x-6y-18=0$$
 ---CORR---
-Les deux équations ont le même coefficient devant $x$ : en les soustrayant, ce terme disparaît.
+L'équation réduite est de la forme $y=mx+p$ : il faut donc isoler $y$.
+
+On commence par isoler le terme en $y$. On divise chaque membre par $-6$, sans oublier de diviser **les deux** termes de droite :
 
 $$\begin{aligned}
-(3x+2y)-(3x-y) &= 17-5 \\
-3x+2y-3x+y &= 12 \\
-3y &= 12 \\
-y &= \dfrac{12}{3} \\
-y &= 4
+-6y &= -3x+18 \\
+y &= \dfrac{-3x+18}{-6} \\
+&= \dfrac{-3}{-6}x+\dfrac{18}{-6} \\
+&= {\color{#4A5D7A}0{,}5x-3}
 \end{aligned}$$
 
-On remplace $y$ par $4$ dans la seconde équation :
-
-$$\begin{aligned}3x-4 &= 5 \\ \text{donc}\quad 3x &= 9 \\ \text{donc}\quad x &= 3\end{aligned}$$
-
-$$S={\color{#4A5D7A}\lbrace (3\,;\,4)\rbrace}$$
-
-Attention au signe lors de la soustraction : $-(-y)=+y$.
+Le coefficient directeur vaut $0{,}5$ et l'ordonnée à l'origine $-3$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
-Les droites $(d)\,:\ y=4x-1$ et $(d')\,:\ 8x-2y+5=0$ sont-elles parallèles ?
+Déterminer l'équation réduite de la droite passant par les points $A(2\,;\,1)$ et $B(5\,;\,7)$.
 ---CORR---
-Pour comparer, il faut écrire les deux droites sous la même forme. On met $(d')$ sous forme réduite en isolant $y$ :
+La droite n'est pas verticale (les abscisses de $A$ et $B$ diffèrent) : son équation réduite est de la forme $y=mx+p$.
 
-$$\begin{aligned}-2y &= -8x-5 \\ \text{donc}\quad y &= 4x+2{,}5\end{aligned}$$
+On calcule d'abord le coefficient directeur :
 
-Les deux droites ont le même coefficient directeur $4$, mais des ordonnées à l'origine différentes ($-1$ et $2{,}5$) :
+$$\begin{aligned}
+m &= \dfrac{y_B-y_A}{x_B-x_A} \\
+&= \dfrac{7-1}{5-2} \\
+&= \dfrac{6}{3} \\
+&= 2
+\end{aligned}$$
 
-$${\color{#4A5D7A}(d)\ \text{et}\ (d')\ \text{sont parallèles et distinctes}}$$
+L'équation est donc $y=2x+p$. On détermine $p$ en écrivant que $A$ appartient à la droite :
 
-Si les ordonnées à l'origine avaient été égales, les droites auraient été confondues.
+$$\begin{aligned}1 &= 2\times 2+p \\ \text{soit}\quad 1 &= 4+p \\ \text{donc}\quad p &= -3\end{aligned}$$
+
+$${\color{#4A5D7A}y=2x-3}$$
+
+Vérification avec le point $B$, qui n'a pas servi au calcul de $p$ : $2\times 5-3=7$, c'est bien l'ordonnée de $B$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
-On considère la série statistique suivante, rangée dans l'ordre croissant :
+Résoudre dans $\mathbb{R}$ l'équation :
 
-$$2\ ;\ 5\ ;\ 7\ ;\ 9\ ;\ 11\ ;\ 13\ ;\ 16\ ;\ 17$$
-
-Déterminer sa médiane et sa moyenne.
+$$3x^2-75=0$$
 ---CORR---
-La série compte $8$ valeurs, un effectif pair : la médiane est la moyenne des valeurs de rang $4$ et $5$.
+On isole $x^2$ : on ajoute $75$ à chaque membre, puis on divise par $3$. Comme $25>0$, l'équation $x^2=25$ admet ensuite deux solutions opposées :
 
-$$\begin{aligned}
-\text{Médiane} &= \dfrac{9+11}{2} \\
-&= {\color{#4A5D7A}10}
-\end{aligned}$$
+$$\begin{alignedat}{2}
+3x^2-75 &= 0 && \\
+3x^2 &= 75 && \\
+x^2 &= 25 && \\
+x &= \sqrt{25} &\qquad\text{ou}\qquad x &= -\sqrt{25} \\
+x &= 5 & x &= -5
+\end{alignedat}$$
 
-Pour la moyenne, on additionne toutes les valeurs et on divise par $8$ :
+$$S=\textcolor{#4A5D7A}{\lbrace -5\,;\,5\rbrace}$$
 
-$$\begin{aligned}\dfrac{2+5+7+9+11+13+16+17}{8} &= \dfrac{80}{8} \\ &= {\color{#4A5D7A}10}\end{aligned}$$
-
-Ici les deux indicateurs coïncident, ce qui traduit une série assez symétrique. Ce n'est pas toujours le cas.
+L'erreur classique est de n'en donner qu'une : $(-5)^2$ vaut aussi $25$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-On lance un dé équilibré à six faces. La probabilité d'obtenir au moins $3$ est :
+Les droites d'équations $y=3x+2$ et $6x-2y+1=0$ sont :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $\dfrac{5}{6}$</span>
-<span><strong>B.</strong> $\dfrac{1}{3}$</span>
-<span><strong>C.</strong> $\dfrac{1}{2}$</span>
-<span><strong>D.</strong> $\dfrac{2}{3}$</span>
+<span><strong>A.</strong> parallèles et distinctes</span>
+<span><strong>B.</strong> sécantes</span>
+<span><strong>C.</strong> confondues</span>
+<span><strong>D.</strong> perpendiculaires</span>
 </div>
 ---CORR---
-« Au moins $3$ » signifie $3$, $4$, $5$ ou $6$ : l'événement compte $4$ issues favorables sur $6$ issues équiprobables.
+On met la seconde équation sous forme réduite :
 
-$$\begin{aligned}
-P &= \dfrac{4}{6} \\
-&= {\color{#4A5D7A}\dfrac{2}{3}}
-\end{aligned}$$
+$$\begin{aligned}-2y &= -6x-1 \\ \text{donc}\quad y &= 3x+0{,}5\end{aligned}$$
 
-On peut aussi passer par l'événement contraire, « obtenir au plus $2$ », de probabilité $\dfrac{2}{6}=\dfrac{1}{3}$, puis calculer $1-\dfrac{1}{3}=\dfrac{2}{3}$.
+Les deux coefficients directeurs valent $3$ : les droites ont la même inclinaison. Les ordonnées à l'origine, $2$ et $0{,}5$, sont différentes : les droites ne se confondent pas.
 
-<span class="rep">Réponse : D</span>
+$${\color{#4A5D7A}\text{Elles sont parallèles et distinctes.}}$$
+
+<span class="rep">Réponse : A</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-Le nombre $\dfrac{\left(10^{4}\right)^{2}}{10^{-3}}$ est égal à :
+La moyenne de la série $5\ ;\ 9\ ;\ 9\ ;\ 13$ est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $10^{11}$</span>
-<span><strong>B.</strong> $10^{5}$</span>
-<span><strong>C.</strong> $10^{8}$</span>
-<span><strong>D.</strong> $10^{-11}$</span>
+<span><strong>A.</strong> $36$</span>
+<span><strong>B.</strong> $11$</span>
+<span><strong>C.</strong> $7$</span>
+<span><strong>D.</strong> $9$</span>
 </div>
 ---CORR---
-Pour une puissance de puissance, on **multiplie** les exposants (en orange) ; pour un quotient de puissances de même base, on les **soustrait** (en vert). Tout tient dans le même calcul :
+On additionne les valeurs, puis on divise par leur nombre :
 
 $$\begin{aligned}
-\dfrac{\left(10^{4}\right)^{2}}{10^{-3}} &= \dfrac{10^{\textcolor{#D36740}{4\times 2}}}{10^{-3}} \\
-&= \dfrac{10^{8}}{10^{-3}} \\
-&= 10^{\textcolor{#5E9B4B}{8-(-3)}} \\
-&= 10^{\textcolor{#5E9B4B}{8+3}} \\
-&= \textcolor{#4A5D7A}{10^{11}}
+\dfrac{5+9+9+13}{4} &= \dfrac{36}{4} \\
+&= {\color{#4A5D7A}9}
 \end{aligned}$$
 
-La réponse B additionne les exposants du carré au lieu de les multiplier, et la réponse C oublie le dénominateur.
+La réponse A est la somme, pas la moyenne. Un contrôle rapide : la moyenne est toujours comprise entre la plus petite et la plus grande valeur, donc entre $5$ et $13$ ici, ce qui élimine déjà A.
 
-<span class="rep">Réponse : A</span>
+<span class="rep">Réponse : D</span>
 {{< /auto2-exo >}}
 
 {{< /auto2-seance >}}

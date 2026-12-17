@@ -1,5 +1,5 @@
 ---
-title: "Semaine 18 - Équations avec racines carrées et repère du plan"
+title: "Semaine 18 - Racines carrées"
 layout: "automatismes-2nde"
 auto_number: 18
 weight: 18
@@ -8,118 +8,116 @@ weight: 18
 {{< auto2-seance type="classique" >}}
 
 {{< auto2-exo numero="01" >}}
-Résoudre dans $[0\,;\,+\infty[$ l'équation :
+Écrire sous la forme $a\sqrt{b}$, avec $b$ le plus petit entier possible :
 
-$$3\sqrt{x}-2=10$$
+$$A=\sqrt{50}+\sqrt{18}$$
 ---CORR---
-On isole d'abord la racine. On ajoute $2$ à chaque membre. On divise par $3$. Les deux membres étant positifs, on peut élever au carré :
+On cherche dans chaque nombre sous la racine le plus grand carré parfait qui le divise ($\textcolor{#D36740}{25}$ pour $50$, $\textcolor{#5E9B4B}{9}$ pour $18$). On fait apparaître ces carrés dans le même calcul :
 
 $$\begin{aligned}
-3\sqrt{x} &= 12 \\
-\sqrt{x} &= 4 \\
-x &= 4^2 \\
-&= {\color{#4A5D7A}16}
+A &= \sqrt{50}+\sqrt{18} \\
+&= \sqrt{\textcolor{#D36740}{25}\times 2}+\sqrt{\textcolor{#5E9B4B}{9}\times 2} \\
+&= \sqrt{\textcolor{#D36740}{25}}\times\sqrt{2}+\sqrt{\textcolor{#5E9B4B}{9}}\times\sqrt{2} \\
+&= \textcolor{#D36740}{5}\sqrt{2}+\textcolor{#5E9B4B}{3}\sqrt{2} \\
+&= \textcolor{#4A5D7A}{8\sqrt{2}}
 \end{aligned}$$
 
-Vérification :
+Les deux termes ont la même partie irrationnelle $\sqrt{2}$ : on peut les additionner comme des termes semblables.
 
-$$\begin{aligned}
-3\sqrt{16}-2 &= 3\times 4-2 \\
-&= 10
-\end{aligned}$$
-
-La solution appartient bien à $[0\,;\,+\infty[$.
-
+Attention : $\sqrt{50}+\sqrt{18}$ n'est **pas** égal à $\sqrt{68}$. La racine d'une somme n'est pas la somme des racines.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-Résoudre dans $\left[0\,;\,+\infty\right[$ l'inéquation :
+Écrire sans racine carrée au dénominateur :
 
-$$\sqrt{x}\leqslant 5$$
+$$B=\dfrac{6}{\sqrt{3}}$$
 ---CORR---
-Les deux membres sont positifs, et la fonction racine carrée est croissante sur $\left[0\,;\,+\infty\right[$ : élever au carré ne change donc pas le sens de l'inégalité.
+On multiplie le numérateur et le dénominateur par $\sqrt{3}$, ce qui ne change pas la valeur du quotient. En effet, $\sqrt{3}\times\sqrt{3}=3$ : c'est ce qui fait disparaître la racine du dénominateur. On simplifie enfin par $3$ :
 
-$$\sqrt{x}\leqslant 5 \iff x\leqslant 5^2 \iff x\leqslant 25$$
-
-Sans oublier la condition d'existence $x\geqslant 0$ :
-
-$$S={\color{#4A5D7A}\left[0\,;\,25\right]}$$
-
-Vérification : $\sqrt{25}=5$, et $\sqrt{36}=6>5$, donc $36$ est bien exclu.
+$$\begin{aligned}
+B &= \dfrac{6{\color{#4A5D7A}\boldsymbol{\times\sqrt{3}}}}{\sqrt{3}{\color{#4A5D7A}\boldsymbol{\times\sqrt{3}}}} \\
+&= \dfrac{6\sqrt{3}}{3} \\
+&= {\color{#4A5D7A}2\sqrt{3}}
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
-Dans un repère du plan, on donne le point $M\,(-2\,;\,5)$.
+Calculer, en donnant un résultat sans racine carrée :
 
-**a.** Donner les coordonnées du symétrique de $M$ par rapport à l'axe des ordonnées.
-
-**b.** Donner les coordonnées du symétrique de $M$ par rapport à l'origine $O$.
+$$A=\sqrt{12}\times\sqrt{3} \qquad\text{et}\qquad B=\left(2\sqrt{5}\right)^2$$
 ---CORR---
-**a.** Une symétrie par rapport à l'axe des ordonnées renvoie chaque point de l'autre côté de l'axe vertical : l'abscisse change de signe, l'ordonnée ne bouge pas.
+Pour $A$, on utilise $\sqrt{a}\times\sqrt{b}=\sqrt{a\times b}$ :
 
-$${\color{#4A5D7A}(2\,;\,5)}$$
+$$\begin{aligned}
+A &= \sqrt{12\times 3} \\
+&= \sqrt{36} \\
+&= {\color{#4A5D7A}6}
+\end{aligned}$$
 
-**b.** Une symétrie par rapport à l'origine est un demi-tour autour de $O$ : les **deux** coordonnées changent de signe.
+Pour $B$, on élève au carré chacun des deux facteurs :
 
-$${\color{#4A5D7A}(2\,;\,-5)}$$
+$$\begin{aligned}
+B &= \left(2\sqrt{5}\right)^2 \\
+&= 2^2\times\left(\sqrt{5}\right)^2 \\
+&= 4\times 5 \\
+&= {\color{#4A5D7A}20}
+\end{aligned}$$
 
-Le repère se lit toujours dans le même ordre : d'abord l'abscisse, sur l'axe horizontal, puis l'ordonnée.
+C'est la définition même de la racine carrée : $\left(\sqrt{5}\right)^2=5$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
-Écrire sous la forme $a\sqrt{b}$, avec $b$ le plus petit entier possible :
-
-$$\sqrt{32}-\sqrt{8}$$
+Donner l'écriture scientifique du nombre $358\,000$.
 ---CORR---
-On extrait le plus grand carré parfait de chaque racine ($\textcolor{#D36740}{16}$ pour $32$, $\textcolor{#5E9B4B}{4}$ pour $8$), dans le même calcul :
+On déplace la virgule pour n'avoir qu'un seul chiffre non nul devant : on obtient $3{,}58$. La virgule a été déplacée de $5$ rangs vers la gauche, on compense par $10^{5}$.
 
-$$\begin{aligned}
-\sqrt{32}-\sqrt{8} &= \sqrt{\textcolor{#D36740}{16}\times 2}-\sqrt{\textcolor{#5E9B4B}{4}\times 2} \\
-&= \textcolor{#D36740}{4}\sqrt{2}-\textcolor{#5E9B4B}{2}\sqrt{2} \\
-&= \textcolor{#4A5D7A}{2\sqrt{2}}
-\end{aligned}$$
+$$358\,000={\color{#4A5D7A}3{,}58\times 10^{5}}$$
 
-Les deux termes ont la même partie irrationnelle $\sqrt{2}$ : on peut les soustraire comme des termes semblables.
+Le nombre étant plus grand que $10$, l'exposant est bien positif.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-Une droite passe par les points $A(-1\,;\,5)$ et $B(3\,;\,3)$.
+Le nombre $\dfrac{2^{10}}{2^{7}}$ est égal à :
 
-Son coefficient directeur est :
-
-Le coefficient directeur se calcule par la formule suivante, dans laquelle on remplace les coordonnées :
+<div class="qcm-choix">
+<span><strong>A.</strong> $8$</span>
+<span><strong>B.</strong> $2^{1{,}5}$</span>
+<span><strong>C.</strong> $2^{17}$</span>
+<span><strong>D.</strong> $1^{3}$</span>
+</div>
+---CORR---
+Pour un quotient de puissances de même base, on soustrait les exposants :
 
 $$\begin{aligned}
-m &= \dfrac{y_B-y_A}{x_B-x_A} \\
-&= \dfrac{3-5}{3-(-1)} \\
-&= \dfrac{-2}{4} \\
-&= {\color{#4A5D7A}-\dfrac{1}{2}}
+\dfrac{2^{10}}{2^{7}} &= 2^{10-7} \\
+&= 2^{3} \\
+&= {\color{#4A5D7A}8}
 \end{aligned}$$
 
-La droite descend, donc le coefficient doit être négatif : cela élimine déjà les réponses A et D. La réponse C inverse la fraction.
+La réponse C additionne les exposants au lieu de les soustraire, et la réponse D vient de l'erreur consistant à simplifier les bases entre elles : on ne divise pas $2$ par $2$, on travaille sur les exposants.
 
-<span class="rep">Réponse : B</span>
+<span class="rep">Réponse : A</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-Un prix a doublé. Cela signifie que ce prix a augmenté de :
+La fonction $f$ définie sur $\mathbb{R}$ par $f(x)=-4x+7$ est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $200\,\%$</span>
-<span><strong>B.</strong> $2\,\%$</span>
-<span><strong>C.</strong> $50\,\%$</span>
-<span><strong>D.</strong> $100\,\%$</span>
+<span><strong>A.</strong> croissante sur $\mathbb{R}$</span>
+<span><strong>B.</strong> constante</span>
+<span><strong>C.</strong> décroissante sur $\mathbb{R}$</span>
+<span><strong>D.</strong> croissante puis décroissante</span>
 </div>
 ---CORR---
-Doubler, c'est multiplier par $2$ : le coefficient multiplicateur vaut $2$.
+Une fonction affine s'écrit $f(x)=mx+p$. Son sens de variation ne dépend que du signe du coefficient directeur $m$.
 
-Or ce coefficient s'écrit $1+\dfrac{t}{100}$ :
+Ici $m=-4$, qui est strictement négatif :
 
-$$\begin{aligned}2 &= 1+\dfrac{t}{100} \\ \text{donc}\quad \dfrac{t}{100} &= 1 \\ \text{donc}\quad t &= {\color{#4A5D7A}100}\end{aligned}$$
+$$f\ \text{est}\ {\color{#4A5D7A}\text{décroissante sur}\ \mathbb{R}}$$
 
-La réponse A confond le coefficient $2$, exprimé en pourcentage, avec le taux d'évolution : augmenter de $200\,\%$ reviendrait à tripler le prix.
+L'ordonnée à l'origine $7$ ne joue aucun rôle : elle déplace la droite vers le haut, elle ne l'incline pas. Et une fonction affine garde le même sens de variation sur tout $\mathbb{R}$, ce qui élimine la réponse D.
 
-<span class="rep">Réponse : D</span>
+<span class="rep">Réponse : C</span>
 {{< /auto2-exo >}}
 
 {{< /auto2-seance >}}
@@ -127,118 +125,116 @@ La réponse A confond le coefficient $2$, exprimé en pourcentage, avec le taux 
 {{< auto2-seance type="devoir" >}}
 
 {{< auto2-exo numero="01" >}}
-Résoudre dans $[0\,;\,+\infty[$ l'équation :
+Écrire sous la forme $a\sqrt{b}$, avec $b$ le plus petit entier possible :
 
-$$4\sqrt{x}-3=17$$
+$$A=\sqrt{75}+\sqrt{27}$$
 ---CORR---
-On isole d'abord la racine. On ajoute $3$ à chaque membre. On divise par $4$. Les deux membres étant positifs, on peut élever au carré :
+On cherche dans chaque nombre sous la racine le plus grand carré parfait qui le divise ($\textcolor{#D36740}{25}$ pour $75$, $\textcolor{#5E9B4B}{9}$ pour $27$). On fait apparaître ces carrés dans le même calcul :
 
 $$\begin{aligned}
-4\sqrt{x} &= 20 \\
-\sqrt{x} &= 5 \\
-x &= 5^2 \\
-&= {\color{#4A5D7A}25}
+A &= \sqrt{75}+\sqrt{27} \\
+&= \sqrt{\textcolor{#D36740}{25}\times 3}+\sqrt{\textcolor{#5E9B4B}{9}\times 3} \\
+&= \sqrt{\textcolor{#D36740}{25}}\times\sqrt{3}+\sqrt{\textcolor{#5E9B4B}{9}}\times\sqrt{3} \\
+&= \textcolor{#D36740}{5}\sqrt{3}+\textcolor{#5E9B4B}{3}\sqrt{3} \\
+&= \textcolor{#4A5D7A}{8\sqrt{3}}
 \end{aligned}$$
 
-Vérification :
+Les deux termes ont la même partie irrationnelle $\sqrt{3}$ : on peut les additionner comme des termes semblables.
 
-$$\begin{aligned}
-4\sqrt{25}-3 &= 4\times 5-3 \\
-&= 17
-\end{aligned}$$
-
-La solution appartient bien à $[0\,;\,+\infty[$.
-
+Attention : $\sqrt{75}+\sqrt{27}$ n'est **pas** égal à $\sqrt{102}$. La racine d'une somme n'est pas la somme des racines.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-Résoudre dans $\left[0\,;\,+\infty\right[$ l'inéquation :
+Écrire sans racine carrée au dénominateur :
 
-$$\sqrt{x}>4$$
+$$B=\dfrac{10}{\sqrt{5}}$$
 ---CORR---
-Les deux membres sont positifs, et la fonction racine carrée est croissante sur $\left[0\,;\,+\infty\right[$ : élever au carré ne change donc pas le sens de l'inégalité.
+On multiplie le numérateur et le dénominateur par $\sqrt{5}$, ce qui ne change pas la valeur du quotient. En effet, $\sqrt{5}\times\sqrt{5}=5$ : c'est ce qui fait disparaître la racine du dénominateur. On simplifie enfin par $5$ :
 
-$$\sqrt{x}>4 \iff x>4^2 \iff x>16$$
-
-L'inégalité est stricte, donc $16$ est exclu. La condition $x\geqslant 0$ est automatiquement vérifiée.
-
-$$S={\color{#4A5D7A}\left]16\,;\,+\infty\right[}$$
-
-Vérification : $\sqrt{16}=4$, ce qui ne convient pas car l'inégalité est stricte, et $\sqrt{25}=5>4$ convient.
+$$\begin{aligned}
+B &= \dfrac{10{\color{#4A5D7A}\boldsymbol{\times\sqrt{5}}}}{\sqrt{5}{\color{#4A5D7A}\boldsymbol{\times\sqrt{5}}}} \\
+&= \dfrac{10\sqrt{5}}{5} \\
+&= {\color{#4A5D7A}2\sqrt{5}}
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
-Dans un repère du plan, on donne le point $N\,(4\,;\,-3)$.
+Calculer, en donnant un résultat sans racine carrée :
 
-**a.** Donner les coordonnées du symétrique de $N$ par rapport à l'axe des abscisses.
-
-**b.** Donner les coordonnées du symétrique de $N$ par rapport à l'origine $O$.
+$$A=\sqrt{8}\times\sqrt{2} \qquad\text{et}\qquad B=\left(3\sqrt{2}\right)^2$$
 ---CORR---
-**a.** Une symétrie par rapport à l'axe des abscisses renvoie chaque point de l'autre côté de l'axe horizontal : l'ordonnée change de signe, l'abscisse ne bouge pas.
+Pour $A$, on utilise $\sqrt{a}\times\sqrt{b}=\sqrt{a\times b}$ :
 
-$${\color{#4A5D7A}(4\,;\,3)}$$
+$$\begin{aligned}
+A &= \sqrt{8\times 2} \\
+&= \sqrt{16} \\
+&= {\color{#4A5D7A}4}
+\end{aligned}$$
 
-**b.** Une symétrie par rapport à l'origine est un demi-tour autour de $O$ : les **deux** coordonnées changent de signe.
+Pour $B$, on élève au carré chacun des deux facteurs :
 
-$${\color{#4A5D7A}(-4\,;\,3)}$$
+$$\begin{aligned}
+B &= \left(3\sqrt{2}\right)^2 \\
+&= 3^2\times\left(\sqrt{2}\right)^2 \\
+&= 9\times 2 \\
+&= {\color{#4A5D7A}18}
+\end{aligned}$$
 
-Le repère se lit toujours dans le même ordre : d'abord l'abscisse, sur l'axe horizontal, puis l'ordonnée.
+C'est la définition même de la racine carrée : $\left(\sqrt{2}\right)^2=2$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
-Écrire sous la forme $a\sqrt{b}$, avec $b$ le plus petit entier possible :
-
-$$\sqrt{45}-\sqrt{20}$$
+Donner l'écriture scientifique du nombre $0{,}004\,26$.
 ---CORR---
-On extrait le plus grand carré parfait de chaque racine ($\textcolor{#D36740}{9}$ pour $45$, $\textcolor{#5E9B4B}{4}$ pour $20$), dans le même calcul :
+On déplace la virgule pour n'avoir qu'un seul chiffre non nul devant : on obtient $4{,}26$. La virgule a été déplacée de $3$ rangs vers la droite, on compense par $10^{-3}$.
 
-$$\begin{aligned}
-\sqrt{45}-\sqrt{20} &= \sqrt{\textcolor{#D36740}{9}\times 5}-\sqrt{\textcolor{#5E9B4B}{4}\times 5} \\
-&= \textcolor{#D36740}{3}\sqrt{5}-\textcolor{#5E9B4B}{2}\sqrt{5} \\
-&= \textcolor{#4A5D7A}{\sqrt{5}}
-\end{aligned}$$
+$$0{,}004\,26={\color{#4A5D7A}4{,}26\times 10^{-3}}$$
 
-Les deux termes ont la même partie irrationnelle $\sqrt{5}$ : on peut les soustraire comme des termes semblables.
+Le nombre étant plus petit que $1$, l'exposant est bien négatif.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-Une droite passe par les points $A(2\,;\,7)$ et $B(6\,;\,1)$.
+Le nombre $\dfrac{3^{9}}{3^{6}}$ est égal à :
 
-Son coefficient directeur est :
-
-Le coefficient directeur se calcule par la formule suivante, dans laquelle on remplace les coordonnées :
+<div class="qcm-choix">
+<span><strong>A.</strong> $3^{15}$</span>
+<span><strong>B.</strong> $1^{3}$</span>
+<span><strong>C.</strong> $3^{1{,}5}$</span>
+<span><strong>D.</strong> $27$</span>
+</div>
+---CORR---
+Pour un quotient de puissances de même base, on soustrait les exposants :
 
 $$\begin{aligned}
-m &= \dfrac{y_B-y_A}{x_B-x_A} \\
-&= \dfrac{1-7}{6-2} \\
-&= \dfrac{-6}{4} \\
-&= {\color{#4A5D7A}-\dfrac{3}{2}}
+\dfrac{3^{9}}{3^{6}} &= 3^{9-6} \\
+&= 3^{3} \\
+&= {\color{#4A5D7A}27}
 \end{aligned}$$
 
-La droite descend, donc le coefficient doit être négatif : cela élimine déjà la réponse A. La réponse B inverse la fraction, et la réponse D oublie de diviser par l'écart des abscisses.
+La réponse A additionne les exposants au lieu de les soustraire, et la réponse B vient de l'erreur consistant à simplifier les bases entre elles : on ne divise pas $3$ par $3$, on travaille sur les exposants.
 
-<span class="rep">Réponse : C</span>
+<span class="rep">Réponse : D</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-Un prix a triplé. Cela signifie que ce prix a augmenté de :
+La fonction $f$ définie sur $\mathbb{R}$ par $f(x)=3x-8$ est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $200\,\%$</span>
-<span><strong>B.</strong> $100\,\%$</span>
-<span><strong>C.</strong> $3\,\%$</span>
-<span><strong>D.</strong> $300\,\%$</span>
+<span><strong>A.</strong> décroissante sur $\mathbb{R}$</span>
+<span><strong>B.</strong> croissante sur $\mathbb{R}$</span>
+<span><strong>C.</strong> constante</span>
+<span><strong>D.</strong> décroissante puis croissante</span>
 </div>
 ---CORR---
-Tripler, c'est multiplier par $3$ : le coefficient multiplicateur vaut $3$.
+Une fonction affine s'écrit $f(x)=mx+p$. Son sens de variation ne dépend que du signe du coefficient directeur $m$.
 
-Or ce coefficient s'écrit $1+\dfrac{t}{100}$ :
+Ici $m=3$, qui est strictement positif :
 
-$$\begin{aligned}3 &= 1+\dfrac{t}{100} \\ \text{donc}\quad \dfrac{t}{100} &= 2 \\ \text{donc}\quad t &= {\color{#4A5D7A}200}\end{aligned}$$
+$$f\ \text{est}\ {\color{#4A5D7A}\text{croissante sur}\ \mathbb{R}}$$
 
-La réponse D confond le coefficient $3$, exprimé en pourcentage, avec le taux d'évolution : le prix augmente de deux fois sa valeur, pas de trois fois.
+L'ordonnée à l'origine $-8$ ne joue aucun rôle : elle déplace la droite vers le bas, elle ne l'incline pas. Et une fonction affine garde le même sens de variation sur tout $\mathbb{R}$, ce qui élimine la réponse D.
 
-<span class="rep">Réponse : A</span>
+<span class="rep">Réponse : B</span>
 {{< /auto2-exo >}}
 
 {{< /auto2-seance >}}

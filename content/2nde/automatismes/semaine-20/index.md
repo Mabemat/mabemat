@@ -1,5 +1,5 @@
 ---
-title: "Semaine 20 - Repère orthonormé et fonction carrée"
+title: "Semaine 20 - Distances, milieux et parallélisme"
 layout: "automatismes-2nde"
 auto_number: 20
 weight: 20
@@ -8,136 +8,137 @@ weight: 20
 {{< auto2-seance type="classique" >}}
 
 {{< auto2-exo numero="01" >}}
-Dans un repère orthonormé, on donne $A(1\,;\,-1)$, $B(7\,;\,1)$ et $C(0\,;\,2)$.
+Dans un repère orthonormé, on donne $A(-3\,;\,2)$ et $B(5\,;\,-4)$.
 
-Démontrer que le triangle $ABC$ est rectangle en $A$.
+Déterminer les coordonnées du milieu $I$ de $[AB]$, puis la distance $AB$.
 ---CORR---
-On calcule les carrés des trois longueurs, avec $XY^2=(x_Y-x_X)^2+(y_Y-y_X)^2$. Travailler avec les carrés évite toutes les racines.
-
-$$\begin{aligned}AB^2 &= (7-1)^2+(1-(-1))^2 \\ &= 6^2+2^2 \\ &= 36+4 \\ &= 40\end{aligned}$$
-
-$$\begin{aligned}AC^2 &= (0-1)^2+(2-(-1))^2 \\ &= (-1)^2+3^2 \\ &= 1+9 \\ &= 10\end{aligned}$$
-
-$$\begin{aligned}BC^2 &= (0-7)^2+(2-1)^2 \\ &= (-7)^2+1^2 \\ &= 49+1 \\ &= 50\end{aligned}$$
-
-Le plus grand est $BC^2$ : si le triangle est rectangle, c'est en $A$, le sommet opposé à $[BC]$.
+Les coordonnées du milieu sont les moyennes des coordonnées des extrémités :
 
 $$\begin{aligned}
-AB^2+AC^2 &= 40+10 \\
-&= 50 \\
-&= BC^2
+x_I &= \dfrac{x_A+x_B}{2} \\
+&= \dfrac{-3+5}{2} \\
+&= 1 \\
+y_I &= \dfrac{y_A+y_B}{2} \\
+&= \dfrac{2+(-4)}{2} \\
+&= -1
 \end{aligned}$$
 
-D'après la réciproque du théorème de Pythagore, le triangle $ABC$ est ${\color{#4A5D7A}\text{rectangle en }A}$.
+$$I\ {\color{#4A5D7A}(1\,;\,-1)}$$
+
+Pour la distance, on applique la formule issue du théorème de Pythagore :
+
+$$\begin{aligned}AB &= \sqrt{(x_B-x_A)^2+(y_B-y_A)^2} \\ &= \sqrt{8^2+(-6)^2} \\ &= \sqrt{64+36} \\ &= \sqrt{100} \\ &= {\color{#4A5D7A}10}\end{aligned}$$
+
+Les carrés effacent les signes : peu importe l'ordre dans lequel on soustrait.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-Soit $f$ la fonction carrée, définie sur $\mathbb{R}$ par $f(x)=x^2$.
+On donne $A(1\,;\,2)$, $B(4\,;\,8)$, $C(-2\,;\,0)$ et $D(0\,;\,4)$.
 
-**a.** Calculer $f(-7)$ et $f(0{,}5)$.
-
-**b.** Le point $A\,(-3\,;\,9)$ appartient-il à la parabole représentant $f$ ?
+Les droites $(AB)$ et $(CD)$ sont-elles parallèles ?
 ---CORR---
-**a.** On remplace $x$ par la valeur demandée, entre parenthèses :
+Deux droites sont parallèles lorsque les vecteurs qui les dirigent sont colinéaires. On calcule d'abord ces vecteurs :
 
 $$\begin{aligned}
-f(-7) &= (-7)^2 \\
-&= {\color{#4A5D7A}49} \\
-f(0{,}5) &= 0{,}5^2 \\
-&= {\color{#4A5D7A}0{,}25}
+\overrightarrow{AB}\ (4-1\,;\,8-2) &= (3\,;\,6) \\
+\overrightarrow{CD}\ (0-(-2)\,;\,4-0) &= (2\,;\,4)
 \end{aligned}$$
 
-Le carré d'un nombre négatif est positif, et le carré d'un nombre entre $0$ et $1$ est plus petit que lui.
-
-**b.** Un point appartient à la courbe si son ordonnée est l'image de son abscisse. On calcule donc $f(-3)$ :
+On calcule le déterminant :
 
 $$\begin{aligned}
-f(-3) &= (-3)^2 \\
-&= 9
+3\times 4-6\times 2 &= 12-12 \\
+&= {\color{#4A5D7A}0}
 \end{aligned}$$
 
-C'est bien l'ordonnée de $A$, donc ${\color{#4A5D7A}A\ \text{appartient à la parabole}}$.
+Le déterminant est nul, donc les vecteurs sont colinéaires : les droites $(AB)$ et $(CD)$ sont ${\color{#4A5D7A}\text{parallèles}}$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
-Ranger dans l'ordre croissant les nombres suivants :
+Le point $I(1\,;\,3)$ est le milieu du segment $[AB]$, avec $A(-2\,;\,5)$.
 
-$$(-3)^2 \qquad 2^2 \qquad (-1{,}5)^2$$
+Déterminer les coordonnées de $B$.
 ---CORR---
-On calcule chaque carré. Le carré d'un nombre négatif est positif :
+On part de la formule du milieu, on la retourne pour isoler la coordonnée de $B$, puis on remplace par les valeurs, dans le même calcul. Les abscisses sont en orange, les ordonnées en vert :
 
 $$\begin{aligned}
-(-3)^2 &= 9 \\
-2^2 &= 4 \\
-(-1{,}5)^2 &= 2{,}25
+\dfrac{x_A+x_B}{2} &= x_I \\
+x_B &= 2\textcolor{#D36740}{x_I}-\textcolor{#D36740}{x_A} \\
+&= 2\times\textcolor{#D36740}{1}-(\textcolor{#D36740}{-2}) \\
+&= 4 \\[6pt]
+\dfrac{y_A+y_B}{2} &= y_I \\
+y_B &= 2\textcolor{#5E9B4B}{y_I}-\textcolor{#5E9B4B}{y_A} \\
+&= 2\times\textcolor{#5E9B4B}{3}-\textcolor{#5E9B4B}{5} \\
+&= 1
 \end{aligned}$$
 
-On range ensuite les résultats :
+$$B\ \textcolor{#4A5D7A}{(4\,;\,1)}$$
 
-$${\color{#4A5D7A}(-1{,}5)^2<2^2<(-3)^2}$$
-
-On remarque que l'ordre des carrés n'est pas celui des nombres de départ : la fonction carrée n'est pas croissante sur $\mathbb{R}$ tout entier. Elle est décroissante sur $\left]-\infty\,;\,0\right]$ et croissante sur $\left[0\,;\,+\infty\right[$.
+Vérification : le milieu de $[AB]$ a pour abscisse $\dfrac{-2+4}{2}=1$ et pour ordonnée $\dfrac{5+1}{2}=3$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
-Écrire sous la forme $3^n$, où $n$ est un entier relatif :
+Écrire sans racine carrée au dénominateur :
 
-$$A=\dfrac{3^{5}\times 3^{-2}}{3^{4}}$$
+$$\dfrac{8}{\sqrt{2}}$$
 ---CORR---
-On regroupe d'abord le numérateur avec $a^m\times a^n=a^{m+n}$ (en orange), puis on divise avec $\dfrac{a^m}{a^n}=a^{m-n}$ (en vert), dans le même calcul :
+On multiplie numérateur et dénominateur par $\sqrt{2}$ :
 
 $$\begin{aligned}
-A &= \dfrac{3^{5}\times 3^{-2}}{3^{4}} \\
-&= \dfrac{3^{\textcolor{#D36740}{5+(-2)}}}{3^{4}} \\
-&= \dfrac{3^{3}}{3^{4}} \\
-&= 3^{\textcolor{#5E9B4B}{3-4}} \\
-&= \textcolor{#4A5D7A}{3^{-1}}
+\dfrac{8\times\sqrt{2}}{\sqrt{2}\times\sqrt{2}} &= \dfrac{8\sqrt{2}}{2} \\
+&= {\color{#4A5D7A}4\sqrt{2}}
 \end{aligned}$$
-
-Vérification : $3^{-1}=\dfrac{1}{3}$, et $\dfrac{243\times\frac{1}{9}}{81}=\dfrac{27}{81}=\dfrac{1}{3}$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-Combien de solutions réelles possède l'équation $6=-x^2+31$ ?
+Le prix d'une maison est $148\,000$ €. Le vendeur propose une remise de $500$ €.
+
+Le pourcentage de remise le plus proche est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $0$ solution</span>
-<span><strong>B.</strong> $1$ solution</span>
-<span><strong>C.</strong> $2$ solutions</span>
-<span><strong>D.</strong> une infinité de solutions</span>
+<span><strong>A.</strong> $3\,\%$</span>
+<span><strong>B.</strong> $0{,}3\,\%$</span>
+<span><strong>C.</strong> $0{,}03\,\%$</span>
+<span><strong>D.</strong> $30\,\%$</span>
 </div>
 ---CORR---
-On isole $x^2$. On ajoute $x^2$ à chaque membre, puis on retranche $6$ :
+Le taux de remise est le quotient de la remise par le prix de départ. On simplifie par $500$ :
 
 $$\begin{aligned}
-x^2+6 &= 31 \\
-x^2 &= 25
+t &= \dfrac{500}{148\,000} \\
+&= \dfrac{1}{296} \\
+&\approx 0{,}003\,4
 \end{aligned}$$
 
-Comme $25$ est strictement positif, l'équation admet deux solutions opposées, $-5$ et $5$.
+Un taux de $0{,}003\,4$ correspond à ${\color{#4A5D7A}0{,}34\,\%}$, soit environ $0{,}3\,\%$.
 
-Il y a donc ${\color{#4A5D7A}2}$ solutions.
+On pouvait le voir sans calcul précis : $1\,\%$ de $148\,000$ vaut déjà $1\,480$ €, bien plus que $500$ €. La remise est donc nettement inférieure à $1\,\%$.
 
-<span class="rep">Réponse : C</span>
+<span class="rep">Réponse : B</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-L'opération qui permet de calculer $35\,\%$ de $420$ est :
+On lance un dé équilibré à six faces.
+
+La probabilité d'obtenir un nombre pair est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $\dfrac{35+420}{100}$</span>
-<span><strong>B.</strong> $\dfrac{35\times 420}{100}$</span>
-<span><strong>C.</strong> $35\times 420$</span>
-<span><strong>D.</strong> $\dfrac{420\times 100}{35}$</span>
+<span><strong>A.</strong> $\dfrac{1}{6}$</span>
+<span><strong>B.</strong> $\dfrac{1}{3}$</span>
+<span><strong>C.</strong> $\dfrac{1}{2}$</span>
+<span><strong>D.</strong> $\dfrac{2}{3}$</span>
 </div>
 ---CORR---
-Prendre $35\,\%$ d'une quantité, c'est la multiplier par la fraction $\dfrac{35}{100}$ :
+Le dé est équilibré : les $6$ issues sont équiprobables.
 
-$$\dfrac{35}{100}\times 420={\color{#4A5D7A}\dfrac{35\times 420}{100}}$$
+Les nombres pairs de $1$ à $6$ sont $2$, $4$ et $6$ : il y a $3$ cas favorables.
 
-La réponse D correspondrait à la question inverse (« $420$ est $35\,\%$ de quel nombre ? ») et la réponse C oublie la division par $100$, ce qui donnerait un résultat cent fois trop grand.
+$$\begin{aligned}
+P &= \dfrac{3}{6} \\
+&= {\color{#4A5D7A}\dfrac{1}{2}}
+\end{aligned}$$
 
-<span class="rep">Réponse : B</span>
+<span class="rep">Réponse : C</span>
 {{< /auto2-exo >}}
 
 {{< /auto2-seance >}}
@@ -145,136 +146,137 @@ La réponse D correspondrait à la question inverse (« $420$ est $35\,\%$ de qu
 {{< auto2-seance type="devoir" >}}
 
 {{< auto2-exo numero="01" >}}
-Dans un repère orthonormé, on donne $A(-2\,;\,3)$, $B(2\,;\,1)$ et $C(4\,;\,5)$.
+Dans un repère orthonormé, on donne $A(-6\,;\,-3)$ et $B(6\,;\,13)$.
 
-Démontrer que le triangle $ABC$ est rectangle et isocèle en $B$.
+Déterminer les coordonnées du milieu $I$ de $[AB]$, puis la distance $AB$.
 ---CORR---
-On calcule les carrés des trois longueurs, avec $XY^2=(x_Y-x_X)^2+(y_Y-y_X)^2$. Travailler avec les carrés évite toutes les racines.
-
-$$\begin{aligned}BA^2 &= (-2-2)^2+(3-1)^2 \\ &= (-4)^2+2^2 \\ &= 16+4 \\ &= 20\end{aligned}$$
-
-$$\begin{aligned}BC^2 &= (4-2)^2+(5-1)^2 \\ &= 2^2+4^2 \\ &= 4+16 \\ &= 20\end{aligned}$$
-
-$$\begin{aligned}AC^2 &= (4-(-2))^2+(5-3)^2 \\ &= 6^2+2^2 \\ &= 36+4 \\ &= 40\end{aligned}$$
-
-Comme $BA^2=BC^2$, les deux longueurs sont égales : le triangle est ${\color{#4A5D7A}\text{isocèle en }B}$.
-
-Le plus grand carré est $AC^2$, et :
+Les coordonnées du milieu sont les moyennes des coordonnées des extrémités :
 
 $$\begin{aligned}
-BA^2+BC^2 &= 20+20 \\
-&= 40 \\
-&= AC^2
+x_I &= \dfrac{x_A+x_B}{2} \\
+&= \dfrac{-6+6}{2} \\
+&= 0 \\
+y_I &= \dfrac{y_A+y_B}{2} \\
+&= \dfrac{-3+13}{2} \\
+&= 5
 \end{aligned}$$
 
-D'après la réciproque du théorème de Pythagore, le triangle est aussi ${\color{#4A5D7A}\text{rectangle en }B}$.
+$$I\ {\color{#4A5D7A}(0\,;\,5)}$$
+
+Pour la distance, on applique la formule issue du théorème de Pythagore :
+
+$$\begin{aligned}AB &= \sqrt{(x_B-x_A)^2+(y_B-y_A)^2} \\ &= \sqrt{12^2+16^2} \\ &= \sqrt{144+256} \\ &= \sqrt{400} \\ &= {\color{#4A5D7A}20}\end{aligned}$$
+
+Les carrés effacent les signes : peu importe l'ordre dans lequel on soustrait.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-Soit $f$ la fonction carrée, définie sur $\mathbb{R}$ par $f(x)=x^2$.
+On donne $A(0\,;\,1)$, $B(4\,;\,7)$, $C(-2\,;\,0)$ et $D(4\,;\,9)$.
 
-**a.** Calculer $f(-1{,}5)$ et $f(6)$.
-
-**b.** Le point $B\,(4\,;\,-16)$ appartient-il à la parabole représentant $f$ ?
+Les droites $(AB)$ et $(CD)$ sont-elles parallèles ?
 ---CORR---
-**a.** On remplace $x$ par la valeur demandée, entre parenthèses :
+Deux droites sont parallèles lorsque les vecteurs qui les dirigent sont colinéaires. On calcule d'abord ces vecteurs :
 
 $$\begin{aligned}
-f(-1{,}5) &= (-1{,}5)^2 \\
-&= {\color{#4A5D7A}2{,}25} \\
-f(6) &= 6^2 \\
-&= {\color{#4A5D7A}36}
+\overrightarrow{AB}\ (4-0\,;\,7-1) &= (4\,;\,6) \\
+\overrightarrow{CD}\ (4-(-2)\,;\,9-0) &= (6\,;\,9)
 \end{aligned}$$
 
-Le carré d'un nombre négatif est positif : $f(-1{,}5)$ n'est pas $-2{,}25$.
-
-**b.** Un point appartient à la courbe si son ordonnée est l'image de son abscisse. On calcule donc $f(4)$ :
+On calcule le déterminant :
 
 $$\begin{aligned}
-f(4) &= 4^2 \\
-&= 16 \neq -16
+4\times 9-6\times 6 &= 36-36 \\
+&= {\color{#4A5D7A}0}
 \end{aligned}$$
 
-Donc ${\color{#4A5D7A}B\ \text{n'appartient pas à la parabole}}$. On pouvait conclure sans calcul : un carré n'est jamais négatif, aucun point de la parabole n'a une ordonnée négative.
+Le déterminant est nul, donc les vecteurs sont colinéaires : les droites $(AB)$ et $(CD)$ sont ${\color{#4A5D7A}\text{parallèles}}$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
-Ranger dans l'ordre croissant les nombres suivants :
+Le point $I(-2\,;\,1)$ est le milieu du segment $[AB]$, avec $A(3\,;\,-4)$.
 
-$$(-4)^2 \qquad 3^2 \qquad (-2{,}5)^2$$
+Déterminer les coordonnées de $B$.
 ---CORR---
-On calcule chaque carré. Le carré d'un nombre négatif est positif :
+On part de la formule du milieu, on la retourne pour isoler la coordonnée de $B$, puis on remplace par les valeurs, dans le même calcul. Les abscisses sont en orange, les ordonnées en vert :
 
 $$\begin{aligned}
-(-4)^2 &= 16 \\
-3^2 &= 9 \\
-(-2{,}5)^2 &= 6{,}25
+\dfrac{x_A+x_B}{2} &= x_I \\
+x_B &= 2\textcolor{#D36740}{x_I}-\textcolor{#D36740}{x_A} \\
+&= 2\times(\textcolor{#D36740}{-2})-\textcolor{#D36740}{3} \\
+&= -7 \\[6pt]
+\dfrac{y_A+y_B}{2} &= y_I \\
+y_B &= 2\textcolor{#5E9B4B}{y_I}-\textcolor{#5E9B4B}{y_A} \\
+&= 2\times\textcolor{#5E9B4B}{1}-(\textcolor{#5E9B4B}{-4}) \\
+&= 6
 \end{aligned}$$
 
-On range ensuite les résultats :
+$$B\ \textcolor{#4A5D7A}{(-7\,;\,6)}$$
 
-$${\color{#4A5D7A}(-2{,}5)^2<3^2<(-4)^2}$$
-
-On remarque que l'ordre des carrés n'est pas celui des nombres de départ : la fonction carrée n'est pas croissante sur $\mathbb{R}$ tout entier. Elle est décroissante sur $\left]-\infty\,;\,0\right]$ et croissante sur $\left[0\,;\,+\infty\right[$.
+Vérification : le milieu de $[AB]$ a pour abscisse $\dfrac{3+(-7)}{2}=-2$ et pour ordonnée $\dfrac{-4+6}{2}=1$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
-Écrire sous la forme $5^n$, où $n$ est un entier relatif :
+Écrire sans racine carrée au dénominateur :
 
-$$A=\dfrac{5^{-3}\times 5^{6}}{5^{5}}$$
+$$\dfrac{12}{\sqrt{3}}$$
 ---CORR---
-On regroupe d'abord le numérateur avec $a^m\times a^n=a^{m+n}$ (en orange), puis on divise avec $\dfrac{a^m}{a^n}=a^{m-n}$ (en vert), dans le même calcul :
+On multiplie numérateur et dénominateur par $\sqrt{3}$ :
 
 $$\begin{aligned}
-A &= \dfrac{5^{-3}\times 5^{6}}{5^{5}} \\
-&= \dfrac{5^{\textcolor{#D36740}{-3+6}}}{5^{5}} \\
-&= \dfrac{5^{3}}{5^{5}} \\
-&= 5^{\textcolor{#5E9B4B}{3-5}} \\
-&= \textcolor{#4A5D7A}{5^{-2}}
+\dfrac{12\times\sqrt{3}}{\sqrt{3}\times\sqrt{3}} &= \dfrac{12\sqrt{3}}{3} \\
+&= {\color{#4A5D7A}4\sqrt{3}}
 \end{aligned}$$
-
-Vérification : $5^{-2}=\dfrac{1}{25}$, et $\dfrac{125}{3125}=\dfrac{1}{25}$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-Combien de solutions réelles possède l'équation $9=-x^2+58$ ?
+Le prix d'un appartement est $96\,000$ €. Le vendeur propose une remise de $300$ €.
+
+Le pourcentage de remise le plus proche est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $2$ solutions</span>
-<span><strong>B.</strong> $1$ solution</span>
-<span><strong>C.</strong> $0$ solution</span>
-<span><strong>D.</strong> une infinité de solutions</span>
+<span><strong>A.</strong> $0{,}3\,\%$</span>
+<span><strong>B.</strong> $3\,\%$</span>
+<span><strong>C.</strong> $0{,}03\,\%$</span>
+<span><strong>D.</strong> $30\,\%$</span>
 </div>
 ---CORR---
-On isole $x^2$. On ajoute $x^2$ à chaque membre, puis on retranche $9$ :
+Le taux de remise est le quotient de la remise par le prix de départ. On simplifie par $300$ :
 
 $$\begin{aligned}
-x^2+9 &= 58 \\
-x^2 &= 49
+t &= \dfrac{300}{96\,000} \\
+&= \dfrac{1}{320} \\
+&\approx 0{,}003\,1
 \end{aligned}$$
 
-Comme $49$ est strictement positif, l'équation admet deux solutions opposées, $-7$ et $7$.
+Un taux de $0{,}003\,1$ correspond à ${\color{#4A5D7A}0{,}31\,\%}$, soit environ $0{,}3\,\%$.
 
-Il y a donc ${\color{#4A5D7A}2}$ solutions.
+On pouvait le voir sans calcul précis : $1\,\%$ de $96\,000$ vaut déjà $960$ €, bien plus que $300$ €. La remise est donc nettement inférieure à $1\,\%$.
 
 <span class="rep">Réponse : A</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-L'opération qui permet de calculer $45\,\%$ de $260$ est :
+On lance un dé équilibré à six faces.
+
+La probabilité d'obtenir un multiple de $3$ est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $\dfrac{260\times 100}{45}$</span>
-<span><strong>B.</strong> $\dfrac{45+260}{100}$</span>
-<span><strong>C.</strong> $45\times 260$</span>
-<span><strong>D.</strong> $\dfrac{45\times 260}{100}$</span>
+<span><strong>A.</strong> $\dfrac{1}{2}$</span>
+<span><strong>B.</strong> $\dfrac{1}{6}$</span>
+<span><strong>C.</strong> $\dfrac{2}{3}$</span>
+<span><strong>D.</strong> $\dfrac{1}{3}$</span>
 </div>
 ---CORR---
-Prendre $45\,\%$ d'une quantité, c'est la multiplier par la fraction $\dfrac{45}{100}$ :
+Le dé est équilibré : les $6$ issues sont équiprobables.
 
-$$\dfrac{45}{100}\times 260={\color{#4A5D7A}\dfrac{45\times 260}{100}}$$
+Les multiples de $3$ compris entre $1$ et $6$ sont $3$ et $6$ : il y a $2$ cas favorables.
 
-La réponse A correspondrait à la question inverse (« $260$ est $45\,\%$ de quel nombre ? ») et la réponse C oublie la division par $100$, ce qui donnerait un résultat cent fois trop grand.
+$$\begin{aligned}
+P &= \dfrac{2}{6} \\
+&= {\color{#4A5D7A}\dfrac{1}{3}}
+\end{aligned}$$
+
+La réponse B ne compte que le $3$, en oubliant que $6$ est aussi un multiple de $3$.
 
 <span class="rep">Réponse : D</span>
 {{< /auto2-exo >}}

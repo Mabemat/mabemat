@@ -1,5 +1,5 @@
 ---
-title: "Semaine 30 - Révisions : algèbre, droites et probabilités"
+title: "Semaine 30 - Systèmes et positions relatives de droites"
 layout: "automatismes-2nde"
 auto_number: 30
 weight: 30
@@ -8,131 +8,136 @@ weight: 30
 {{< auto2-seance type="classique" >}}
 
 {{< auto2-exo numero="01" >}}
-Factoriser :
+Résoudre le système suivant par substitution :
 
-$$A=49x^2-25$$
+$$\begin{cases} y=2x-1 \\ 3x+y=9 \end{cases}$$
 ---CORR---
-On reconnaît une différence de deux carrés. On applique l'identité $a^2-b^2=(a-b)(a+b)$ avec $\textcolor{#D36740}{a=7x}$ et $\textcolor{#5E9B4B}{b=5}$, en faisant apparaître les carrés dans le même calcul :
+La première équation donne déjà $y$ en fonction de $x$ : on remplace $y$ par $2x-1$ dans la seconde. On réduit puis on résout :
 
 $$\begin{aligned}
-A &= 49x^2-25 \\
-&= {\textcolor{#D36740}{(7x)}}^2-{\textcolor{#5E9B4B}{5}}^2 \\
-&= \textcolor{#4A5D7A}{(7x-5)(7x+5)}
+3x+(2x-1) &= 9 \\
+5x-1 &= 9 \\
+5x &= 10 \\
+x &= \dfrac{10}{5} \\
+x &= 2
 \end{aligned}$$
 
-Vérification en développant : $(7x)^2-5^2=49x^2-25$.
+On remonte dans la première équation pour obtenir $y$ :
+
+$$\begin{aligned}
+y &= 2\times 2-1 \\
+&= 3
+\end{aligned}$$
+
+$$S={\color{#4A5D7A}\lbrace (2\,;\,3)\rbrace}$$
+
+Vérification dans la seconde équation : $3\times 2+3=9$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-Résoudre dans $\mathbb{R}$ l'inéquation :
+Résoudre le système suivant par combinaison linéaire :
 
-$$\dfrac{2x-6}{x+1}\geqslant 0$$
+$$\begin{cases} 2x+3y=13 \\ 2x-y=1 \end{cases}$$
 ---CORR---
-On repère la valeur interdite, qui annule le dénominateur :
+Les deux équations ont le même coefficient devant $x$ : en les soustrayant, ce terme disparaît.
 
 $$\begin{aligned}
-x+1 &= 0 \\
-x &= -1
+(2x+3y)-(2x-y) &= 13-1 \\
+2x+3y-2x+y &= 12 \\
+4y &= 12 \\
+y &= \dfrac{12}{4} \\
+y &= 3
 \end{aligned}$$
 
-On cherche ensuite la racine du numérateur :
+On remplace $y$ par $3$ dans la seconde équation :
 
-$$\begin{aligned}
-2x-6 &= 0 \\
-2x &= 6 \\
-x &= \dfrac{6}{2} \\
-x &= 3
-\end{aligned}$$
+$$\begin{aligned}2x-3 &= 1 \\ \text{donc}\quad 2x &= 4 \\ \text{donc}\quad x &= 2\end{aligned}$$
 
-Les deux expressions sont affines de coefficient positif : chacune est négative avant sa racine et positive après. On dresse le tableau de signes du quotient :
+$$S={\color{#4A5D7A}\lbrace (2\,;\,3)\rbrace}$$
 
-{{< tableau >}}
-x : -\infty -1 3 +\infty
-2x-6 : - | - 0 +
-x+1 : - 0 + | +
-\text{quotient} : + || - 0 +
-{{< /tableau >}}
-
-En $-1$, le quotient n'existe pas : la borne est nécessairement **exclue**, même si l'inégalité est large.
-
-$$S={\color{#4A5D7A}\left]-\infty\,;\,-1\right[\cup\left[3\,;\,+\infty\right[}$$
+Attention au signe lors de la soustraction : $-(-y)=+y$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
-Déterminer l'équation réduite de la droite passant par $A(-2\,;\,5)$ et $B(4\,;\,-7)$.
+Les droites $(d)\,:\ y=3x-5$ et $(d')\,:\ 6x-2y+7=0$ sont-elles parallèles ?
 ---CORR---
-On calcule d'abord le coefficient directeur :
+Pour comparer, il faut écrire les deux droites sous la même forme. On met $(d')$ sous forme réduite en isolant $y$ :
 
-$$\begin{aligned}
-m &= \dfrac{y_B-y_A}{x_B-x_A} \\
-&= \dfrac{-7-5}{4-(-2)} \\
-&= \dfrac{-12}{6} \\
-&= -2
-\end{aligned}$$
+$$\begin{aligned}-2y &= -6x-7 \\ \text{donc}\quad y &= 3x+3{,}5\end{aligned}$$
 
-L'équation est donc de la forme $y=-2x+p$. On détermine $p$ en utilisant les coordonnées de $A$ :
+Les deux droites ont le même coefficient directeur $3$, mais des ordonnées à l'origine différentes ($-5$ et $3{,}5$) :
 
-$$\begin{aligned}5 &= -2\times(-2)+p \\ \text{soit}\quad 5 &= 4+p \\ \text{donc}\quad p &= 1\end{aligned}$$
+$${\color{#4A5D7A}(d)\ \text{et}\ (d')\ \text{sont parallèles et distinctes}}$$
 
-$$y={\color{#4A5D7A}-2x+1}$$
-
-Vérification avec $B$ : $-2\times 4+1=-7$.
+Si les ordonnées à l'origine avaient été égales, les droites auraient été confondues.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
-Une urne contient $8$ boules dont $3$ sont rouges. On en tire une au hasard.
+On considère la série statistique suivante, rangée dans l'ordre croissant :
 
-Quelle est la probabilité de ne pas obtenir une boule rouge ?
+$$3\ ;\ 5\ ;\ 5\ ;\ 8\ ;\ 9\ ;\ 12\ ;\ 15\ ;\ 15$$
+
+Déterminer sa médiane et sa moyenne.
 ---CORR---
-« Ne pas obtenir une rouge » est l'événement contraire de « obtenir une rouge ».
+La série compte $8$ valeurs, un effectif pair : la médiane est la moyenne des valeurs de rang $4$ et $5$.
 
-$$\begin{aligned}P(\text{rouge}) &= \dfrac{3}{8} \\  \text{donc}\quad P(\text{pas rouge}) &= 1-\dfrac{3}{8} \\
-&= {\color{#4A5D7A}\dfrac{5}{8}}\end{aligned}$$
+$$\begin{aligned}
+\text{Médiane} &= \dfrac{8+9}{2} \\
+&= {\color{#4A5D7A}8{,}5}
+\end{aligned}$$
 
-On retrouve le même résultat en comptant directement les $8-3=5$ boules non rouges.
+Pour la moyenne, on additionne toutes les valeurs et on divise par $8$ :
+
+$$\begin{aligned}\dfrac{3+5+5+8+9+12+15+15}{8} &= \dfrac{72}{8} \\ &= {\color{#4A5D7A}9}\end{aligned}$$
+
+Moyenne et médiane sont deux indicateurs différents : ici la moyenne est tirée vers le haut par les deux valeurs $15$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-Dans une série de $20$ valeurs rangées dans l'ordre croissant, le premier quartile $Q_1$ est la valeur de rang :
+On lance un dé équilibré à six faces. La probabilité d'obtenir au moins $5$ est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $4$</span>
-<span><strong>B.</strong> $10$</span>
-<span><strong>C.</strong> $5{,}5$</span>
-<span><strong>D.</strong> $5$</span>
+<span><strong>A.</strong> $\dfrac{1}{6}$</span>
+<span><strong>B.</strong> $\dfrac{1}{3}$</span>
+<span><strong>C.</strong> $\dfrac{5}{6}$</span>
+<span><strong>D.</strong> $\dfrac{2}{3}$</span>
 </div>
 ---CORR---
-Pour le premier quartile, on calcule le quart de l'effectif :
+« Au moins $5$ » signifie $5$ ou $6$ : l'événement compte $2$ issues favorables sur $6$ issues équiprobables.
 
-$$\dfrac{20}{4}=5$$
+$$\begin{aligned}
+P &= \dfrac{2}{6} \\
+&= {\color{#4A5D7A}\dfrac{1}{3}}
+\end{aligned}$$
 
-Ce nombre est entier, donc $Q_1$ est la valeur de rang ${\color{#4A5D7A}5}$.
+La réponse A ne compte qu'une seule issue, en oubliant que $6$ est aussi « au moins $5$ ».
 
-Si le quart n'avait pas été entier, on aurait pris le rang immédiatement supérieur. La réponse B correspondrait à la médiane.
-
-<span class="rep">Réponse : D</span>
+<span class="rep">Réponse : B</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-Après une hausse de $25\,\%$, quelle baisse faut-il appliquer pour retrouver le prix initial ?
+Le nombre $\dfrac{\left(10^{3}\right)^{2}}{10^{-2}}$ est égal à :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $25\,\%$</span>
-<span><strong>B.</strong> $20\,\%$</span>
-<span><strong>C.</strong> $75\,\%$</span>
-<span><strong>D.</strong> $12{,}5\,\%$</span>
+<span><strong>A.</strong> $10^{4}$</span>
+<span><strong>B.</strong> $10^{6}$</span>
+<span><strong>C.</strong> $10^{8}$</span>
+<span><strong>D.</strong> $10^{-8}$</span>
 </div>
 ---CORR---
-La hausse correspond au coefficient $1{,}25$. Pour revenir au prix de départ, le coefficient de la baisse doit annuler cet effet, c'est-à-dire que le produit des deux doit valoir $1$ :
+Pour une puissance de puissance, on **multiplie** les exposants (en orange) ; pour un quotient de puissances de même base, on les **soustrait** (en vert). Tout tient dans le même calcul :
 
-$$\begin{aligned}1{,}25\times k &= 1 \\  \text{donc}\quad k &= \dfrac{1}{1{,}25} \\
-&= 0{,}8\end{aligned}$$
+$$\begin{aligned}
+\dfrac{\left(10^{3}\right)^{2}}{10^{-2}} &= \dfrac{10^{\textcolor{#D36740}{3\times 2}}}{10^{-2}} \\
+&= \dfrac{10^{6}}{10^{-2}} \\
+&= 10^{\textcolor{#5E9B4B}{6-(-2)}} \\
+&= 10^{\textcolor{#5E9B4B}{6+2}} \\
+&= \textcolor{#4A5D7A}{10^{8}}
+\end{aligned}$$
 
-Un coefficient de $0{,}8$ correspond à une baisse de ${\color{#4A5D7A}20\,\%}$.
+La réponse A additionne les exposants du carré au lieu de les multiplier, et la réponse B oublie le dénominateur.
 
-La réponse A est le piège : une baisse de $25\,\%$ donnerait $1{,}25\times 0{,}75=0{,}937\,5$, soit un prix final inférieur au prix initial. Le taux réciproque d'une hausse n'est jamais la baisse du même pourcentage.
-
-<span class="rep">Réponse : B</span>
+<span class="rep">Réponse : C</span>
 {{< /auto2-exo >}}
 
 {{< /auto2-seance >}}
@@ -140,132 +145,136 @@ La réponse A est le piège : une baisse de $25\,\%$ donnerait $1{,}25\times 0{,
 {{< auto2-seance type="devoir" >}}
 
 {{< auto2-exo numero="01" >}}
-Factoriser :
+Résoudre le système suivant par substitution :
 
-$$A=64x^2-9$$
+$$\begin{cases} y=3x+2 \\ 2x+y=12 \end{cases}$$
 ---CORR---
-On reconnaît une différence de deux carrés. On applique l'identité $a^2-b^2=(a-b)(a+b)$ avec $\textcolor{#D36740}{a=8x}$ et $\textcolor{#5E9B4B}{b=3}$, en faisant apparaître les carrés dans le même calcul :
+La première équation donne déjà $y$ en fonction de $x$ : on remplace $y$ par $3x+2$ dans la seconde. On réduit puis on résout :
 
 $$\begin{aligned}
-A &= 64x^2-9 \\
-&= {\textcolor{#D36740}{(8x)}}^2-{\textcolor{#5E9B4B}{3}}^2 \\
-&= \textcolor{#4A5D7A}{(8x-3)(8x+3)}
+2x+(3x+2) &= 12 \\
+5x+2 &= 12 \\
+5x &= 10 \\
+x &= \dfrac{10}{5} \\
+x &= 2
 \end{aligned}$$
 
-Vérification en développant : $(8x)^2-3^2=64x^2-9$.
+On remonte dans la première équation pour obtenir $y$ :
+
+$$\begin{aligned}
+y &= 3\times 2+2 \\
+&= 8
+\end{aligned}$$
+
+$$S={\color{#4A5D7A}\lbrace (2\,;\,8)\rbrace}$$
+
+Vérification dans la seconde équation : $2\times 2+8=12$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-Résoudre dans $\mathbb{R}$ l'inéquation :
+Résoudre le système suivant par combinaison linéaire :
 
-$$\dfrac{3x-12}{x+2}\geqslant 0$$
+$$\begin{cases} 3x+2y=17 \\ 3x-y=5 \end{cases}$$
 ---CORR---
-On repère la valeur interdite, qui annule le dénominateur :
+Les deux équations ont le même coefficient devant $x$ : en les soustrayant, ce terme disparaît.
 
 $$\begin{aligned}
-x+2 &= 0 \\
-x &= -2
+(3x+2y)-(3x-y) &= 17-5 \\
+3x+2y-3x+y &= 12 \\
+3y &= 12 \\
+y &= \dfrac{12}{3} \\
+y &= 4
 \end{aligned}$$
 
-On cherche ensuite la racine du numérateur :
+On remplace $y$ par $4$ dans la seconde équation :
 
-$$\begin{aligned}
-3x-12 &= 0 \\
-3x &= 12 \\
-x &= \dfrac{12}{3} \\
-x &= 4
-\end{aligned}$$
+$$\begin{aligned}3x-4 &= 5 \\ \text{donc}\quad 3x &= 9 \\ \text{donc}\quad x &= 3\end{aligned}$$
 
-Les deux expressions sont affines de coefficient positif : chacune est négative avant sa racine et positive après. On dresse le tableau de signes du quotient :
+$$S={\color{#4A5D7A}\lbrace (3\,;\,4)\rbrace}$$
 
-{{< tableau >}}
-x : -\infty -2 4 +\infty
-3x-12 : - | - 0 +
-x+2 : - 0 + | +
-\text{quotient} : + || - 0 +
-{{< /tableau >}}
-
-En $-2$, le quotient n'existe pas : la borne est nécessairement **exclue**, même si l'inégalité est large.
-
-$$S={\color{#4A5D7A}\left]-\infty\,;\,-2\right[\cup\left[4\,;\,+\infty\right[}$$
+Attention au signe lors de la soustraction : $-(-y)=+y$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
-Déterminer l'équation réduite de la droite passant par $A(-1\,;\,6)$ et $B(3\,;\,-2)$.
+Les droites $(d)\,:\ y=4x-1$ et $(d')\,:\ 8x-2y+5=0$ sont-elles parallèles ?
 ---CORR---
-On calcule d'abord le coefficient directeur :
+Pour comparer, il faut écrire les deux droites sous la même forme. On met $(d')$ sous forme réduite en isolant $y$ :
 
-$$\begin{aligned}
-m &= \dfrac{y_B-y_A}{x_B-x_A} \\
-&= \dfrac{-2-6}{3-(-1)} \\
-&= \dfrac{-8}{4} \\
-&= -2
-\end{aligned}$$
+$$\begin{aligned}-2y &= -8x-5 \\ \text{donc}\quad y &= 4x+2{,}5\end{aligned}$$
 
-L'équation est donc de la forme $y=-2x+p$. On détermine $p$ en utilisant les coordonnées de $A$ :
+Les deux droites ont le même coefficient directeur $4$, mais des ordonnées à l'origine différentes ($-1$ et $2{,}5$) :
 
-$$\begin{aligned}6 &= -2\times(-1)+p \\ \text{soit}\quad 6 &= 2+p \\ \text{donc}\quad p &= 4\end{aligned}$$
+$${\color{#4A5D7A}(d)\ \text{et}\ (d')\ \text{sont parallèles et distinctes}}$$
 
-$$y={\color{#4A5D7A}-2x+4}$$
-
-Vérification avec $B$ : $-2\times 3+4=-2$.
+Si les ordonnées à l'origine avaient été égales, les droites auraient été confondues.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
-Une urne contient $10$ boules dont $4$ sont vertes. On en tire une au hasard.
+On considère la série statistique suivante, rangée dans l'ordre croissant :
 
-Quelle est la probabilité de ne pas obtenir une boule verte ?
+$$2\ ;\ 5\ ;\ 7\ ;\ 9\ ;\ 11\ ;\ 13\ ;\ 16\ ;\ 17$$
+
+Déterminer sa médiane et sa moyenne.
 ---CORR---
-« Ne pas obtenir une verte » est l'événement contraire de « obtenir une verte ».
+La série compte $8$ valeurs, un effectif pair : la médiane est la moyenne des valeurs de rang $4$ et $5$.
 
-$$\begin{aligned}P(\text{verte}) &= \dfrac{4}{10} \\  \text{donc}\quad P(\text{pas verte}) &= 1-\dfrac{4}{10} \\
-&= \dfrac{6}{10} \\
-&= {\color{#4A5D7A}\dfrac{3}{5}}\end{aligned}$$
+$$\begin{aligned}
+\text{Médiane} &= \dfrac{9+11}{2} \\
+&= {\color{#4A5D7A}10}
+\end{aligned}$$
 
-On retrouve le même résultat en comptant directement les $10-4=6$ boules non vertes.
+Pour la moyenne, on additionne toutes les valeurs et on divise par $8$ :
+
+$$\begin{aligned}\dfrac{2+5+7+9+11+13+16+17}{8} &= \dfrac{80}{8} \\ &= {\color{#4A5D7A}10}\end{aligned}$$
+
+Ici les deux indicateurs coïncident, ce qui traduit une série assez symétrique. Ce n'est pas toujours le cas.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-Dans une série de $20$ valeurs rangées dans l'ordre croissant, le troisième quartile $Q_3$ est la valeur de rang :
+On lance un dé équilibré à six faces. La probabilité d'obtenir au moins $3$ est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $15$</span>
-<span><strong>B.</strong> $16$</span>
-<span><strong>C.</strong> $14$</span>
-<span><strong>D.</strong> $10$</span>
+<span><strong>A.</strong> $\dfrac{5}{6}$</span>
+<span><strong>B.</strong> $\dfrac{1}{3}$</span>
+<span><strong>C.</strong> $\dfrac{1}{2}$</span>
+<span><strong>D.</strong> $\dfrac{2}{3}$</span>
 </div>
 ---CORR---
-Pour le troisième quartile, on calcule les trois quarts de l'effectif :
+« Au moins $3$ » signifie $3$, $4$, $5$ ou $6$ : l'événement compte $4$ issues favorables sur $6$ issues équiprobables.
 
-$$\dfrac{3\times 20}{4}=15$$
+$$\begin{aligned}
+P &= \dfrac{4}{6} \\
+&= {\color{#4A5D7A}\dfrac{2}{3}}
+\end{aligned}$$
 
-Ce nombre est entier, donc $Q_3$ est la valeur de rang ${\color{#4A5D7A}15}$.
+On peut aussi passer par l'événement contraire, « obtenir au plus $2$ », de probabilité $\dfrac{2}{6}=\dfrac{1}{3}$, puis calculer $1-\dfrac{1}{3}=\dfrac{2}{3}$.
 
-Si les trois quarts n'avaient pas été entiers, on aurait pris le rang immédiatement supérieur. La réponse D correspondrait à la médiane.
-
-<span class="rep">Réponse : A</span>
+<span class="rep">Réponse : D</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-Après une baisse de $20\,\%$, quelle hausse faut-il appliquer pour retrouver le prix initial ?
+Le nombre $\dfrac{\left(10^{4}\right)^{2}}{10^{-3}}$ est égal à :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $80\,\%$</span>
-<span><strong>B.</strong> $20\,\%$</span>
-<span><strong>C.</strong> $25\,\%$</span>
-<span><strong>D.</strong> $120\,\%$</span>
+<span><strong>A.</strong> $10^{11}$</span>
+<span><strong>B.</strong> $10^{5}$</span>
+<span><strong>C.</strong> $10^{8}$</span>
+<span><strong>D.</strong> $10^{-11}$</span>
 </div>
 ---CORR---
-La baisse correspond au coefficient $0{,}8$. Pour revenir au prix de départ, le coefficient de la hausse doit annuler cet effet, c'est-à-dire que le produit des deux doit valoir $1$ :
+Pour une puissance de puissance, on **multiplie** les exposants (en orange) ; pour un quotient de puissances de même base, on les **soustrait** (en vert). Tout tient dans le même calcul :
 
-$$\begin{aligned}0{,}8\times k &= 1 \\  \text{donc}\quad k &= \dfrac{1}{0{,}8} \\
-&= 1{,}25\end{aligned}$$
+$$\begin{aligned}
+\dfrac{\left(10^{4}\right)^{2}}{10^{-3}} &= \dfrac{10^{\textcolor{#D36740}{4\times 2}}}{10^{-3}} \\
+&= \dfrac{10^{8}}{10^{-3}} \\
+&= 10^{\textcolor{#5E9B4B}{8-(-3)}} \\
+&= 10^{\textcolor{#5E9B4B}{8+3}} \\
+&= \textcolor{#4A5D7A}{10^{11}}
+\end{aligned}$$
 
-Un coefficient de $1{,}25$ correspond à une hausse de ${\color{#4A5D7A}25\,\%}$.
+La réponse B additionne les exposants du carré au lieu de les multiplier, et la réponse C oublie le dénominateur.
 
-La réponse B est le piège : une hausse de $20\,\%$ donnerait $0{,}8\times 1{,}2=0{,}96$, soit un prix final encore inférieur au prix initial. Le taux réciproque d'une baisse n'est jamais la hausse du même pourcentage.
-
-<span class="rep">Réponse : C</span>
+<span class="rep">Réponse : A</span>
 {{< /auto2-exo >}}
 
 {{< /auto2-seance >}}

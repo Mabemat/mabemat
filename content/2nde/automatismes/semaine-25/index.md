@@ -1,5 +1,5 @@
 ---
-title: "Semaine 25 - Probabilités : univers et événements"
+title: "Semaine 25 - Parité et nombres premiers"
 layout: "automatismes-2nde"
 auto_number: 25
 weight: 25
@@ -8,121 +8,118 @@ weight: 25
 {{< auto2-seance type="classique" >}}
 
 {{< auto2-exo numero="01" >}}
-On lance un dé équilibré à six faces et on note le numéro obtenu.
-
-Décrire l'univers $\Omega$, puis l'événement $A$ « obtenir un nombre pair » et son événement contraire $\overline{A}$.
+Décomposer $180$ en produit de facteurs premiers.
 ---CORR---
-L'univers est l'ensemble de toutes les issues possibles :
+On divise successivement par les nombres premiers, en commençant par le plus petit. À chaque ligne, on décompose le dernier facteur (en orange) :
 
-$$\Omega={\color{#4A5D7A}\lbrace 1\,;\,2\,;\,3\,;\,4\,;\,5\,;\,6\rbrace}$$
+$$\begin{aligned}
+180 &= 2\times\textcolor{#D36740}{90} \\
+&= 2\times 2\times\textcolor{#D36740}{45} \\
+&= 2\times 2\times 3\times\textcolor{#D36740}{15} \\
+&= 2\times 2\times 3\times 3\times 5 \\
+&= \textcolor{#4A5D7A}{2^2\times 3^2\times 5}
+\end{aligned}$$
 
-Un événement est un sous-ensemble de l'univers. Les nombres pairs de $\Omega$ sont :
-
-$$A={\color{#4A5D7A}\lbrace 2\,;\,4\,;\,6\rbrace}$$
-
-L'événement contraire rassemble toutes les issues de $\Omega$ qui ne sont pas dans $A$ :
-
-$$\overline{A}={\color{#4A5D7A}\lbrace 1\,;\,3\,;\,5\rbrace}$$
-
-On vérifie que $A$ et $\overline{A}$ n'ont aucune issue en commun et qu'ensemble ils reconstituent $\Omega$.
+Vérification : $4\times 9\times 5=180$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-Avec le même dé, on considère $A$ « obtenir un multiple de $3$ » et $B$ « obtenir un nombre supérieur ou égal à $4$ ».
-
-Déterminer $A\cap B$ et $A\cup B$.
+Démontrer que le carré d'un nombre entier impair est impair.
 ---CORR---
-On écrit d'abord chaque événement en extension :
+On traduit l'hypothèse : soit $n$ un entier impair. Il existe alors un entier $k$ tel que
 
-$$A=\lbrace 3\,;\,6\rbrace \qquad\text{et}\qquad B=\lbrace 4\,;\,5\,;\,6\rbrace$$
+$$n=2k+1$$
 
-L'intersection rassemble les issues appartenant aux **deux** événements à la fois :
+On calcule le carré en développant l'identité remarquable. Pour reconnaître un nombre impair, il faut le mettre sous la forme $2\times\text{entier}+1$. On factorise donc les deux premiers termes par $2$ :
 
-$$A\cap B={\color{#4A5D7A}\lbrace 6\rbrace}$$
+$$\begin{aligned}
+n^2 &= (2k+1)^2 \\
+&= 4k^2+4k+1 \\
+&= {\color{#4A5D7A}2\left(2k^2+2k\right)+1}
+\end{aligned}$$
 
-La réunion rassemble les issues appartenant à **au moins un** des deux, sans compter deux fois celles qui sont communes :
+Comme $2k^2+2k$ est un entier, $n^2$ est bien impair.
 
-$$A\cup B={\color{#4A5D7A}\lbrace 3\,;\,4\,;\,5\,;\,6\rbrace}$$
+Tout est dans la mise en forme finale : sans elle, on n'a pas démontré la parité.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
-Dans une classe de $30$ élèves, $18$ étudient l'anglais, $14$ l'espagnol, et $6$ étudient les deux langues.
-
-Combien d'élèves étudient au moins une des deux langues ?
+Le nombre $91$ est-il premier ? Justifier.
 ---CORR---
-Si on additionne simplement $18$ et $14$, les élèves qui étudient les deux langues sont comptés deux fois. Il faut donc les retrancher une fois :
+Un nombre premier n'a que deux diviseurs : $1$ et lui-même. On teste donc les nombres premiers successifs, en s'arrêtant dès que leur carré dépasse $91$ (car $10^2=100>91$, il suffit de tester jusqu'à $9$).
 
-$$18+14-6={\color{#4A5D7A}26}\ \text{élèves.}$$
+$91$ n'est pas pair, la somme de ses chiffres est $10$ donc il n'est pas divisible par $3$, il ne se termine ni par $0$ ni par $5$. On teste $7$ :
 
-C'est la formule de la réunion :
+$$91=7\times 13$$
 
-$$\text{card}(A\cup B)=\text{card}(A)+\text{card}(B)-\text{card}(A\cap B)$$
-
-Il y a donc $30-26=4$ élèves qui n'étudient aucune des deux langues.
+Le nombre $91$ admet donc d'autres diviseurs que $1$ et lui-même : il ${\color{#4A5D7A}\text{n'est pas premier}}$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
-Résoudre dans $\mathbb{R}$ l'équation :
+Dans un repère orthonormé, on donne $A(-1\,;\,3)$ et $B(3\,;\,6)$.
 
-$$(2x-7)(x+3)=0$$
+Calculer la distance $AB$.
 ---CORR---
-Un produit est nul si et seulement si l'un au moins de ses facteurs est nul :
+On applique la formule issue du théorème de Pythagore :
 
-$$\begin{alignedat}{2}
-2x-7 &= 0 &\qquad\text{ou}\qquad x+3 &= 0 \\
-2x &= 7 & x &= -3 \\
-x &= \dfrac{7}{2} & &
-\end{alignedat}$$
+$$\begin{aligned}
+AB &= \sqrt{(x_B-x_A)^2+(y_B-y_A)^2} \\
+&= \sqrt{(3-(-1))^2+(6-3)^2} \\
+&= \sqrt{4^2+3^2} \\
+&= \sqrt{16+9} \\
+&= \sqrt{25} \\
+&= {\color{#4A5D7A}5}
+\end{aligned}$$
 
-$$S={\color{#4A5D7A}\left\lbrace -3\,;\,\dfrac{7}{2}\right\rbrace}$$
-
-Il ne faut surtout pas développer : la forme factorisée est déjà celle qui donne les solutions.
+Les différences sont élevées au carré : leur signe n'a aucune importance.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-On sait que $P(A)=0{,}35$. La probabilité de l'événement contraire $\overline{A}$ est :
+Parmi les $1\,500$ logements que compte une ville, $20\,\%$ sont des maisons, et $60\,\%$ de celles-ci sont des T2.
+
+Le nombre de maisons T2 est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $0{,}65$</span>
-<span><strong>B.</strong> $0{,}35$</span>
-<span><strong>C.</strong> $1{,}35$</span>
-<span><strong>D.</strong> $-0{,}35$</span>
+<span><strong>A.</strong> $300$</span>
+<span><strong>B.</strong> $180$</span>
+<span><strong>C.</strong> $120$</span>
+<span><strong>D.</strong> $900$</span>
 </div>
 ---CORR---
-Un événement et son contraire se partagent la totalité des issues : leurs probabilités ont donc pour somme $1$.
+On prend d'abord $\textcolor{#D36740}{20\,\%}$ des logements (les maisons), puis $\textcolor{#5E9B4B}{60\,\%}$ de ces maisons. Attention : les $60\,\%$ portent sur les **maisons**, pas sur l'ensemble des logements. On enchaîne les deux coefficients dans le même calcul :
 
 $$\begin{aligned}
-P\left(\overline{A}\right) &= 1-P(A) \\
-&= 1-0{,}35 \\
-&= {\color{#4A5D7A}0{,}65}
+N &= 1\,500\times\textcolor{#D36740}{0{,}20}\times\textcolor{#5E9B4B}{0{,}60} \\
+&= 300\times\textcolor{#5E9B4B}{0{,}60} \\
+&= \textcolor{#4A5D7A}{180}
 \end{aligned}$$
 
-Les réponses C et D sont impossibles : une probabilité est toujours comprise entre $0$ et $1$.
+Il y a $300$ maisons, dont $\textcolor{#4A5D7A}{180}$ sont des T2. La réponse A s'arrête à la première étape.
 
-<span class="rep">Réponse : A</span>
+<span class="rep">Réponse : B</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-On tire une carte au hasard dans un jeu de $32$ cartes. La probabilité d'obtenir un roi est :
+Lors d'une élection, $\dfrac{1}{4}$ des électeurs ont voté pour A, $30\,\%$ pour B, $\dfrac{1}{5}$ pour C, et le reste pour D.
+
+La proportion d'électeurs ayant voté pour D est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $\dfrac{1}{32}$</span>
-<span><strong>B.</strong> $\dfrac{1}{4}$</span>
-<span><strong>C.</strong> $\dfrac{4}{8}$</span>
-<span><strong>D.</strong> $\dfrac{1}{8}$</span>
+<span><strong>A.</strong> $15\,\%$</span>
+<span><strong>B.</strong> $20\,\%$</span>
+<span><strong>C.</strong> $30\,\%$</span>
+<span><strong>D.</strong> $25\,\%$</span>
 </div>
 ---CORR---
-Le tirage est au hasard, donc il y a équiprobabilité : chaque carte a une chance sur $32$.
-
-Un jeu de $32$ cartes contient $4$ rois, un par couleur. D'où :
+La somme des quatre proportions vaut $1$, puisque chaque électeur a voté pour exactement un candidat. La part de D est donc ce qui reste quand on retire les parts de A, B et C, converties en écriture décimale (en orange) :
 
 $$\begin{aligned}
-P &= \dfrac{4}{32} \\
-&= \dfrac{1\times \cancel{4}}{8\times \cancel{4}} \\
-&= {\color{#4A5D7A}\dfrac{1}{8}}
+p_D &= 1-\left(\textcolor{#D36740}{\dfrac{1}{4}}+\textcolor{#D36740}{30\,\%}+\textcolor{#D36740}{\dfrac{1}{5}}\right) \\
+&= 1-\left(\textcolor{#D36740}{0{,}25}+\textcolor{#D36740}{0{,}30}+\textcolor{#D36740}{0{,}20}\right) \\
+&= 1-0{,}75 \\
+&= 0{,}25 \\
+&= \textcolor{#4A5D7A}{25\,\%}
 \end{aligned}$$
-
-La réponse A correspondrait à une seule carte précise, et la réponse B à un jeu de $16$ cartes.
 
 <span class="rep">Réponse : D</span>
 {{< /auto2-exo >}}
@@ -132,121 +129,122 @@ La réponse A correspondrait à une seule carte précise, et la réponse B à un
 {{< auto2-seance type="devoir" >}}
 
 {{< auto2-exo numero="01" >}}
-On lance un dé équilibré à six faces et on note le numéro obtenu.
-
-Décrire l'univers $\Omega$, puis l'événement $A$ « obtenir un nombre impair » et son événement contraire $\overline{A}$.
+Décomposer $252$ en produit de facteurs premiers.
 ---CORR---
-L'univers est l'ensemble de toutes les issues possibles :
+On divise successivement par les nombres premiers, en commençant par le plus petit. À chaque ligne, on décompose le dernier facteur (en orange) :
 
-$$\Omega={\color{#4A5D7A}\lbrace 1\,;\,2\,;\,3\,;\,4\,;\,5\,;\,6\rbrace}$$
+$$\begin{aligned}
+252 &= 2\times\textcolor{#D36740}{126} \\
+&= 2\times 2\times\textcolor{#D36740}{63} \\
+&= 2\times 2\times 3\times\textcolor{#D36740}{21} \\
+&= 2\times 2\times 3\times 3\times 7 \\
+&= \textcolor{#4A5D7A}{2^2\times 3^2\times 7}
+\end{aligned}$$
 
-Un événement est un sous-ensemble de l'univers. Les nombres impairs de $\Omega$ sont :
-
-$$A={\color{#4A5D7A}\lbrace 1\,;\,3\,;\,5\rbrace}$$
-
-L'événement contraire rassemble toutes les issues de $\Omega$ qui ne sont pas dans $A$ :
-
-$$\overline{A}={\color{#4A5D7A}\lbrace 2\,;\,4\,;\,6\rbrace}$$
-
-On vérifie que $A$ et $\overline{A}$ n'ont aucune issue en commun et qu'ensemble ils reconstituent $\Omega$.
+Vérification : $4\times 9\times 7=252$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-Avec le même dé, on considère $A$ « obtenir un multiple de $2$ » et $B$ « obtenir un nombre inférieur ou égal à $3$ ».
-
-Déterminer $A\cap B$ et $A\cup B$.
+Démontrer que le carré d'un nombre entier pair est pair.
 ---CORR---
-On écrit d'abord chaque événement en extension :
+On traduit l'hypothèse : soit $n$ un entier pair. Il existe alors un entier $k$ tel que
 
-$$\begin{aligned}A &= \lbrace 2\,;\,4\,;\,6\rbrace \\ \text{et}\quad B &= \lbrace 1\,;\,2\,;\,3\rbrace\end{aligned}$$
+$$n=2k$$
 
-L'intersection rassemble les issues appartenant aux **deux** événements à la fois :
+On calcule le carré. Pour reconnaître un nombre pair, il faut le mettre sous la forme $2\times\text{entier}$. On factorise donc par $2$ :
 
-$$A\cap B={\color{#4A5D7A}\lbrace 2\rbrace}$$
+$$\begin{aligned}
+n^2 &= (2k)^2 \\
+&= 4k^2 \\
+&= {\color{#4A5D7A}2\left(2k^2\right)}
+\end{aligned}$$
 
-La réunion rassemble les issues appartenant à **au moins un** des deux, sans compter deux fois celles qui sont communes :
+Comme $2k^2$ est un entier, $n^2$ est bien pair.
 
-$$A\cup B={\color{#4A5D7A}\lbrace 1\,;\,2\,;\,3\,;\,4\,;\,6\rbrace}$$
+Tout est dans la mise en forme finale : sans elle, on n'a pas démontré la parité.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
-Dans une classe de $32$ élèves, $20$ étudient l'anglais, $15$ l'allemand, et $7$ étudient les deux langues.
-
-Combien d'élèves étudient au moins une des deux langues ?
+Le nombre $87$ est-il premier ? Justifier.
 ---CORR---
-Si on additionne simplement $20$ et $15$, les élèves qui étudient les deux langues sont comptés deux fois. Il faut donc les retrancher une fois :
+Un nombre premier n'a que deux diviseurs : $1$ et lui-même. On teste donc les nombres premiers successifs, en s'arrêtant dès que leur carré dépasse $87$ (car $10^2=100>87$, il suffit de tester jusqu'à $9$).
 
-$$20+15-7={\color{#4A5D7A}28}\ \text{élèves.}$$
+$87$ n'est pas pair. On calcule la somme de ses chiffres :
 
-C'est la formule de la réunion :
+$$8+7=15$$
 
-$$\text{card}(A\cup B)=\text{card}(A)+\text{card}(B)-\text{card}(A\cap B)$$
+$15$ est divisible par $3$, donc $87$ aussi :
 
-Il y a donc $32-28=4$ élèves qui n'étudient aucune des deux langues.
+$$87=3\times 29$$
+
+Le nombre $87$ admet donc d'autres diviseurs que $1$ et lui-même : il ${\color{#4A5D7A}\text{n'est pas premier}}$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
-Résoudre dans $\mathbb{R}$ l'équation :
+Dans un repère orthonormé, on donne $A(2\,;\,-1)$ et $B(-4\,;\,7)$.
 
-$$(3x+4)(x-5)=0$$
+Calculer la distance $AB$.
 ---CORR---
-Un produit est nul si et seulement si l'un au moins de ses facteurs est nul :
+On applique la formule issue du théorème de Pythagore :
 
-$$\begin{alignedat}{2}
-3x+4 &= 0 &\qquad\text{ou}\qquad x-5 &= 0 \\
-3x &= -4 & x &= 5 \\
-x &= -\dfrac{4}{3} & &
-\end{alignedat}$$
+$$\begin{aligned}
+AB &= \sqrt{(x_B-x_A)^2+(y_B-y_A)^2} \\
+&= \sqrt{(-4-2)^2+(7-(-1))^2} \\
+&= \sqrt{(-6)^2+8^2} \\
+&= \sqrt{36+64} \\
+&= \sqrt{100} \\
+&= {\color{#4A5D7A}10}
+\end{aligned}$$
 
-$$S={\color{#4A5D7A}\left\lbrace -\dfrac{4}{3}\,;\,5\right\rbrace}$$
-
-Il ne faut surtout pas développer : la forme factorisée est déjà celle qui donne les solutions.
+Les différences sont élevées au carré : leur signe n'a aucune importance.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-On sait que $P(A)=0{,}28$. La probabilité de l'événement contraire $\overline{A}$ est :
+Parmi les $2\,500$ logements que compte une ville, $40\,\%$ sont des maisons, et $25\,\%$ de celles-ci sont des T2.
+
+Le nombre de maisons T2 est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $-0{,}28$</span>
-<span><strong>B.</strong> $0{,}72$</span>
-<span><strong>C.</strong> $1{,}28$</span>
-<span><strong>D.</strong> $0{,}28$</span>
+<span><strong>A.</strong> $250$</span>
+<span><strong>B.</strong> $1\,000$</span>
+<span><strong>C.</strong> $625$</span>
+<span><strong>D.</strong> $100$</span>
 </div>
 ---CORR---
-Un événement et son contraire se partagent la totalité des issues : leurs probabilités ont donc pour somme $1$.
+On prend d'abord $\textcolor{#D36740}{40\,\%}$ des logements (les maisons), puis $\textcolor{#5E9B4B}{25\,\%}$ de ces maisons. Attention : les $25\,\%$ portent sur les **maisons**, pas sur l'ensemble des logements. On enchaîne les deux coefficients dans le même calcul :
 
 $$\begin{aligned}
-P\left(\overline{A}\right) &= 1-P(A) \\
-&= 1-0{,}28 \\
-&= {\color{#4A5D7A}0{,}72}
+N &= 2\,500\times\textcolor{#D36740}{0{,}40}\times\textcolor{#5E9B4B}{0{,}25} \\
+&= 1\,000\times\textcolor{#5E9B4B}{0{,}25} \\
+&= \textcolor{#4A5D7A}{250}
 \end{aligned}$$
 
-Les réponses C et A sont impossibles : une probabilité est toujours comprise entre $0$ et $1$.
+Il y a $1\,000$ maisons, dont $\textcolor{#4A5D7A}{250}$ sont des T2. La réponse B s'arrête à la première étape.
 
-<span class="rep">Réponse : B</span>
+<span class="rep">Réponse : A</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-On tire une carte au hasard dans un jeu de $52$ cartes. La probabilité d'obtenir un cœur est :
+Lors d'une élection, $\dfrac{1}{5}$ des électeurs ont voté pour A, $35\,\%$ pour B, $\dfrac{1}{4}$ pour C, et le reste pour D.
+
+La proportion d'électeurs ayant voté pour D est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $\dfrac{1}{13}$</span>
-<span><strong>B.</strong> $\dfrac{1}{52}$</span>
-<span><strong>C.</strong> $\dfrac{1}{4}$</span>
-<span><strong>D.</strong> $\dfrac{13}{4}$</span>
+<span><strong>A.</strong> $25\,\%$</span>
+<span><strong>B.</strong> $15\,\%$</span>
+<span><strong>C.</strong> $20\,\%$</span>
+<span><strong>D.</strong> $30\,\%$</span>
 </div>
 ---CORR---
-Le tirage est au hasard, donc il y a équiprobabilité : chaque carte a une chance sur $52$.
-
-Un jeu de $52$ cartes contient $4$ couleurs de $13$ cartes chacune, donc $13$ cœurs. D'où :
+La somme des quatre proportions vaut $1$, puisque chaque électeur a voté pour exactement un candidat. La part de D est donc ce qui reste quand on retire les parts de A, B et C, converties en écriture décimale (en orange) :
 
 $$\begin{aligned}
-P &= \dfrac{13}{52} \\
-&= \dfrac{1\times \cancel{13}}{4\times \cancel{13}} \\
-&= {\color{#4A5D7A}\dfrac{1}{4}}
+p_D &= 1-\left(\textcolor{#D36740}{\dfrac{1}{5}}+\textcolor{#D36740}{35\,\%}+\textcolor{#D36740}{\dfrac{1}{4}}\right) \\
+&= 1-\left(\textcolor{#D36740}{0{,}20}+\textcolor{#D36740}{0{,}35}+\textcolor{#D36740}{0{,}25}\right) \\
+&= 1-0{,}80 \\
+&= 0{,}20 \\
+&= \textcolor{#4A5D7A}{20\,\%}
 \end{aligned}$$
-
-La réponse D est impossible : une probabilité ne dépasse jamais $1$.
 
 <span class="rep">Réponse : C</span>
 {{< /auto2-exo >}}

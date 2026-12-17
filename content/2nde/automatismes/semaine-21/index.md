@@ -1,5 +1,5 @@
 ---
-title: "Semaine 21 - Équations avec x² et fonction inverse"
+title: "Semaine 21 - Repère orthonormé et fonction carrée"
 layout: "automatismes-2nde"
 auto_number: 21
 weight: 21
@@ -8,125 +8,134 @@ weight: 21
 {{< auto2-seance type="classique" >}}
 
 {{< auto2-exo numero="01" >}}
-Comparer, sans calculatrice :
+Dans un repère orthonormé, on donne $A(1\,;\,-1)$, $B(7\,;\,1)$ et $C(0\,;\,2)$.
 
-**a.** $\dfrac{1}{5}$ et $\dfrac{1}{8}$ &emsp;&emsp; **b.** $\dfrac{1}{-8}$ et $\dfrac{1}{-5}$
+Démontrer que le triangle $ABC$ est rectangle en $A$.
 ---CORR---
-La fonction inverse est décroissante sur $\left]0\,;\,+\infty\right[$ et décroissante sur $\left]-\infty\,;\,0\right[$, mais **pas** sur $\mathbb{R}$ tout entier : il faut donc travailler intervalle par intervalle.
+On calcule les carrés des trois longueurs, avec $XY^2=(x_Y-x_X)^2+(y_Y-y_X)^2$. Travailler avec les carrés évite toutes les racines.
 
-**a.** $5$ et $8$ sont tous deux positifs. Comme $5 < 8$ et que la fonction inverse renverse l'ordre sur les positifs :
+$$\begin{aligned}AB^2 &= (7-1)^2+(1-(-1))^2 \\ &= 6^2+2^2 \\ &= 36+4 \\ &= 40\end{aligned}$$
 
-$${\color{#4A5D7A}\dfrac{1}{5}>\dfrac{1}{8}}$$
+$$\begin{aligned}AC^2 &= (0-1)^2+(2-(-1))^2 \\ &= (-1)^2+3^2 \\ &= 1+9 \\ &= 10\end{aligned}$$
 
-Autrement dit, plus on divise $1$ par un grand nombre, plus le résultat est petit.
+$$\begin{aligned}BC^2 &= (0-7)^2+(2-1)^2 \\ &= (-7)^2+1^2 \\ &= 49+1 \\ &= 50\end{aligned}$$
 
-**b.** $-8$ et $-5$ sont tous deux négatifs. Comme $-8 < -5$ et que la fonction inverse renverse aussi l'ordre sur les négatifs :
+Le plus grand est $BC^2$ : si le triangle est rectangle, c'est en $A$, le sommet opposé à $[BC]$.
 
-$${\color{#4A5D7A}\dfrac{1}{-8}>\dfrac{1}{-5}}$$
+$$\begin{aligned}
+AB^2+AC^2 &= 40+10 \\
+&= 50 \\
+&= BC^2
+\end{aligned}$$
 
-On vérifie : $-0{,}125>-0{,}2$.
+D'après la réciproque du théorème de Pythagore, le triangle $ABC$ est ${\color{#4A5D7A}\text{rectangle en }A}$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-Résoudre dans $\mathbb{R}$ les deux équations suivantes :
+Soit $f$ la fonction carrée, définie sur $\mathbb{R}$ par $f(x)=x^2$.
 
-$$x^2=49 \qquad\text{et}\qquad x^2=-9$$
+**a.** Calculer $f(-7)$ et $f(0{,}5)$.
+
+**b.** Le point $A\,(-3\,;\,9)$ appartient-il à la parabole représentant $f$ ?
 ---CORR---
-**Première équation.** $49$ est positif, donc l'équation $x^2=49$ admet deux solutions opposées :
+**a.** On remplace $x$ par la valeur demandée, entre parenthèses :
 
-$$\begin{alignedat}{2}
-x &= -\sqrt{49} &\qquad\text{ou}\qquad x &= \sqrt{49} \\
-x &= -7 & x &= 7
-\end{alignedat}$$
+$$\begin{aligned}
+f(-7) &= (-7)^2 \\
+&= {\color{#4A5D7A}49} \\
+f(0{,}5) &= 0{,}5^2 \\
+&= {\color{#4A5D7A}0{,}25}
+\end{aligned}$$
 
-$$S_1={\color{#4A5D7A}\lbrace -7\,;\,7\rbrace}$$
+Le carré d'un nombre négatif est positif, et le carré d'un nombre entre $0$ et $1$ est plus petit que lui.
 
-**Seconde équation.** Le carré d'un nombre réel est toujours positif ou nul, il ne peut donc jamais valoir $-9$ :
+**b.** Un point appartient à la courbe si son ordonnée est l'image de son abscisse. On calcule donc $f(-3)$ :
 
-$$S_2={\color{#4A5D7A}\varnothing}$$
+$$\begin{aligned}
+f(-3) &= (-3)^2 \\
+&= 9
+\end{aligned}$$
 
-Retenir : $x^2=k$ a deux solutions si $k>0$, une seule ($0$) si $k=0$, aucune si $k<0$.
+C'est bien l'ordonnée de $A$, donc ${\color{#4A5D7A}A\ \text{appartient à la parabole}}$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
-Résoudre dans $\mathbb{R}$ l'équation :
+Ranger dans l'ordre croissant les nombres suivants :
 
-$$3x^2-5=43$$
+$$(-3)^2 \qquad 2^2 \qquad (-1{,}5)^2$$
 ---CORR---
-On isole d'abord $x^2$ : on ajoute $5$ à chaque membre, puis on divise par $3$. Comme $16>0$, il y a ensuite deux solutions opposées :
+On calcule chaque carré. Le carré d'un nombre négatif est positif :
 
-$$\begin{alignedat}{2}
-3x^2-5 &= 43 && \\
-3x^2 &= 48 && \\
-x^2 &= 16 && \\
-x &= -\sqrt{16} &\qquad\text{ou}\qquad x &= \sqrt{16} \\
-x &= -4 & x &= 4
-\end{alignedat}$$
+$$\begin{aligned}
+(-3)^2 &= 9 \\
+2^2 &= 4 \\
+(-1{,}5)^2 &= 2{,}25
+\end{aligned}$$
 
-$$S=\textcolor{#4A5D7A}{\lbrace -4\,;\,4\rbrace}$$
+On range ensuite les résultats :
 
-Erreur fréquente : n'écrire que $x=4$. La solution négative compte autant.
+$${\color{#4A5D7A}(-1{,}5)^2<2^2<(-3)^2}$$
+
+On remarque que l'ordre des carrés n'est pas celui des nombres de départ : la fonction carrée n'est pas croissante sur $\mathbb{R}$ tout entier. Elle est décroissante sur $\left]-\infty\,;\,0\right]$ et croissante sur $\left[0\,;\,+\infty\right[$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
-On donne les vecteurs $\overrightarrow{u}\,(4\,;\,-6)$ et $\overrightarrow{v}\,(-6\,;\,9)$.
+Écrire sous la forme $3^n$, où $n$ est un entier relatif :
 
-Ces deux vecteurs sont-ils colinéaires ?
+$$A=\dfrac{3^{5}\times 3^{-2}}{3^{4}}$$
 ---CORR---
-Deux vecteurs $\overrightarrow{u}\,(x\,;\,y)$ et $\overrightarrow{v}\,(x'\,;\,y')$ sont colinéaires si et seulement si leur déterminant est nul :
-
-$$xy'-yx'=0$$
-
-On calcule :
+On regroupe d'abord le numérateur avec $a^m\times a^n=a^{m+n}$ (en orange), puis on divise avec $\dfrac{a^m}{a^n}=a^{m-n}$ (en vert), dans le même calcul :
 
 $$\begin{aligned}
-4\times 9-(-6)\times(-6) &= 36-36 \\
-&= {\color{#4A5D7A}0}
+A &= \dfrac{3^{5}\times 3^{-2}}{3^{4}} \\
+&= \dfrac{3^{\textcolor{#D36740}{5+(-2)}}}{3^{4}} \\
+&= \dfrac{3^{3}}{3^{4}} \\
+&= 3^{\textcolor{#5E9B4B}{3-4}} \\
+&= \textcolor{#4A5D7A}{3^{-1}}
 \end{aligned}$$
 
-Le déterminant est nul, donc les deux vecteurs sont ${\color{#4A5D7A}\text{colinéaires}}$.
-
-On le voit aussi directement : $\overrightarrow{v}=-\dfrac{3}{2}\,\overrightarrow{u}$.
+Vérification : $3^{-1}=\dfrac{1}{3}$, et $\dfrac{243\times\frac{1}{9}}{81}=\dfrac{27}{81}=\dfrac{1}{3}$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-Dans une série de $10$ valeurs rangées dans l'ordre croissant, la médiane est :
+Combien de solutions réelles possède l'équation $6=-x^2+31$ ?
 
 <div class="qcm-choix">
-<span><strong>A.</strong> la $5^\text{e}$ valeur</span>
-<span><strong>B.</strong> la $6^\text{e}$ valeur</span>
-<span><strong>C.</strong> la moyenne des $5^\text{e}$ et $6^\text{e}$ valeurs</span>
-<span><strong>D.</strong> la moyenne de toutes les valeurs</span>
+<span><strong>A.</strong> $0$ solution</span>
+<span><strong>B.</strong> $1$ solution</span>
+<span><strong>C.</strong> $2$ solutions</span>
+<span><strong>D.</strong> une infinité de solutions</span>
 </div>
 ---CORR---
-L'effectif $10$ est **pair** : il n'y a pas de valeur unique au milieu, mais deux valeurs centrales, celles de rang $5$ et $6$. La médiane est leur moyenne.
+On isole $x^2$. On ajoute $x^2$ à chaque membre, puis on retranche $6$ :
 
-$${\color{#4A5D7A}\text{Médiane}=\dfrac{5^\text{e}+6^\text{e}}{2}}$$
+$$\begin{aligned}
+x^2+6 &= 31 \\
+x^2 &= 25
+\end{aligned}$$
 
-Il y a bien $5$ valeurs de chaque côté. La réponse D confond médiane et moyenne : ce sont deux indicateurs différents.
+Comme $25$ est strictement positif, l'équation admet deux solutions opposées, $-5$ et $5$.
+
+Il y a donc ${\color{#4A5D7A}2}$ solutions.
 
 <span class="rep">Réponse : C</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-Dans une commune, le tarif de l'eau comprend un abonnement annuel de $48$ € et $3{,}50$ € par mètre cube consommé.
-
-Le prix payé, en euros, pour $x$ mètres cubes est :
+L'opération qui permet de calculer $35\,\%$ de $420$ est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $48x+3{,}5$</span>
-<span><strong>B.</strong> $3{,}5x+48$</span>
-<span><strong>C.</strong> $51{,}5x$</span>
-<span><strong>D.</strong> $\dfrac{48}{x}+3{,}5$</span>
+<span><strong>A.</strong> $\dfrac{35+420}{100}$</span>
+<span><strong>B.</strong> $\dfrac{35\times 420}{100}$</span>
+<span><strong>C.</strong> $35\times 420$</span>
+<span><strong>D.</strong> $\dfrac{420\times 100}{35}$</span>
 </div>
 ---CORR---
-L'abonnement est payé une seule fois, quelle que soit la consommation : c'est un terme constant.
+Prendre $35\,\%$ d'une quantité, c'est la multiplier par la fraction $\dfrac{35}{100}$ :
 
-Le prix au mètre cube est multiplié par le nombre de mètres cubes consommés :
+$$\dfrac{35}{100}\times 420={\color{#4A5D7A}\dfrac{35\times 420}{100}}$$
 
-$$\text{prix}={\color{#4A5D7A}3{,}5x+48}$$
-
-La réponse A intervertit les deux rôles, et la réponse C additionne l'abonnement et le tarif au mètre cube, ce qui reviendrait à repayer l'abonnement à chaque mètre cube.
+La réponse D correspondrait à la question inverse (« $420$ est $35\,\%$ de quel nombre ? ») et la réponse C oublie la division par $100$, ce qui donnerait un résultat cent fois trop grand.
 
 <span class="rep">Réponse : B</span>
 {{< /auto2-exo >}}
@@ -136,125 +145,136 @@ La réponse A intervertit les deux rôles, et la réponse C additionne l'abonnem
 {{< auto2-seance type="devoir" >}}
 
 {{< auto2-exo numero="01" >}}
-Comparer, sans calculatrice :
+Dans un repère orthonormé, on donne $A(-2\,;\,3)$, $B(2\,;\,1)$ et $C(4\,;\,5)$.
 
-**a.** $\dfrac{1}{4}$ et $\dfrac{1}{9}$ &emsp;&emsp; **b.** $\dfrac{1}{-9}$ et $\dfrac{1}{-4}$
+Démontrer que le triangle $ABC$ est rectangle et isocèle en $B$.
 ---CORR---
-La fonction inverse est décroissante sur $\left]0\,;\,+\infty\right[$ et décroissante sur $\left]-\infty\,;\,0\right[$, mais **pas** sur $\mathbb{R}$ tout entier : il faut donc travailler intervalle par intervalle.
+On calcule les carrés des trois longueurs, avec $XY^2=(x_Y-x_X)^2+(y_Y-y_X)^2$. Travailler avec les carrés évite toutes les racines.
 
-**a.** $4$ et $9$ sont tous deux positifs. Comme $4 < 9$ et que la fonction inverse renverse l'ordre sur les positifs :
+$$\begin{aligned}BA^2 &= (-2-2)^2+(3-1)^2 \\ &= (-4)^2+2^2 \\ &= 16+4 \\ &= 20\end{aligned}$$
 
-$${\color{#4A5D7A}\dfrac{1}{4}>\dfrac{1}{9}}$$
+$$\begin{aligned}BC^2 &= (4-2)^2+(5-1)^2 \\ &= 2^2+4^2 \\ &= 4+16 \\ &= 20\end{aligned}$$
 
-Autrement dit, plus on divise $1$ par un grand nombre, plus le résultat est petit.
+$$\begin{aligned}AC^2 &= (4-(-2))^2+(5-3)^2 \\ &= 6^2+2^2 \\ &= 36+4 \\ &= 40\end{aligned}$$
 
-**b.** $-9$ et $-4$ sont tous deux négatifs. Comme $-9 < -4$ et que la fonction inverse renverse aussi l'ordre sur les négatifs :
+Comme $BA^2=BC^2$, les deux longueurs sont égales : le triangle est ${\color{#4A5D7A}\text{isocèle en }B}$.
 
-$${\color{#4A5D7A}\dfrac{1}{-9}>\dfrac{1}{-4}}$$
+Le plus grand carré est $AC^2$, et :
 
-On vérifie : $-0{,}111\ldots>-0{,}25$.
+$$\begin{aligned}
+BA^2+BC^2 &= 20+20 \\
+&= 40 \\
+&= AC^2
+\end{aligned}$$
+
+D'après la réciproque du théorème de Pythagore, le triangle est aussi ${\color{#4A5D7A}\text{rectangle en }B}$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-Résoudre dans $\mathbb{R}$ les deux équations suivantes :
+Soit $f$ la fonction carrée, définie sur $\mathbb{R}$ par $f(x)=x^2$.
 
-$$x^2=64 \qquad\text{et}\qquad x^2=-16$$
+**a.** Calculer $f(-1{,}5)$ et $f(6)$.
+
+**b.** Le point $B\,(4\,;\,-16)$ appartient-il à la parabole représentant $f$ ?
 ---CORR---
-**Première équation.** $64$ est positif, donc l'équation $x^2=64$ admet deux solutions opposées :
+**a.** On remplace $x$ par la valeur demandée, entre parenthèses :
 
-$$\begin{alignedat}{2}
-x &= -\sqrt{64} &\qquad\text{ou}\qquad x &= \sqrt{64} \\
-x &= -8 & x &= 8
-\end{alignedat}$$
+$$\begin{aligned}
+f(-1{,}5) &= (-1{,}5)^2 \\
+&= {\color{#4A5D7A}2{,}25} \\
+f(6) &= 6^2 \\
+&= {\color{#4A5D7A}36}
+\end{aligned}$$
 
-$$S_1={\color{#4A5D7A}\lbrace -8\,;\,8\rbrace}$$
+Le carré d'un nombre négatif est positif : $f(-1{,}5)$ n'est pas $-2{,}25$.
 
-**Seconde équation.** Le carré d'un nombre réel est toujours positif ou nul, il ne peut donc jamais valoir $-16$ :
+**b.** Un point appartient à la courbe si son ordonnée est l'image de son abscisse. On calcule donc $f(4)$ :
 
-$$S_2={\color{#4A5D7A}\varnothing}$$
+$$\begin{aligned}
+f(4) &= 4^2 \\
+&= 16 \neq -16
+\end{aligned}$$
 
-Retenir : $x^2=k$ a deux solutions si $k>0$, une seule ($0$) si $k=0$, aucune si $k<0$.
+Donc ${\color{#4A5D7A}B\ \text{n'appartient pas à la parabole}}$. On pouvait conclure sans calcul : un carré n'est jamais négatif, aucun point de la parabole n'a une ordonnée négative.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
-Résoudre dans $\mathbb{R}$ l'équation :
+Ranger dans l'ordre croissant les nombres suivants :
 
-$$5x^2-7=38$$
+$$(-4)^2 \qquad 3^2 \qquad (-2{,}5)^2$$
 ---CORR---
-On isole d'abord $x^2$ : on ajoute $7$ à chaque membre, puis on divise par $5$. Comme $9>0$, il y a ensuite deux solutions opposées :
+On calcule chaque carré. Le carré d'un nombre négatif est positif :
 
-$$\begin{alignedat}{2}
-5x^2-7 &= 38 && \\
-5x^2 &= 45 && \\
-x^2 &= 9 && \\
-x &= -\sqrt{9} &\qquad\text{ou}\qquad x &= \sqrt{9} \\
-x &= -3 & x &= 3
-\end{alignedat}$$
+$$\begin{aligned}
+(-4)^2 &= 16 \\
+3^2 &= 9 \\
+(-2{,}5)^2 &= 6{,}25
+\end{aligned}$$
 
-$$S=\textcolor{#4A5D7A}{\lbrace -3\,;\,3\rbrace}$$
+On range ensuite les résultats :
 
-Erreur fréquente : n'écrire que $x=3$. La solution négative compte autant.
+$${\color{#4A5D7A}(-2{,}5)^2<3^2<(-4)^2}$$
+
+On remarque que l'ordre des carrés n'est pas celui des nombres de départ : la fonction carrée n'est pas croissante sur $\mathbb{R}$ tout entier. Elle est décroissante sur $\left]-\infty\,;\,0\right]$ et croissante sur $\left[0\,;\,+\infty\right[$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
-On donne les vecteurs $\overrightarrow{u}\,(3\,;\,-5)$ et $\overrightarrow{v}\,(-9\,;\,16)$.
+Écrire sous la forme $5^n$, où $n$ est un entier relatif :
 
-Ces deux vecteurs sont-ils colinéaires ?
+$$A=\dfrac{5^{-3}\times 5^{6}}{5^{5}}$$
 ---CORR---
-Deux vecteurs $\overrightarrow{u}\,(x\,;\,y)$ et $\overrightarrow{v}\,(x'\,;\,y')$ sont colinéaires si et seulement si leur déterminant est nul :
-
-$$xy'-yx'=0$$
-
-On calcule :
+On regroupe d'abord le numérateur avec $a^m\times a^n=a^{m+n}$ (en orange), puis on divise avec $\dfrac{a^m}{a^n}=a^{m-n}$ (en vert), dans le même calcul :
 
 $$\begin{aligned}
-3\times 16-(-5)\times(-9) &= 48-45 \\
-&= {\color{#4A5D7A}3}
+A &= \dfrac{5^{-3}\times 5^{6}}{5^{5}} \\
+&= \dfrac{5^{\textcolor{#D36740}{-3+6}}}{5^{5}} \\
+&= \dfrac{5^{3}}{5^{5}} \\
+&= 5^{\textcolor{#5E9B4B}{3-5}} \\
+&= \textcolor{#4A5D7A}{5^{-2}}
 \end{aligned}$$
 
-Le déterminant n'est pas nul, donc les deux vecteurs ${\color{#4A5D7A}\text{ne sont pas colinéaires}}$.
-
-Attention au piège : $-9=3\times(-3)$ mais $16\neq -5\times(-3)=15$. Il suffit d'un écart sur une seule coordonnée.
+Vérification : $5^{-2}=\dfrac{1}{25}$, et $\dfrac{125}{3125}=\dfrac{1}{25}$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-Dans une série de $14$ valeurs rangées dans l'ordre croissant, la médiane est :
+Combien de solutions réelles possède l'équation $9=-x^2+58$ ?
 
 <div class="qcm-choix">
-<span><strong>A.</strong> la moyenne des $7^\text{e}$ et $8^\text{e}$ valeurs</span>
-<span><strong>B.</strong> la $8^\text{e}$ valeur</span>
-<span><strong>C.</strong> la $7^\text{e}$ valeur</span>
-<span><strong>D.</strong> la moyenne de toutes les valeurs</span>
+<span><strong>A.</strong> $2$ solutions</span>
+<span><strong>B.</strong> $1$ solution</span>
+<span><strong>C.</strong> $0$ solution</span>
+<span><strong>D.</strong> une infinité de solutions</span>
 </div>
 ---CORR---
-L'effectif $14$ est **pair** : il n'y a pas de valeur unique au milieu, mais deux valeurs centrales, celles de rang $7$ et $8$. La médiane est leur moyenne.
+On isole $x^2$. On ajoute $x^2$ à chaque membre, puis on retranche $9$ :
 
-$${\color{#4A5D7A}\text{Médiane}=\dfrac{7^\text{e}+8^\text{e}}{2}}$$
+$$\begin{aligned}
+x^2+9 &= 58 \\
+x^2 &= 49
+\end{aligned}$$
 
-Il y a bien $7$ valeurs de chaque côté. La réponse D confond médiane et moyenne : ce sont deux indicateurs différents.
+Comme $49$ est strictement positif, l'équation admet deux solutions opposées, $-7$ et $7$.
+
+Il y a donc ${\color{#4A5D7A}2}$ solutions.
 
 <span class="rep">Réponse : A</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-Dans une commune, le tarif de l'eau comprend un abonnement annuel de $62$ € et $2{,}80$ € par mètre cube consommé.
-
-Le prix payé, en euros, pour $x$ mètres cubes est :
+L'opération qui permet de calculer $45\,\%$ de $260$ est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $\dfrac{62}{x}+2{,}8$</span>
-<span><strong>B.</strong> $64{,}8x$</span>
-<span><strong>C.</strong> $62x+2{,}8$</span>
-<span><strong>D.</strong> $2{,}8x+62$</span>
+<span><strong>A.</strong> $\dfrac{260\times 100}{45}$</span>
+<span><strong>B.</strong> $\dfrac{45+260}{100}$</span>
+<span><strong>C.</strong> $45\times 260$</span>
+<span><strong>D.</strong> $\dfrac{45\times 260}{100}$</span>
 </div>
 ---CORR---
-L'abonnement est payé une seule fois, quelle que soit la consommation : c'est un terme constant.
+Prendre $45\,\%$ d'une quantité, c'est la multiplier par la fraction $\dfrac{45}{100}$ :
 
-Le prix au mètre cube est multiplié par le nombre de mètres cubes consommés :
+$$\dfrac{45}{100}\times 260={\color{#4A5D7A}\dfrac{45\times 260}{100}}$$
 
-$$\text{prix}={\color{#4A5D7A}2{,}8x+62}$$
-
-La réponse C intervertit les deux rôles, et la réponse B additionne l'abonnement et le tarif au mètre cube, ce qui reviendrait à repayer l'abonnement à chaque mètre cube.
+La réponse A correspondrait à la question inverse (« $260$ est $45\,\%$ de quel nombre ? ») et la réponse C oublie la division par $100$, ce qui donnerait un résultat cent fois trop grand.
 
 <span class="rep">Réponse : D</span>
 {{< /auto2-exo >}}

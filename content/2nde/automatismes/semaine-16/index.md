@@ -1,5 +1,5 @@
 ---
-title: "Semaine 16 - Fonctions affines, puissances et notation scientifique"
+title: "Semaine 16 - Signe et inéquations produit ou quotient"
 layout: "automatismes-2nde"
 auto_number: 16
 weight: 16
@@ -8,141 +8,158 @@ weight: 16
 {{< auto2-seance type="classique" >}}
 
 {{< auto2-exo numero="01" >}}
-Écrire sous la forme $2^n$, où $n$ est un entier relatif :
-
-$$A=\dfrac{2^{7}\times 2^{-3}}{2^{-2}}$$
+Dresser le tableau de signes de la fonction $f$ définie sur $\mathbb{R}$ par $f(x)=-2x+6$.
 ---CORR---
-On utilise deux règles : pour un produit de puissances de même base, on additionne les exposants (en orange) ; pour un quotient, on les soustrait (en vert).
+On cherche d'abord la valeur qui annule $f$ :
 
 $$\begin{aligned}
-A &= \dfrac{2^{7}\times 2^{-3}}{2^{-2}} \\
-&= \dfrac{2^{\textcolor{#D36740}{7+(-3)}}}{2^{-2}} \\
-&= \dfrac{2^{4}}{2^{-2}} \\
-&= 2^{\textcolor{#5E9B4B}{4-(-2)}} \\
-&= 2^{\textcolor{#5E9B4B}{4+2}} \\
-&= \textcolor{#4A5D7A}{2^{6}}
-\end{aligned}$$
-
-Attention à la double soustraction : $4-(-2)=4+2$. On peut vérifier : $2^6=64$.
-{{< /auto2-exo >}}
-
-{{< auto2-exo numero="02" >}}
-Déterminer la fonction affine $f$ telle que $f(2)=1$ et $f(5)=10$.
----CORR---
-Une fonction affine s'écrit $f(x)=mx+p$. On calcule d'abord le coefficient directeur :
-
-$$\begin{aligned}
-m &= \dfrac{f(5)-f(2)}{5-2} \\
-&= \dfrac{10-1}{3} \\
-&= \dfrac{9}{3} \\
-&= 3
-\end{aligned}$$
-
-On a donc $f(x)=3x+p$. Pour trouver $p$, on utilise l'une des deux informations, par exemple $f(2)=1$ :
-
-$$\begin{aligned}
-3\times 2+p &= 1 \\
-6+p &= 1 \\
-p &= -5
-\end{aligned}$$
-
-$$f(x)={\color{#4A5D7A}3x-5}$$
-
-Vérification avec l'autre donnée :
-
-$$\begin{aligned}
-f(5) &= 3\times 5-5 \\
-&= 10
-\end{aligned}$$
-
-{{< /auto2-exo >}}
-
-{{< auto2-exo numero="03" >}}
-Calculer et donner le résultat en écriture scientifique :
-
-$$B=\dfrac{6\times 10^{5}\times 4\times 10^{-8}}{3\times 10^{-2}}$$
----CORR---
-On regroupe les nombres (en orange) et les puissances de dix (en vert), puis on calcule les deux parties dans le même calcul :
-
-$$\begin{aligned}
-B &= \textcolor{#D36740}{\dfrac{6\times 4}{3}}\times\textcolor{#5E9B4B}{\dfrac{10^{5}\times 10^{-8}}{10^{-2}}} \\
-&= \textcolor{#D36740}{\dfrac{24}{3}}\times\textcolor{#5E9B4B}{\dfrac{10^{5+(-8)}}{10^{-2}}} \\
-&= \textcolor{#D36740}{8}\times\textcolor{#5E9B4B}{\dfrac{10^{-3}}{10^{-2}}} \\
-&= \textcolor{#D36740}{8}\times\textcolor{#5E9B4B}{10^{-3-(-2)}} \\
-&= \textcolor{#4A5D7A}{8\times 10^{-1}}
-\end{aligned}$$
-
-Le nombre $8$ vérifie bien $1\leqslant 8<10$ : c'est donc l'écriture scientifique. On peut vérifier : $B=0{,}8$.
-{{< /auto2-exo >}}
-
-{{< auto2-exo numero="04" >}}
-Dresser le tableau de signes de la fonction $f$ définie sur $\mathbb{R}$ par $f(x)=5x-15$.
----CORR---
-On cherche la racine :
-
-$$\begin{aligned}
-5x-15 &= 0 \\
-5x &= 15 \\
-x &= \dfrac{15}{5} \\
+-2x+6 &= 0 \\
+-2x &= -6 \\
+x &= \dfrac{-6}{-2} \\
 x &= 3
 \end{aligned}$$
 
-Le coefficient directeur $5$ est positif, donc $f$ est croissante : négative avant sa racine, positive après.
+Le coefficient directeur vaut $-2$, il est négatif : la fonction est décroissante. Elle est donc positive **avant** sa racine et négative **après**.
 
 {{< tableau >}}
 x : -\infty 3 +\infty
-f(x) : - 0 +
+f(x) : + 0 -
 {{< /tableau >}}
 
-$$\begin{aligned}{\color{#4A5D7A}f(x)<0} &\ {\color{#4A5D7A}\text{sur}\ \left]-\infty\,;\,3\right[} \\ {\color{#4A5D7A}f(x)>0} &\ {\color{#4A5D7A}\text{sur}\ \left]3\,;\,+\infty\right[}\end{aligned}$$
+$$\begin{aligned}{\color{#4A5D7A}f(x)>0} &\ {\color{#4A5D7A}\text{sur}\ \left]-\infty\,;\,3\right[} \\ {\color{#4A5D7A}f(x)<0} &\ {\color{#4A5D7A}\text{sur}\ \left]3\,;\,+\infty\right[}\end{aligned}$$
+
+Retenir : le signe d'une fonction affine est celui de $m$ **après** la racine, et l'opposé avant.
+{{< /auto2-exo >}}
+
+{{< auto2-exo numero="02" >}}
+Résoudre dans $\mathbb{R}$ l'inéquation :
+
+$$(x-2)(3x+9)\geqslant 0$$
+---CORR---
+On cherche les racines de chaque facteur :
+
+$$\begin{alignedat}{2}
+x-2 &= 0 &\qquad\qquad 3x+9 &= 0 \\
+x &= 2 & 3x &= -9 \\
+& & x &= \dfrac{-9}{3} \\
+& & x &= -3
+\end{alignedat}$$
+
+Les deux facteurs ont un coefficient directeur positif : chacun est négatif avant sa racine et positif après. On dresse le tableau de signes du produit :
+
+{{< tableau >}}
+x : -\infty -3 2 +\infty
+x-2 : - | - 0 +
+3x+9 : - 0 + | +
+\text{produit} : + 0 - 0 +
+{{< /tableau >}}
+
+L'inégalité est large, donc les racines sont incluses :
+
+$$S={\color{#4A5D7A}\left]-\infty\,;\,-3\right]\cup\left[2\,;\,+\infty\right[}$$
+{{< /auto2-exo >}}
+
+{{< auto2-exo numero="03" >}}
+Résoudre dans $\mathbb{R}$ l'inéquation :
+
+$$\dfrac{x-4}{2x+6}\leqslant 0$$
+---CORR---
+On cherche d'abord la valeur interdite, celle qui annule le dénominateur :
+
+$$\begin{aligned}
+2x+6 &= 0 \\
+2x &= -6 \\
+x &= \dfrac{-6}{2} \\
+x &= -3
+\end{aligned}$$
+
+On étudie ensuite le signe de chaque facteur. $x-4$ s'annule en $4$ et, son coefficient étant positif, il est négatif avant et positif après. De même $2x+6$ s'annule en $-3$, négatif avant, positif après.
+
+{{< tableau >}}
+x : -\infty -3 4 +\infty
+x-4 : - | - 0 +
+2x+6 : - 0 + | +
+\text{quotient} : + || - 0 +
+{{< /tableau >}}
+
+Le quotient est négatif ou nul entre $-3$ et $4$. La borne $4$ est incluse (elle annule le quotient), la borne $-3$ est exclue (valeur interdite).
+
+$$S={\color{#4A5D7A}\left]-3\,;\,4\right]}$$
+{{< /auto2-exo >}}
+
+{{< auto2-exo numero="04" >}}
+Soit $f$ la fonction définie sur $\mathbb{R}$ par $f(x)=x^2-5x$.
+
+**a.** Calculer $f(-2)$.
+
+**b.** Déterminer les antécédents de $0$ par $f$.
+---CORR---
+**a.** On remplace $x$ par $-2$, sans oublier les parenthèses :
+
+$$\begin{aligned}
+f(-2) &= (-2)^2-5\times(-2) \\
+&= 4+10 \\
+&= \textcolor{#4A5D7A}{14}
+\end{aligned}$$
+
+**b.** Chercher les antécédents de $0$, c'est résoudre $f(x)=0$. On factorise par $\textcolor{#D36740}{x}$ pour se ramener à une équation produit, puis on utilise : un produit est nul si et seulement si l'un de ses facteurs est nul.
+
+$$\begin{alignedat}{2}
+x^2-5x &= 0 && \\
+\textcolor{#D36740}{x}(x-5) &= 0 && \\
+\textcolor{#D36740}{x} &= 0 &\qquad\text{ou}\qquad x-5 &= 0 \\
+& & x &= 5
+\end{alignedat}$$
+
+Les antécédents de $0$ par $f$ sont $\textcolor{#4A5D7A}{0\ \text{et}\ 5}$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-On considère le nombre $N=\dfrac{10^{6}}{5^{3}}$. On a :
+L'ensemble des solutions dans $\mathbb{R}$ de l'inéquation $-2(x+5)(x-1)>0$ est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $N=2^{3}$</span>
-<span><strong>B.</strong> $N=20$</span>
-<span><strong>C.</strong> $N=\dfrac{1}{10^{3}}$</span>
-<span><strong>D.</strong> $N=8\times 10^{3}$</span>
+<span><strong>A.</strong> $\left[-5\,;\,1\right]$</span>
+<span><strong>B.</strong> $\left]-\infty\,;\,-5\right[\cup\left]1\,;\,+\infty\right[$</span>
+<span><strong>C.</strong> $\left]-5\,;\,1\right[$</span>
+<span><strong>D.</strong> $\varnothing$</span>
 </div>
 ---CORR---
-On décompose $10=\textcolor{#D36740}{2}\times\textcolor{#5E9B4B}{5}$ pour faire apparaître le $\textcolor{#5E9B4B}{5}$ du dénominateur, on simplifie, puis on regroupe $\textcolor{#D36740}{2^3}$ avec $\textcolor{#5E9B4B}{5^3}$ pour reformer une puissance de dix :
+Le facteur constant $-2$ est strictement négatif. On peut diviser les deux membres par $-2$, à condition de changer le sens de l'inégalité :
 
-$$\begin{aligned}
-N &= \dfrac{10^{6}}{5^{3}} \\
-&= \dfrac{(\textcolor{#D36740}{2}\times\textcolor{#5E9B4B}{5})^{6}}{\textcolor{#5E9B4B}{5}^{3}} \\
-&= \dfrac{\textcolor{#D36740}{2^{6}}\times\textcolor{#5E9B4B}{5^{6}}}{\textcolor{#5E9B4B}{5^{3}}} \\
-&= \textcolor{#D36740}{2^{6}}\times\textcolor{#5E9B4B}{5^{6-3}} \\
-&= \textcolor{#D36740}{2^{3}}\times\textcolor{#D36740}{2^{3}}\times\textcolor{#5E9B4B}{5^{3}} \\
-&= 8\times(\textcolor{#D36740}{2}\times\textcolor{#5E9B4B}{5})^{3} \\
-&= \textcolor{#4A5D7A}{8\times 10^{3}}
-\end{aligned}$$
+$$(x+5)(x-1)<0$$
 
-On peut vérifier : $\dfrac{1\,000\,000}{125}=8\,000$.
+Les racines sont $-5$ et $1$. Un produit de deux facteurs affines croissants est négatif **entre** ses racines.
 
-<span class="rep">Réponse : D</span>
+$$S={\color{#4A5D7A}\left]-5\,;\,1\right[}$$
+
+La réponse B est celle qu'on obtiendrait en oubliant de changer le sens de l'inégalité à cause du $-2$, et la réponse A oublie que l'inégalité est stricte.
+
+<span class="rep">Réponse : C</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-Un article coûte $40$ €. Son prix augmente de $15\,\%$.
+On lance deux fois de suite une pièce équilibrée.
 
-Son nouveau prix, en euros, est :
+La probabilité d'obtenir deux fois pile est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $6$</span>
-<span><strong>B.</strong> $55$</span>
-<span><strong>C.</strong> $46$</span>
-<span><strong>D.</strong> $41{,}5$</span>
+<span><strong>A.</strong> $\dfrac{1}{2}$</span>
+<span><strong>B.</strong> $\dfrac{1}{4}$</span>
+<span><strong>C.</strong> $\dfrac{1}{3}$</span>
+<span><strong>D.</strong> $\dfrac{3}{4}$</span>
 </div>
 ---CORR---
-Augmenter de $15\,\%$ revient à multiplier par $1+0{,}15=1{,}15$ :
+On énumère les issues possibles, en distinguant les deux lancers :
 
-$$40\times 1{,}15={\color{#4A5D7A}46}$$
+$$\begin{aligned}& (P\,;\,P) \qquad (P\,;\,F) \\ & (F\,;\,P) \qquad (F\,;\,F)\end{aligned}$$
 
-La réponse A donne la hausse seule ($15\,\%$ de $40$), sans l'ajouter au prix de départ, et la réponse B ajoute $15$ € au lieu de $15\,\%$.
+Ces $4$ issues sont équiprobables, et une seule convient.
 
-<span class="rep">Réponse : C</span>
+$$P={\color{#4A5D7A}\dfrac{1}{4}}$$
+
+La réponse C vient de l'erreur classique consistant à ne compter que trois cas, « deux piles, deux faces, un de chaque », en oubliant que « un de chaque » se produit de deux façons.
+
+<span class="rep">Réponse : B</span>
 {{< /auto2-exo >}}
 
 {{< /auto2-seance >}}
@@ -150,139 +167,156 @@ La réponse A donne la hausse seule ($15\,\%$ de $40$), sans l'ajouter au prix d
 {{< auto2-seance type="devoir" >}}
 
 {{< auto2-exo numero="01" >}}
-Écrire sous la forme $3^n$, où $n$ est un entier relatif :
-
-$$A=\dfrac{3^{8}\times 3^{-5}}{3^{-1}}$$
+Dresser le tableau de signes de la fonction $f$ définie sur $\mathbb{R}$ par $f(x)=-3x+12$.
 ---CORR---
-On utilise deux règles : pour un produit de puissances de même base, on additionne les exposants (en orange) ; pour un quotient, on les soustrait (en vert).
+On cherche d'abord la valeur qui annule $f$ :
 
 $$\begin{aligned}
-A &= \dfrac{3^{8}\times 3^{-5}}{3^{-1}} \\
-&= \dfrac{3^{\textcolor{#D36740}{8+(-5)}}}{3^{-1}} \\
-&= \dfrac{3^{3}}{3^{-1}} \\
-&= 3^{\textcolor{#5E9B4B}{3-(-1)}} \\
-&= 3^{\textcolor{#5E9B4B}{3+1}} \\
-&= \textcolor{#4A5D7A}{3^{4}}
-\end{aligned}$$
-
-Attention à la double soustraction : $3-(-1)=3+1$. On peut vérifier : $3^4=81$.
-{{< /auto2-exo >}}
-
-{{< auto2-exo numero="02" >}}
-Déterminer la fonction affine $f$ telle que $f(1)=-1$ et $f(5)=7$.
----CORR---
-Une fonction affine s'écrit $f(x)=mx+p$. On calcule d'abord le coefficient directeur :
-
-$$\begin{aligned}
-m &= \dfrac{f(5)-f(1)}{5-1} \\
-&= \dfrac{7-(-1)}{4} \\
-&= \dfrac{8}{4} \\
-&= 2
-\end{aligned}$$
-
-On a donc $f(x)=2x+p$. Pour trouver $p$, on utilise l'une des deux informations, par exemple $f(1)=-1$ :
-
-$$\begin{aligned}
-2\times 1+p &= -1 \\
-2+p &= -1 \\
-p &= -3
-\end{aligned}$$
-
-$$f(x)={\color{#4A5D7A}2x-3}$$
-
-Vérification avec l'autre donnée :
-
-$$\begin{aligned}
-f(5) &= 2\times 5-3 \\
-&= 7
-\end{aligned}$$
-
-{{< /auto2-exo >}}
-
-{{< auto2-exo numero="03" >}}
-Calculer et donner le résultat en écriture scientifique :
-
-$$B=\dfrac{8\times 10^{7}\times 3\times 10^{-9}}{4\times 10^{-3}}$$
----CORR---
-On regroupe les nombres (en orange) et les puissances de dix (en vert), puis on calcule les deux parties dans le même calcul :
-
-$$\begin{aligned}
-B &= \textcolor{#D36740}{\dfrac{8\times 3}{4}}\times\textcolor{#5E9B4B}{\dfrac{10^{7}\times 10^{-9}}{10^{-3}}} \\
-&= \textcolor{#D36740}{\dfrac{24}{4}}\times\textcolor{#5E9B4B}{\dfrac{10^{7+(-9)}}{10^{-3}}} \\
-&= \textcolor{#D36740}{6}\times\textcolor{#5E9B4B}{\dfrac{10^{-2}}{10^{-3}}} \\
-&= \textcolor{#D36740}{6}\times\textcolor{#5E9B4B}{10^{-2-(-3)}} \\
-&= \textcolor{#4A5D7A}{6\times 10^{1}}
-\end{aligned}$$
-
-Le nombre $6$ vérifie bien $1\leqslant 6<10$ : c'est donc l'écriture scientifique. On peut vérifier : $B=60$.
-{{< /auto2-exo >}}
-
-{{< auto2-exo numero="04" >}}
-Dresser le tableau de signes de la fonction $f$ définie sur $\mathbb{R}$ par $f(x)=6x-24$.
----CORR---
-On cherche la racine :
-
-$$\begin{aligned}
-6x-24 &= 0 \\
-6x &= 24 \\
-x &= \dfrac{24}{6} \\
+-3x+12 &= 0 \\
+-3x &= -12 \\
+x &= \dfrac{-12}{-3} \\
 x &= 4
 \end{aligned}$$
 
-Le coefficient directeur $6$ est positif, donc $f$ est croissante : négative avant sa racine, positive après.
+Le coefficient directeur vaut $-3$, il est négatif : la fonction est décroissante. Elle est donc positive **avant** sa racine et négative **après**.
 
 {{< tableau >}}
 x : -\infty 4 +\infty
-f(x) : - 0 +
+f(x) : + 0 -
 {{< /tableau >}}
 
-$$\begin{aligned}{\color{#4A5D7A}f(x)<0} &\ {\color{#4A5D7A}\text{sur}\ \left]-\infty\,;\,4\right[} \\ {\color{#4A5D7A}f(x)>0} &\ {\color{#4A5D7A}\text{sur}\ \left]4\,;\,+\infty\right[}\end{aligned}$$
+$$\begin{aligned}{\color{#4A5D7A}f(x)>0} &\ {\color{#4A5D7A}\text{sur}\ \left]-\infty\,;\,4\right[} \\ {\color{#4A5D7A}f(x)<0} &\ {\color{#4A5D7A}\text{sur}\ \left]4\,;\,+\infty\right[}\end{aligned}$$
+
+Retenir : le signe d'une fonction affine est celui de $m$ **après** la racine, et l'opposé avant.
+{{< /auto2-exo >}}
+
+{{< auto2-exo numero="02" >}}
+Résoudre dans $\mathbb{R}$ l'inéquation :
+
+$$(x-1)(2x+8)\geqslant 0$$
+---CORR---
+On cherche les racines de chaque facteur :
+
+$$\begin{alignedat}{2}
+x-1 &= 0 &\qquad\qquad 2x+8 &= 0 \\
+x &= 1 & 2x &= -8 \\
+& & x &= \dfrac{-8}{2} \\
+& & x &= -4
+\end{alignedat}$$
+
+Les deux facteurs ont un coefficient directeur positif : chacun est négatif avant sa racine et positif après. On dresse le tableau de signes du produit :
+
+{{< tableau >}}
+x : -\infty -4 1 +\infty
+x-1 : - | - 0 +
+2x+8 : - 0 + | +
+\text{produit} : + 0 - 0 +
+{{< /tableau >}}
+
+L'inégalité est large, donc les racines sont incluses :
+
+$$S={\color{#4A5D7A}\left]-\infty\,;\,-4\right]\cup\left[1\,;\,+\infty\right[}$$
+{{< /auto2-exo >}}
+
+{{< auto2-exo numero="03" >}}
+Résoudre dans $\mathbb{R}$ l'inéquation :
+
+$$\dfrac{x+2}{3x-9}\geqslant 0$$
+---CORR---
+On cherche d'abord la valeur interdite, celle qui annule le dénominateur :
+
+$$\begin{aligned}
+3x-9 &= 0 \\
+3x &= 9 \\
+x &= \dfrac{9}{3} \\
+x &= 3
+\end{aligned}$$
+
+On étudie ensuite le signe de chaque facteur. $x+2$ s'annule en $-2$ et, son coefficient étant positif, il est négatif avant et positif après. De même $3x-9$ s'annule en $3$, négatif avant, positif après.
+
+{{< tableau >}}
+x : -\infty -2 3 +\infty
+x+2 : - 0 + | +
+3x-9 : - | - 0 +
+\text{quotient} : + 0 - || +
+{{< /tableau >}}
+
+Le quotient est positif ou nul avant $-2$ et après $3$. La borne $-2$ est incluse (elle annule le quotient), la borne $3$ est exclue (valeur interdite).
+
+$$S={\color{#4A5D7A}\left]-\infty\,;\,-2\right]\cup\left]3\,;\,+\infty\right[}$$
+{{< /auto2-exo >}}
+
+{{< auto2-exo numero="04" >}}
+Soit $f$ la fonction définie sur $\mathbb{R}$ par $f(x)=x^2+3x$.
+
+**a.** Calculer $f(-4)$.
+
+**b.** Déterminer les antécédents de $0$ par $f$.
+---CORR---
+**a.** On remplace $x$ par $-4$, sans oublier les parenthèses :
+
+$$\begin{aligned}
+f(-4) &= (-4)^2+3\times(-4) \\
+&= 16-12 \\
+&= \textcolor{#4A5D7A}{4}
+\end{aligned}$$
+
+**b.** Chercher les antécédents de $0$, c'est résoudre $f(x)=0$. On factorise par $\textcolor{#D36740}{x}$ pour se ramener à une équation produit, puis on utilise : un produit est nul si et seulement si l'un de ses facteurs est nul.
+
+$$\begin{alignedat}{2}
+x^2+3x &= 0 && \\
+\textcolor{#D36740}{x}(x+3) &= 0 && \\
+\textcolor{#D36740}{x} &= 0 &\qquad\text{ou}\qquad x+3 &= 0 \\
+& & x &= -3
+\end{alignedat}$$
+
+Les antécédents de $0$ par $f$ sont $\textcolor{#4A5D7A}{-3\ \text{et}\ 0}$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-On considère le nombre $N=\dfrac{10^{5}}{2^{3}}$. On a :
+L'ensemble des solutions dans $\mathbb{R}$ de l'inéquation $-3(x+2)(x-4)>0$ est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $N=5^{3}$</span>
-<span><strong>B.</strong> $N=1{,}25\times 10^{4}$</span>
-<span><strong>C.</strong> $N=12{,}5$</span>
-<span><strong>D.</strong> $N=\dfrac{1}{2^{2}}$</span>
+<span><strong>A.</strong> $\left]-\infty\,;\,-2\right[\cup\left]4\,;\,+\infty\right[$</span>
+<span><strong>B.</strong> $\varnothing$</span>
+<span><strong>C.</strong> $\left[-2\,;\,4\right]$</span>
+<span><strong>D.</strong> $\left]-2\,;\,4\right[$</span>
 </div>
 ---CORR---
-On décompose $10=\textcolor{#D36740}{2}\times\textcolor{#5E9B4B}{5}$ pour faire apparaître le $\textcolor{#D36740}{2}$ du dénominateur, on simplifie, puis on écrit le résultat en écriture scientifique :
+Le facteur constant $-3$ est strictement négatif. On peut diviser les deux membres par $-3$, à condition de changer le sens de l'inégalité :
 
-$$\begin{aligned}
-N &= \dfrac{10^{5}}{2^{3}} \\
-&= \dfrac{(\textcolor{#D36740}{2}\times\textcolor{#5E9B4B}{5})^{5}}{\textcolor{#D36740}{2}^{3}} \\
-&= \dfrac{\textcolor{#D36740}{2^{5}}\times\textcolor{#5E9B4B}{5^{5}}}{\textcolor{#D36740}{2^{3}}} \\
-&= \textcolor{#D36740}{2^{5-3}}\times\textcolor{#5E9B4B}{5^{5}} \\
-&= 4\times 3\,125 \\
-&= 12\,500 \\
-&= \textcolor{#4A5D7A}{1{,}25\times 10^{4}}
-\end{aligned}$$
+$$(x+2)(x-4)<0$$
 
-La réponse C est le résultat divisé par mille : l'ordre de grandeur ne colle pas.
+Les racines sont $-2$ et $4$. Un produit de deux facteurs affines croissants est négatif **entre** ses racines.
 
-<span class="rep">Réponse : B</span>
+$$S={\color{#4A5D7A}\left]-2\,;\,4\right[}$$
+
+La réponse A est celle qu'on obtiendrait en oubliant de changer le sens de l'inégalité à cause du $-3$, et la réponse C oublie que l'inégalité est stricte.
+
+<span class="rep">Réponse : D</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-Un article coûte $60$ €. Son prix augmente de $25\,\%$.
+On lance deux fois de suite une pièce équilibrée.
 
-Son nouveau prix, en euros, est :
+La probabilité d'obtenir au moins une fois pile est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $75$</span>
-<span><strong>B.</strong> $85$</span>
-<span><strong>C.</strong> $15$</span>
-<span><strong>D.</strong> $62{,}5$</span>
+<span><strong>A.</strong> $\dfrac{3}{4}$</span>
+<span><strong>B.</strong> $\dfrac{1}{4}$</span>
+<span><strong>C.</strong> $\dfrac{1}{2}$</span>
+<span><strong>D.</strong> $\dfrac{2}{3}$</span>
 </div>
 ---CORR---
-Augmenter de $25\,\%$ revient à multiplier par $1+0{,}25=1{,}25$ :
+On énumère les issues possibles, en distinguant les deux lancers :
 
-$$60\times 1{,}25={\color{#4A5D7A}75}$$
+$$\begin{aligned}& (P\,;\,P) \qquad (P\,;\,F) \\ & (F\,;\,P) \qquad (F\,;\,F)\end{aligned}$$
 
-La réponse C donne la hausse seule ($25\,\%$ de $60$), sans l'ajouter au prix de départ, et la réponse B ajoute $25$ € au lieu de $25\,\%$.
+Ces $4$ issues sont équiprobables. « Au moins une fois pile » en exclut une seule, $(F\,;\,F)$ : il reste $3$ cas favorables.
+
+$$P={\color{#4A5D7A}\dfrac{3}{4}}$$
+
+On peut aussi passer par l'événement contraire : $1-\dfrac{1}{4}=\dfrac{3}{4}$.
 
 <span class="rep">Réponse : A</span>
 {{< /auto2-exo >}}

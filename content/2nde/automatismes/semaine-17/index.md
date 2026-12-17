@@ -1,5 +1,5 @@
 ---
-title: "Semaine 17 - Racines carrées"
+title: "Semaine 17 - Fonctions affines, puissances et notation scientifique"
 layout: "automatismes-2nde"
 auto_number: 17
 weight: 17
@@ -8,114 +8,139 @@ weight: 17
 {{< auto2-seance type="classique" >}}
 
 {{< auto2-exo numero="01" >}}
-Écrire sous la forme $a\sqrt{b}$, avec $b$ le plus petit entier possible :
+Écrire sous la forme $2^n$, où $n$ est un entier relatif :
 
-$$A=\sqrt{50}+\sqrt{18}$$
+$$A=\dfrac{2^{7}\times 2^{-3}}{2^{-2}}$$
 ---CORR---
-On cherche dans chaque nombre sous la racine le plus grand carré parfait qui le divise ($\textcolor{#D36740}{25}$ pour $50$, $\textcolor{#5E9B4B}{9}$ pour $18$). On fait apparaître ces carrés dans le même calcul :
+On utilise deux règles : pour un produit de puissances de même base, on additionne les exposants (en orange) ; pour un quotient, on les soustrait (en vert).
 
 $$\begin{aligned}
-A &= \sqrt{50}+\sqrt{18} \\
-&= \sqrt{\textcolor{#D36740}{25}\times 2}+\sqrt{\textcolor{#5E9B4B}{9}\times 2} \\
-&= \sqrt{\textcolor{#D36740}{25}}\times\sqrt{2}+\sqrt{\textcolor{#5E9B4B}{9}}\times\sqrt{2} \\
-&= \textcolor{#D36740}{5}\sqrt{2}+\textcolor{#5E9B4B}{3}\sqrt{2} \\
-&= \textcolor{#4A5D7A}{8\sqrt{2}}
+A &= \dfrac{2^{7}\times 2^{-3}}{2^{-2}} \\
+&= \dfrac{2^{\textcolor{#D36740}{7+(-3)}}}{2^{-2}} \\
+&= \dfrac{2^{4}}{2^{-2}} \\
+&= 2^{\textcolor{#5E9B4B}{4-(-2)}} \\
+&= 2^{\textcolor{#5E9B4B}{4+2}} \\
+&= \textcolor{#4A5D7A}{2^{6}}
 \end{aligned}$$
 
-Les deux termes ont la même partie irrationnelle $\sqrt{2}$ : on peut les additionner comme des termes semblables.
-
-Attention : $\sqrt{50}+\sqrt{18}$ n'est **pas** égal à $\sqrt{68}$. La racine d'une somme n'est pas la somme des racines.
+Attention à la double soustraction : $4-(-2)=4+2$. On peut vérifier : $2^6=64$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-Écrire sans racine carrée au dénominateur :
-
-$$B=\dfrac{6}{\sqrt{3}}$$
+Déterminer la fonction affine $f$ telle que $f(2)=1$ et $f(5)=10$.
 ---CORR---
-On multiplie le numérateur et le dénominateur par $\sqrt{3}$, ce qui ne change pas la valeur du quotient. En effet, $\sqrt{3}\times\sqrt{3}=3$ : c'est ce qui fait disparaître la racine du dénominateur. On simplifie enfin par $3$ :
+Une fonction affine s'écrit $f(x)=mx+p$. On calcule d'abord le coefficient directeur :
 
 $$\begin{aligned}
-B &= \dfrac{6{\color{#4A5D7A}\boldsymbol{\times\sqrt{3}}}}{\sqrt{3}{\color{#4A5D7A}\boldsymbol{\times\sqrt{3}}}} \\
-&= \dfrac{6\sqrt{3}}{3} \\
-&= {\color{#4A5D7A}2\sqrt{3}}
+m &= \dfrac{f(5)-f(2)}{5-2} \\
+&= \dfrac{10-1}{3} \\
+&= \dfrac{9}{3} \\
+&= 3
 \end{aligned}$$
+
+On a donc $f(x)=3x+p$. Pour trouver $p$, on utilise l'une des deux informations, par exemple $f(2)=1$ :
+
+$$\begin{aligned}
+3\times 2+p &= 1 \\
+6+p &= 1 \\
+p &= -5
+\end{aligned}$$
+
+$$f(x)={\color{#4A5D7A}3x-5}$$
+
+Vérification avec l'autre donnée :
+
+$$\begin{aligned}
+f(5) &= 3\times 5-5 \\
+&= 10
+\end{aligned}$$
+
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
-Calculer, en donnant un résultat sans racine carrée :
+Calculer et donner le résultat en écriture scientifique :
 
-$$A=\sqrt{12}\times\sqrt{3} \qquad\text{et}\qquad B=\left(2\sqrt{5}\right)^2$$
+$$B=\dfrac{6\times 10^{5}\times 4\times 10^{-8}}{3\times 10^{-2}}$$
 ---CORR---
-Pour $A$, on utilise $\sqrt{a}\times\sqrt{b}=\sqrt{a\times b}$ :
+On regroupe les nombres (en orange) et les puissances de dix (en vert), puis on calcule les deux parties dans le même calcul :
 
 $$\begin{aligned}
-A &= \sqrt{12\times 3} \\
-&= \sqrt{36} \\
-&= {\color{#4A5D7A}6}
+B &= \textcolor{#D36740}{\dfrac{6\times 4}{3}}\times\textcolor{#5E9B4B}{\dfrac{10^{5}\times 10^{-8}}{10^{-2}}} \\
+&= \textcolor{#D36740}{\dfrac{24}{3}}\times\textcolor{#5E9B4B}{\dfrac{10^{5+(-8)}}{10^{-2}}} \\
+&= \textcolor{#D36740}{8}\times\textcolor{#5E9B4B}{\dfrac{10^{-3}}{10^{-2}}} \\
+&= \textcolor{#D36740}{8}\times\textcolor{#5E9B4B}{10^{-3-(-2)}} \\
+&= \textcolor{#4A5D7A}{8\times 10^{-1}}
 \end{aligned}$$
 
-Pour $B$, on élève au carré chacun des deux facteurs :
-
-$$\begin{aligned}
-B &= \left(2\sqrt{5}\right)^2 \\
-&= 2^2\times\left(\sqrt{5}\right)^2 \\
-&= 4\times 5 \\
-&= {\color{#4A5D7A}20}
-\end{aligned}$$
-
-C'est la définition même de la racine carrée : $\left(\sqrt{5}\right)^2=5$.
+Le nombre $8$ vérifie bien $1\leqslant 8<10$ : c'est donc l'écriture scientifique. On peut vérifier : $B=0{,}8$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
-Donner l'écriture scientifique du nombre $358\,000$.
+Dresser le tableau de signes de la fonction $f$ définie sur $\mathbb{R}$ par $f(x)=5x-15$.
 ---CORR---
-On déplace la virgule pour n'avoir qu'un seul chiffre non nul devant : on obtient $3{,}58$. La virgule a été déplacée de $5$ rangs vers la gauche, on compense par $10^{5}$.
+On cherche la racine :
 
-$$358\,000={\color{#4A5D7A}3{,}58\times 10^{5}}$$
+$$\begin{aligned}
+5x-15 &= 0 \\
+5x &= 15 \\
+x &= \dfrac{15}{5} \\
+x &= 3
+\end{aligned}$$
 
-Le nombre étant plus grand que $10$, l'exposant est bien positif.
+Le coefficient directeur $5$ est positif, donc $f$ est croissante : négative avant sa racine, positive après.
+
+{{< tableau >}}
+x : -\infty 3 +\infty
+f(x) : - 0 +
+{{< /tableau >}}
+
+$$\begin{aligned}{\color{#4A5D7A}f(x)<0} &\ {\color{#4A5D7A}\text{sur}\ \left]-\infty\,;\,3\right[} \\ {\color{#4A5D7A}f(x)>0} &\ {\color{#4A5D7A}\text{sur}\ \left]3\,;\,+\infty\right[}\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-Le nombre $\dfrac{2^{10}}{2^{7}}$ est égal à :
+On considère le nombre $N=\dfrac{10^{6}}{5^{3}}$. On a :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $8$</span>
-<span><strong>B.</strong> $2^{1{,}5}$</span>
-<span><strong>C.</strong> $2^{17}$</span>
-<span><strong>D.</strong> $1^{3}$</span>
+<span><strong>A.</strong> $N=2^{3}$</span>
+<span><strong>B.</strong> $N=20$</span>
+<span><strong>C.</strong> $N=\dfrac{1}{10^{3}}$</span>
+<span><strong>D.</strong> $N=8\times 10^{3}$</span>
 </div>
 ---CORR---
-Pour un quotient de puissances de même base, on soustrait les exposants :
+On décompose $10=\textcolor{#D36740}{2}\times\textcolor{#5E9B4B}{5}$ pour faire apparaître le $\textcolor{#5E9B4B}{5}$ du dénominateur, on simplifie, puis on regroupe $\textcolor{#D36740}{2^3}$ avec $\textcolor{#5E9B4B}{5^3}$ pour reformer une puissance de dix :
 
 $$\begin{aligned}
-\dfrac{2^{10}}{2^{7}} &= 2^{10-7} \\
-&= 2^{3} \\
-&= {\color{#4A5D7A}8}
+N &= \dfrac{10^{6}}{5^{3}} \\
+&= \dfrac{(\textcolor{#D36740}{2}\times\textcolor{#5E9B4B}{5})^{6}}{\textcolor{#5E9B4B}{5}^{3}} \\
+&= \dfrac{\textcolor{#D36740}{2^{6}}\times\textcolor{#5E9B4B}{5^{6}}}{\textcolor{#5E9B4B}{5^{3}}} \\
+&= \textcolor{#D36740}{2^{6}}\times\textcolor{#5E9B4B}{5^{6-3}} \\
+&= \textcolor{#D36740}{2^{3}}\times\textcolor{#D36740}{2^{3}}\times\textcolor{#5E9B4B}{5^{3}} \\
+&= 8\times(\textcolor{#D36740}{2}\times\textcolor{#5E9B4B}{5})^{3} \\
+&= \textcolor{#4A5D7A}{8\times 10^{3}}
 \end{aligned}$$
 
-La réponse C additionne les exposants au lieu de les soustraire, et la réponse D vient de l'erreur consistant à simplifier les bases entre elles : on ne divise pas $2$ par $2$, on travaille sur les exposants.
+On peut vérifier : $\dfrac{1\,000\,000}{125}=8\,000$.
 
-<span class="rep">Réponse : A</span>
+<span class="rep">Réponse : D</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-La fonction $f$ définie sur $\mathbb{R}$ par $f(x)=-4x+7$ est :
+Un article coûte $40$ €. Son prix augmente de $15\,\%$.
+
+Son nouveau prix, en euros, est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> croissante sur $\mathbb{R}$</span>
-<span><strong>B.</strong> constante</span>
-<span><strong>C.</strong> décroissante sur $\mathbb{R}$</span>
-<span><strong>D.</strong> croissante puis décroissante</span>
+<span><strong>A.</strong> $6$</span>
+<span><strong>B.</strong> $55$</span>
+<span><strong>C.</strong> $46$</span>
+<span><strong>D.</strong> $41{,}5$</span>
 </div>
 ---CORR---
-Une fonction affine s'écrit $f(x)=mx+p$. Son sens de variation ne dépend que du signe du coefficient directeur $m$.
+Augmenter de $15\,\%$ revient à multiplier par $1+0{,}15=1{,}15$ :
 
-Ici $m=-4$, qui est strictement négatif :
+$$40\times 1{,}15={\color{#4A5D7A}46}$$
 
-$$f\ \text{est}\ {\color{#4A5D7A}\text{décroissante sur}\ \mathbb{R}}$$
-
-L'ordonnée à l'origine $7$ ne joue aucun rôle : elle déplace la droite vers le haut, elle ne l'incline pas. Et une fonction affine garde le même sens de variation sur tout $\mathbb{R}$, ce qui élimine la réponse D.
+La réponse A donne la hausse seule ($15\,\%$ de $40$), sans l'ajouter au prix de départ, et la réponse B ajoute $15$ € au lieu de $15\,\%$.
 
 <span class="rep">Réponse : C</span>
 {{< /auto2-exo >}}
@@ -125,116 +150,141 @@ L'ordonnée à l'origine $7$ ne joue aucun rôle : elle déplace la droite vers 
 {{< auto2-seance type="devoir" >}}
 
 {{< auto2-exo numero="01" >}}
-Écrire sous la forme $a\sqrt{b}$, avec $b$ le plus petit entier possible :
+Écrire sous la forme $3^n$, où $n$ est un entier relatif :
 
-$$A=\sqrt{75}+\sqrt{27}$$
+$$A=\dfrac{3^{8}\times 3^{-5}}{3^{-1}}$$
 ---CORR---
-On cherche dans chaque nombre sous la racine le plus grand carré parfait qui le divise ($\textcolor{#D36740}{25}$ pour $75$, $\textcolor{#5E9B4B}{9}$ pour $27$). On fait apparaître ces carrés dans le même calcul :
+On utilise deux règles : pour un produit de puissances de même base, on additionne les exposants (en orange) ; pour un quotient, on les soustrait (en vert).
 
 $$\begin{aligned}
-A &= \sqrt{75}+\sqrt{27} \\
-&= \sqrt{\textcolor{#D36740}{25}\times 3}+\sqrt{\textcolor{#5E9B4B}{9}\times 3} \\
-&= \sqrt{\textcolor{#D36740}{25}}\times\sqrt{3}+\sqrt{\textcolor{#5E9B4B}{9}}\times\sqrt{3} \\
-&= \textcolor{#D36740}{5}\sqrt{3}+\textcolor{#5E9B4B}{3}\sqrt{3} \\
-&= \textcolor{#4A5D7A}{8\sqrt{3}}
+A &= \dfrac{3^{8}\times 3^{-5}}{3^{-1}} \\
+&= \dfrac{3^{\textcolor{#D36740}{8+(-5)}}}{3^{-1}} \\
+&= \dfrac{3^{3}}{3^{-1}} \\
+&= 3^{\textcolor{#5E9B4B}{3-(-1)}} \\
+&= 3^{\textcolor{#5E9B4B}{3+1}} \\
+&= \textcolor{#4A5D7A}{3^{4}}
 \end{aligned}$$
 
-Les deux termes ont la même partie irrationnelle $\sqrt{3}$ : on peut les additionner comme des termes semblables.
-
-Attention : $\sqrt{75}+\sqrt{27}$ n'est **pas** égal à $\sqrt{102}$. La racine d'une somme n'est pas la somme des racines.
+Attention à la double soustraction : $3-(-1)=3+1$. On peut vérifier : $3^4=81$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-Écrire sans racine carrée au dénominateur :
-
-$$B=\dfrac{10}{\sqrt{5}}$$
+Déterminer la fonction affine $f$ telle que $f(1)=-1$ et $f(5)=7$.
 ---CORR---
-On multiplie le numérateur et le dénominateur par $\sqrt{5}$, ce qui ne change pas la valeur du quotient. En effet, $\sqrt{5}\times\sqrt{5}=5$ : c'est ce qui fait disparaître la racine du dénominateur. On simplifie enfin par $5$ :
+Une fonction affine s'écrit $f(x)=mx+p$. On calcule d'abord le coefficient directeur :
 
 $$\begin{aligned}
-B &= \dfrac{10{\color{#4A5D7A}\boldsymbol{\times\sqrt{5}}}}{\sqrt{5}{\color{#4A5D7A}\boldsymbol{\times\sqrt{5}}}} \\
-&= \dfrac{10\sqrt{5}}{5} \\
-&= {\color{#4A5D7A}2\sqrt{5}}
+m &= \dfrac{f(5)-f(1)}{5-1} \\
+&= \dfrac{7-(-1)}{4} \\
+&= \dfrac{8}{4} \\
+&= 2
 \end{aligned}$$
+
+On a donc $f(x)=2x+p$. Pour trouver $p$, on utilise l'une des deux informations, par exemple $f(1)=-1$ :
+
+$$\begin{aligned}
+2\times 1+p &= -1 \\
+2+p &= -1 \\
+p &= -3
+\end{aligned}$$
+
+$$f(x)={\color{#4A5D7A}2x-3}$$
+
+Vérification avec l'autre donnée :
+
+$$\begin{aligned}
+f(5) &= 2\times 5-3 \\
+&= 7
+\end{aligned}$$
+
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
-Calculer, en donnant un résultat sans racine carrée :
+Calculer et donner le résultat en écriture scientifique :
 
-$$A=\sqrt{8}\times\sqrt{2} \qquad\text{et}\qquad B=\left(3\sqrt{2}\right)^2$$
+$$B=\dfrac{8\times 10^{7}\times 3\times 10^{-9}}{4\times 10^{-3}}$$
 ---CORR---
-Pour $A$, on utilise $\sqrt{a}\times\sqrt{b}=\sqrt{a\times b}$ :
+On regroupe les nombres (en orange) et les puissances de dix (en vert), puis on calcule les deux parties dans le même calcul :
 
 $$\begin{aligned}
-A &= \sqrt{8\times 2} \\
-&= \sqrt{16} \\
-&= {\color{#4A5D7A}4}
+B &= \textcolor{#D36740}{\dfrac{8\times 3}{4}}\times\textcolor{#5E9B4B}{\dfrac{10^{7}\times 10^{-9}}{10^{-3}}} \\
+&= \textcolor{#D36740}{\dfrac{24}{4}}\times\textcolor{#5E9B4B}{\dfrac{10^{7+(-9)}}{10^{-3}}} \\
+&= \textcolor{#D36740}{6}\times\textcolor{#5E9B4B}{\dfrac{10^{-2}}{10^{-3}}} \\
+&= \textcolor{#D36740}{6}\times\textcolor{#5E9B4B}{10^{-2-(-3)}} \\
+&= \textcolor{#4A5D7A}{6\times 10^{1}}
 \end{aligned}$$
 
-Pour $B$, on élève au carré chacun des deux facteurs :
-
-$$\begin{aligned}
-B &= \left(3\sqrt{2}\right)^2 \\
-&= 3^2\times\left(\sqrt{2}\right)^2 \\
-&= 9\times 2 \\
-&= {\color{#4A5D7A}18}
-\end{aligned}$$
-
-C'est la définition même de la racine carrée : $\left(\sqrt{2}\right)^2=2$.
+Le nombre $6$ vérifie bien $1\leqslant 6<10$ : c'est donc l'écriture scientifique. On peut vérifier : $B=60$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
-Donner l'écriture scientifique du nombre $0{,}004\,26$.
+Dresser le tableau de signes de la fonction $f$ définie sur $\mathbb{R}$ par $f(x)=6x-24$.
 ---CORR---
-On déplace la virgule pour n'avoir qu'un seul chiffre non nul devant : on obtient $4{,}26$. La virgule a été déplacée de $3$ rangs vers la droite, on compense par $10^{-3}$.
+On cherche la racine :
 
-$$0{,}004\,26={\color{#4A5D7A}4{,}26\times 10^{-3}}$$
+$$\begin{aligned}
+6x-24 &= 0 \\
+6x &= 24 \\
+x &= \dfrac{24}{6} \\
+x &= 4
+\end{aligned}$$
 
-Le nombre étant plus petit que $1$, l'exposant est bien négatif.
+Le coefficient directeur $6$ est positif, donc $f$ est croissante : négative avant sa racine, positive après.
+
+{{< tableau >}}
+x : -\infty 4 +\infty
+f(x) : - 0 +
+{{< /tableau >}}
+
+$$\begin{aligned}{\color{#4A5D7A}f(x)<0} &\ {\color{#4A5D7A}\text{sur}\ \left]-\infty\,;\,4\right[} \\ {\color{#4A5D7A}f(x)>0} &\ {\color{#4A5D7A}\text{sur}\ \left]4\,;\,+\infty\right[}\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-Le nombre $\dfrac{3^{9}}{3^{6}}$ est égal à :
+On considère le nombre $N=\dfrac{10^{5}}{2^{3}}$. On a :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $3^{15}$</span>
-<span><strong>B.</strong> $1^{3}$</span>
-<span><strong>C.</strong> $3^{1{,}5}$</span>
-<span><strong>D.</strong> $27$</span>
+<span><strong>A.</strong> $N=5^{3}$</span>
+<span><strong>B.</strong> $N=1{,}25\times 10^{4}$</span>
+<span><strong>C.</strong> $N=12{,}5$</span>
+<span><strong>D.</strong> $N=\dfrac{1}{2^{2}}$</span>
 </div>
 ---CORR---
-Pour un quotient de puissances de même base, on soustrait les exposants :
+On décompose $10=\textcolor{#D36740}{2}\times\textcolor{#5E9B4B}{5}$ pour faire apparaître le $\textcolor{#D36740}{2}$ du dénominateur, on simplifie, puis on écrit le résultat en écriture scientifique :
 
 $$\begin{aligned}
-\dfrac{3^{9}}{3^{6}} &= 3^{9-6} \\
-&= 3^{3} \\
-&= {\color{#4A5D7A}27}
+N &= \dfrac{10^{5}}{2^{3}} \\
+&= \dfrac{(\textcolor{#D36740}{2}\times\textcolor{#5E9B4B}{5})^{5}}{\textcolor{#D36740}{2}^{3}} \\
+&= \dfrac{\textcolor{#D36740}{2^{5}}\times\textcolor{#5E9B4B}{5^{5}}}{\textcolor{#D36740}{2^{3}}} \\
+&= \textcolor{#D36740}{2^{5-3}}\times\textcolor{#5E9B4B}{5^{5}} \\
+&= 4\times 3\,125 \\
+&= 12\,500 \\
+&= \textcolor{#4A5D7A}{1{,}25\times 10^{4}}
 \end{aligned}$$
 
-La réponse A additionne les exposants au lieu de les soustraire, et la réponse B vient de l'erreur consistant à simplifier les bases entre elles : on ne divise pas $3$ par $3$, on travaille sur les exposants.
+La réponse C est le résultat divisé par mille : l'ordre de grandeur ne colle pas.
 
-<span class="rep">Réponse : D</span>
+<span class="rep">Réponse : B</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-La fonction $f$ définie sur $\mathbb{R}$ par $f(x)=3x-8$ est :
+Un article coûte $60$ €. Son prix augmente de $25\,\%$.
+
+Son nouveau prix, en euros, est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> décroissante sur $\mathbb{R}$</span>
-<span><strong>B.</strong> croissante sur $\mathbb{R}$</span>
-<span><strong>C.</strong> constante</span>
-<span><strong>D.</strong> décroissante puis croissante</span>
+<span><strong>A.</strong> $75$</span>
+<span><strong>B.</strong> $85$</span>
+<span><strong>C.</strong> $15$</span>
+<span><strong>D.</strong> $62{,}5$</span>
 </div>
 ---CORR---
-Une fonction affine s'écrit $f(x)=mx+p$. Son sens de variation ne dépend que du signe du coefficient directeur $m$.
+Augmenter de $25\,\%$ revient à multiplier par $1+0{,}25=1{,}25$ :
 
-Ici $m=3$, qui est strictement positif :
+$$60\times 1{,}25={\color{#4A5D7A}75}$$
 
-$$f\ \text{est}\ {\color{#4A5D7A}\text{croissante sur}\ \mathbb{R}}$$
+La réponse C donne la hausse seule ($25\,\%$ de $60$), sans l'ajouter au prix de départ, et la réponse B ajoute $25$ € au lieu de $25\,\%$.
 
-L'ordonnée à l'origine $-8$ ne joue aucun rôle : elle déplace la droite vers le bas, elle ne l'incline pas. Et une fonction affine garde le même sens de variation sur tout $\mathbb{R}$, ce qui élimine la réponse D.
-
-<span class="rep">Réponse : B</span>
+<span class="rep">Réponse : A</span>
 {{< /auto2-exo >}}
 
 {{< /auto2-seance >}}

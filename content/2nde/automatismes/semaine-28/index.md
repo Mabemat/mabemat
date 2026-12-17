@@ -1,5 +1,5 @@
 ---
-title: "Semaine 28 - Équations cartésienne et réduite d'une droite"
+title: "Semaine 28 - Probabilités conditionnelles et arbres pondérés"
 layout: "automatismes-2nde"
 auto_number: 28
 weight: 28
@@ -8,123 +8,117 @@ weight: 28
 {{< auto2-seance type="classique" >}}
 
 {{< auto2-exo numero="01" >}}
-La droite $(d)$ a pour équation cartésienne $3x-2y+6=0$.
+Dans un groupe, $60\,\%$ des personnes sont des femmes, et $30\,\%$ des femmes portent des lunettes.
 
-Le point $A(2\,;\,6)$ appartient-il à $(d)$ ?
+On choisit une personne au hasard. Quelle est la probabilité que ce soit une femme portant des lunettes ?
 ---CORR---
-Un point appartient à une droite si ses coordonnées vérifient l'équation. On remplace $x$ par $2$ et $y$ par $6$ dans le membre de gauche :
+Les $30\,\%$ ne portent pas sur le groupe entier, mais seulement sur les femmes : c'est une proportion à l'intérieur d'une proportion. On multiplie donc les deux.
 
 $$\begin{aligned}
-3\times 2-2\times 6+6 &= 6-12+6 \\
-&= 0
+P &= 0{,}60\times 0{,}30 \\
+&= {\color{#4A5D7A}0{,}18}
 \end{aligned}$$
 
-On obtient bien $0$, donc l'égalité $3x-2y+6=0$ est vérifiée :
-
-$${\color{#4A5D7A}A\ \text{appartient à}\ (d)}$$
+Soit $18\,\%$ du groupe. On aurait le même résultat en raisonnant sur un effectif : sur $100$ personnes, $60$ sont des femmes, dont $30\,\%$, soit $18$, portent des lunettes.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-Donner l'équation réduite de la droite dont une équation cartésienne est :
+Dans une usine, $70\,\%$ des pièces proviennent de la machine A. Parmi les pièces venant de A, $5\,\%$ sont défectueuses.
 
-$$2x-4y+8=0$$
+On prélève une pièce au hasard. Quelle est la probabilité qu'elle vienne de A et qu'elle soit défectueuse ?
 ---CORR---
-L'équation réduite est de la forme $y=mx+p$ : il faut donc isoler $y$.
-
-On commence par isoler le terme en $y$. On divise chaque membre par $-4$, sans oublier de diviser **les deux** termes de droite :
+On suit le chemin de l'arbre pondéré qui mène à « venant de A » puis à « défectueuse ». La probabilité d'un chemin est le **produit** des probabilités portées par ses branches.
 
 $$\begin{aligned}
--4y &= -2x-8 \\
-y &= \dfrac{-2x-8}{-4} \\
-&= \dfrac{-2}{-4}x+\dfrac{-8}{-4} \\
-&= {\color{#4A5D7A}0{,}5x+2}
+P &= 0{,}70\times 0{,}05 \\
+&= {\color{#4A5D7A}0{,}035}
 \end{aligned}$$
 
-Le coefficient directeur vaut $0{,}5$ et l'ordonnée à l'origine $2$.
+Soit $3{,}5\,\%$ des pièces. Les $5\,\%$ ne portent que sur les pièces de A, ce qui est exactement ce qu'indique la position de cette branche dans l'arbre : elle part du nœud « A ».
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
-Déterminer l'équation réduite de la droite passant par les points $A(-1\,;\,5)$ et $B(3\,;\,-3)$.
----CORR---
-La droite n'est pas verticale (les abscisses de $A$ et $B$ diffèrent) : son équation réduite est de la forme $y=mx+p$.
+Un arbre pondéré a deux niveaux. Au premier, l'événement $A$ a pour probabilité $0{,}4$. Au second, sachant que $A$ est réalisé, l'événement $B$ a pour probabilité $0{,}25$.
 
-On calcule d'abord le coefficient directeur :
+Calculer $P\left(\overline{A}\right)$ puis $P(A\cap B)$.
+---CORR---
+La somme des probabilités des branches issues d'un même nœud vaut toujours $1$. Au premier niveau, il n'y a que deux branches, $A$ et $\overline{A}$ :
 
 $$\begin{aligned}
-m &= \dfrac{y_B-y_A}{x_B-x_A} \\
-&= \dfrac{-3-5}{3-(-1)} \\
-&= \dfrac{-8}{4} \\
-&= -2
+P\left(\overline{A}\right) &= 1-0{,}4 \\
+&= {\color{#4A5D7A}0{,}6}
 \end{aligned}$$
 
-L'équation est donc $y=-2x+p$. On détermine $p$ en écrivant que $A$ appartient à la droite :
+Pour $P(A\cap B)$, on multiplie les probabilités le long du chemin qui passe par $A$ puis par $B$ :
 
-$$\begin{aligned}5 &= -2\times(-1)+p \\ \text{soit}\quad 5 &= 2+p \\ \text{donc}\quad p &= 3\end{aligned}$$
+$$\begin{aligned}
+P(A\cap B) &= 0{,}4\times 0{,}25 \\
+&= {\color{#4A5D7A}0{,}1}
+\end{aligned}$$
 
-$${\color{#4A5D7A}y=-2x+3}$$
-
-Vérification avec le point $B$, qui n'a pas servi au calcul de $p$ : $-2\times 3+3=-3$, c'est bien l'ordonnée de $B$.
+Deux règles à ne pas confondre : on **additionne** le long d'un même nœud, on **multiplie** le long d'un chemin.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
-Résoudre dans $\mathbb{R}$ l'équation :
+Une urne contient $3$ boules rouges et $7$ boules vertes, indiscernables au toucher. On en tire une au hasard.
 
-$$2x^2-18=0$$
+Quelle est la probabilité d'obtenir une boule rouge ?
 ---CORR---
-On isole $x^2$ : on ajoute $18$ à chaque membre, puis on divise par $2$. Comme $9>0$, l'équation $x^2=9$ admet ensuite deux solutions opposées :
+Il y a $3+7=10$ boules équiprobables, dont $3$ rouges :
 
-$$\begin{alignedat}{2}
-2x^2-18 &= 0 && \\
-2x^2 &= 18 && \\
-x^2 &= 9 && \\
-x &= \sqrt{9} &\qquad\text{ou}\qquad x &= -\sqrt{9} \\
-x &= 3 & x &= -3
-\end{alignedat}$$
-
-$$S=\textcolor{#4A5D7A}{\lbrace -3\,;\,3\rbrace}$$
-
-L'erreur classique est de n'en donner qu'une : $(-3)^2$ vaut aussi $9$.
+$$\begin{aligned}
+P &= \dfrac{3}{10} \\
+&= {\color{#4A5D7A}0{,}3}
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-Les droites d'équations $y=-2x+1$ et $4x+2y-9=0$ sont :
+Le point d'intersection des droites d'équations $y=2x+1$ et $y=-x+7$ a pour abscisse :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> sécantes</span>
-<span><strong>B.</strong> confondues</span>
-<span><strong>C.</strong> parallèles et distinctes</span>
-<span><strong>D.</strong> perpendiculaires</span>
+<span><strong>A.</strong> $1$</span>
+<span><strong>B.</strong> $3$</span>
+<span><strong>C.</strong> $2$</span>
+<span><strong>D.</strong> $5$</span>
 </div>
 ---CORR---
-On met la seconde équation sous forme réduite :
+Au point d'intersection, les deux droites ont la même ordonnée pour la même abscisse. On égalise donc les deux expressions. On ajoute $x$ à chaque membre, puis on retranche $1$ :
 
-$$\begin{aligned}2y &= -4x+9 \\ \text{donc}\quad y &= -2x+4{,}5\end{aligned}$$
+$$\begin{aligned}
+2x+1 &= -x+7 \\
+3x+1 &= 7 \\
+3x &= 6 \\
+x &= \dfrac{6}{3} \\
+x &= {\color{#4A5D7A}2}
+\end{aligned}$$
 
-Les deux coefficients directeurs valent $-2$ : les droites ont la même inclinaison. Les ordonnées à l'origine, $1$ et $4{,}5$, sont différentes : les droites ne se confondent pas.
+La réponse D est l'ordonnée du point d'intersection, pas son abscisse :
 
-$${\color{#4A5D7A}\text{Elles sont parallèles et distinctes.}}$$
+$$\begin{aligned}
+y &= 2\times 2+1 \\
+&= 5
+\end{aligned}$$
 
 <span class="rep">Réponse : C</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-La moyenne de la série $4\ ;\ 8\ ;\ 8\ ;\ 12$ est :
+Une augmentation de $10\,\%$ suivie d'une baisse de $10\,\%$ équivaut à :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $32$</span>
-<span><strong>B.</strong> $8$</span>
-<span><strong>C.</strong> $6$</span>
-<span><strong>D.</strong> $10$</span>
+<span><strong>A.</strong> aucune évolution</span>
+<span><strong>B.</strong> une baisse de $1\,\%$</span>
+<span><strong>C.</strong> une hausse de $1\,\%$</span>
+<span><strong>D.</strong> une baisse de $20\,\%$</span>
 </div>
 ---CORR---
-On additionne les valeurs, puis on divise par leur nombre :
+On multiplie les coefficients multiplicateurs :
 
-$$\begin{aligned}
-\dfrac{4+8+8+12}{4} &= \dfrac{32}{4} \\
-&= {\color{#4A5D7A}8}
-\end{aligned}$$
+$$1{,}10\times 0{,}90=0{,}99$$
 
-La réponse A est la somme, pas la moyenne. Un contrôle rapide : la moyenne est toujours comprise entre la plus petite et la plus grande valeur, donc entre $4$ et $12$ ici, ce qui élimine déjà B.
+Comme $0{,}99=1-0{,}01$, il s'agit d'une baisse de ${\color{#4A5D7A}1\,\%}$.
+
+La réponse A est le piège le plus courant : la baisse de $10\,\%$ s'applique à un prix déjà augmenté, donc à une base plus grande. Elle retire plus que ce que la hausse avait ajouté.
 
 <span class="rep">Réponse : B</span>
 {{< /auto2-exo >}}
@@ -134,123 +128,117 @@ La réponse A est la somme, pas la moyenne. Un contrôle rapide : la moyenne est
 {{< auto2-seance type="devoir" >}}
 
 {{< auto2-exo numero="01" >}}
-La droite $(d)$ a pour équation cartésienne $4x-3y-12=0$.
+Dans un groupe, $40\,\%$ des personnes sont des hommes, et $25\,\%$ des hommes portent des lunettes.
 
-Le point $B(1\,;\,2)$ appartient-il à $(d)$ ?
+On choisit une personne au hasard. Quelle est la probabilité que ce soit un homme portant des lunettes ?
 ---CORR---
-Un point appartient à une droite si ses coordonnées vérifient l'équation. On remplace $x$ par $1$ et $y$ par $2$ dans le membre de gauche :
+Les $25\,\%$ ne portent pas sur le groupe entier, mais seulement sur les hommes : c'est une proportion à l'intérieur d'une proportion. On multiplie donc les deux.
 
 $$\begin{aligned}
-4\times 1-3\times 2-12 &= 4-6-12 \\
-&= -14
+P &= 0{,}40\times 0{,}25 \\
+&= {\color{#4A5D7A}0{,}1}
 \end{aligned}$$
 
-On n'obtient pas $0$, donc l'égalité $4x-3y-12=0$ n'est pas vérifiée :
-
-$${\color{#4A5D7A}B\ \text{n'appartient pas à}\ (d)}$$
+Soit $10\,\%$ du groupe. On aurait le même résultat en raisonnant sur un effectif : sur $100$ personnes, $40$ sont des hommes, dont $25\,\%$, soit $10$, portent des lunettes.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-Donner l'équation réduite de la droite dont une équation cartésienne est :
+Dans une usine, $60\,\%$ des pièces proviennent de la machine A. Parmi les pièces venant de A, $8\,\%$ sont défectueuses.
 
-$$3x-6y-18=0$$
+On prélève une pièce au hasard. Quelle est la probabilité qu'elle vienne de A et qu'elle soit défectueuse ?
 ---CORR---
-L'équation réduite est de la forme $y=mx+p$ : il faut donc isoler $y$.
-
-On commence par isoler le terme en $y$. On divise chaque membre par $-6$, sans oublier de diviser **les deux** termes de droite :
+On suit le chemin de l'arbre pondéré qui mène à « venant de A » puis à « défectueuse ». La probabilité d'un chemin est le **produit** des probabilités portées par ses branches.
 
 $$\begin{aligned}
--6y &= -3x+18 \\
-y &= \dfrac{-3x+18}{-6} \\
-&= \dfrac{-3}{-6}x+\dfrac{18}{-6} \\
-&= {\color{#4A5D7A}0{,}5x-3}
+P &= 0{,}60\times 0{,}08 \\
+&= {\color{#4A5D7A}0{,}048}
 \end{aligned}$$
 
-Le coefficient directeur vaut $0{,}5$ et l'ordonnée à l'origine $-3$.
+Soit $4{,}8\,\%$ des pièces. Les $8\,\%$ ne portent que sur les pièces de A, ce qui est exactement ce qu'indique la position de cette branche dans l'arbre : elle part du nœud « A ».
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
-Déterminer l'équation réduite de la droite passant par les points $A(2\,;\,1)$ et $B(5\,;\,7)$.
----CORR---
-La droite n'est pas verticale (les abscisses de $A$ et $B$ diffèrent) : son équation réduite est de la forme $y=mx+p$.
+Un arbre pondéré a deux niveaux. Au premier, l'événement $A$ a pour probabilité $0{,}3$. Au second, sachant que $A$ est réalisé, l'événement $B$ a pour probabilité $0{,}4$.
 
-On calcule d'abord le coefficient directeur :
+Calculer $P\left(\overline{A}\right)$ puis $P(A\cap B)$.
+---CORR---
+La somme des probabilités des branches issues d'un même nœud vaut toujours $1$. Au premier niveau, il n'y a que deux branches, $A$ et $\overline{A}$ :
 
 $$\begin{aligned}
-m &= \dfrac{y_B-y_A}{x_B-x_A} \\
-&= \dfrac{7-1}{5-2} \\
-&= \dfrac{6}{3} \\
-&= 2
+P\left(\overline{A}\right) &= 1-0{,}3 \\
+&= {\color{#4A5D7A}0{,}7}
 \end{aligned}$$
 
-L'équation est donc $y=2x+p$. On détermine $p$ en écrivant que $A$ appartient à la droite :
+Pour $P(A\cap B)$, on multiplie les probabilités le long du chemin qui passe par $A$ puis par $B$ :
 
-$$\begin{aligned}1 &= 2\times 2+p \\ \text{soit}\quad 1 &= 4+p \\ \text{donc}\quad p &= -3\end{aligned}$$
+$$\begin{aligned}
+P(A\cap B) &= 0{,}3\times 0{,}4 \\
+&= {\color{#4A5D7A}0{,}12}
+\end{aligned}$$
 
-$${\color{#4A5D7A}y=2x-3}$$
-
-Vérification avec le point $B$, qui n'a pas servi au calcul de $p$ : $2\times 5-3=7$, c'est bien l'ordonnée de $B$.
+Deux règles à ne pas confondre : on **additionne** le long d'un même nœud, on **multiplie** le long d'un chemin.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
-Résoudre dans $\mathbb{R}$ l'équation :
+Une urne contient $4$ boules rouges et $6$ boules vertes, indiscernables au toucher. On en tire une au hasard.
 
-$$3x^2-75=0$$
+Quelle est la probabilité d'obtenir une boule rouge ?
 ---CORR---
-On isole $x^2$ : on ajoute $75$ à chaque membre, puis on divise par $3$. Comme $25>0$, l'équation $x^2=25$ admet ensuite deux solutions opposées :
+Il y a $4+6=10$ boules équiprobables, dont $4$ rouges :
 
-$$\begin{alignedat}{2}
-3x^2-75 &= 0 && \\
-3x^2 &= 75 && \\
-x^2 &= 25 && \\
-x &= \sqrt{25} &\qquad\text{ou}\qquad x &= -\sqrt{25} \\
-x &= 5 & x &= -5
-\end{alignedat}$$
-
-$$S=\textcolor{#4A5D7A}{\lbrace -5\,;\,5\rbrace}$$
-
-L'erreur classique est de n'en donner qu'une : $(-5)^2$ vaut aussi $25$.
+$$\begin{aligned}
+P &= \dfrac{4}{10} \\
+&= {\color{#4A5D7A}0{,}4}
+\end{aligned}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-Les droites d'équations $y=3x+2$ et $6x-2y+1=0$ sont :
+Le point d'intersection des droites d'équations $y=3x-4$ et $y=-2x+11$ a pour abscisse :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> parallèles et distinctes</span>
-<span><strong>B.</strong> sécantes</span>
-<span><strong>C.</strong> confondues</span>
-<span><strong>D.</strong> perpendiculaires</span>
+<span><strong>A.</strong> $3$</span>
+<span><strong>B.</strong> $2$</span>
+<span><strong>C.</strong> $5$</span>
+<span><strong>D.</strong> $4$</span>
 </div>
 ---CORR---
-On met la seconde équation sous forme réduite :
+Au point d'intersection, les deux droites ont la même ordonnée pour la même abscisse. On égalise donc les deux expressions. On ajoute $2x$ à chaque membre, puis $4$ :
 
-$$\begin{aligned}-2y &= -6x-1 \\ \text{donc}\quad y &= 3x+0{,}5\end{aligned}$$
+$$\begin{aligned}
+3x-4 &= -2x+11 \\
+5x-4 &= 11 \\
+5x &= 15 \\
+x &= \dfrac{15}{5} \\
+x &= {\color{#4A5D7A}3}
+\end{aligned}$$
 
-Les deux coefficients directeurs valent $3$ : les droites ont la même inclinaison. Les ordonnées à l'origine, $2$ et $0{,}5$, sont différentes : les droites ne se confondent pas.
+La réponse C est l'ordonnée du point d'intersection, pas son abscisse :
 
-$${\color{#4A5D7A}\text{Elles sont parallèles et distinctes.}}$$
+$$\begin{aligned}
+y &= 3\times 3-4 \\
+&= 5
+\end{aligned}$$
 
 <span class="rep">Réponse : A</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-La moyenne de la série $5\ ;\ 9\ ;\ 9\ ;\ 13$ est :
+Une baisse de $20\,\%$ suivie d'une hausse de $20\,\%$ équivaut à :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $36$</span>
-<span><strong>B.</strong> $11$</span>
-<span><strong>C.</strong> $7$</span>
-<span><strong>D.</strong> $9$</span>
+<span><strong>A.</strong> une baisse de $40\,\%$</span>
+<span><strong>B.</strong> aucune évolution</span>
+<span><strong>C.</strong> une hausse de $4\,\%$</span>
+<span><strong>D.</strong> une baisse de $4\,\%$</span>
 </div>
 ---CORR---
-On additionne les valeurs, puis on divise par leur nombre :
+On multiplie les coefficients multiplicateurs :
 
-$$\begin{aligned}
-\dfrac{5+9+9+13}{4} &= \dfrac{36}{4} \\
-&= {\color{#4A5D7A}9}
-\end{aligned}$$
+$$0{,}80\times 1{,}20=0{,}96$$
 
-La réponse A est la somme, pas la moyenne. Un contrôle rapide : la moyenne est toujours comprise entre la plus petite et la plus grande valeur, donc entre $5$ et $13$ ici, ce qui élimine déjà A.
+Comme $0{,}96=1-0{,}04$, il s'agit d'une baisse de ${\color{#4A5D7A}4\,\%}$.
+
+La réponse B est le piège le plus courant : la hausse de $20\,\%$ s'applique à un prix déjà baissé, donc à une base plus petite. Elle rajoute moins que ce que la baisse avait retiré.
 
 <span class="rep">Réponse : D</span>
 {{< /auto2-exo >}}

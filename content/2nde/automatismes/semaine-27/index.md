@@ -1,5 +1,5 @@
 ---
-title: "Semaine 27 - Probabilités conditionnelles et arbres pondérés"
+title: "Semaine 27 - Loi de probabilité et équiprobabilité"
 layout: "automatismes-2nde"
 auto_number: 27
 weight: 27
@@ -8,119 +8,132 @@ weight: 27
 {{< auto2-seance type="classique" >}}
 
 {{< auto2-exo numero="01" >}}
-Dans un groupe, $60\,\%$ des personnes sont des femmes, et $30\,\%$ des femmes portent des lunettes.
+Une urne contient $5$ boules rouges, $3$ vertes et $2$ bleues, indiscernables au toucher. On en tire une au hasard.
 
-On choisit une personne au hasard. Quelle est la probabilité que ce soit une femme portant des lunettes ?
+Donner la loi de probabilité de la couleur obtenue.
 ---CORR---
-Les $30\,\%$ ne portent pas sur le groupe entier, mais seulement sur les femmes : c'est une proportion à l'intérieur d'une proportion. On multiplie donc les deux.
+Les boules étant indiscernables, il y a équiprobabilité : chaque boule a la même chance d'être tirée. L'effectif total est :
 
-$$\begin{aligned}
-P &= 0{,}60\times 0{,}30 \\
-&= {\color{#4A5D7A}0{,}18}
-\end{aligned}$$
+$$5+3+2=10$$
 
-Soit $18\,\%$ du groupe. On aurait le même résultat en raisonnant sur un effectif : sur $100$ personnes, $60$ sont des femmes, dont $30\,\%$, soit $18$, portent des lunettes.
+La probabilité d'une couleur est le nombre de boules de cette couleur divisé par le nombre total :
+
+| Couleur | Rouge | Verte | Bleue |
+|---|---|---|---|
+| Probabilité | $\dfrac{5}{10}={\color{#4A5D7A}0{,}5}$ | $\dfrac{3}{10}={\color{#4A5D7A}0{,}3}$ | $\dfrac{2}{10}={\color{#4A5D7A}0{,}2}$ |
+
+Contrôle indispensable : la somme des probabilités vaut $0{,}5+0{,}3+0{,}2=1$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-Dans une usine, $70\,\%$ des pièces proviennent de la machine A. Parmi les pièces venant de A, $5\,\%$ sont défectueuses.
+On lance deux dés équilibrés à six faces et on s'intéresse à la somme des deux numéros obtenus.
 
-On prélève une pièce au hasard. Quelle est la probabilité qu'elle vienne de A et qu'elle soit défectueuse ?
+Quelle est la probabilité que cette somme soit égale à $7$ ?
 ---CORR---
-On suit le chemin de l'arbre pondéré qui mène à « venant de A » puis à « défectueuse ». La probabilité d'un chemin est le **produit** des probabilités portées par ses branches.
+En distinguant les deux dés, il y a $6\times 6=36$ issues équiprobables.
+
+On énumère celles qui donnent une somme de $7$ :
+
+$$\begin{aligned}& (1\,;\,6)\quad(2\,;\,5)\quad(3\,;\,4) \\ & (4\,;\,3)\quad(5\,;\,2)\quad(6\,;\,1)\end{aligned}$$
+
+Il y en a $6$. D'où :
 
 $$\begin{aligned}
-P &= 0{,}70\times 0{,}05 \\
-&= {\color{#4A5D7A}0{,}035}
+P &= {\dfrac{6}{36}} \\
+&= {\color{#4A5D7A}\dfrac{1}{6}}
 \end{aligned}$$
 
-Soit $3{,}5\,\%$ des pièces. Les $5\,\%$ ne portent que sur les pièces de A, ce qui est exactement ce qu'indique la position de cette branche dans l'arbre : elle part du nœud « A ».
+Il faut bien distinguer les deux dés : $(2\,;\,5)$ et $(5\,;\,2)$ sont deux issues différentes.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
-Un arbre pondéré a deux niveaux. Au premier, l'événement $A$ a pour probabilité $0{,}4$. Au second, sachant que $A$ est réalisé, l'événement $B$ a pour probabilité $0{,}25$.
+On tire au hasard une carte dans un jeu de $32$ cartes. Soit $A$ l'événement « obtenir un cœur ».
 
-Calculer $P\left(\overline{A}\right)$ puis $P(A\cap B)$.
+Calculer $P(A)$, puis la probabilité de l'événement contraire de $A$.
 ---CORR---
-La somme des probabilités des branches issues d'un même nœud vaut toujours $1$. Au premier niveau, il n'y a que deux branches, $A$ et $\overline{A}$ :
+Le tirage est au hasard dans un jeu bien mélangé : on est en situation d'équiprobabilité. Le jeu de $32$ cartes contient $8$ cœurs :
 
 $$\begin{aligned}
-P\left(\overline{A}\right) &= 1-0{,}4 \\
-&= {\color{#4A5D7A}0{,}6}
+P(A) &= \dfrac{\text{nombre d'issues favorables}}{\text{nombre d'issues possibles}} \\
+&= \dfrac{8}{32} \\
+&= {\color{#4A5D7A}\dfrac{1}{4}}
 \end{aligned}$$
 
-Pour $P(A\cap B)$, on multiplie les probabilités le long du chemin qui passe par $A$ puis par $B$ :
+L'événement contraire, noté $\overline{A}$, est « ne pas obtenir un cœur ». Sa probabilité se déduit sans nouveau dénombrement :
 
 $$\begin{aligned}
-P(A\cap B) &= 0{,}4\times 0{,}25 \\
-&= {\color{#4A5D7A}0{,}1}
+P\left(\overline{A}\right) &= 1-P(A) \\
+&= 1-\dfrac{1}{4} \\
+&= {\color{#4A5D7A}\dfrac{3}{4}}
 \end{aligned}$$
-
-Deux règles à ne pas confondre : on **additionne** le long d'un même nœud, on **multiplie** le long d'un chemin.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
-Une urne contient $3$ boules rouges et $7$ boules vertes, indiscernables au toucher. On en tire une au hasard.
-
-Quelle est la probabilité d'obtenir une boule rouge ?
+Démontrer que le produit de deux nombres entiers pairs est un multiple de $4$.
 ---CORR---
-Il y a $3+7=10$ boules équiprobables, dont $3$ rouges :
+On traduit l'hypothèse en écriture algébrique. Soient $a$ et $b$ deux entiers pairs : il existe deux entiers $k$ et $k'$ tels que
+
+$$a=2k \qquad\text{et}\qquad b=2k'$$
+
+On calcule le produit :
 
 $$\begin{aligned}
-P &= \dfrac{3}{10} \\
-&= {\color{#4A5D7A}0{,}3}
+a\times b &= 2k\times 2k' \\
+&= {\color{#4A5D7A}4kk'}
 \end{aligned}$$
+
+Comme $kk'$ est un entier, $ab$ s'écrit bien sous la forme $4\times\text{entier}$ : c'est un multiple de $4$.
+
+Il faut deux lettres différentes, $k$ et $k'$ : écrire $a=2k$ et $b=2k$ reviendrait à supposer $a=b$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-Le point d'intersection des droites d'équations $y=2x+1$ et $y=-x+7$ a pour abscisse :
+On considère la droite d'équation $y=-3$.
+
+Son coefficient directeur est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $1$</span>
-<span><strong>B.</strong> $3$</span>
-<span><strong>C.</strong> $2$</span>
-<span><strong>D.</strong> $5$</span>
+<span><strong>A.</strong> $m=0$</span>
+<span><strong>B.</strong> il n'existe pas</span>
+<span><strong>C.</strong> $m=1$</span>
+<span><strong>D.</strong> $m=-3$</span>
 </div>
 ---CORR---
-Au point d'intersection, les deux droites ont la même ordonnée pour la même abscisse. On égalise donc les deux expressions. On ajoute $x$ à chaque membre, puis on retranche $1$ :
+On reconnaît une équation réduite de la forme $y=mx+p$. Ici, il n'y a pas de terme en $x$, ce qui revient à écrire :
 
-$$\begin{aligned}
-2x+1 &= -x+7 \\
-3x+1 &= 7 \\
-3x &= 6 \\
-x &= \dfrac{6}{3} \\
-x &= {\color{#4A5D7A}2}
-\end{aligned}$$
+$$y=0\times x+(-3)$$
 
-La réponse D est l'ordonnée du point d'intersection, pas son abscisse :
+Donc $m={\color{#4A5D7A}0}$ et $p=-3$.
 
-$$\begin{aligned}
-y &= 2\times 2+1 \\
-&= 5
-\end{aligned}$$
+C'est cohérent avec l'allure de la droite : tous ses points ont la même ordonnée $-3$, elle est horizontale, elle ne monte ni ne descend.
 
-<span class="rep">Réponse : C</span>
+La réponse D donne l'ordonnée à l'origine, pas le coefficient directeur.
+
+<span class="rep">Réponse : A</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-Une augmentation de $10\,\%$ suivie d'une baisse de $10\,\%$ équivaut à :
+Dans une classe, $40\,\%$ des élèves sont des garçons. On choisit un élève au hasard.
+
+La probabilité que ce soit une fille est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> aucune évolution</span>
-<span><strong>B.</strong> une baisse de $1\,\%$</span>
-<span><strong>C.</strong> une hausse de $1\,\%$</span>
-<span><strong>D.</strong> une baisse de $20\,\%$</span>
+<span><strong>A.</strong> $0{,}4$</span>
+<span><strong>B.</strong> $1{,}4$</span>
+<span><strong>C.</strong> $0{,}5$</span>
+<span><strong>D.</strong> $0{,}6$</span>
 </div>
 ---CORR---
-On multiplie les coefficients multiplicateurs :
+« Être une fille » est l'événement contraire de « être un garçon », puisque chaque élève est l'un ou l'autre. Les deux probabilités ont donc pour somme $1$ :
 
-$$1{,}10\times 0{,}90=0{,}99$$
+$$\begin{aligned}
+P &= 1-0{,}4 \\
+&= {\color{#4A5D7A}0{,}6}
+\end{aligned}$$
 
-Comme $0{,}99=1-0{,}01$, il s'agit d'une baisse de ${\color{#4A5D7A}1\,\%}$.
+La réponse C suppose qu'il y a autant de filles que de garçons, ce que l'énoncé ne dit pas.
 
-La réponse A est le piège le plus courant : la baisse de $10\,\%$ s'applique à un prix déjà augmenté, donc à une base plus grande. Elle retire plus que ce que la hausse avait ajouté.
-
-<span class="rep">Réponse : B</span>
+<span class="rep">Réponse : D</span>
 {{< /auto2-exo >}}
 
 {{< /auto2-seance >}}
@@ -128,119 +141,128 @@ La réponse A est le piège le plus courant : la baisse de $10\,\%$ s'applique �
 {{< auto2-seance type="devoir" >}}
 
 {{< auto2-exo numero="01" >}}
-Dans un groupe, $40\,\%$ des personnes sont des hommes, et $25\,\%$ des hommes portent des lunettes.
+Une urne contient $4$ boules rouges, $6$ vertes et $10$ bleues, indiscernables au toucher. On en tire une au hasard.
 
-On choisit une personne au hasard. Quelle est la probabilité que ce soit un homme portant des lunettes ?
+Donner la loi de probabilité de la couleur obtenue.
 ---CORR---
-Les $25\,\%$ ne portent pas sur le groupe entier, mais seulement sur les hommes : c'est une proportion à l'intérieur d'une proportion. On multiplie donc les deux.
+Les boules étant indiscernables, il y a équiprobabilité : chaque boule a la même chance d'être tirée. L'effectif total est :
 
-$$\begin{aligned}
-P &= 0{,}40\times 0{,}25 \\
-&= {\color{#4A5D7A}0{,}1}
-\end{aligned}$$
+$$4+6+10=20$$
 
-Soit $10\,\%$ du groupe. On aurait le même résultat en raisonnant sur un effectif : sur $100$ personnes, $40$ sont des hommes, dont $25\,\%$, soit $10$, portent des lunettes.
+La probabilité d'une couleur est le nombre de boules de cette couleur divisé par le nombre total :
+
+| Couleur | Rouge | Verte | Bleue |
+|---|---|---|---|
+| Probabilité | $\dfrac{4}{20}={\color{#4A5D7A}0{,}2}$ | $\dfrac{6}{20}={\color{#4A5D7A}0{,}3}$ | $\dfrac{10}{20}={\color{#4A5D7A}0{,}5}$ |
+
+Contrôle indispensable : la somme des probabilités vaut $0{,}2+0{,}3+0{,}5=1$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-Dans une usine, $60\,\%$ des pièces proviennent de la machine A. Parmi les pièces venant de A, $8\,\%$ sont défectueuses.
+On lance deux dés équilibrés à six faces et on s'intéresse à la somme des deux numéros obtenus.
 
-On prélève une pièce au hasard. Quelle est la probabilité qu'elle vienne de A et qu'elle soit défectueuse ?
+Quelle est la probabilité que cette somme soit égale à $6$ ?
 ---CORR---
-On suit le chemin de l'arbre pondéré qui mène à « venant de A » puis à « défectueuse ». La probabilité d'un chemin est le **produit** des probabilités portées par ses branches.
+En distinguant les deux dés, il y a $6\times 6=36$ issues équiprobables.
 
-$$\begin{aligned}
-P &= 0{,}60\times 0{,}08 \\
-&= {\color{#4A5D7A}0{,}048}
-\end{aligned}$$
+On énumère celles qui donnent une somme de $6$ :
 
-Soit $4{,}8\,\%$ des pièces. Les $8\,\%$ ne portent que sur les pièces de A, ce qui est exactement ce qu'indique la position de cette branche dans l'arbre : elle part du nœud « A ».
+$$\begin{aligned}& (1\,;\,5)\quad(2\,;\,4)\quad(3\,;\,3) \\ & (4\,;\,2)\quad(5\,;\,1)\end{aligned}$$
+
+Il y en a $5$. D'où :
+
+$$P={\color{#4A5D7A}\dfrac{5}{36}}$$
+
+Attention : $(3\,;\,3)$ ne compte qu'une seule fois, contrairement aux couples formés de deux numéros différents.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
-Un arbre pondéré a deux niveaux. Au premier, l'événement $A$ a pour probabilité $0{,}3$. Au second, sachant que $A$ est réalisé, l'événement $B$ a pour probabilité $0{,}4$.
+On lance un dé équilibré à six faces. Soit $B$ l'événement « obtenir un nombre supérieur ou égal à $3$ ».
 
-Calculer $P\left(\overline{A}\right)$ puis $P(A\cap B)$.
+Calculer $P(B)$, puis la probabilité de l'événement contraire de $B$.
 ---CORR---
-La somme des probabilités des branches issues d'un même nœud vaut toujours $1$. Au premier niveau, il n'y a que deux branches, $A$ et $\overline{A}$ :
+Le dé est équilibré : on est en situation d'équiprobabilité. Les issues favorables sont $3$, $4$, $5$ et $6$, soit $4$ issues sur $6$ :
 
 $$\begin{aligned}
-P\left(\overline{A}\right) &= 1-0{,}3 \\
-&= {\color{#4A5D7A}0{,}7}
+P(B) &= \dfrac{\text{nombre d'issues favorables}}{\text{nombre d'issues possibles}} \\
+&= \dfrac{4}{6} \\
+&= {\color{#4A5D7A}\dfrac{2}{3}}
 \end{aligned}$$
 
-Pour $P(A\cap B)$, on multiplie les probabilités le long du chemin qui passe par $A$ puis par $B$ :
+L'événement contraire, noté $\overline{B}$, est « obtenir un nombre strictement inférieur à $3$ ». Sa probabilité se déduit sans nouveau dénombrement :
 
 $$\begin{aligned}
-P(A\cap B) &= 0{,}3\times 0{,}4 \\
-&= {\color{#4A5D7A}0{,}12}
+P\left(\overline{B}\right) &= 1-P(B) \\
+&= 1-\dfrac{2}{3} \\
+&= {\color{#4A5D7A}\dfrac{1}{3}}
 \end{aligned}$$
 
-Deux règles à ne pas confondre : on **additionne** le long d'un même nœud, on **multiplie** le long d'un chemin.
+Le contraire de « supérieur ou égal à $3$ » est « strictement inférieur à $3$ », et non « inférieur ou égal à $3$ ».
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
-Une urne contient $4$ boules rouges et $6$ boules vertes, indiscernables au toucher. On en tire une au hasard.
-
-Quelle est la probabilité d'obtenir une boule rouge ?
+Démontrer que la somme de deux nombres entiers impairs est paire.
 ---CORR---
-Il y a $4+6=10$ boules équiprobables, dont $4$ rouges :
+On traduit l'hypothèse en écriture algébrique. Soient $a$ et $b$ deux entiers impairs : il existe deux entiers $k$ et $k'$ tels que
 
-$$\begin{aligned}
-P &= \dfrac{4}{10} \\
-&= {\color{#4A5D7A}0{,}4}
-\end{aligned}$$
+$$a=2k+1 \qquad\text{et}\qquad b=2k'+1$$
+
+On calcule la somme et on factorise par $2$ :
+
+$$\begin{aligned}a+b &= 2k+1+2k'+1 \\ &= 2k+2k'+2 \\ &= {\color{#4A5D7A}2\left(k+k'+1\right)}\end{aligned}$$
+
+Comme $k+k'+1$ est un entier, $a+b$ s'écrit bien sous la forme $2\times\text{entier}$ : c'est un nombre pair.
+
+Il faut deux lettres différentes, $k$ et $k'$ : écrire $a=2k+1$ et $b=2k+1$ reviendrait à supposer $a=b$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-Le point d'intersection des droites d'équations $y=3x-4$ et $y=-2x+11$ a pour abscisse :
+On considère la droite d'équation $y=7$.
+
+Son coefficient directeur est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $3$</span>
-<span><strong>B.</strong> $2$</span>
-<span><strong>C.</strong> $5$</span>
-<span><strong>D.</strong> $4$</span>
+<span><strong>A.</strong> $m=7$</span>
+<span><strong>B.</strong> $m=1$</span>
+<span><strong>C.</strong> $m=0$</span>
+<span><strong>D.</strong> il n'existe pas</span>
 </div>
 ---CORR---
-Au point d'intersection, les deux droites ont la même ordonnée pour la même abscisse. On égalise donc les deux expressions. On ajoute $2x$ à chaque membre, puis $4$ :
+On reconnaît une équation réduite de la forme $y=mx+p$. Ici, il n'y a pas de terme en $x$, ce qui revient à écrire :
 
-$$\begin{aligned}
-3x-4 &= -2x+11 \\
-5x-4 &= 11 \\
-5x &= 15 \\
-x &= \dfrac{15}{5} \\
-x &= {\color{#4A5D7A}3}
-\end{aligned}$$
+$$y=0\times x+7$$
 
-La réponse C est l'ordonnée du point d'intersection, pas son abscisse :
+Donc $m={\color{#4A5D7A}0}$ et $p=7$.
 
-$$\begin{aligned}
-y &= 3\times 3-4 \\
-&= 5
-\end{aligned}$$
+C'est cohérent avec l'allure de la droite : tous ses points ont la même ordonnée $7$, elle est horizontale, elle ne monte ni ne descend.
 
-<span class="rep">Réponse : A</span>
+La réponse A donne l'ordonnée à l'origine, pas le coefficient directeur.
+
+<span class="rep">Réponse : C</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-Une baisse de $20\,\%$ suivie d'une hausse de $20\,\%$ équivaut à :
+Dans une classe, $55\,\%$ des élèves sont des filles. On choisit un élève au hasard.
+
+La probabilité que ce soit un garçon est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> une baisse de $40\,\%$</span>
-<span><strong>B.</strong> aucune évolution</span>
-<span><strong>C.</strong> une hausse de $4\,\%$</span>
-<span><strong>D.</strong> une baisse de $4\,\%$</span>
+<span><strong>A.</strong> $0{,}55$</span>
+<span><strong>B.</strong> $0{,}45$</span>
+<span><strong>C.</strong> $0{,}5$</span>
+<span><strong>D.</strong> $1{,}55$</span>
 </div>
 ---CORR---
-On multiplie les coefficients multiplicateurs :
+« Être un garçon » est l'événement contraire de « être une fille », puisque chaque élève est l'un ou l'autre. Les deux probabilités ont donc pour somme $1$ :
 
-$$0{,}80\times 1{,}20=0{,}96$$
+$$\begin{aligned}
+P &= 1-0{,}55 \\
+&= {\color{#4A5D7A}0{,}45}
+\end{aligned}$$
 
-Comme $0{,}96=1-0{,}04$, il s'agit d'une baisse de ${\color{#4A5D7A}4\,\%}$.
+La réponse C suppose qu'il y a autant de filles que de garçons, ce que l'énoncé ne dit pas.
 
-La réponse B est le piège le plus courant : la hausse de $20\,\%$ s'applique à un prix déjà baissé, donc à une base plus petite. Elle rajoute moins que ce que la baisse avait retiré.
-
-<span class="rep">Réponse : D</span>
+<span class="rep">Réponse : B</span>
 {{< /auto2-exo >}}
 
 {{< /auto2-seance >}}

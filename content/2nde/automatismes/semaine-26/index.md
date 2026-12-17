@@ -1,5 +1,5 @@
 ---
-title: "Semaine 26 - Loi de probabilité et équiprobabilité"
+title: "Semaine 26 - Probabilités : univers et événements"
 layout: "automatismes-2nde"
 auto_number: 26
 weight: 26
@@ -8,130 +8,121 @@ weight: 26
 {{< auto2-seance type="classique" >}}
 
 {{< auto2-exo numero="01" >}}
-Une urne contient $5$ boules rouges, $3$ vertes et $2$ bleues, indiscernables au toucher. On en tire une au hasard.
+On lance un dé équilibré à six faces et on note le numéro obtenu.
 
-Donner la loi de probabilité de la couleur obtenue.
+Décrire l'univers $\Omega$, puis l'événement $A$ « obtenir un nombre pair » et son événement contraire $\overline{A}$.
 ---CORR---
-Les boules étant indiscernables, il y a équiprobabilité : chaque boule a la même chance d'être tirée. L'effectif total est :
+L'univers est l'ensemble de toutes les issues possibles :
 
-$$5+3+2=10$$
+$$\Omega={\color{#4A5D7A}\lbrace 1\,;\,2\,;\,3\,;\,4\,;\,5\,;\,6\rbrace}$$
 
-La probabilité d'une couleur est le nombre de boules de cette couleur divisé par le nombre total :
+Un événement est un sous-ensemble de l'univers. Les nombres pairs de $\Omega$ sont :
 
-| Couleur | Rouge | Verte | Bleue |
-|---|---|---|---|
-| Probabilité | $\dfrac{5}{10}={\color{#4A5D7A}0{,}5}$ | $\dfrac{3}{10}={\color{#4A5D7A}0{,}3}$ | $\dfrac{2}{10}={\color{#4A5D7A}0{,}2}$ |
+$$A={\color{#4A5D7A}\lbrace 2\,;\,4\,;\,6\rbrace}$$
 
-Contrôle indispensable : la somme des probabilités vaut $0{,}5+0{,}3+0{,}2=1$.
+L'événement contraire rassemble toutes les issues de $\Omega$ qui ne sont pas dans $A$ :
+
+$$\overline{A}={\color{#4A5D7A}\lbrace 1\,;\,3\,;\,5\rbrace}$$
+
+On vérifie que $A$ et $\overline{A}$ n'ont aucune issue en commun et qu'ensemble ils reconstituent $\Omega$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-On lance deux dés équilibrés à six faces et on s'intéresse à la somme des deux numéros obtenus.
+Avec le même dé, on considère $A$ « obtenir un multiple de $3$ » et $B$ « obtenir un nombre supérieur ou égal à $4$ ».
 
-Quelle est la probabilité que cette somme soit égale à $7$ ?
+Déterminer $A\cap B$ et $A\cup B$.
 ---CORR---
-En distinguant les deux dés, il y a $6\times 6=36$ issues équiprobables.
+On écrit d'abord chaque événement en extension :
 
-On énumère celles qui donnent une somme de $7$ :
+$$A=\lbrace 3\,;\,6\rbrace \qquad\text{et}\qquad B=\lbrace 4\,;\,5\,;\,6\rbrace$$
 
-$$\begin{aligned}& (1\,;\,6)\quad(2\,;\,5)\quad(3\,;\,4) \\ & (4\,;\,3)\quad(5\,;\,2)\quad(6\,;\,1)\end{aligned}$$
+L'intersection rassemble les issues appartenant aux **deux** événements à la fois :
 
-Il y en a $6$. D'où :
+$$A\cap B={\color{#4A5D7A}\lbrace 6\rbrace}$$
 
-$$\begin{aligned}
-P &= {\dfrac{6}{36}} \\
-&= {\color{#4A5D7A}\dfrac{1}{6}}
-\end{aligned}$$
+La réunion rassemble les issues appartenant à **au moins un** des deux, sans compter deux fois celles qui sont communes :
 
-Il faut bien distinguer les deux dés : $(2\,;\,5)$ et $(5\,;\,2)$ sont deux issues différentes.
+$$A\cup B={\color{#4A5D7A}\lbrace 3\,;\,4\,;\,5\,;\,6\rbrace}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
-On tire au hasard une carte dans un jeu de $32$ cartes. Soit $A$ l'événement « obtenir un cœur ».
+Dans une classe de $30$ élèves, $18$ étudient l'anglais, $14$ l'espagnol, et $6$ étudient les deux langues.
 
-Calculer $P(A)$, puis la probabilité de l'événement contraire de $A$.
+Combien d'élèves étudient au moins une des deux langues ?
 ---CORR---
-Le tirage est au hasard dans un jeu bien mélangé : on est en situation d'équiprobabilité. Le jeu de $32$ cartes contient $8$ cœurs :
+Si on additionne simplement $18$ et $14$, les élèves qui étudient les deux langues sont comptés deux fois. Il faut donc les retrancher une fois :
 
-$$\begin{aligned}
-P(A) &= \dfrac{\text{nombre d'issues favorables}}{\text{nombre d'issues possibles}} \\
-&= \dfrac{8}{32} \\
-&= {\color{#4A5D7A}\dfrac{1}{4}}
-\end{aligned}$$
+$$18+14-6={\color{#4A5D7A}26}\ \text{élèves.}$$
 
-L'événement contraire, noté $\overline{A}$, est « ne pas obtenir un cœur ». Sa probabilité se déduit sans nouveau dénombrement :
+C'est la formule de la réunion :
 
-$$\begin{aligned}
-P\left(\overline{A}\right) &= 1-P(A) \\
-&= 1-\dfrac{1}{4} \\
-&= {\color{#4A5D7A}\dfrac{3}{4}}
-\end{aligned}$$
+$$\text{card}(A\cup B)=\text{card}(A)+\text{card}(B)-\text{card}(A\cap B)$$
+
+Il y a donc $30-26=4$ élèves qui n'étudient aucune des deux langues.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
-Démontrer que le produit de deux nombres entiers pairs est un multiple de $4$.
+Résoudre dans $\mathbb{R}$ l'équation :
+
+$$(2x-7)(x+3)=0$$
 ---CORR---
-On traduit l'hypothèse en écriture algébrique. Soient $a$ et $b$ deux entiers pairs : il existe deux entiers $k$ et $k'$ tels que
+Un produit est nul si et seulement si l'un au moins de ses facteurs est nul :
 
-$$a=2k \qquad\text{et}\qquad b=2k'$$
+$$\begin{alignedat}{2}
+2x-7 &= 0 &\qquad\text{ou}\qquad x+3 &= 0 \\
+2x &= 7 & x &= -3 \\
+x &= \dfrac{7}{2} & &
+\end{alignedat}$$
 
-On calcule le produit :
+$$S={\color{#4A5D7A}\left\lbrace -3\,;\,\dfrac{7}{2}\right\rbrace}$$
 
-$$\begin{aligned}
-a\times b &= 2k\times 2k' \\
-&= {\color{#4A5D7A}4kk'}
-\end{aligned}$$
-
-Comme $kk'$ est un entier, $ab$ s'écrit bien sous la forme $4\times\text{entier}$ : c'est un multiple de $4$.
-
-Il faut deux lettres différentes, $k$ et $k'$ : écrire $a=2k$ et $b=2k$ reviendrait à supposer $a=b$.
+Il ne faut surtout pas développer : la forme factorisée est déjà celle qui donne les solutions.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-On considère la droite d'équation $y=-3$.
-
-Son coefficient directeur est :
+On sait que $P(A)=0{,}35$. La probabilité de l'événement contraire $\overline{A}$ est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $m=0$</span>
-<span><strong>B.</strong> il n'existe pas</span>
-<span><strong>C.</strong> $m=1$</span>
-<span><strong>D.</strong> $m=-3$</span>
+<span><strong>A.</strong> $0{,}65$</span>
+<span><strong>B.</strong> $0{,}35$</span>
+<span><strong>C.</strong> $1{,}35$</span>
+<span><strong>D.</strong> $-0{,}35$</span>
 </div>
 ---CORR---
-On reconnaît une équation réduite de la forme $y=mx+p$. Ici, il n'y a pas de terme en $x$, ce qui revient à écrire :
+Un événement et son contraire se partagent la totalité des issues : leurs probabilités ont donc pour somme $1$.
 
-$$y=0\times x+(-3)$$
+$$\begin{aligned}
+P\left(\overline{A}\right) &= 1-P(A) \\
+&= 1-0{,}35 \\
+&= {\color{#4A5D7A}0{,}65}
+\end{aligned}$$
 
-Donc $m={\color{#4A5D7A}0}$ et $p=-3$.
-
-C'est cohérent avec l'allure de la droite : tous ses points ont la même ordonnée $-3$, elle est horizontale, elle ne monte ni ne descend.
-
-La réponse D donne l'ordonnée à l'origine, pas le coefficient directeur.
+Les réponses C et D sont impossibles : une probabilité est toujours comprise entre $0$ et $1$.
 
 <span class="rep">Réponse : A</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-Dans une classe, $40\,\%$ des élèves sont des garçons. On choisit un élève au hasard.
-
-La probabilité que ce soit une fille est :
+On tire une carte au hasard dans un jeu de $32$ cartes. La probabilité d'obtenir un roi est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $0{,}4$</span>
-<span><strong>B.</strong> $1{,}4$</span>
-<span><strong>C.</strong> $0{,}5$</span>
-<span><strong>D.</strong> $0{,}6$</span>
+<span><strong>A.</strong> $\dfrac{1}{32}$</span>
+<span><strong>B.</strong> $\dfrac{1}{4}$</span>
+<span><strong>C.</strong> $\dfrac{4}{8}$</span>
+<span><strong>D.</strong> $\dfrac{1}{8}$</span>
 </div>
 ---CORR---
-« Être une fille » est l'événement contraire de « être un garçon », puisque chaque élève est l'un ou l'autre. Les deux probabilités ont donc pour somme $1$ :
+Le tirage est au hasard, donc il y a équiprobabilité : chaque carte a une chance sur $32$.
+
+Un jeu de $32$ cartes contient $4$ rois, un par couleur. D'où :
 
 $$\begin{aligned}
-P &= 1-0{,}4 \\
-&= {\color{#4A5D7A}0{,}6}
+P &= \dfrac{4}{32} \\
+&= \dfrac{1\times \cancel{4}}{8\times \cancel{4}} \\
+&= {\color{#4A5D7A}\dfrac{1}{8}}
 \end{aligned}$$
 
-La réponse C suppose qu'il y a autant de filles que de garçons, ce que l'énoncé ne dit pas.
+La réponse A correspondrait à une seule carte précise, et la réponse B à un jeu de $16$ cartes.
 
 <span class="rep">Réponse : D</span>
 {{< /auto2-exo >}}
@@ -141,128 +132,123 @@ La réponse C suppose qu'il y a autant de filles que de garçons, ce que l'énon
 {{< auto2-seance type="devoir" >}}
 
 {{< auto2-exo numero="01" >}}
-Une urne contient $4$ boules rouges, $6$ vertes et $10$ bleues, indiscernables au toucher. On en tire une au hasard.
+On lance un dé équilibré à six faces et on note le numéro obtenu.
 
-Donner la loi de probabilité de la couleur obtenue.
+Décrire l'univers $\Omega$, puis l'événement $A$ « obtenir un nombre impair » et son événement contraire $\overline{A}$.
 ---CORR---
-Les boules étant indiscernables, il y a équiprobabilité : chaque boule a la même chance d'être tirée. L'effectif total est :
+L'univers est l'ensemble de toutes les issues possibles :
 
-$$4+6+10=20$$
+$$\Omega={\color{#4A5D7A}\lbrace 1\,;\,2\,;\,3\,;\,4\,;\,5\,;\,6\rbrace}$$
 
-La probabilité d'une couleur est le nombre de boules de cette couleur divisé par le nombre total :
+Un événement est un sous-ensemble de l'univers. Les nombres impairs de $\Omega$ sont :
 
-| Couleur | Rouge | Verte | Bleue |
-|---|---|---|---|
-| Probabilité | $\dfrac{4}{20}={\color{#4A5D7A}0{,}2}$ | $\dfrac{6}{20}={\color{#4A5D7A}0{,}3}$ | $\dfrac{10}{20}={\color{#4A5D7A}0{,}5}$ |
+$$A={\color{#4A5D7A}\lbrace 1\,;\,3\,;\,5\rbrace}$$
 
-Contrôle indispensable : la somme des probabilités vaut $0{,}2+0{,}3+0{,}5=1$.
+L'événement contraire rassemble toutes les issues de $\Omega$ qui ne sont pas dans $A$ :
+
+$$\overline{A}={\color{#4A5D7A}\lbrace 2\,;\,4\,;\,6\rbrace}$$
+
+On vérifie que $A$ et $\overline{A}$ n'ont aucune issue en commun et qu'ensemble ils reconstituent $\Omega$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-On lance deux dés équilibrés à six faces et on s'intéresse à la somme des deux numéros obtenus.
+Avec le même dé, on considère $A$ « obtenir un multiple de $2$ » et $B$ « obtenir un nombre inférieur ou égal à $3$ ».
 
-Quelle est la probabilité que cette somme soit égale à $6$ ?
+Déterminer $A\cap B$ et $A\cup B$.
 ---CORR---
-En distinguant les deux dés, il y a $6\times 6=36$ issues équiprobables.
+On écrit d'abord chaque événement en extension :
 
-On énumère celles qui donnent une somme de $6$ :
+$$\begin{aligned}A &= \lbrace 2\,;\,4\,;\,6\rbrace \\ \text{et}\quad B &= \lbrace 1\,;\,2\,;\,3\rbrace\end{aligned}$$
 
-$$\begin{aligned}& (1\,;\,5)\quad(2\,;\,4)\quad(3\,;\,3) \\ & (4\,;\,2)\quad(5\,;\,1)\end{aligned}$$
+L'intersection rassemble les issues appartenant aux **deux** événements à la fois :
 
-Il y en a $5$. D'où :
+$$A\cap B={\color{#4A5D7A}\lbrace 2\rbrace}$$
 
-$$P={\color{#4A5D7A}\dfrac{5}{36}}$$
+La réunion rassemble les issues appartenant à **au moins un** des deux, sans compter deux fois celles qui sont communes :
 
-Attention : $(3\,;\,3)$ ne compte qu'une seule fois, contrairement aux couples formés de deux numéros différents.
+$$A\cup B={\color{#4A5D7A}\lbrace 1\,;\,2\,;\,3\,;\,4\,;\,6\rbrace}$$
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="03" >}}
-On lance un dé équilibré à six faces. Soit $B$ l'événement « obtenir un nombre supérieur ou égal à $3$ ».
+Dans une classe de $32$ élèves, $20$ étudient l'anglais, $15$ l'allemand, et $7$ étudient les deux langues.
 
-Calculer $P(B)$, puis la probabilité de l'événement contraire de $B$.
+Combien d'élèves étudient au moins une des deux langues ?
 ---CORR---
-Le dé est équilibré : on est en situation d'équiprobabilité. Les issues favorables sont $3$, $4$, $5$ et $6$, soit $4$ issues sur $6$ :
+Si on additionne simplement $20$ et $15$, les élèves qui étudient les deux langues sont comptés deux fois. Il faut donc les retrancher une fois :
 
-$$\begin{aligned}
-P(B) &= \dfrac{\text{nombre d'issues favorables}}{\text{nombre d'issues possibles}} \\
-&= \dfrac{4}{6} \\
-&= {\color{#4A5D7A}\dfrac{2}{3}}
-\end{aligned}$$
+$$20+15-7={\color{#4A5D7A}28}\ \text{élèves.}$$
 
-L'événement contraire, noté $\overline{B}$, est « obtenir un nombre strictement inférieur à $3$ ». Sa probabilité se déduit sans nouveau dénombrement :
+C'est la formule de la réunion :
 
-$$\begin{aligned}
-P\left(\overline{B}\right) &= 1-P(B) \\
-&= 1-\dfrac{2}{3} \\
-&= {\color{#4A5D7A}\dfrac{1}{3}}
-\end{aligned}$$
+$$\text{card}(A\cup B)=\text{card}(A)+\text{card}(B)-\text{card}(A\cap B)$$
 
-Le contraire de « supérieur ou égal à $3$ » est « strictement inférieur à $3$ », et non « inférieur ou égal à $3$ ».
+Il y a donc $32-28=4$ élèves qui n'étudient aucune des deux langues.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
-Démontrer que la somme de deux nombres entiers impairs est paire.
+Résoudre dans $\mathbb{R}$ l'équation :
+
+$$(3x+4)(x-5)=0$$
 ---CORR---
-On traduit l'hypothèse en écriture algébrique. Soient $a$ et $b$ deux entiers impairs : il existe deux entiers $k$ et $k'$ tels que
+Un produit est nul si et seulement si l'un au moins de ses facteurs est nul :
 
-$$a=2k+1 \qquad\text{et}\qquad b=2k'+1$$
+$$\begin{alignedat}{2}
+3x+4 &= 0 &\qquad\text{ou}\qquad x-5 &= 0 \\
+3x &= -4 & x &= 5 \\
+x &= -\dfrac{4}{3} & &
+\end{alignedat}$$
 
-On calcule la somme et on factorise par $2$ :
+$$S={\color{#4A5D7A}\left\lbrace -\dfrac{4}{3}\,;\,5\right\rbrace}$$
 
-$$\begin{aligned}a+b &= 2k+1+2k'+1 \\ &= 2k+2k'+2 \\ &= {\color{#4A5D7A}2\left(k+k'+1\right)}\end{aligned}$$
-
-Comme $k+k'+1$ est un entier, $a+b$ s'écrit bien sous la forme $2\times\text{entier}$ : c'est un nombre pair.
-
-Il faut deux lettres différentes, $k$ et $k'$ : écrire $a=2k+1$ et $b=2k+1$ reviendrait à supposer $a=b$.
+Il ne faut surtout pas développer : la forme factorisée est déjà celle qui donne les solutions.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="05" >}}
-On considère la droite d'équation $y=7$.
-
-Son coefficient directeur est :
+On sait que $P(A)=0{,}28$. La probabilité de l'événement contraire $\overline{A}$ est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $m=7$</span>
-<span><strong>B.</strong> $m=1$</span>
-<span><strong>C.</strong> $m=0$</span>
-<span><strong>D.</strong> il n'existe pas</span>
+<span><strong>A.</strong> $-0{,}28$</span>
+<span><strong>B.</strong> $0{,}72$</span>
+<span><strong>C.</strong> $1{,}28$</span>
+<span><strong>D.</strong> $0{,}28$</span>
 </div>
 ---CORR---
-On reconnaît une équation réduite de la forme $y=mx+p$. Ici, il n'y a pas de terme en $x$, ce qui revient à écrire :
+Un événement et son contraire se partagent la totalité des issues : leurs probabilités ont donc pour somme $1$.
 
-$$y=0\times x+7$$
+$$\begin{aligned}
+P\left(\overline{A}\right) &= 1-P(A) \\
+&= 1-0{,}28 \\
+&= {\color{#4A5D7A}0{,}72}
+\end{aligned}$$
 
-Donc $m={\color{#4A5D7A}0}$ et $p=7$.
+Les réponses C et A sont impossibles : une probabilité est toujours comprise entre $0$ et $1$.
 
-C'est cohérent avec l'allure de la droite : tous ses points ont la même ordonnée $7$, elle est horizontale, elle ne monte ni ne descend.
-
-La réponse A donne l'ordonnée à l'origine, pas le coefficient directeur.
-
-<span class="rep">Réponse : C</span>
+<span class="rep">Réponse : B</span>
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="06" >}}
-Dans une classe, $55\,\%$ des élèves sont des filles. On choisit un élève au hasard.
-
-La probabilité que ce soit un garçon est :
+On tire une carte au hasard dans un jeu de $52$ cartes. La probabilité d'obtenir un cœur est :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $0{,}55$</span>
-<span><strong>B.</strong> $0{,}45$</span>
-<span><strong>C.</strong> $0{,}5$</span>
-<span><strong>D.</strong> $1{,}55$</span>
+<span><strong>A.</strong> $\dfrac{1}{13}$</span>
+<span><strong>B.</strong> $\dfrac{1}{52}$</span>
+<span><strong>C.</strong> $\dfrac{1}{4}$</span>
+<span><strong>D.</strong> $\dfrac{13}{4}$</span>
 </div>
 ---CORR---
-« Être un garçon » est l'événement contraire de « être une fille », puisque chaque élève est l'un ou l'autre. Les deux probabilités ont donc pour somme $1$ :
+Le tirage est au hasard, donc il y a équiprobabilité : chaque carte a une chance sur $52$.
+
+Un jeu de $52$ cartes contient $4$ couleurs de $13$ cartes chacune, donc $13$ cœurs. D'où :
 
 $$\begin{aligned}
-P &= 1-0{,}55 \\
-&= {\color{#4A5D7A}0{,}45}
+P &= \dfrac{13}{52} \\
+&= \dfrac{1\times \cancel{13}}{4\times \cancel{13}} \\
+&= {\color{#4A5D7A}\dfrac{1}{4}}
 \end{aligned}$$
 
-La réponse C suppose qu'il y a autant de filles que de garçons, ce que l'énoncé ne dit pas.
+La réponse D est impossible : une probabilité ne dépasse jamais $1$.
 
-<span class="rep">Réponse : B</span>
+<span class="rep">Réponse : C</span>
 {{< /auto2-exo >}}
 
 {{< /auto2-seance >}}
