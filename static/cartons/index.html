@@ -254,6 +254,7 @@ label.eyebrow{margin-top:16px}
 .sheets{display:flex;flex-wrap:wrap;gap:16px;margin-top:22px}
 .sheet{width:210mm;height:297mm;background:#fff;color:#000;display:flex;flex-wrap:wrap;align-content:flex-start;flex:none}
 .sheets .sheet{zoom:.3;box-shadow:0 0 0 1px var(--rule),var(--shadow-1)}
+.sheets .sheet.back{margin-left:-12px}
 .sheet svg{display:block;width:100%;height:100%}
 #print{display:none}
 @media print{
@@ -269,8 +270,9 @@ label.eyebrow{margin-top:16px}
   <div class="rowf" style="align-items:flex-end;margin-top:8px">
     <div style="flex:0 1 160px"><label class="eyebrow" for="k-n">Nombre</label><input id="k-n" type="number" min="1" max="40" value="30"></div>
     <div style="flex:1 1 260px"><label class="eyebrow" for="k-size">Format</label><select id="k-size"><option value="2">Grands, 2 par page (conseillé)</option><option value="4">Moyens, 4 par page</option></select></div>
+    <label class="chk" style="flex:1 1 300px;margin-bottom:10px"><input type="checkbox" id="k-back" checked> Lettres au verso, pour l'impression recto verso</label>
   </div>
-  <p class="small" style="margin-top:14px;max-width:760px">Imprime à 100 %, sans ajustement à la page, sur papier épais si possible. Les cartons ne portent qu'un numéro : ils servent à toutes les classes. On les tient par les bords, sans cacher le carré noir.</p>
+  <p class="small" style="margin-top:14px;max-width:760px">Imprime à 100 %, sans ajustement à la page, sur papier épais si possible. Avec les lettres au verso : impression <b>recto verso, reliure bord long</b> (le réglage par défaut de la plupart des imprimantes). Chaque élève voit alors, de son côté, la lettre qu'il met en haut. Les cartons ne portent qu'un numéro : ils servent à toutes les classes. On les tient par les bords, sans cacher le carré noir.</p>
   <div class="sheets" id="k-pv"></div>
 </section>
 
@@ -2137,11 +2139,22 @@ $('#t-go').onclick=()=>{
 };
 
 /* ---------- cartons à imprimer ---------- */
+const LCOL={A:'#D36740',B:'#4A5D7A',C:'#8B3C52',D:'#758467'};
+/* verso : vu par l'élève. Impression recto verso « bord long » : le verso est le recto retourné de gauche à droite,
+   donc B (à droite au recto) passe à gauche et D (à gauche au recto) passe à droite. */
+function cardBackSVG(n,W,H,m){
+  const r=m*1.15,pad=m*.75,fs=r*1.15;
+  const disc=(l,x,y,rot)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${LCOL[l]}"/><text x="${x}" y="${y}" transform="rotate(${rot} ${x} ${y})" font-family="Fraunces,Georgia,serif" font-style="italic" font-size="${fs}" fill="#fff" text-anchor="middle" dominant-baseline="central">${l}</text>`;
+  let g=disc('A',W/2,pad+r,0)+disc('D',W-pad-r,H/2,90)+disc('C',W/2,H-pad-r,180)+disc('B',pad+r,H/2,-90);
+  g+=`<text x="${W/2}" y="${H/2-m*.15}" font-family="Fraunces,Georgia,serif" font-weight="300" font-size="${m*2.2}" fill="#2A2A2A" text-anchor="middle" dominant-baseline="central">${n}</text>`;
+  g+=`<text x="${W/2}" y="${((H/2+r)+(H-pad-2*r))/2}" font-family="JetBrains Mono,monospace" font-size="${m*.22}" letter-spacing="${m*.03}" fill="#9A9084" text-anchor="middle" dominant-baseline="central">LA LETTRE DE TA RÉPONSE EN HAUT</text>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}">${g}<rect x=".2" y=".2" width="${W-.4}" height="${H-.4}" fill="none" stroke="#D9D2C3" stroke-width=".3" stroke-dasharray="2 2"/></svg>`;
+}
 function cardSVG(n,W,H,m){
   const code=CODES[n-1],s=6*m,x0=(W-s)/2,y0=(H-s)/2,cx=W/2,cy=y0+s/2,fs=m*.6,g=m*.78;
   let r=`<rect x="${x0}" y="${y0}" width="${s}" height="${s}" fill="#000"/>`;
   for(let i=0;i<16;i++)if((code>>(15-i))&1){const yy=Math.floor(i/4),xx=i%4;r+=`<rect x="${(x0+m*(xx+1)).toFixed(2)}" y="${(y0+m*(yy+1)).toFixed(2)}" width="${(m+.06).toFixed(2)}" height="${(m+.06).toFixed(2)}" fill="#fff"/>`}
-  const t=(x,y,rot,l)=>`<text x="${x}" y="${y}" transform="rotate(${rot} ${x} ${y})" font-family="Fraunces,Georgia,serif" font-style="italic" font-size="${fs}" fill="#6B6356" text-anchor="middle" dominant-baseline="central">${l}</text>`;
+  const t=(x,y,rot,l)=>`<text x="${x}" y="${y}" transform="rotate(${rot} ${x} ${y})" font-family="Fraunces,Georgia,serif" font-style="italic" font-size="${fs}" fill="${LCOL[l]}" text-anchor="middle" dominant-baseline="central">${l}</text>`;
   r+=t(cx,y0-g,0,'A')+t(x0+s+g,cy,90,'B')+t(cx,y0+s+g,180,'C')+t(x0-g,cy,-90,'D');
   r+=`<text x="${m*.6}" y="${m*.55}" font-family="Fraunces,Georgia,serif" font-weight="300" font-size="${m*.95}" fill="#2A2A2A" dominant-baseline="hanging">${n}</text>`;
   r+=`<text x="${W-m*.6}" y="${H-m*.5}" font-family="JetBrains Mono,monospace" font-size="${m*.2}" letter-spacing="${m*.03}" fill="#9A9084" text-anchor="end">MABÉMAT · CARTON ${n}</text>`;
@@ -2150,19 +2163,24 @@ function cardSVG(n,W,H,m){
 function cardsHTML(){
   const st=S.settings,n=Math.max(1,Math.min(40,+st.cardsN||30)),per=+st.cardsSize===4?4:2;
   const W=per===2?210:105,H=148.5,m=per===2?16:11.5;
+  const back=st.cardsBack!==false,cell=(svg)=>`<div style="width:${W}mm;height:${H}mm">${svg}</div>`;
   let out='';
   for(let p=0;p<n;p+=per){
-    out+='<div class="sheet">';
-    for(let k=p;k<Math.min(n,p+per);k++)out+=`<div style="width:${W}mm;height:${H}mm">${cardSVG(k+1,W,H,m)}</div>`;
-    out+='</div>';
+    const ids=[];for(let k=p;k<p+per;k++)ids.push(k<n?k+1:0);
+    out+=`<div class="sheet">${ids.map(k=>k?cell(cardSVG(k,W,H,m)):cell('')).join('')}</div>`;
+    if(back){
+      /* au verso, les colonnes sont inversées (retournement bord long) */
+      const bk=per===4?[ids[1],ids[0],ids[3],ids[2]]:ids;
+      out+=`<div class="sheet back">${bk.map(k=>k?cell(cardBackSVG(k,W,H,m)):cell('')).join('')}</div>`;
+    }
   }
   return out;
 }
 function cardsView(){
-  show('cards');$('#k-n').value=S.settings.cardsN;$('#k-size').value=S.settings.cardsSize;$('#k-pv').innerHTML=cardsHTML();
+  show('cards');$('#k-n').value=S.settings.cardsN;$('#k-size').value=S.settings.cardsSize;$('#k-back').checked=S.settings.cardsBack!==false;$('#k-pv').innerHTML=cardsHTML();
 }
-['#k-n','#k-size'].forEach(s=>$(s).addEventListener('change',()=>{
-  S.settings.cardsSize=+$('#k-size').value;S.settings.cardsN=Math.max(1,Math.min(40,+$('#k-n').value||30));$('#k-n').value=S.settings.cardsN;save();$('#k-pv').innerHTML=cardsHTML();
+['#k-n','#k-size','#k-back'].forEach(s=>$(s).addEventListener('change',()=>{
+  S.settings.cardsBack=$('#k-back').checked;S.settings.cardsSize=+$('#k-size').value;S.settings.cardsN=Math.max(1,Math.min(40,+$('#k-n').value||30));$('#k-n').value=S.settings.cardsN;save();$('#k-pv').innerHTML=cardsHTML();
 }));
 $('#k-print').onclick=()=>{$('#print').innerHTML=cardsHTML();window.print()};
 
