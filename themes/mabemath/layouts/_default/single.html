@@ -12,6 +12,8 @@
 {{ with .Resources.GetMatch "exercices.pdf" }}{{ $exercicesPDF = (. | fingerprint "md5").RelPermalink }}{{ end }}
 {{ $ficheMethodePDF := "" }}
 {{ with .Resources.GetMatch "fiche-methode.pdf" }}{{ $ficheMethodePDF = (. | fingerprint "md5").RelPermalink }}{{ end }}
+{{ $revisionQcmPDF := "" }}
+{{ with .Resources.GetMatch "revision-qcm.pdf" }}{{ $revisionQcmPDF = (. | fingerprint "md5").RelPermalink }}{{ end }}
 {{ $pixelartPDF := "" }}
 {{ with .Resources.GetMatch "pixelart.pdf" }}{{ $pixelartPDF = (. | fingerprint "md5").RelPermalink }}{{ end }}
 
@@ -530,6 +532,18 @@ async function runPython() {
       <div class="res-kind">Fiche méthode</div>
       <h3>Les <em>méthodes</em></h3>
       <p class="res-desc">Les méthodes du chapitre, étape par étape, avec des exercices corrigés.</p>
+    </div>
+    <div class="res-open">Télécharger le PDF <span class="res-arrow">→</span></div>
+  </a>
+  {{ end }}
+  {{ if and .Params.has_revision_qcm $revisionQcmPDF }}
+  <a class="res-card fade-up d3" href="{{ $revisionQcmPDF }}" target="_blank">
+    <div class="res-corner">PDF</div>
+    <div>
+      <div class="res-ico">↻</div>
+      <div class="res-kind">Révision pour le QCM</div>
+      <h3>Revoir les <em>bases</em></h3>
+      <p class="res-desc">Rappels, exemples corrigés et exercices pour réussir le QCM, avec les corrections à la fin.</p>
     </div>
     <div class="res-open">Télécharger le PDF <span class="res-arrow">→</span></div>
   </a>
