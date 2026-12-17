@@ -114,6 +114,12 @@ label.eyebrow{margin-top:16px}
         <label><input type="radio" name="dur" value="90"><span>90 s</span></label>
         <label><input type="radio" name="dur" value="0"><span>Sans limite</span></label>
       </div>
+      <div class="eyebrow" style="margin:16px 0 6px">Points</div>
+      <div class="opts" id="s-mode">
+        <label><input type="radio" name="mode" value="speed"><span>Bonus de rapidité</span></label>
+        <label><input type="radio" name="mode" value="fixed"><span>500 points par bonne réponse</span></label>
+      </div>
+      <div class="small" id="s-modeh" style="margin-top:6px"></div>
       <details class="more" id="s-more"><summary><span class="eyebrow">Autres réglages</span> <span class="small" id="s-msum"></span></summary>
       <div class="eyebrow" style="margin:12px 0 6px">Lecture des cartons</div>
       <div class="opts" id="s-src">
@@ -1886,7 +1892,8 @@ function home(){
   {const sq=S.quizzes.find(q=>q.id===st.lastQuiz),ex=sq&&EXCL[sq.id]||[],m=sq&&qinfo(sq);
    $('#s-qinfo').innerHTML=sq?`${m.kept} question${m.kept>1?'s':''}${ex.length?` (${ex.length} exclue${ex.length>1?'s':''} pour cette séance)`:''}${m.last?' · joué le '+dmy(m.last)+' avec '+esc(m.cl.name):''} · <button class="lnk" id="s-prev">Aperçu</button>`:'';
    const b=$('#s-prev');if(b)b.onclick=()=>previewView(sq.id)}
-  radio('team',st.team);radio('dur',st.duration);radio('src',st.src);radio('step',st.step);
+  radio('team',st.team);radio('dur',st.duration);radio('mode',st.mode==='fixed'?'fixed':'speed');
+  $('#s-modeh').textContent=st.mode==='fixed'?'Une bonne réponse rapporte 500 points, quel que soit le temps mis : tu peux scanner la classe tranquillement. Les ex æquo restent ex æquo.':'De 1000 points pour une réponse immédiate à 500 points à la fin du temps. Les ex æquo sont départagés par le temps.';radio('src',st.src);radio('step',st.step);
   $('#s-shuffle').checked=st.shuffle;$('#s-auto').checked=st.auto;$('#s-sim').checked=st.sim;
   const cl=S.classes.find(c=>c.id===$('#s-class').value);setAccent(cl&&cl.level);
   $('#s-team').style.opacity=cl?1:.4;
@@ -1948,7 +1955,7 @@ const activeIdx=c=>c.students.map((n,i)=>n&&n!=='-'?i:-1).filter(i=>i>=0);
 function readSettings(){
   const st=S.settings;
   st.lastClass=$('#s-class').value;st.lastQuiz=$('#s-quiz').value;
-  st.team=radioVal('team')||1;{const e=document.querySelector('input[name="src"]:checked');st.src=e?e.value:'phone'}{const e=document.querySelector('input[name="dur"]:checked');st.duration=e?+e.value:20}{const e=document.querySelector('input[name="step"]:checked');st.step=e?+e.value:1}
+  st.team=radioVal('team')||1;{const e=document.querySelector('input[name="src"]:checked');st.src=e?e.value:'phone'}{const e=document.querySelector('input[name="dur"]:checked');st.duration=e?+e.value:20}{const e=document.querySelector('input[name="step"]:checked');st.step=e?+e.value:1}{const e=document.querySelector('input[name="mode"]:checked');st.mode=e?e.value:'speed'}
   st.shuffle=$('#s-shuffle').checked;st.auto=$('#s-auto').checked;st.sim=$('#s-sim').checked;
   save();
 }
@@ -2489,7 +2496,7 @@ async function newGame(test,teams){
   if(!test&&!qs.length){info('Ce quiz n\'a aucune question valide.');return}
   if(st.shuffle)qs=shuffle(qs);
   const size=teams&&cl?st.team:1;
-  G={test,quizId:qz?qz.id:'',sim:st.sim&&!test,cls:cl,size,className:cl?cl.name:'Sans liste',quizTitle:test?'Test de la caméra':qz.title,qs,idx:-1,phase:'lobby',
+  G={test,mode:st.mode==='fixed'?'fixed':'speed',quizId:qz?qz.id:'',sim:st.sim&&!test,cls:cl,size,className:cl?cl.name:'Sans liste',quizTitle:test?'Test de la caméra':qz.title,qs,idx:-1,phase:'lobby',
      players:new Map(),ans:new Map(),blocked:new Set(),openAt:0,lobbyAt:performance.now(),step:+st.step||1,T:st.duration,simPlan:[],calib:false,startedAt:today()};
   if(cl&&teams)teams.forEach((t,i)=>{const m=t.map(j=>cl.students[j]);G.players.set(i+1,newPlayer(i+1,m.join(' & '),m))});
   else if(cl)cl.students.forEach((n,i)=>{if(n!=='-')G.players.set(i+1,newPlayer(i+1,n))});
@@ -2658,9 +2665,10 @@ function closeQuestion(){
     const a=p.absent?null:G.ans.get(p.card);let rec={L:'',t:0,pts:0,ok:false};
     if(a){
       const j=LET.indexOf(a.L);count[j]++;total++;
-      const ok=q.correct.includes(j),ref=G.T||60,pts=ok?Math.round(1000-500*Math.min(a.t,ref)/ref):0;
-      rec={L:a.L,t:a.t,pts,ok};
-      if(ok){p.score+=pts;p.ok++;p.tOk+=a.t}
+      const ok=q.correct.includes(j),ref=G.T||60,fx=G.mode==='fixed',pts=ok?(fx?500:Math.round(1000-500*Math.min(a.t,ref)/ref)):0;
+      /* mode 500 points : le temps n'entre ni dans les points ni dans le départage (tc = temps compté) */
+      rec={L:a.L,t:a.t,tc:fx?0:a.t,pts,ok};
+      if(ok){p.score+=pts;p.ok++;p.tOk+=rec.tc}
     }
     p.hist[G.idx]=rec;
   }
@@ -2686,9 +2694,9 @@ function renderResults(q,res){
   const avg=good.length?good.reduce((s,p)=>s+p.hist[G.idx].t,0)/good.length:0,miss=present().length-res.total;
   $('#g-stage').innerHTML=`<div class="qtext" style="font-size:clamp(24px,2.9vw,44px)">${tx(q.q)}</div>${figHTML(q,'sm')}
   <div class="res">${choicesHTML(q,res)}
-    <div class="fast"><div class="eyebrow">Question ${G.idx+1}</div><h3>Les plus <em>rapides</em></h3>
-      <div class="stat">${good.length} juste${good.length>1?'s':''} sur ${res.total} réponse${res.total>1?'s':''}${miss?' · '+miss+' sans réponse':''}${good.length?' · moyenne '+fmtS(avg):''}${G.step>=1?' · temps par tranches de '+G.step+' s':''}</div>
-      ${(gr=>good.slice(0,Math.max(5,gr.filter(x=>x<=5).length)).map((p,i)=>`<div class="fr"><span class="r">${gr[i]}</span><span class="n">${esc(p.name)}</span><span class="t">${fmtT(p.hist[G.idx].t,G.step)}</span><span class="p">+${p.hist[G.idx].pts}</span></div>`).join(''))(tieRanks(good,p=>p.hist[G.idx].t))||'<p class="small">Personne n\'a trouvé cette fois.</p>'}
+    <div class="fast"><div class="eyebrow">Question ${G.idx+1}</div><h3>${G.mode==='fixed'?'Bonnes <em>réponses</em>':'Les plus <em>rapides</em>'}</h3>
+      <div class="stat">${good.length} juste${good.length>1?'s':''} sur ${res.total} réponse${res.total>1?'s':''}${miss?' · '+miss+' sans réponse':''}${G.mode==='fixed'?' · 500 points chacun':(good.length?' · moyenne '+fmtS(avg):'')+(G.step>=1?' · temps par tranches de '+G.step+' s':'')}</div>
+      ${G.mode==='fixed'?(good.length?'<p class="small" style="margin-top:8px">'+good.length+' élève'+(good.length>1?'s gagnent':' gagne')+' 500 points.</p>':'<p class="small">Personne n\'a trouvé cette fois.</p>'):((gr=>good.slice(0,Math.max(5,gr.filter(x=>x<=5).length)).map((p,i)=>`<div class="fr"><span class="r">${gr[i]}</span><span class="n">${esc(p.name)}</span><span class="t">${fmtT(p.hist[G.idx].t,G.step)}</span><span class="p">+${p.hist[G.idx].pts}</span></div>`).join(''))(tieRanks(good,p=>p.hist[G.idx].t))||'<p class="small">Personne n\'a trouvé cette fois.</p>')}
     </div></div>
   <div class="next"><button class="btn sm" id="g-neut">Neutraliser la question</button><button class="btn fill" id="g-board">Classement</button></div>`;
   math($('#g-stage'));fitSoon();
@@ -2696,7 +2704,7 @@ function renderResults(q,res){
   $('#g-board').onclick=renderBoard;
   $('#g-neut').onclick=async()=>{
     if(!await ask('Neutraliser cette question ? Les points qu\'elle a rapportés sont retirés.'))return;
-    for(const p of G.players.values()){const r=p.hist[G.idx];if(r&&r.ok){p.score-=r.pts;p.ok--;p.tOk-=r.t}p.hist[G.idx]={L:r?r.L:'',t:r?r.t:0,pts:0,ok:false,neut:true}}
+    for(const p of G.players.values()){const r=p.hist[G.idx];if(r&&r.ok){p.score-=r.pts;p.ok--;p.tOk-=(r.tc??r.t)}p.hist[G.idx]={L:r?r.L:'',t:r?r.t:0,pts:0,ok:false,neut:true}}
     $('#g-neut').disabled=true;$('#g-neut').textContent='Question neutralisée';
   };
 }
@@ -2716,7 +2724,7 @@ function renderBoard(){
 function finishGame(){
   G.phase='final';
   const h={id:uid(),at:Date.now(),quizId:G.quizId,date:G.startedAt,className:G.className,size:G.size,quizTitle:G.quizTitle+(G.sim?' (simulation)':''),
-    questions:G.qs.map(q=>q.q),qs:G.qs.map(q=>({q:q.q,choices:q.choices,correct:q.correct,corr:q.corr||'',fig:q.fig||''})),players:present().map(p=>({card:p.card,name:p.name,members:p.members,score:p.score,ok:p.ok,tOk:p.tOk,hist:p.hist}))};
+    questions:G.qs.map(q=>q.q),qs:G.qs.map(q=>({q:q.q,choices:q.choices,correct:q.correct,corr:q.corr||'',fig:q.fig||''})),players:present().map(p=>({card:p.card,name:p.name,members:p.members,score:p.score,ok:p.ok,tOk:p.tOk,hist:p.hist})),mode:G.mode};
   if(!G.sim){S.history.push(h);if(S.history.length>200)S.history.shift();save()}
   camStop();$('#pv').hidden=true;
   renderFinal(h,false);linkSend();
@@ -2726,8 +2734,8 @@ function renderFinal(h,fromHist){
   const lbl=p=>team?'Carton '+p.card:p.name;
   $('#g-stage').innerHTML=`<div class="eyebrow" style="text-align:center">${esc(h.className)} · ${esc(h.date)}</div><h2 class="btitle">${fromHist?esc(h.quizTitle):'Bravo à <em>tous</em>'}</h2>
   <div class="podium">${r.slice(0,3).map((p,i)=>`<div class="pd p${i+1}"><div class="rk">${tr[i]}</div><div class="nm">${esc(lbl(p))}</div>${team?`<div class="who">${esc((p.members||[]).join(', '))}</div>`:''}<div class="pt">${fmtN(p.score)} pts · ${p.ok}/${n}</div></div>`).join('')}</div>
-  <table class="full"><thead><tr><th>Rang</th><th>${team?'Équipe':'Élève'}</th><th class="num">Points</th><th class="num">Justes</th><th class="num">Temps moyen</th></tr></thead>
-  <tbody>${r.map((p,i)=>fromHist||(tr[i]<=4&&p.score>0&&r.slice(0,i).filter(x=>x.score>0).length<4)?`<tr><td>${tr[i]}${tr[i]===tr[i-1]||tr[i]===tr[i+1]?' <span class="small">ex æquo</span>':''}</td><td>${esc(team?(p.members||[]).join(', '):p.name)} <span class="small">· carton ${p.card}</span></td><td class="num">${fmtN(p.score)}</td><td class="num">${p.ok} / ${n}</td><td class="num">${p.ok?fmtS(p.tOk/p.ok):'-'}</td></tr>`:'').join('')}</tbody></table>
+  <table class="full"><thead><tr><th>Rang</th><th>${team?'Équipe':'Élève'}</th><th class="num">Points</th><th class="num">Justes</th>${h.mode==='fixed'?'':'<th class="num">Temps moyen</th>'}</tr></thead>
+  <tbody>${r.map((p,i)=>fromHist||(tr[i]<=4&&p.score>0&&r.slice(0,i).filter(x=>x.score>0).length<4)?`<tr><td>${tr[i]}${tr[i]===tr[i-1]||tr[i]===tr[i+1]?' <span class="small">ex æquo</span>':''}</td><td>${esc(team?(p.members||[]).join(', '):p.name)} <span class="small">· carton ${p.card}</span></td><td class="num">${fmtN(p.score)}</td><td class="num">${p.ok} / ${n}</td>${h.mode==='fixed'?'':`<td class="num">${p.ok?fmtS(p.tOk/p.ok):'-'}</td>`}</tr>`:'').join('')}</tbody></table>
   ${fromHist?'':`<p class="small" style="text-align:center;margin-top:10px">Seuls les 4 premiers sont affichés. Le classement complet est dans l'historique et dans l'export CSV.</p>`}
   <div class="next"><button class="btn" id="f-csv">Exporter en CSV</button>${hasCorr(h)?'<button class="btn" id="f-corr">Corrections détaillées</button>':''}${!fromHist&&sessGames(h.className).length>1?`<button class="btn" id="f-sess">Total de la séance · ${sessGames(h.className).length} quiz</button>`:''}<button class="btn fill" id="f-home">Accueil</button></div>`;
   {const b=$('#f-sess');if(b)b.onclick=()=>sessionView(h.className,true)}
