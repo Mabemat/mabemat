@@ -2143,8 +2143,8 @@ const LCOL={A:'#D36740',B:'#4A5D7A',C:'#8B3C52',D:'#758467'};
 /* verso : vu par l'élève. Impression recto verso « bord long » : le verso est le recto retourné de gauche à droite,
    donc B (à droite au recto) passe à gauche et D (à gauche au recto) passe à droite. */
 function cardBackSVG(n,W,H,m){
-  const r=m*1.15,pad=m*.75,fs=r*1.15;
-  const disc=(l,x,y,rot)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${LCOL[l]}"/><text x="${x}" y="${y}" transform="rotate(${rot} ${x} ${y})" font-family="Fraunces,Georgia,serif" font-style="italic" font-size="${fs}" fill="#fff" text-anchor="middle" dominant-baseline="central">${l}</text>`;
+  const fs=m*.95,r=fs*.5,pad=m*.8;
+  const disc=(l,x,y,rot)=>`<text x="${x}" y="${y}" transform="rotate(${rot} ${x} ${y})" font-family="Fraunces,Georgia,serif" font-style="italic" font-size="${fs}" fill="${LCOL[l]}" text-anchor="middle" dominant-baseline="central">${l}</text>`;
   let g=disc('A',W/2,pad+r,0)+disc('D',W-pad-r,H/2,90)+disc('C',W/2,H-pad-r,180)+disc('B',pad+r,H/2,-90);
   g+=`<text x="${W/2}" y="${H/2-m*.15}" font-family="Fraunces,Georgia,serif" font-weight="300" font-size="${m*2.2}" fill="#2A2A2A" text-anchor="middle" dominant-baseline="central">${n}</text>`;
   g+=`<text x="${W/2}" y="${((H/2+r)+(H-pad-2*r))/2}" font-family="JetBrains Mono,monospace" font-size="${m*.22}" letter-spacing="${m*.03}" fill="#9A9084" text-anchor="middle" dominant-baseline="central">LA LETTRE DE TA RÉPONSE EN HAUT</text>`;
