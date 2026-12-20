@@ -1,0 +1,229 @@
+/* ============================================
+   MABÉMAT - Charte de la refonte : en-tête et bas de page
+   D'après la maquette validée « Fusion » (Claude Design, déc. 2026).
+   Chargé après style.css : ces règles l'emportent sur les anciennes.
+   ============================================ */
+
+/* ── Petite flèche qui glisse au survol ── */
+.mb-arrow { display: inline-flex; width: .9em; height: .9em; overflow: hidden; position: relative; flex: none; }
+.mb-arrow i { position: absolute; inset: 0; font-style: normal; line-height: .9em; transition: transform .35s var(--ease-out); }
+.mb-arrow i + i { transform: translateX(-100%); }
+.mb-pill:hover .mb-arrow i, .mb-mi:hover .mb-arrow i, .mb-mi:focus-visible .mb-arrow i { transform: translateX(100%); }
+.mb-pill:hover .mb-arrow i + i, .mb-mi:hover .mb-arrow i + i, .mb-mi:focus-visible .mb-arrow i + i { transform: translateX(0); }
+
+/* ══════════════════════════════════════════
+   EN-TÊTE
+   ══════════════════════════════════════════ */
+.mb-header {
+  position: relative;
+  z-index: 60;
+  width: 100%;
+  box-sizing: border-box;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 24px;
+  flex-wrap: wrap;
+  font-family: var(--font-sans);
+  color: var(--ink);
+}
+.mb-logo {
+  font-family: var(--font-display);
+  font-size: 30px;
+  line-height: 1;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+.mb-nav {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.mb-nv { position: relative; }
+.mb-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  box-sizing: border-box;
+  padding: 11px 16px;
+  border-radius: var(--r-pill);
+  color: var(--ink);
+  transition: background .2s ease;
+}
+.mb-pill[aria-current="true"] { background: var(--lvl-tint); }
+.mb-nv:hover > .mb-pill,
+.mb-nv:focus-within > .mb-pill { background: var(--paper-2); }
+.mb-pill svg { width: 10px; height: 10px; transition: transform .35s var(--ease-out); }
+.mb-nv:hover > .mb-pill svg,
+.mb-nv:focus-within > .mb-pill svg,
+.mb-nv.is-open > .mb-pill svg { transform: rotate(180deg); }
+.mb-pill-citron { background: var(--citron); padding: 11px 18px; margin-left: 6px; }
+.mb-pill-citron:hover { filter: brightness(1.04); }
+
+/* Menu déroulant prune */
+.mb-menu {
+  position: absolute;
+  left: -8px;
+  top: 100%;
+  padding-top: 10px;
+  z-index: 70;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-6px) scale(.97);
+  transform-origin: top left;
+  transition: opacity .2s ease, transform .35s var(--ease-out), visibility 0s .2s;
+}
+.mb-nv:hover .mb-menu,
+.mb-nv:focus-within .mb-menu,
+.mb-nv.is-open .mb-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition: opacity .25s var(--ease-out), transform .45s var(--ease-bounce);
+}
+.mb-menu-in {
+  width: 280px;
+  background: var(--prune);
+  color: var(--paper);
+  border-radius: 28px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-transform: none;
+  letter-spacing: -.01em;
+  font-family: var(--font-sans);
+  font-weight: 400;
+}
+.mb-menu-head { display: flex; align-items: center; gap: 10px; padding: 10px 14px 12px; }
+.mb-menu-lvl { font-family: var(--font-display); font-size: 34px; line-height: 1; color: var(--clair, var(--lilas)); }
+.mb-menu-sous { font-family: var(--font-mono); font-size: 11.5px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--prune-text); }
+.mb-mi {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 44px;
+  box-sizing: border-box;
+  padding: 13px 14px;
+  border-radius: 16px;
+  font-size: 17px;
+  color: var(--paper);
+  transition: background .2s ease, color .2s ease;
+}
+.mb-mi:hover, .mb-mi:focus-visible { background: var(--citron); color: var(--ink); }
+.mb-mi:focus-visible { outline-color: var(--citron); }
+
+/* Refermé avec Échap : reste fermé tant que le focus ne quitte pas le menu */
+.mb-nv.mb-ferme .mb-menu { opacity: 0; visibility: hidden; transform: translateY(-6px) scale(.97); }
+
+/* Écran étroit */
+@media (max-width: 700px) {
+  .mb-header { padding: 18px 20px; }
+  .mb-logo { font-size: 26px; }
+  .mb-nav { gap: 2px; }
+  .mb-pill { padding: 10px 12px; }
+  .mb-pill-citron { margin-left: 0; }
+  /* Le menu se place sous tout l'en-tête, sur la largeur de l'écran */
+  .mb-nv { position: static; }
+  .mb-menu { left: 20px; right: 20px; top: calc(100% - 14px); transform-origin: top center; }
+  .mb-menu-in { width: auto; }
+}
+
+/* ══════════════════════════════════════════
+   BAS DE PAGE CITRON
+   ══════════════════════════════════════════ */
+footer.mb-footer {
+  width: 100%;
+  margin: 120px 0 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  font-size: inherit;
+  color: var(--citron-ink);
+  font-family: var(--font-sans);
+}
+.mb-footer-in {
+  background: var(--citron);
+  border-radius: var(--r-xl) var(--r-xl) 0 0;
+  padding: 88px 40px 0;
+  overflow: hidden;
+}
+.mb-footer-wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.mb-footer-phrase {
+  margin: 0;
+  max-width: 1000px;
+  font-weight: 300;
+  font-size: clamp(40px, 5.6vw, 80px);
+  line-height: 1;
+  letter-spacing: -.035em;
+}
+.mb-footer-phrase .mb-accent {
+  display: block;
+  margin-top: 12px;
+  font-family: var(--font-display);
+  letter-spacing: 0;
+  line-height: 1.05;
+}
+.mb-footer-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px 24px;
+  flex-wrap: wrap;
+  padding-bottom: 28px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.mb-footer-links { display: flex; gap: 8px 22px; flex-wrap: wrap; }
+.mb-footer-links a { text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 4px; transition: text-decoration-color .2s; }
+.mb-footer-links a:hover, .mb-footer-links a:focus-visible { text-decoration-color: currentColor; }
+.mb-footer .mb-footer-mascotte { display: flex; justify-content: center; margin-bottom: -48px; }
+.mb-footer .mb-footer-mascotte[hidden] { display: none; }
+.mb-footer .mb-footer-mascotte svg { width: 200px; height: auto; overflow: visible; }
+/* Sans mascotte, on garde de l'air sous les liens */
+.mb-footer:not(.has-mascotte) .mb-footer-bar { padding-bottom: 40px; }
+
+@media (max-width: 700px) {
+  footer.mb-footer { margin-top: 72px; }
+  .mb-footer-in { padding: 64px 20px 0; border-radius: 32px 32px 0 0; }
+  .mb-footer .mb-footer-mascotte svg { width: 150px; }
+}
+
+/* Mascotte : léger flottement, coupé si l'élève a demandé moins d'animations */
+@keyframes mb-flotte { from { transform: translateY(0); } to { transform: translateY(-6px); } }
+.mb-footer-mascotte svg { animation: mb-flotte 3.2s ease-in-out infinite alternate; }
+
+@media (prefers-reduced-motion: reduce) {
+  .mb-menu, .mb-arrow i, .mb-pill svg { transition: none !important; }
+  .mb-footer-mascotte svg { animation: none; }
+}
+
+/* ── Mode projection : ni en-tête ni bas de page ── */
+html[data-mp="on"] .mb-header,
+html[data-mp="on"] .mb-footer { display: none !important; }
+
+/* ── Impression ── */
+@media print {
+  .mb-header nav, .mb-footer { display: none !important; }
+}

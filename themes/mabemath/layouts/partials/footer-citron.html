@@ -1,0 +1,48 @@
+{{/* Bas de page citron de la refonte.
+     La phrase dépend de la période de l'année : voir data/periodes.toml.
+     Hugo écrit la phrase du jour de la publication ; le petit script ci-dessous
+     la remplace par celle du jour où l'élève ouvre la page. */}}
+{{- $data := site.Data.periodes -}}
+{{- $auj := now.Format "2006-01-02" -}}
+{{- $p := $data.defaut -}}
+{{- range $data.periodes -}}
+  {{- if and (eq $p $data.defaut) (ge $auj .debut) (le $auj .fin) -}}{{- $p = . -}}{{- end -}}
+{{- end -}}
+<footer class="mb-footer{{ with $p.mascotte }} has-mascotte{{ end }}">
+  <div class="mb-footer-in">
+    <div class="mb-footer-wrap">
+      <p class="mb-footer-phrase"><span class="mb-texte">{{ $p.texte }}</span> <span class="mb-accent">{{ $p.accent }}</span></p>
+      <div class="mb-footer-bar">
+        <span>MaBémat · {{ site.Params.author }} · Collège &amp; Lycée</span>
+        <span class="mb-footer-links">
+          {{- if not site.Params.snt.hidden }}<a href="{{ "snt/" | relURL }}">Python · SNT</a>{{ end }}
+          <a href="{{ "liens/" | relURL }}">Liens</a>
+          <a href="{{ "credits/" | relURL }}">Crédits</a>
+          <a href="{{ "mentions-legales/" | relURL }}">Mentions légales</a>
+        </span>
+      </div>
+      <div class="mb-footer-mascotte" data-mascotte="endormie" aria-hidden="true"{{ if ne $p.mascotte "endormie" }} hidden{{ end }}>
+        <svg viewBox="0 0 140 100"><path d="M70 14c38 0 66 18 64 46s-28 36-64 36S4 88 6 60 32 14 70 14Z" fill="#C8BBFB"/><path d="M44 54q7 6 14 0M82 54q7 6 14 0" stroke="#1B1A18" stroke-width="3.5" fill="none" stroke-linecap="round"/><text x="112" y="24" font-family="DM Mono, monospace" font-size="16" font-weight="600" fill="#46022F">z</text><text x="124" y="12" font-family="DM Mono, monospace" font-size="12" font-weight="600" fill="#46022F">z</text></svg>
+      </div>
+      <div class="mb-footer-mascotte" data-mascotte="bonnet" aria-hidden="true"{{ if ne $p.mascotte "bonnet" }} hidden{{ end }}>
+        <svg viewBox="-6 -40 132 162"><path d="M60 6C90 4 116 24 113 56c-3 31-25 50-55 50C28 106 5 86 8 56 11 26 31 8 60 6Z" fill="#C8BBFB"/><ellipse cx="46" cy="50" rx="5" ry="7.5" fill="#1B1A18"/><ellipse cx="73" cy="50" rx="5" ry="7.5" fill="#1B1A18"/><path d="M52 67q8 8 16 0" stroke="#1B1A18" stroke-width="3.5" fill="none" stroke-linecap="round"/><circle cx="35" cy="65" r="6" fill="#FF70D2" opacity=".45"/><circle cx="85" cy="65" r="6" fill="#FF70D2" opacity=".45"/><path d="M10 78c22 15 78 15 100 0l3 15c-25 17-81 17-106 0Z" fill="#FF7714"/><path d="M80 93l4 26 15-3-4-25Z" fill="#FF7714"/><path d="M83 105l13-3M85 113l13-3" stroke="#FEFDFB" stroke-width="3" stroke-linecap="round"/><path d="M24 88l4-7M44 92l4-7M64 93l4-7" stroke="#FEFDFB" stroke-width="3" stroke-linecap="round"/><g transform="rotate(-4 60 20)"><path d="M9 38C7 6 30-18 60-18S115 6 111 38Z" fill="#FF70D2"/><path d="M30 30C30 8 38-6 46-12M60 30V-17M90 30C90 8 82-6 74-12" stroke="#D9409F" stroke-width="3.5" stroke-linecap="round" fill="none" opacity=".55"/><rect x="3" y="28" width="114" height="18" rx="9" fill="#FEFDFB"/><path d="M14 31v12M25 31v12M36 31v12M47 31v12M58 31v12M69 31v12M80 31v12M91 31v12M102 31v12" stroke="#E0D6EA" stroke-width="2.5" stroke-linecap="round"/><circle cx="60" cy="-22" r="12" fill="#FEFDFB"/><circle cx="56" cy="-25" r="3" fill="#E0D6EA"/><circle cx="64" cy="-19" r="2.5" fill="#E0D6EA"/></g></svg>
+      </div>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  var P = {{ $data.periodes | jsonify | safeJS }};
+  var D = {{ $data.defaut | jsonify | safeJS }};
+  var d = new Date();
+  var auj = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  var p = D;
+  for (var i = 0; i < P.length; i++) { if (auj >= P[i].debut && auj <= P[i].fin) { p = P[i]; break; } }
+  var f = document.querySelector('.mb-footer');
+  if (!f) return;
+  f.querySelector('.mb-texte').textContent = p.texte;
+  f.querySelector('.mb-accent').textContent = p.accent;
+  f.classList.toggle('has-mascotte', !!p.mascotte);
+  f.querySelectorAll('[data-mascotte]').forEach(function (m) { m.hidden = m.getAttribute('data-mascotte') !== p.mascotte; });
+})();
+</script>

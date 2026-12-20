@@ -1,46 +1,72 @@
 /* ============================================
-   MABÉMAT — Design tokens v2
-   Fraunces · Inter · JetBrains Mono
+   MABÉMAT - Design tokens v3 (refonte, maquette « Fusion »)
+   Hanken Grotesk · DM Mono · Tan Nimbus
    ============================================ */
 
 @font-face {
   font-family: 'Tan Nimbus';
   src: url('../fonts/tan-nimbus.otf') format('opentype');
+  font-display: swap;
   font-weight: normal;
   font-style: normal;
 }
 
 :root {
-  /* Typographie */
-  --font-serif: "Fraunces", "Times New Roman", serif;
-  --font-sans:  "Inter", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
-  --font-mono:  "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  /* Typographie
+     - Hanken Grotesk : texte courant et titres (titres en graisse 300)
+     - DM Mono : étiquettes, dates, numéros, boutons (capitales espacées)
+     - Tan Nimbus : logo, noms de niveau, mots mis en valeur dans les très grands titres */
+  --font-sans:    "Hanken Grotesk", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-mono:    "DM Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Tan Nimbus", "Hanken Grotesk", serif;
+  /* Les anciens composants utilisent --font-serif pour leurs titres :
+     ils passent en Hanken Grotesk, comme les titres de la maquette. */
+  --font-serif:   var(--font-sans);
 
-  /* Neutres — papier chaud */
-  --paper:   #FBF8F3;
-  --paper-2: #F4EFE6;
-  --paper-3: #E8E1D3;
-  --ink:     #2A2A2A;
-  --ink-2:   #3A342B;
-  --ink-3:   #6B6356;
-  --ink-4:   #9A9084;
-  --rule:    #D9D2C3;
+  /* Couleurs de base */
+  --paper:   #FEFDFB;   /* fond */
+  --paper-2: #F1EDE6;   /* survol, surfaces douces */
+  --paper-3: #E5DED2;
+  --ink:     #1B1A18;   /* encre */
+  --ink-2:   #3C3A36;
+  --ink-3:   #5C5A55;   /* texte secondaire (contraste AA sur fond crème) */
+  --ink-4:   #8A867E;
+  --rule:    #D9D3C9;
+
+  /* Accents de la charte */
+  --citron:      #EEF773;   /* action principale, bas de page */
+  --citron-ink:  #102B03;   /* texte sur citron */
+  --prune:       #46022F;   /* blocs sombres, menus déroulants */
+  --prune-line:  #6B2A55;   /* filets sur prune */
+  --prune-text:  #FFF0FA;   /* texte secondaire sur prune */
+  --lilas:       #C8BBFB;
+  --lilas-pale:  #EFEAFB;
+  --rose:        #F8B9E4;
+  --ciel:        #BEDFFE;
 
   /* Accent par défaut (accueil = neutre) */
-  --accent:     #1A1713;
-  --accent-2:   #6B6356;
-  --accent-ink: #FBF8F3;
+  --accent:     #1B1A18;
+  --accent-2:   #5C5A55;
+  --accent-ink: #FEFDFB;
 
-  /* Rayons */
-  --r-sm: 6px;
-  --r-md: 12px;
-  --r-lg: 20px;
-  --r-xl: 32px;
+  /* Couleurs de niveau (accueil : neutres) */
+  --lvl-color: #1B1A18;
+  --lvl-tint:  #F1EDE6;
+  --lvl-ink:   #3C3A36;
+  --lvl-clair: #EFEAFB;
 
-  /* Ombres */
-  --shadow-1:    0 1px 2px rgba(26,23,19,.06), 0 2px 6px rgba(26,23,19,.04);
-  --shadow-2:    0 2px 8px rgba(26,23,19,.08), 0 12px 32px rgba(26,23,19,.08);
-  --shadow-lift: 0 6px 18px rgba(26,23,19,.10), 0 24px 60px rgba(26,23,19,.10);
+  /* Rayons : grands blocs, cartes, petites cartes, pilules */
+  --r-xs: 8px;
+  --r-sm: 16px;
+  --r-md: 20px;
+  --r-lg: 32px;
+  --r-xl: 48px;
+  --r-pill: 999px;
+
+  /* Ombres (rares : la charte préfère les aplats) */
+  --shadow-1:    0 1px 2px rgba(27,26,24,.06), 0 2px 6px rgba(27,26,24,.04);
+  --shadow-2:    0 2px 8px rgba(27,26,24,.08), 0 12px 32px rgba(27,26,24,.08);
+  --shadow-lift: 0 6px 18px rgba(27,26,24,.10), 0 24px 60px rgba(27,26,24,.10);
 
   /* Spacing */
   --s-1: 4px;  --s-2: 8px;  --s-3: 12px; --s-4: 16px;
@@ -48,8 +74,9 @@
   --s-9: 96px; --s-10: 128px;
 
   /* Easings */
-  --ease-out:    cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out:    cubic-bezier(0.16, 1, 0.3, 1);
   --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);   /* petits rebonds des survols */
 
   /* ── Aliases de compatibilité (styles QCM / SNT existants) ── */
   --bg:           var(--paper);
@@ -67,11 +94,18 @@
 }
 
 /* ── Couleurs par niveau ── */
-.lvl-6e     { --accent: #D36740; --accent-2: #C5607A; --accent-ink: #FFF; }
-.lvl-3e     { --accent: #8B3C52; --accent-2: #9C7487; --accent-ink: #FFF; }
-.lvl-2nde   { --accent: #4A5D7A; --accent-2: #8A9CC1; --accent-ink: #FFF; }
-.lvl-1re    { --accent: #758467; --accent-2: #B85C5C; --accent-ink: #FFF; }
-.lvl-snt    { --accent: #8A9CC1; --accent-2: #4A5D7A; --accent-ink: #FFF; }
+/* Celles des polycopiés : --lvl-color (titre de niveau), --lvl-tint (fond teinté),
+   --lvl-ink (texte sur la teinte), --lvl-clair (nom du niveau sur fond prune) */
+.lvl-6e     { --accent: #D36740; --accent-2: #C5607A; --accent-ink: #FFF;
+              --lvl-color: #D36740; --lvl-tint: #FBEDE6; --lvl-ink: #7A3418; --lvl-clair: #FCC9AB; }
+.lvl-3e     { --accent: #8B3C52; --accent-2: #9C7487; --accent-ink: #FFF;
+              --lvl-color: #8B3C52; --lvl-tint: #F6E4E9; --lvl-ink: #5E2435; --lvl-clair: #F8B9E4; }
+.lvl-2nde   { --accent: #4A5D7A; --accent-2: #8A9CC1; --accent-ink: #FFF;
+              --lvl-color: #4A5D7A; --lvl-tint: #E7ECF4; --lvl-ink: #2F3D55; --lvl-clair: #BEDFFE; }
+.lvl-1re    { --accent: #758467; --accent-2: #B85C5C; --accent-ink: #FFF;
+              --lvl-color: #758467; --lvl-tint: #ECF0E6; --lvl-ink: #47533C; --lvl-clair: #DCE3D3; }
+.lvl-snt    { --accent: #8A9CC1; --accent-2: #4A5D7A; --accent-ink: #FFF;
+              --lvl-color: #4A5D7A; --lvl-tint: #E7ECF4; --lvl-ink: #2F3D55; --lvl-clair: #BEDFFE; }
 
 /* ── Base ── */
 *, *::before, *::after { box-sizing: border-box; }
@@ -83,7 +117,7 @@ html, body {
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
-  font-feature-settings: "ss01", "cv11";
+  letter-spacing: -0.01em;
 }
 
 a { color: inherit; text-decoration: none; }

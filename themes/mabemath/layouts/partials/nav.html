@@ -1,11 +1,80 @@
-<header class="topbar">
-  <a href="{{ .Site.BaseURL }}" class="brand">
-    <span class="brand-text"><span class="brand-ma">Ma</span><span class="brand-bemat">Bémat</span></span>
-  </a>
-  <nav>
-    {{ range .Site.Menus.main }}
-    {{ $active := or (eq $.Section .Name) (strings.HasPrefix $.RelPermalink (.URL | relURL)) }}
-    <a href="{{ .URL | relURL }}"{{ if $active }} class="active"{{ end }}>{{ .Name }}</a>
-    {{ end }}
+{{/* En-tête de la refonte : logo aux couleurs du niveau + menus déroulants par niveau.
+     Couleurs du logo : variables --logo-ma / --logo-bemat (tokens.css, selon html.lvl-XX).
+     Nombre de chapitres : calculé à partir des dossiers « chapitre-NN-… » de chaque niveau
+     (les variantes -brevet et -lycee d'un même chapitre ne comptent qu'une fois). */}}
+{{- $lecon := site.Params.refonte.lecon -}}
+<header class="mb-header">
+  <a class="mb-logo" href="{{ "" | relURL }}" aria-label="MaBémat, accueil"><span class="brand-ma">Ma</span><span class="brand-bemat">Bémat</span></a>
+  <nav class="mb-nav" aria-label="Niveaux">
+    {{- range $key := slice "6e" "3e" "2nde" "1re" }}
+    {{- $lv := index site.Params.levels $key }}
+    {{- $sec := site.GetPage (printf "/%s" $key) }}
+    {{- $sous := $lv.sous }}
+    {{- if not $sous }}
+      {{- $nums := slice }}
+      {{- with $sec }}
+        {{- range .RegularPages }}
+          {{- with .File }}
+            {{- with findRESubmatch `^chapitre-(\d+)` .ContentBaseName 1 }}
+              {{- $nums = $nums | append (index (index . 0) 1) }}
+            {{- end }}
+          {{- end }}
+        {{- end }}
+      {{- end }}
+      {{- $sous = printf "%d chapitres" (len (uniq $nums)) }}
+    {{- end }}
+    {{- $actif := eq $.Section $key }}
+    <div class="mb-nv" style="--clair: {{ $lv.clair | safeCSS }}">
+      <a class="mb-pill" href="{{ printf "%s/" $key | relURL }}" aria-haspopup="true" aria-expanded="false"{{ if $actif }} aria-current="true"{{ end }}>{{ $key }} <svg aria-hidden="true" viewBox="0 0 12 12"><path d="M2 4.5l4 4 4-4" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></a>
+      <div class="mb-menu">
+        <div class="mb-menu-in">
+          <span class="mb-menu-head"><span class="mb-menu-lvl">{{ $key }}</span><span class="mb-menu-sous">{{ $sous }}</span></span>
+          <a class="mb-mi" href="{{ printf "%s/" $key | relURL }}">Chapitres <span class="mb-arrow" aria-hidden="true"><i>→</i><i>→</i></span></a>
+          <a class="mb-mi" href="{{ printf "%s/automatismes/" $key | relURL }}">Automatismes <span class="mb-arrow" aria-hidden="true"><i>→</i><i>→</i></span></a>
+          {{- if and $lecon $lv.lecon }}
+          <a class="mb-mi" href="{{ "" | relURL }}#lecon">La leçon à apprendre <span class="mb-arrow" aria-hidden="true"><i>→</i><i>→</i></span></a>
+          {{- end }}
+        </div>
+      </div>
+    </div>
+    {{- end }}
+    {{- if $lecon }}
+    <a class="mb-pill mb-pill-citron" href="{{ "" | relURL }}#lecon">La leçon à apprendre <span class="mb-arrow" aria-hidden="true"><i>→</i><i>→</i></span></a>
+    {{- end }}
   </nav>
 </header>
+<script>
+/* Menus de l'en-tête : au toucher (tablette, téléphone), le premier appui ouvre le menu,
+   le second suit le lien. Échap referme. Au clavier, les menus s'ouvrent au focus. */
+(function () {
+  var nvs = document.querySelectorAll('.mb-nv');
+  function fermer(sauf) {
+    nvs.forEach(function (nv) {
+      if (nv !== sauf) { nv.classList.remove('is-open'); nv.firstElementChild.setAttribute('aria-expanded', 'false'); }
+    });
+  }
+  nvs.forEach(function (nv) {
+    var pill = nv.firstElementChild;
+    nv.addEventListener('mouseenter', function () { nv.classList.remove('mb-ferme'); pill.setAttribute('aria-expanded', 'true'); });
+    nv.addEventListener('mouseleave', function () { nv.classList.remove('mb-ferme'); if (!nv.classList.contains('is-open')) pill.setAttribute('aria-expanded', 'false'); });
+    nv.addEventListener('focusin', function () { pill.setAttribute('aria-expanded', 'true'); });
+    nv.addEventListener('focusout', function (e) { if (!nv.contains(e.relatedTarget)) { nv.classList.remove('is-open', 'mb-ferme'); pill.setAttribute('aria-expanded', 'false'); } });
+    pill.addEventListener('touchend', function (e) {
+      if (!nv.classList.contains('is-open')) {
+        e.preventDefault();
+        fermer(nv);
+        nv.classList.add('is-open');
+        pill.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+  document.addEventListener('touchstart', function (e) { if (!e.target.closest('.mb-nv')) fermer(null); }, { passive: true });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      var ouvert = document.activeElement && document.activeElement.closest('.mb-nv');
+      fermer(null);
+      if (ouvert) { ouvert.classList.add('mb-ferme'); ouvert.firstElementChild.focus(); ouvert.firstElementChild.setAttribute('aria-expanded', 'false'); }
+    }
+  });
+})();
+</script>

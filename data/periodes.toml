@@ -1,0 +1,94 @@
+# Phrases du bas de page citron, selon la période de l'année.
+#
+# Le site choisit la phrase dans le navigateur de l'élève, avec la date du jour :
+# pas besoin de republier le site quand la période change.
+# La première période de la liste qui contient la date du jour l'emporte :
+# les périodes précises (vacances, brevet blanc) passent donc avant les longues (hiver).
+#
+#   debut, fin : dates incluses, au format AAAA-MM-JJ
+#   texte      : début de la phrase (Hanken Grotesk, graisse légère)
+#   accent     : fin de la phrase, à la ligne (Tan Nimbus)
+#   mascotte   : "endormie" (vacances), "bonnet" (hiver) ou "" (aucune).
+#                Le fond est citron : seule la mascotte lilas y est visible.
+#
+# Dates : calendrier officiel 2026-2027, zone C.
+# À mettre à jour chaque été pour l'année suivante.
+
+[[periodes]]
+  nom = "Vacances de Noël"
+  debut = "2026-12-19"
+  fin = "2027-01-03"
+  texte = "Joyeuses fêtes, on se retrouve"
+  accent = "le 4 janvier !"
+  mascotte = "endormie"
+
+# Brevet blanc de 3e (janvier 2027) : dates à compléter, puis enlever les # devant les lignes.
+# [[periodes]]
+#   nom = "Brevet blanc"
+#   debut = "2027-01-AA"
+#   fin = "2027-01-BB"
+#   texte = "Semaine du brevet blanc,"
+#   accent = "courage les 3e !"
+#   mascotte = ""
+
+[[periodes]]
+  nom = "Vacances d'hiver"
+  debut = "2027-02-06"
+  fin = "2027-02-21"
+  texte = "Bonnes vacances, on se retrouve"
+  accent = "le 22 février !"
+  mascotte = "endormie"
+
+[[periodes]]
+  nom = "Vacances de printemps"
+  debut = "2027-04-03"
+  fin = "2027-04-18"
+  texte = "Bonnes vacances, on se retrouve"
+  accent = "le 19 avril !"
+  mascotte = "endormie"
+
+[[periodes]]
+  nom = "Vacances d'été"
+  debut = "2027-07-03"
+  fin = "2027-08-31"
+  texte = "Bonnes vacances, on se retrouve"
+  accent = "à la rentrée !"
+  mascotte = "endormie"
+
+[[periodes]]
+  nom = "Vacances de la Toussaint"
+  debut = "2026-10-17"
+  fin = "2026-11-01"
+  texte = "Bonnes vacances, on se retrouve"
+  accent = "le 2 novembre !"
+  mascotte = "endormie"
+
+[[periodes]]
+  nom = "Rentrée"
+  debut = "2026-09-01"
+  fin = "2026-09-30"
+  texte = "Bonne rentrée, une nouvelle année"
+  accent = "commence !"
+  mascotte = ""
+
+[[periodes]]
+  nom = "Hiver"
+  debut = "2026-12-01"
+  fin = "2027-02-28"
+  texte = "Il fait froid dehors,"
+  accent = "on révise au chaud."
+  mascotte = "bonnet"
+
+[[periodes]]
+  nom = "Fin d'année"
+  debut = "2027-06-01"
+  fin = "2027-07-02"
+  texte = "Dernière ligne droite,"
+  accent = "on ne lâche rien !"
+  mascotte = ""
+
+# Le reste de l'année
+[defaut]
+  texte = "Les maths de la classe,"
+  accent = "prêtes à réviser."
+  mascotte = ""
