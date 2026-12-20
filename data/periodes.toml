@@ -9,6 +9,8 @@
 #   texte      : début de la phrase (Hanken Grotesk, graisse légère)
 #   accent     : fin de la phrase, à la ligne (Tan Nimbus)
 #   mascotte   : "endormie" (vacances), "bonnet" (hiver) ou "" (aucune).
+#   niveaux    : facultatif. Si présent, la période ne vaut que sur les pages de ces niveaux
+#                (ex. niveaux = ["3e"]) ; ailleurs, on passe à la période suivante.
 #                Le fond est citron : seule la mascotte lilas y est visible.
 #
 # Dates : calendrier officiel 2026-2027, zone C.
@@ -22,14 +24,16 @@
   accent = "le 4 janvier !"
   mascotte = "endormie"
 
-# Brevet blanc de 3e (janvier 2027) : dates à compléter, puis enlever les # devant les lignes.
-# [[periodes]]
-#   nom = "Brevet blanc"
-#   debut = "2027-01-AA"
-#   fin = "2027-01-BB"
-#   texte = "Semaine du brevet blanc,"
-#   accent = "courage les 3e !"
-#   mascotte = ""
+# Brevet blanc : seulement sur les pages de 3e (les autres niveaux ne sont pas concernés).
+# Dates à confirmer.
+[[periodes]]
+  nom = "Brevet blanc"
+  debut = "2027-02-25"
+  fin = "2027-02-26"
+  niveaux = ["3e"]
+  texte = "Brevet blanc cette semaine,"
+  accent = "courage les 3e !"
+  mascotte = ""
 
 [[periodes]]
   nom = "Vacances d'hiver"

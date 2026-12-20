@@ -6,7 +6,8 @@
 {{- $auj := now.Format "2006-01-02" -}}
 {{- $p := $data.defaut -}}
 {{- range $data.periodes -}}
-  {{- if and (eq $p $data.defaut) (ge $auj .debut) (le $auj .fin) -}}{{- $p = . -}}{{- end -}}
+  {{- $pourMoi := or (not .niveaux) (in .niveaux $.Section) -}}
+  {{- if and (eq $p $data.defaut) $pourMoi (ge $auj .debut) (le $auj .fin) -}}{{- $p = . -}}{{- end -}}
 {{- end -}}
 <footer class="mb-footer{{ with $p.mascotte }} has-mascotte{{ end }}">
   <div class="mb-footer-in">
@@ -36,8 +37,13 @@
   var D = {{ $data.defaut | jsonify | safeJS }};
   var d = new Date();
   var auj = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  var niv = {{ $.Section }};
   var p = D;
-  for (var i = 0; i < P.length; i++) { if (auj >= P[i].debut && auj <= P[i].fin) { p = P[i]; break; } }
+  for (var i = 0; i < P.length; i++) {
+    var q = P[i];
+    if (q.niveaux && q.niveaux.indexOf(niv) < 0) continue;
+    if (auj >= q.debut && auj <= q.fin) { p = q; break; }
+  }
   var f = document.querySelector('.mb-footer');
   if (!f) return;
   f.querySelector('.mb-texte').textContent = p.texte;
