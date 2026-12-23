@@ -110,7 +110,10 @@ Vrai ou faux : $1 - \dfrac{1}{4} = \dfrac{3}{4}$.
 Relier chaque calcul à son résultat.<br>
 <img src="6auto-relier-s30.svg" alt="3,5 + 1,5 ; 9 − 4,2 ; 6,4 + 1,3 à relier à 4,8 ; 7,7 ; 5" style="display:block;margin:0.8rem auto;max-width:100%;--fw:16em">
 ---CORR---
-$3{,}5 + 1{,}5 = {\color{#D36740}\boldsymbol{5}}$ ; $9 - 4{,}2 = {\color{#D36740}\boldsymbol{4{,}8}}$ ; $6{,}4 + 1{,}3 = {\color{#D36740}\boldsymbol{7{,}7}}$
+$3{,}5 + 1{,}5 = {\color{#D36740}\boldsymbol{5}}$<br>
+$9 - 4{,}2 = {\color{#D36740}\boldsymbol{4{,}8}}$<br>
+$6{,}4 + 1{,}3 = {\color{#D36740}\boldsymbol{7{,}7}}$
+<img src="6auto-relier-s30-corr.svg" alt="3,5 + 1,5 relié à 5 ; 9 − 4,2 relié à 4,8 ; 6,4 + 1,3 relié à 7,7" style="display:block;margin:0.8rem auto;max-width:100%;--fw:16em">
 {{< /auto6-exo >}}
 
 {{< auto6-exo num="Question 4" >}}
