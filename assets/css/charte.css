@@ -201,6 +201,12 @@ footer.mb-footer {
 .mb-footer .mb-footer-mascotte { display: flex; justify-content: center; margin-bottom: -48px; }
 .mb-footer .mb-footer-mascotte[hidden] { display: none; }
 .mb-footer .mb-footer-mascotte svg { width: 200px; height: auto; overflow: visible; }
+/* Brevet blanc : la citron sur sa colline prune, posée au bord de la page */
+.mb-footer .mb-footer-courage { margin-bottom: 0; }
+.mb-footer .mb-footer-courage svg { display: block; width: 340px; overflow: hidden; animation: none; }
+.mb-footer-courage svg g { animation: mb-flotte 3.2s ease-in-out infinite alternate; }
+@media (prefers-reduced-motion: reduce) { .mb-footer-courage svg g { animation: none; } }
+@media (max-width: 700px) { .mb-footer .mb-footer-courage svg { width: 250px; } }
 /* Sans mascotte, on garde de l'air sous les liens */
 .mb-footer:not(.has-mascotte) .mb-footer-bar { padding-bottom: 40px; }
 

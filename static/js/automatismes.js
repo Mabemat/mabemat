@@ -26,6 +26,15 @@
       a.querySelector('[data-detail]').textContent = 'Semaine ' + n + (s.encours ? ' · cette semaine' : ' · à la rentrée');
     }
   });
+  /* Semaine de cours dont la page n'est pas encore en ligne : la mascotte lilas bâille */
+  if (fini && s.n <= JSON.parse(bloc.dataset.lundis).length) {
+    var att = bloc.querySelector('[data-attente]');
+    att.hidden = false;
+    bloc.querySelector('.as-repere').hidden = true;
+    att.querySelector('[data-r="qui"]').textContent = s.encours ? 'Cette semaine' : 'À la rentrée';
+    att.querySelector('[data-r="detail"]').textContent = 'La semaine ' + s.n + ' arrive bientôt.';
+    return;
+  }
   var a = liens[Math.min(s.n, liens.length) - 1], carte = bloc.querySelector('.as-repere');
   function ecrire(k, t) { carte.querySelector('[data-r="' + k + '"]').textContent = t; }
   carte.href = a.href;

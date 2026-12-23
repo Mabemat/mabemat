@@ -337,3 +337,36 @@ html[data-mp-contrast="on"] .xo .corr-box .rep { color: var(--rose); }
 html[data-mp="on"] .lecon .environment-title { font-size: 12px; }
 html[data-mp="on"] .xo-carte .xo-voir { font-size: 10px; padding: 6px 10px; min-height: 34px; }
 @media (max-width: 700px) { .mp-ouvrir { display: none; } }   /* on ne projette pas depuis un téléphone */
+
+/* ══ Mascottes, étape 5 (planche 11 de la maquette) ══ */
+.rf-humeur { flex: none; display: flex; }
+.rf-humeur[hidden] { display: none; }
+.rf-m-courage { width: 170px; }
+.rf-prune .rf-m-courage { width: 150px; }
+.rf-prune .rf-mascotte { color: var(--citron); }   /* rayons de la mascotte fière */
+.rf-tete .rf-humeur { padding-bottom: 18px; }
+.rf-tete .rf-m-courage { width: clamp(150px, 14vw, 190px); }
+.rf-loupe { transform-box: fill-box; transform-origin: 30% 30%; animation: rf-cherche 3.6s ease-in-out infinite; }
+@keyframes rf-cherche { 0%, 100% { transform: none; } 30% { transform: translate(-3px, 2px); } 65% { transform: translate(3px, -2px); } }
+.rf-bouche { transform-box: fill-box; transform-origin: center; animation: rf-baille 4.5s ease-in-out infinite; }
+@keyframes rf-baille { 0%, 25%, 100% { transform: scale(.7, .35); } 45%, 75% { transform: none; } }
+
+/* Page introuvable */
+.rf-hero.nf { flex: 1; justify-content: center; padding-block: 56px 96px; }
+.rf:has(.nf) footer.mb-footer { background: transparent; }
+.nf-cas { display: flex; align-items: center; justify-content: space-between; gap: 32px 64px; flex-wrap: wrap; }
+.nf-cas[hidden] { display: none; }
+.nf-texte { flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+.nf h1 { margin: 0; font-weight: 300; font-size: clamp(52px, 8vw, 112px); line-height: 1; letter-spacing: -.035em; }
+.nf h1 .rf-tan { display: block; line-height: 1.15; }
+.nf .rf-sous { max-width: 560px; }
+.nf .rf-mascotte { width: clamp(190px, 26vw, 330px); margin: 0 auto; }
+@media (max-width: 700px) {
+  .rf-hero.nf { padding: 16px 20px 64px; }
+  .nf-cas { flex-direction: column-reverse; align-items: flex-start; }
+  .nf-texte { flex: none; width: 100%; }
+  .nf h1 { font-size: clamp(38px, 12.4vw, 52px); }
+  .rf-tete:has(.rf-humeur) .rf-tete-texte { order: 1; }   /* la mascotte à côté du nom du niveau */
+  .nf .rf-mascotte { margin: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .rf-loupe, .rf-bouche { animation: none; } }

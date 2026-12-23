@@ -10,6 +10,9 @@
       <h1>Les chapitres<span class="rf-sr"> de {{ $s }}</span></h1>
       <p class="rf-sous">{{ $lv.accroche }} · {{ len $chap }} chapitres, dans l'ordre de l'année</p>
     </div>
+    {{- if eq $s "3e" }}
+    <span class="rf-humeur" data-quand="courage" hidden>{{ partial "mascotte.html" "courage" }}</span>
+    {{- end }}
   </div>
   <div class="rf-boutons">
     <a class="rf-pill rf-pill-plein" href="{{ .RelPermalink }}" aria-current="page">Chapitres</a>

@@ -1,0 +1,11 @@
+{{/* Bandeau « pas encore en ligne » : la mascotte lilas bâille à la place du numéro.
+     Entrée : etiquette, detail, bouton, url (dernière séance ou semaine en ligne) */}}
+<div class="as-repere as-attente">
+  {{ partial "mascotte.html" "baille" }}
+  <div class="as-repere-d">
+    <span class="as-repere-qui" data-r="qui">{{ .etiquette }}</span>
+    <span class="as-repere-t">Pas encore en ligne</span>
+    <span class="as-repere-s" data-r="detail">{{ .detail }}</span>
+    <a class="as-repere-b" href="{{ .url }}">{{ .bouton }} {{ partial "fleche.html" . }}</a>
+  </div>
+</div>

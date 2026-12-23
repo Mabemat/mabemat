@@ -11,7 +11,8 @@
   <div class="rf-moyen">
     {{ .Content }}
     <div class="rf-prune">
-      {{ partial "mascotte.html" "sourit" }}
+      <span class="rf-humeur" data-sauf="courage">{{ partial "mascotte.html" "sourit" }}</span>
+      <span class="rf-humeur" data-quand="courage" hidden>{{ partial "mascotte.html" "courage" }}</span>
       {{- if .Params.conseil_theoreme }}
       <p class="rf-prune-texte">Au brevet, on rédige : <span class="rf-tan">nomme le théorème</span> et vérifie ses conditions avant de calculer.</p>
       {{- else }}

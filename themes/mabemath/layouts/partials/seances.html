@@ -90,6 +90,18 @@
   </section>
   <section class="rf-bloc">
     <div class="rf-moyen as-liste">{{ $html | safeHTML }}</div>
+    {{- if and (not $v.protege) (gt $k 0) }}
+    {{/* Affiché par seance.js quand toutes les corrections ont été vues */}}
+    <div class="rf-moyen as-fin" role="status" data-fin hidden>
+      <div class="rf-prune">
+        {{ partial "mascotte.html" "fiere" }}
+        <p class="rf-prune-texte">{{ if eq $v.id "devoir" }}Devoir terminé,{{ else }}Séance terminée,{{ end }} <span class="rf-tan">bien joué&nbsp;!</span></p>
+        {{- with $v.suiv }}{{ if $college }}
+        <a class="rf-pill rf-pill-citron" href="{{ .url }}">{{ .t }} {{ partial "fleche.html" . }}</a>
+        {{- end }}{{ end }}
+      </div>
+    </div>
+    {{- end }}
   </section>
 </div>
 {{- end }}

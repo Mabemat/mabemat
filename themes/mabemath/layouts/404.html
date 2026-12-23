@@ -1,0 +1,45 @@
+{{ define "main" }}
+{{/* Page introuvable (GitHub Pages affiche 404.html pour toute adresse inconnue).
+     - adresse quelconque : la mascotte citron mène l'enquête ;
+     - adresse d'une semaine d'automatismes (…/6e/automatismes/semaine-40/) : la lilas bâille, pas encore en ligne. */}}
+<section class="rf-hero nf">
+  <div class="nf-cas" data-nf="introuvable">
+    <div class="nf-texte">
+      <p class="rf-fil">Erreur 404</p>
+      <h1>Page <span class="rf-tan">introuvable</span></h1>
+      <p class="rf-sous">Cette page a changé d'adresse, ou elle n'existe pas. Repars de ta classe :</p>
+      <div class="rf-boutons">
+        {{- range slice "6e" "3e" "2nde" "1re" }}
+        <a class="rf-pill" href="{{ printf "%s/" . | relURL }}">{{ . }} {{ partial "fleche.html" . }}</a>
+        {{- end }}
+        <a class="rf-pill rf-pill-plein" href="{{ "" | relURL }}">Accueil</a>
+      </div>
+    </div>
+    {{ partial "mascotte.html" "detective" }}
+  </div>
+  <div class="nf-cas" data-nf="attente" hidden>
+    <div class="nf-texte">
+      <p class="rf-fil">Automatismes <span data-nf-niveau></span></p>
+      <h1>Pas encore <span class="rf-tan">en ligne</span></h1>
+      <p class="rf-sous">Ces séances ne sont pas encore prêtes. Reviens un peu plus tard !</p>
+      <div class="rf-boutons">
+        <a class="rf-pill rf-pill-plein" data-nf-retour href="{{ "" | relURL }}">Les séances en ligne</a>
+        <a class="rf-pill" href="{{ "" | relURL }}">Accueil {{ partial "fleche.html" . }}</a>
+      </div>
+    </div>
+    {{ partial "mascotte.html" "baille" }}
+  </div>
+</section>
+<script>
+(function () {
+  var m = /\/(6e|3e|2nde|1re)\/automatismes\/semaine-\d+\/?(index\.html)?$/.exec(location.pathname);
+  if (!m) return;
+  document.documentElement.classList.add('lvl-' + m[1]);
+  document.querySelector('[data-nf="introuvable"]').hidden = true;
+  document.querySelector('[data-nf="attente"]').hidden = false;
+  document.querySelector('[data-nf-niveau]').textContent = '· ' + m[1];
+  document.querySelector('[data-nf-retour]').href = {{ "" | relURL }} + m[1] + '/automatismes/';
+  document.title = document.title.replace('Page introuvable', 'Pas encore en ligne');
+})();
+</script>
+{{ end }}

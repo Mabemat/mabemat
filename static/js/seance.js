@@ -98,11 +98,14 @@
     b.textContent = oui ? 'Cacher la correction' : 'Voir la correction';
   }
   vues.forEach(function (v) {
-    var boutons = tous('[data-voir]', v), tout = v.querySelector('[data-tout]');
+    var boutons = tous('[data-voir]', v), tout = v.querySelector('[data-tout]'), fin = v.querySelector('[data-fin]'), vus = [];
     function maj() {
       var o = boutons.length > 0 && boutons.every(ouvert);
       tout.textContent = o ? 'Cacher toutes les corrections' : 'Afficher toutes les corrections';
       tout.setAttribute('aria-pressed', o);
+      /* Toutes les corrections vues au moins une fois : la mascotte est fière */
+      boutons.forEach(function (b) { if (ouvert(b) && vus.indexOf(b) < 0) vus.push(b); });
+      if (fin && fin.hidden && vus.length === boutons.length) fin.hidden = false;
     }
     if (!boutons.length) tout.hidden = true;
     boutons.forEach(function (b) {
@@ -267,6 +270,13 @@
     barre.firstChild.textContent = 'Partie ' + (i + 1) + ' sur ' + n;
     el('[data-a="avant"]').disabled = i === 0; el('[data-a="apres"]').disabled = i >= n - 1;
     el('[data-a="corr"]').textContent = !corr ? 'Afficher la correction' : i < n - 1 ? 'Suite de la correction' : 'Cacher la correction';
+    rangerMascotte();
+  }
+  /* Mascotte rangée dans la barre du bas : au milieu de l'espace entre « correction » et « Suivante » */
+  function rangerMascotte() {
+    var g = el('[data-a="corr"]').getBoundingClientRect().right, d = el('[data-a="suiv"]').getBoundingClientRect().left, m = el('.pj-masc');
+    m.style.setProperty('--masc-x', Math.round((g + d) / 2) + 'px');
+    m.classList.toggle('etroit', d - g < 220);
   }
   function ajuster() {
     var garde = pg;
@@ -302,6 +312,7 @@
       var b = z.getBoundingClientRect(); return b.width && b.right > m.left && b.left < m.right && b.bottom > m.top;
     });
     pj.classList.toggle('plein', gene || scene.scrollHeight > scene.clientHeight + 2);
+    rangerMascotte();
   }
   function rendre(nouvelle) {
     var x = qs[q], fin = q === qs.length - 1;

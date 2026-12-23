@@ -1,8 +1,23 @@
-{{/* La mascotte citron. Humeurs : « sourit », « fete » */}}
+{{/* Les deux mascottes et leurs humeurs (maquette, planche 11). Couleurs fixes, quel que soit le niveau.
+     Citron, la curieuse : « sourit », « fete » (rayons citron, pour un fond prune), « fiere », « courage », « detective »
+     Lilas, la calme     : « baille »
+     Autres humeurs : étonnée, ravie et fière en projection (static/js/seance.js) ;
+     endormie, en bonnet et Courage ! en bas de page (footer-citron.html).
+     Jamais au milieu des leçons, ni dans la grille des séances, ni à côté d'une correction avec code. */}}
+{{- if eq . "courage" -}}
+<svg class="rf-mascotte rf-m-courage" aria-hidden="true" viewBox="0 -40 186 152"><path d="M126 40V-14" stroke="#1B1A18" stroke-width="4" stroke-linecap="round"/><rect x="76" y="-34" width="104" height="40" rx="10" fill="#EEF773" stroke="#1B1A18" stroke-width="3"/><text x="128" y="-8" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-size="17" font-weight="700" fill="#1B1A18">Courage !</text><path d="M60 6C90 4 116 24 113 56c-3 31-25 50-55 50C28 106 5 86 8 56 11 26 31 8 60 6Z" fill="#EEF773"/><path d="M104 66c12-2 20-14 21-34" stroke="#EEF773" stroke-width="13" stroke-linecap="round" fill="none"/><path d="M40 50q6-7 12 0M67 50q6-7 12 0" stroke="#1B1A18" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M50 64q10 12 20 0Z" fill="#1B1A18"/><circle cx="35" cy="65" r="6" fill="#FF70D2" opacity=".45"/><circle cx="85" cy="65" r="6" fill="#FF70D2" opacity=".45"/></svg>
+{{- else if eq . "detective" -}}
+<svg class="rf-mascotte rf-m-detective" aria-hidden="true" viewBox="0 -16 128 128"><path d="M60 6C90 4 116 24 113 56c-3 31-25 50-55 50C28 106 5 86 8 56 11 26 31 8 60 6Z" fill="#EEF773"/><path d="M39 51q7-5 13 0" stroke="#1B1A18" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M48 72q5-3 10 0" stroke="#1B1A18" stroke-width="3.5" fill="none" stroke-linecap="round"/><circle cx="35" cy="65" r="6" fill="#FF70D2" opacity=".45"/><circle cx="85" cy="65" r="6" fill="#FF70D2" opacity=".45"/><g class="rf-loupe"><path d="M95 68l22 24" stroke="#46022F" stroke-width="9" stroke-linecap="round"/><circle cx="76" cy="50" r="19" fill="#FEFDFB" stroke="#46022F" stroke-width="5"/><ellipse cx="77" cy="51" rx="8" ry="11" fill="#1B1A18"/><circle cx="80" cy="46" r="3" fill="#FEFDFB"/><path d="M64 40a14 14 0 0 1 8-6" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" fill="none"/></g><text x="18" y="4" font-family="Hanken Grotesk, sans-serif" font-size="30" font-weight="600" fill="#46022F" transform="rotate(-12 18 4)">?</text></svg>
+{{- else if eq . "baille" -}}
+<svg class="rf-mascotte rf-m-baille" aria-hidden="true" viewBox="-20 -24 170 140"><path d="M60 6C90 4 116 24 113 56c-3 31-25 50-55 50C28 106 5 86 8 56 11 26 31 8 60 6Z" fill="#C8BBFB"/><path d="M40 50h12M67 50h12" stroke="#1B1A18" stroke-width="3.5" stroke-linecap="round"/><ellipse cx="46" cy="54" rx="5" ry="3" fill="#1B1A18"/><ellipse cx="73" cy="54" rx="5" ry="3" fill="#1B1A18"/><ellipse class="rf-bouche" cx="60" cy="74" rx="9" ry="12" fill="#1B1A18"/><circle cx="35" cy="65" r="6" fill="#FF70D2" opacity=".45"/><circle cx="85" cy="65" r="6" fill="#FF70D2" opacity=".45"/></svg>
+{{- else -}}
 <svg class="rf-mascotte" aria-hidden="true" viewBox="-20 -24 170 140"><path d="M60 6C90 4 116 24 113 56c-3 31-25 50-55 50C28 106 5 86 8 56 11 26 31 8 60 6Z" fill="#EEF773"/>
 {{- if eq . "fete" -}}
 <path d="M40 52q6-7 12 0M67 52q6-7 12 0" stroke="#1B1A18" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M48 64q12 18 24 0Z" fill="#1B1A18"/><path d="M54 72q6 4 12 0" fill="#FF8FA3"/><path d="M14 18l-8-8M60 -4v-10M106 18l8-8" stroke="#EEF773" stroke-width="3.5" stroke-linecap="round"/>
+{{- else if eq . "fiere" -}}
+<path d="M40 52q6-7 12 0M67 52q6-7 12 0" stroke="#1B1A18" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M52 67q8 8 16 0" stroke="#1B1A18" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M14 18l-8-8M60 -4v-10M106 18l8-8" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
 {{- else -}}
 <ellipse cx="46" cy="50" rx="5" ry="7.5" fill="#1B1A18"/><ellipse cx="73" cy="50" rx="5" ry="7.5" fill="#1B1A18"/><path d="M52 67q8 8 16 0" stroke="#1B1A18" stroke-width="3.5" fill="none" stroke-linecap="round"/>
 {{- end -}}
 <circle cx="35" cy="65" r="6" fill="#FF70D2" opacity=".45"/><circle cx="85" cy="65" r="6" fill="#FF70D2" opacity=".45"/></svg>
+{{- end -}}

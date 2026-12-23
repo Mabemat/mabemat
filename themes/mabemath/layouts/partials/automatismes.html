@@ -13,6 +13,9 @@
       <h1>Les automatismes<span class="rf-sr"> de {{ $s }}</span></h1>
       <p class="rf-sous">{{ $lv.intro_auto }}</p>
     </div>
+    {{- if eq $s "3e" }}
+    <span class="rf-humeur" data-quand="courage" hidden>{{ partial "mascotte.html" "courage" }}</span>
+    {{- end }}
   </div>
   <div class="rf-boutons">
     <a class="rf-pill" href="{{ printf "%s/" $s | relURL }}">Chapitres {{ partial "fleche.html" . }}</a>
@@ -32,7 +35,12 @@
     {{- $reperes := index $data.college $s }}
     {{- $mini := 999 }}{{ range $reperes }}{{ $mini = math.Min $mini .prochaine }}{{ end }}
     <div class="as-reperes">
-      {{- range $r := $reperes }}{{ range where $toutes "n" $r.prochaine }}
+      {{- $der := index $toutes (sub (len $toutes) 1) }}
+      {{- range $r := $reperes }}
+      {{- if gt $r.prochaine $der.n }}
+      {{ partial "auto-attente.html" (dict "etiquette" $r.classe "detail" (printf "La séance %d arrive bientôt." $r.prochaine) "url" $der.url "bouton" (printf "Revoir la séance %d" $der.n)) }}
+      {{- end }}
+      {{- range where $toutes "n" $r.prochaine }}
       {{ partial "auto-repere.html" (dict "url" .url "unite" "Séance" "num" .n "etiquette" $r.classe "titre" "Prochaine séance" "detail" (.sous | default (printf "%d questions · sans calculatrice" .nb)) "bouton" "Reprendre ici") }}
       {{- end }}{{ end }}
     </div>
@@ -55,6 +63,8 @@
     {{- $premiere := index $sem 0 }}
     <div class="as-reperes" data-semaine-repere data-lundis="{{ $data.lycee.lundis | jsonify }}">
       {{ partial "auto-repere.html" (dict "url" $premiere.RelPermalink "unite" "Semaine" "num" 1 "etiquette" "Cette semaine" "titre" (partial "auto-theme.html" $premiere) "detail" (cond (eq $s "2nde") "La séance et le devoir à faire à la maison" "Questions ouvertes · la séance et le devoir") "bouton" "Commencer") }}
+      {{- $der := index $sem (sub (len $sem) 1) }}
+      <div data-attente hidden>{{ partial "auto-attente.html" (dict "etiquette" "Cette semaine" "detail" "La semaine arrive bientôt." "url" $der.RelPermalink "bouton" (printf "Revoir la semaine %d" $der.Params.auto_number)) }}</div>
     </div>
     <div class="as-titre">
       <h2>Toutes les semaines</h2>

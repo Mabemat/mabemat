@@ -205,13 +205,17 @@
 .pj-masc .flotte { animation: rf-flotte 4s ease-in-out infinite; }
 .pj-fin { background: var(--prune); color: var(--citron); border-radius: 20px 20px 4px 20px; padding: 12px 18px; font-size: 15px; text-align: right; line-height: 1.35; }
 .pj.sombre .pj-masc rect[fill="#46022F"] { fill: var(--lilas); }
-.pj.plein .pj-masc { display: none; }   /* la question occupe tout l'écran : la mascotte s'efface */
+/* La question occupe tout l'écran : la mascotte se range en petit dans la barre du bas, avant « Suivante » (place calculée par seance.js) */
+.pj.plein .pj-masc { left: var(--masc-x, 75%); right: auto; bottom: 26px; height: 52px; transform: translateX(-50%); flex-direction: row; align-items: center; gap: 8px; }
+.pj.plein .pj-masc svg { width: 72px; }
+.pj.plein .pj-fin { font-size: 12px; padding: 7px 11px; border-radius: 14px 14px 4px 14px; text-align: right; }
+.pj.plein .pj-masc.etroit .pj-fin { display: none; }
 
 @media (max-width: 1100px) {
-  .pj-masc { display: none; }
   .pj-scene { font-size: calc(max(22px, min(4.4vw, 6vh)) * var(--auto, 1) * var(--taille, 1)); }
 }
 @media (max-width: 700px) {
+  .pj .pj-masc { display: none; }
   .rf-large.as-large { gap: 32px; padding: 0 8px; }
   .as-repere { padding: 24px; border-radius: 30px; gap: 12px 20px; }
   .as-repere-n { font-size: 84px; } .as-repere-g { min-width: 90px; } .as-repere-d { flex-basis: 170px; }
@@ -244,3 +248,19 @@
    (sur téléphone, les très longues peuvent encore se couper) */
 .pj .katex { white-space: nowrap; }
 @media (min-width: 701px) { .as-q .katex { white-space: nowrap; } }
+
+/* ══ Mascottes, étape 5 ══ */
+/* Séance pas encore en ligne : la lilas bâille à la place du numéro */
+.as-repere[hidden], [data-attente][hidden], .as-fin[hidden] { display: none; }
+.as-attente { color: var(--paper); }
+.as-attente:hover { transform: none; }
+.as-attente .rf-mascotte { width: 140px; }
+.rf-page .as-attente a.as-repere-b { color: var(--ink); }
+.as-attente .as-repere-b:hover .mb-arrow i { transform: translateX(100%); }
+.as-attente .as-repere-b:hover .mb-arrow i + i { transform: translateX(0); }
+.as-attente:hover .as-repere-b:not(:hover) .mb-arrow i { transform: none; }
+.as-attente:hover .as-repere-b:not(:hover) .mb-arrow i + i { transform: translateX(-100%); }
+/* Fin de séance : la citron est fière */
+.as-fin .rf-prune { animation: rf-pop .45s var(--ease-bounce); }
+@media (prefers-reduced-motion: reduce) { .as-fin .rf-prune { animation: none; } }
+@media (max-width: 700px) { .as-attente .rf-mascotte { width: 104px; } }
