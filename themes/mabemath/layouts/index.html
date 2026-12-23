@@ -1,102 +1,158 @@
 {{ define "main" }}
+{{/* Accueil de la refonte, d'après la planche « Fusion » de la maquette.
+     Styles : assets/css/accueil.css. Script : static/js/accueil.js.
+     Contenu de « La leçon à apprendre » : data/lecon.json (outils/lecon/extraire.py). */}}
+{{- $niveaux := slice "6e" "3e" "2nde" "1re" -}}
 
 {{/* ── Hero ── */}}
-<section class="hero-home">
-  <div class="hero-home-inner">
-    <div class="eyebrow fade-up">{{ .Site.Params.author }} · Collège &amp; Lycée · {{ now.Year }}</div>
-    <h1>
-      <span class="fade-up d1">Les <em style="color:#EEC7B2;">maths</em>,</span><br>
-      <span class="w2 fade-up d2">à ton rythme.</span>
-    </h1>
-
-    <p class="hero-home-sub fade-up d3">
-      Toutes mes leçons, polycopiés, QCM et pixel&#8209;arts - rangés par niveau, prêts à être révisés.
-    </p>
+<section class="ac-hero">
+  <p class="ac-eyebrow">{{ site.Params.author }} · Collège &amp; Lycée · {{ site.Params.annee | default "2026-2027" }}</p>
+  <h1 class="ac-titre">Les maths de la classe, rangées par niveau et <span class="ac-accent">prêtes à réviser.</span></h1>
+  <div class="ac-blobs" aria-hidden="true">
+    <div class="ac-blob" style="--w:170px;--fond:#F8B9E4;--r:44% 56% 48% 52%/52% 44% 56% 48%;color:#B4502B">6e</div>
+    <div class="ac-blob" style="--w:210px;--fond:#C8BBFB;--r:58% 42% 40% 60%/55% 60% 40% 45%;color:#8B3C52">3e</div>
+    <div class="ac-blob ac-blob-mascotte" style="--w:150px;--fond:#EEF773;--r:50% 50% 46% 54%/56% 48% 52% 44%">
+      <svg class="ac-mascotte" viewBox="0 0 120 112"><path d="M60 6C90 4 116 24 113 56c-3 31-25 50-55 50C28 106 5 86 8 56 11 26 31 8 60 6Z" fill="#C8BBFB"/><g class="ac-yeux"><ellipse cx="46" cy="50" rx="5" ry="7.5" fill="#1B1A18"/><ellipse cx="73" cy="50" rx="5" ry="7.5" fill="#1B1A18"/></g><path d="M52 67q8 8 16 0" stroke="#1B1A18" stroke-width="3.5" fill="none" stroke-linecap="round"/><circle cx="35" cy="65" r="6" fill="#FF70D2" opacity=".5"/><circle cx="85" cy="65" r="6" fill="#FF70D2" opacity=".5"/></svg>
+    </div>
+    <div class="ac-blob" style="--w:230px;--fond:#BEDFFE;--r:40% 60% 62% 38%/50% 42% 58% 50%;color:#4A5D7A">2nde</div>
+    <div class="ac-blob" style="--w:170px;--fond:#DCE3D3;--r:56% 44% 52% 48%/44% 56% 44% 56%;color:#758467">1re</div>
   </div>
 </section>
 
-{{/* ── Ticker ── */}}
-<div class="ticker">
-  <div class="ticker-track">
-    <span>{{ (index .Site.Params.levels "6e").name }} · {{ (index .Site.Params.levels "6e").description }}</span>
-    <span>{{ (index .Site.Params.levels "3e").name }} · {{ (index .Site.Params.levels "3e").description }}</span>
-    <span>{{ (index .Site.Params.levels "2nde").name }} · {{ (index .Site.Params.levels "2nde").description }}</span>
-    <span>{{ (index .Site.Params.levels "1re").name }} · {{ (index .Site.Params.levels "1re").description }}</span>
-    <span>{{ (index .Site.Params.levels "6e").name }} · {{ (index .Site.Params.levels "6e").description }}</span>
-    <span>{{ (index .Site.Params.levels "3e").name }} · {{ (index .Site.Params.levels "3e").description }}</span>
-    <span>{{ (index .Site.Params.levels "2nde").name }} · {{ (index .Site.Params.levels "2nde").description }}</span>
-    <span>{{ (index .Site.Params.levels "1re").name }} · {{ (index .Site.Params.levels "1re").description }}</span>
+{{/* ── Choisis ta classe ── */}}
+<div class="ac-fond-creme">
+<section id="classes" class="ac-classes">
+  <div class="ac-wrap">
+    <div class="ac-tete">
+      <h2 class="ac-h2">Choisis ta classe</h2>
+      <p class="ac-note">{{ len $niveaux }} niveaux · 1 couleur chacun, celle du poly</p>
+    </div>
+    <div class="ac-bandes">
+    {{- range $key := $niveaux }}
+      {{- $lv := index site.Params.levels $key }}
+      {{- $nb := partial "nb-chapitres.html" $key }}
+      <div class="ac-bande" style="--bande:{{ $lv.bande | safeCSS }};--couleur:{{ $lv.color | safeCSS }};--encre:{{ $lv.ink | safeCSS }}">
+        <a class="ac-bande-lien" href="{{ printf "%s/" $key | relURL }}" aria-label="Entrer en {{ $key }} : {{ $lv.accroche }}"></a>
+        <span class="ac-bande-label" aria-hidden="true">{{ $key }}</span>
+        <span class="ac-bande-texte">
+          <span class="ac-bande-accroche">{{ $lv.accroche }}</span>
+          <span class="ac-bande-meta">{{ $nb }} chapitres · {{ $lv.meta }}</span>
+        </span>
+        <span class="ac-bande-boutons">
+          <a class="ac-puce" href="{{ printf "%s/" $key | relURL }}">Chapitres</a>
+          <a class="ac-puce" href="{{ printf "%s/automatismes/" $key | relURL }}">Automatismes</a>
+          <span class="ac-puce ac-puce-entrer" aria-hidden="true">Entrer <span class="mb-arrow"><i>→</i><i>→</i></span></span>
+        </span>
+      </div>
+    {{- end }}
+    </div>
   </div>
+</section>
 </div>
 
-{{/* ── Grille des niveaux ── */}}
-<section class="levels-section">
-  <div class="levels-head">
-    <h2>Choisis ton <em>niveau</em>.</h2>
+{{/* ── La leçon à apprendre ── */}}
+{{- with site.Data.lecon }}
+{{- $data := . }}
+{{- $onglets := slice }}
+{{- range $key := $niveaux }}{{ if index $data.niveaux $key }}{{ $onglets = $onglets | append $key }}{{ end }}{{ end }}
+<div class="ac-fond-lilas">
+<section id="lecon" class="ac-lecon">
+  <div class="ac-wrap ac-lecon-wrap">
+
+    <div class="ac-lecon-tete">
+      <div class="ac-lecon-intro">
+        <svg aria-hidden="true" viewBox="0 0 80 80" class="ac-lecon-blob"><path fill="#C8BBFB" d="M36 1c9.7 2.5 10 17 17.2 24.2C60.8 32.7 75 32.6 78.4 43.1c3.7 12-.7 28.2-8.8 35.2-9.8 6.9-20-14.7-33.7-12.1C25.4 68.3 11.5 86 2.7 78c-8.7-7.9 6.3-21 7-34.9.5-11.8-8.2-19.9-2.5-30.1C13.3 2 25.5-1.9 36 1Z"/></svg>
+        <h2 class="ac-h2">La leçon à apprendre</h2>
+        <p class="ac-lecon-sous">Pour l'interro de la semaine : les définitions et propriétés marquées d'un cœur sur le poly, à réciter mot pour mot.</p>
+      </div>
+      <div class="ac-onglets" role="tablist" aria-label="Niveau">
+        {{- range $i, $key := $onglets }}
+        <button type="button" role="tab" class="ac-onglet" id="lc-tab-{{ $key }}" aria-controls="lc-{{ $key }}" aria-selected="{{ if eq $i 0 }}true{{ else }}false{{ end }}"{{ if ne $i 0 }} tabindex="-1"{{ end }} data-niveau="{{ $key }}">{{ $key }}</button>
+        {{- end }}
+      </div>
+    </div>
+
+    {{- range $i, $key := $onglets }}
+    {{- $n := index $data.niveaux $key }}
+    {{- $lv := index site.Params.levels $key }}
+    {{- $nb := len $n.items }}
+    <div class="lc-panneau" id="lc-{{ $key }}" role="tabpanel" aria-labelledby="lc-tab-{{ $key }}" data-niveau="{{ $key }}" data-cle="{{ $key }}-{{ $n.numero }}" data-mode="liste"{{ if ne $i 0 }} hidden{{ end }}
+         style="--carte-fond:{{ $lv.carte_fond | safeCSS }};--carte-encre:{{ $lv.carte_encre | safeCSS }};--carte-accent:{{ $lv.carte_accent | safeCSS }}">
+
+      <article class="lc-article">
+        <div class="lc-tuile">
+          <span class="lc-feuille lc-f1" aria-hidden="true"></span><span class="lc-feuille lc-f2" aria-hidden="true"></span>
+          <span class="lc-tuile-in">
+            <span class="lc-tuile-label" aria-hidden="true">{{ $key }}</span>
+            <span class="lc-tuile-num">
+              <span class="lc-mono">Interro de leçon</span>
+              <span class="lc-tuile-n">n° {{ $n.numero }}</span>
+            </span>
+            <span class="lc-masc" aria-hidden="true">
+              <svg class="lc-m lc-m-rien" viewBox="-20 -24 170 140"><path d="M60 6C90 4 116 24 113 56c-3 31-25 50-55 50C28 106 5 86 8 56 11 26 31 8 60 6Z" fill="#EEF773"/><ellipse cx="46" cy="50" rx="5" ry="7.5" fill="#1B1A18"/><ellipse cx="73" cy="50" rx="5" ry="7.5" fill="#1B1A18"/><path d="M53 70h14" stroke="#1B1A18" stroke-width="3.5" stroke-linecap="round"/><circle cx="35" cy="65" r="6" fill="#FF70D2" opacity=".45"/><circle cx="85" cy="65" r="6" fill="#FF70D2" opacity=".45"/></svg>
+              <svg class="lc-m lc-m-encours" viewBox="-20 -24 170 140"><path d="M60 6C90 4 116 24 113 56c-3 31-25 50-55 50C28 106 5 86 8 56 11 26 31 8 60 6Z" fill="#EEF773"/><path d="M40 52q6-7 12 0M67 52q6-7 12 0" stroke="#1B1A18" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M52 67q8 8 16 0" stroke="#1B1A18" stroke-width="3.5" fill="none" stroke-linecap="round"/><circle cx="35" cy="65" r="6" fill="#FF70D2" opacity=".45"/><circle cx="85" cy="65" r="6" fill="#FF70D2" opacity=".45"/></svg>
+              <span class="lc-m lc-m-tout"><span class="lc-bulle">Tout est su !</span><svg viewBox="-20 -24 170 140"><path d="M60 6C90 4 116 24 113 56c-3 31-25 50-55 50C28 106 5 86 8 56 11 26 31 8 60 6Z" fill="#EEF773"/><path d="M40 52q6-7 12 0M67 52q6-7 12 0" stroke="#1B1A18" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M48 64q12 18 24 0Z" fill="#1B1A18"/><path d="M54 72q6 4 12 0" fill="#FF8FA3"/><circle cx="35" cy="65" r="6" fill="#FF70D2" opacity=".45"/><circle cx="85" cy="65" r="6" fill="#FF70D2" opacity=".45"/><rect x="-6" y="10" width="8" height="4" rx="2" fill="#FF70D2" transform="rotate(-30 -2 12)"/><rect x="120" y="14" width="8" height="4" rx="2" fill="#395AFA" transform="rotate(25 124 16)"/><rect x="10" y="-10" width="7" height="4" rx="2" fill="#FF7714"/><rect x="98" y="-12" width="7" height="4" rx="2" fill="#46022F" transform="rotate(40 101 -10)"/><circle cx="128" cy="44" r="3" fill="#FF70D2"/><circle cx="-8" cy="46" r="3" fill="#395AFA"/></svg></span>
+            </span>
+            <span class="lc-compteur" aria-live="polite"><span class="lc-compteur-n"><span class="lc-nb-sues">0</span>/{{ $nb }}</span><span class="lc-mono">sues</span></span>
+          </span>
+        </div>
+        <div class="lc-infos">
+          <p class="lc-semaine">{{ $n.semaine }}</p>
+          <h3 class="lc-chapitre">{{ $n.chapitre }}</h3>
+          <p class="lc-combien">{{ $nb }} {{ if eq $nb 1 }}chose{{ else }}choses{{ end }} à savoir par cœur</p>
+          <p class="lc-consigne">Relis la liste, coche ce que tu sais, puis teste-toi : la carte cache l'énoncé, à toi de le réciter avant de la retourner.</p>
+          <div class="lc-modes">
+            <button type="button" class="lc-mode" data-mode="liste" aria-pressed="true">La liste</button>
+            <button type="button" class="lc-mode" data-mode="test" aria-pressed="false">Me tester <span class="mb-arrow" aria-hidden="true"><i>→</i><i>→</i></span></button>
+          </div>
+        </div>
+      </article>
+
+      <div class="lc-liste">
+        {{- range $k, $it := $n.items }}
+        <div class="lc-ligne">
+          <input type="checkbox" class="lc-case" id="lc-{{ $key }}-{{ $k }}" data-i="{{ $k }}">
+          <label class="lc-ligne-tete" for="lc-{{ $key }}-{{ $k }}">
+            {{- $classe := "lc-type-autre" }}{{ if hasPrefix $it.type "Défin" }}{{ $classe = "lc-type-def" }}{{ else if or (hasPrefix $it.type "Propri") (hasPrefix $it.type "Théor") }}{{ $classe = "lc-type-prop" }}{{ end }}
+            <span class="lc-pastille {{ $classe }}">{{ $it.type }}</span>
+            <span class="lc-ligne-titre">{{ $it.titre }}</span>
+          </label>
+          <div class="lc-enonce">{{ $it.html | safeHTML }}</div>
+        </div>
+        {{- end }}
+      </div>
+
+      <div class="lc-cartes" hidden>
+        {{- range $k, $it := $n.items }}
+        <div class="lc-carte" data-i="{{ $k }}">
+          <span class="lc-carte-haut">
+            <span class="lc-pastille lc-pastille-blanche">{{ $it.type }}</span>
+            <span class="lc-sue lc-mono">✓ Sue</span>
+          </span>
+          <div class="lc-recto">
+            <span class="lc-carte-titre">{{ $it.titre }}</span>
+            <button type="button" class="lc-btn lc-btn-ligne lc-retourner">Retourner la carte</button>
+          </div>
+          <div class="lc-verso" hidden>
+            <span class="lc-carte-titre-petit">{{ $it.titre }}</span>
+            <div class="lc-enonce">{{ $it.html | safeHTML }}</div>
+            <span class="lc-carte-boutons">
+              <button type="button" class="lc-btn lc-btn-plein lc-basculer">Je la sais</button>
+              <button type="button" class="lc-btn lc-btn-ligne lc-cacher">Cacher</button>
+            </span>
+          </div>
+        </div>
+        {{- end }}
+      </div>
+
+    </div>
+    {{- end }}
+
+    <p class="lc-pied">Pas d'interro de leçon en 1re · les cases cochées restent sur cet appareil</p>
   </div>
-
-  <div class="level-index">
-  {{ $levels := slice "6e" "3e" "2nde" }}
-  {{ range $levels }}
-    {{ $val := index $.Site.Params.levels . }}
-    {{ if $val }}
-    <a class="lvl-row fade-up" style="--lc:{{ $val.color }};" href="{{ . | relURL }}/">
-      <span class="lvl-row-num">
-        {{ if eq . "6e" }}6<sup>e</sup>{{ end }}
-        {{ if eq . "3e" }}3<sup>e</sup>{{ end }}
-        {{ if eq . "2nde" }}2<sup>de</sup>{{ end }}
-      </span>
-      <span class="lvl-row-main">
-        <span class="lvl-row-tag">{{ if eq . "2nde" }}Lycée{{ else }}Collège{{ end }}</span>
-        <span class="lvl-row-name">{{ $val.name }}</span>
-      </span>
-      <span class="lvl-row-meta">{{ $val.description }}</span>
-      <span class="lvl-row-go"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
-    </a>
-    {{ end }}
-  {{ end }}
-
-  {{ with .Site.Params.snt }}{{ if not .hidden }}
-  <a class="lvl-row fade-up" style="--lc:{{ .color2 }};" href="{{ "snt" | relURL }}/">
-    <span class="lvl-row-num code">&gt;_</span>
-    <span class="lvl-row-main">
-      <span class="lvl-row-tag">Lycée</span>
-      <span class="lvl-row-name">{{ .name }} · SNT</span>
-    </span>
-    <span class="lvl-row-meta">{{ .description }}</span>
-    <span class="lvl-row-go"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
-  </a>
-  {{ end }}{{ end }}
-
-  {{ $val1re := index .Site.Params.levels "1re" }}
-  {{ if $val1re }}
-  <a class="lvl-row fade-up" style="--lc:{{ $val1re.color }};" href="{{ "1re" | relURL }}/">
-    <span class="lvl-row-num">1<sup>re</sup></span>
-    <span class="lvl-row-main">
-      <span class="lvl-row-tag">Lycée</span>
-      <span class="lvl-row-name">{{ $val1re.name }}</span>
-    </span>
-    <span class="lvl-row-meta">{{ $val1re.description }}</span>
-    <span class="lvl-row-go"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
-  </a>
-  {{ end }}
+</section>
 </div>
-</section>
-
-{{/* ── Manifeste ── */}}
-<section class="manifest-home">
-  <div>
-    <div class="eyebrow">— Pourquoi ce site —</div>
-    <br>
-    <h3>Tout est là,<br><em>quand tu en as besoin.</em></h3>
-  </div>
-  <div>
-    <p class="manifest-body">
-      Tu as été absent·e ? Pas de panique. <br>
-      Cours, polycopiés, exercices - tout est centralisé ici, par niveau et par chapitre. Retrouve ce que tu as manqué, révise à ton rythme, rattrape facilement.
-    </p>
-   
-  </div>
-</section>
+<script src="{{ "js/accueil.js" | relURL }}" defer></script>
+{{- end }}
 
 {{ end }}

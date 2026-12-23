@@ -1,0 +1,13 @@
+{{/* Nombre de chapitres d'un niveau (« 6e », « 3e »…) : dossiers « chapitre-NN-… »,
+     les variantes -brevet et -lycee d'un même chapitre ne comptant qu'une fois. */}}
+{{- $nums := slice -}}
+{{- with site.GetPage (printf "/%s" .) -}}
+  {{- range .RegularPages -}}
+    {{- with .File -}}
+      {{- with findRESubmatch `^chapitre-(\d+)` .ContentBaseName 1 -}}
+        {{- $nums = $nums | append (index (index . 0) 1) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return len (uniq $nums) -}}
