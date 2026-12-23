@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Mise à jour du vendredi : repères d'automatismes et leçon à apprendre.
+Mise à jour du vendredi : repères d'automatismes, leçon à apprendre et chapitre en cours des 1re.
 
     python3 vendredi.py lire CAHIER [AAAA-MM-JJ]
         Lit le cahier de textes et affiche ce qui est sûr et ce qui est à demander. N'écrit rien.
@@ -13,6 +13,9 @@ Mise à jour du vendredi : repères d'automatismes et leçon à apprendre.
     python3 vendredi.py fixer 6e1=33:2027-01-08 [3e4=30:2027-01-08 ...]
         Écrit dans data/automatismes.toml : classe=prochaine séance:date de la dernière ligne prise en compte.
 
+    python3 vendredi.py chapitre 7
+        Écrit dans data/chapitres.toml le chapitre en cours des 1re (ouvert d'office sur téléphone).
+
 Règle : une ligne « Automatismes » sans numéro n'est JAMAIS comptée. Si la dernière ligne d'une classe
 n'a pas de numéro, son repère ne bouge pas et la question est posée à Mathilde.
 Python 3 seul, sans rien à installer.
@@ -21,6 +24,7 @@ import datetime as dt, glob, json, os, re, sys
 
 RACINE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 TOML = os.path.join(RACINE, 'data', 'automatismes.toml')
+CHAPITRES = os.path.join(RACINE, 'data', 'chapitres.toml')
 SEMAINE = os.path.join(RACINE, 'outils', 'lecon', 'semaine.json')
 ORIGINE_AB = dt.date(2026, 8, 31)      # lundi d'une semaine A, comme dans le cahier de textes
 
@@ -101,6 +105,51 @@ def lecons(seances):
     return out
 
 
+def chapitre_ecrit():
+    return int(re.search(r'(?m)^\s*"1re"\s*=\s*(\d+)', open(CHAPITRES, encoding='utf8').read()).group(1))
+
+
+def chapitres_en_ligne():
+    return sorted(int(re.search(r'chapitre-(\d+)', d).group(1))
+                  for d in glob.glob(os.path.join(RACINE, 'content', '1re', 'chapitre-*')) if os.path.isdir(d))
+
+
+def chapitre_1re(S):
+    """Chapitre de la dernière séance de 1re (hors DS). Jamais deviné : au moindre doute, à demander."""
+    print('\n=== CHAPITRE EN COURS, 1re ===')
+    ecrit, X = chapitre_ecrit(), [s for s in S if s['classeId'] == CLASSES['1re'] and not s.get('ds')]
+    print(f'Sur le site : chapitre {ecrit}')
+    if not X:
+        print('   -> INCHANGÉ : aucune séance')
+        return
+    s = X[-1]
+    champ = re.match(r'\s*Chapitre\s*0*(\d+)', s.get('chapitre') or '')
+    titre = re.match(r'\s*Ch\w*\.?\s*0*(\d+)', s.get('titre') or '')
+    n = {int(m.group(1)) for m in (champ, titre) if m}
+    print(f"   dernière séance : {jour(s['date'])}  {s.get('titre')} | {s.get('chapitre')}")
+    if len(n) != 1:
+        print(f"   -> À DEMANDER : {'chapitre absent' if not n else 'le titre et le chapitre ne disent pas la même chose'}. Reste à {ecrit}.")
+        return
+    n, ligne = n.pop(), chapitres_en_ligne()
+    if n == ecrit:
+        print('   -> INCHANGÉ')
+    elif ligne and n not in ligne:
+        print(f"   -> À DEMANDER : le chapitre {n} n'a pas de page sur le site. Reste à {ecrit}.")
+    elif n < ecrit:
+        print(f'   -> À DEMANDER : retour du chapitre {ecrit} au {n}. Reste à {ecrit}.')
+    else:
+        print(f'   -> SÛR : chapitre {n}')
+
+
+def fixer_chapitre(x):
+    n, avant, ligne = int(x), chapitre_ecrit(), chapitres_en_ligne()
+    if ligne and n not in ligne:
+        raise SystemExit(f"1re : le chapitre {n} n'a pas de page sur le site")
+    t = open(CHAPITRES, encoding='utf8').read()
+    open(CHAPITRES, 'w', encoding='utf8').write(re.sub(r'(?m)^(\s*"1re"\s*=\s*)\d+', rf'\g<1>{n}', t))
+    print(f'1re : chapitre {avant} -> {n}')
+
+
 def lire(chemin, auj):
     S = [s for s in lire_cahier(chemin) if s['date'] <= auj]
     _, reperes, lundis = lire_toml()
@@ -174,6 +223,8 @@ def lire(chemin, auj):
         print('   leçons nouvelles' + (' faites par LES DEUX classes' if len(cl) > 1 else '') + ' : '
               + (', '.join(f'Ch {c} leçon {n}' for c, n in sorted(new)) or 'aucune'))
 
+    chapitre_1re(S)
+
 
 def pages():
     for niv in ('6e', '3e', '2nde', '1re'):
@@ -210,5 +261,7 @@ if __name__ == '__main__':
         pages()
     elif a[:1] == ['fixer'] and len(a) > 1:
         fixer(a[1:])
+    elif a[:1] == ['chapitre'] and len(a) == 2 and a[1].isdigit():
+        fixer_chapitre(a[1])
     else:
         raise SystemExit(__doc__)
