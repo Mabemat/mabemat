@@ -246,6 +246,9 @@ body .nf h1 {
 }
 body .ac-h2 em, body .rf-tete h1 em, body .as-titre h2 em, body .can-titre em { font-style: italic; }
 
+/* Formules : jamais coupées en fin de ligne (une formule qui ne tient pas passe entière à la ligne suivante) */
+.katex { white-space: nowrap; }
+
 /* ── Impression ── */
 @media print {
   .mb-header nav, .mb-footer { display: none !important; }
