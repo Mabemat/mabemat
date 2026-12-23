@@ -165,6 +165,32 @@
 .pj.sombre .pj-q img, .pj.sombre .pj-q table, .pj.sombre .pj-q .tabx-grid { background: #FFF; color: var(--ink); border-radius: 14px; }
 .pj.sombre .pj-q img { padding: 10px; }
 .pj-q th { background: var(--lvl-tint); font-weight: 500; }
+/* Correction sur fond blanc : mieux lisible au vidéoprojecteur que le fond prune */
+.pj:not(.sombre) .corr { background: #FFF; color: var(--ink); border: 3px solid var(--niv-fonce); }
+.pj:not(.sombre) .corr .rep { color: var(--pj-rep) !important; }
+.pj:not(.sombre) .corr th { background: var(--lvl-tint) !important; }
+.pj:not(.sombre) .corr img { padding: 0; }
+.lvl-6e .pj { --pj-rep: #B4502B; } .lvl-3e .pj { --pj-rep: #8B3C52; } .lvl-2nde .pj { --pj-rep: #2A49D8; } .lvl-1re .pj { --pj-rep: #9C3F3F; }
+/* Correction à côté de la question : la question devient un rappel, en plus petit,
+   et la correction prend la place (choisi par seance.js) */
+.pj.cote .pj-scene { padding-inline: clamp(20px, 2.8vw, 40px); }
+.pj.cote .pj-carte { max-width: none; display: grid; grid-template-columns: minmax(0, 34fr) minmax(0, 66fr); gap: 0 clamp(20px, 2.6vw, 44px); align-items: start; margin: 0; align-self: flex-start; }
+.pj.cote.large .pj-carte { grid-template-columns: minmax(0, 40fr) minmax(0, 60fr); }
+.pj.cote.moitie .pj-carte { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.pj.cote .pj-numero { grid-column: 1; margin-bottom: 14px; }
+.pj.cote .pj-q { grid-column: 1; font-size: calc(var(--q, .56) * 1em / var(--auto, 1) / var(--taille, 1)); line-height: 1.35; }
+.pj.cote .corr { grid-column: 2; grid-row: 1 / span 2; font-size: .7em; box-sizing: border-box; padding: 22px 30px; }
+.pj.cote .pj-carte { grid-template-rows: auto 1fr; }
+.pj.cote .pj-q > img, .pj.cote .pj-q > p > img:only-child { max-height: var(--figq, 40vh); }
+.pj.cote .corr img { max-height: calc(50vh * var(--fig, 1)); }
+.pj.cote .pj-q .as-choix { font-size: .85em; gap: .3em; }
+.pj.cote .pj-q .xo-rep { padding: .3em .7em; line-height: 1.25; }
+.pj.cote .pj-masc { right: auto; left: clamp(16px, 2.8vw, 40px); bottom: 100px; align-items: flex-start; }
+.pj.cote .pj-fin { border-radius: 20px 20px 20px 4px; text-align: left; }
+.pj .corr-vue { overflow: hidden; }
+.pj .corr-pages { display: flex; align-items: center; justify-content: flex-end; gap: 8px; margin-top: 10px; font-size: 14px; }
+.pj .corr-pages[hidden] { display: none; }
+.pj .corr-pages button { width: 40px; height: 40px; padding: 0; }
 .pj .qcm-choix { grid-template-columns: repeat(auto-fit, minmax(min(100%, 9em), 1fr)); justify-content: stretch; gap: .35em 1em; margin: .5em 0 0; font-size: .85em; }
 .pj .qcm-choix > span { white-space: normal; min-width: 0; }
 .pj .as-choix { gap: .35em; margin: 0; font-size: .6em; }
@@ -213,3 +239,8 @@
   .as-projeter, .pj, .as-barre { display: none !important; }
   .as-enonce { font-size: 12pt; }
 }
+
+/* Une formule n'est jamais coupée en deux : elle passe entière à la ligne suivante
+   (sur téléphone, les très longues peuvent encore se couper) */
+.pj .katex { white-space: nowrap; }
+@media (min-width: 701px) { .as-q .katex { white-space: nowrap; } }

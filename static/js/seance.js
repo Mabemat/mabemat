@@ -2,7 +2,7 @@
    - affiche la séance demandée dans l'adresse (#seance-39 au collège, #devoir au lycée) ;
    - ouvre les corrections, une par une ou toutes ; au lycée, celles du devoir demandent le code ;
    - « Projeter en classe » (touche P) : une question à la fois, en grand.
-   Raccourcis en projection : flèches (question), espace (correction), + − 0 (taille),
+   Raccourcis en projection : flèches (question), espace (correction, puis suite), haut et bas (parties de la correction), + − 0 (taille),
    C (fond sombre), F (plein écran), 1 à 9 (aller à la question), Échap (quitter). */
 (function () {
   'use strict';
@@ -152,13 +152,13 @@
     '<button type="button" data-a="sombre" aria-label="Fond sombre" title="Fond sombre (C)">◐</button>' +
     '<button type="button" data-a="plein" aria-label="Plein écran" title="Plein écran (F)"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3H3v5M21 8V3h-5M3 16v5h5M16 21h5v-5"/></svg></button>' +
     '<button type="button" data-a="quitter" class="pj-quitter" aria-label="Quitter la projection" title="Quitter (Échap)">✕</button></span></div>' +
-    '<div class="pj-scene"><div class="pj-carte"><span class="pj-mono pj-numero" aria-live="polite"></span><div class="pj-q"></div><div class="corr" hidden></div></div></div>' +
+    '<div class="pj-scene"><div class="pj-carte"><span class="pj-mono pj-numero" aria-live="polite"></span><div class="pj-q"></div><div class="corr" hidden><div class="corr-vue"><div class="corr-tout"></div></div><div class="corr-pages pj-mono" hidden><span aria-live="polite"></span><button type="button" data-a="avant" aria-label="Partie précédente de la correction">←</button><button type="button" data-a="apres" aria-label="Suite de la correction">→</button></div></div></div></div>' +
     '<div class="pj-bas"><button type="button" data-a="prec">← Précédente</button><button type="button" data-a="corr" class="pj-corr"></button><button type="button" data-a="suiv">Suivante →</button></div>' +
     '<div class="pj-masc" aria-hidden="true"></div>';
   document.body.appendChild(pj);
   function el(s) { return pj.querySelector(s); }
-  var scene = el('.pj-scene'), carte = el('.pj-carte'), zq = el('.pj-q'), zc = el('.corr'), points = el('.pj-points');
-  var qs = [], q = 0, corr = false, taille = +lire('mabemat-pj-taille') || 1, retour = null, copies = 0;
+  var scene = el('.pj-scene'), carte = el('.pj-carte'), zq = el('.pj-q'), zc = el('.corr'), vue = el('.corr-vue'), tout = el('.corr-tout'), barre = el('.corr-pages'), points = el('.pj-points');
+  var pages = [0], hpage = 0, pg = 0, qs = [], q = 0, corr = false, taille = +lire('mabemat-pj-taille') || 1, retour = null, copies = 0;
   if (taille < .6 || taille > 2) taille = 1;
 
   /* Copie d'un contenu de la page : identifiants des flèches renommés, espaces insécables avant ? ! : ; » */
@@ -176,18 +176,132 @@
       if (v !== t.nodeValue) t.nodeValue = v;
     });
   }
-  /* Le texte part de la taille de la maquette et se réduit tout seul si la question ne tient pas à l'écran.
-     A+ et A− s'appliquent ensuite ; si ça dépasse, on fait défiler. */
-  function deborde() { return carte.offsetHeight > scene.clientHeight - 16 || tous('.katex-display, .pj-q, .corr', carte).some(function (x) { return x.scrollWidth > x.clientWidth + 2; }); }
-  function ajuster() {
-    pj.style.setProperty('--taille', 1);
-    for (var f = 1; f >= .6; f -= .05) {   /* les figures diminuent plus vite que le texte */
-      pj.style.setProperty('--auto', f.toFixed(2)); pj.style.setProperty('--fig', Math.max(.55, 1 - (1 - f) * 1.8).toFixed(2));
-      if (!deborde()) break;
+  /* Sur fond blanc, les couleurs claires des corrections (faites pour le fond prune) reprennent une version foncée */
+  var FONCE = { '238, 247, 115': 'var(--pj-rep)', '252, 201, 171': 'var(--pj-rep)', '248, 185, 228': '#C2500F', '169, 229, 180': '#23742F',
+    '255, 182, 138': '#C2500F', '255, 179, 179': '#B3261E', '190, 223, 254': '#1F5FA8', '254, 253, 251': 'inherit' };
+  function foncer(zone) {
+    tous('[style*="color"]', zone).forEach(function (e) {
+      var m = /rgb\(([^)]+)\)/.exec(e.style.color);
+      if (m && FONCE[m[1]]) e.style.setProperty('color', FONCE[m[1]], 'important');
+    });
+  }
+
+  /* ── Mise en page ──
+     Question seule : taille de la maquette, réduite si elle ne tient pas.
+     Avec la correction : dessous si tout tient en grand, sinon à côté, avec la question en plus petit.
+     La correction ne descend jamais sous une taille lisible du fond de la classe (3,6 % de la hauteur) :
+     si elle est trop longue, elle s'affiche en plusieurs parties (bouton « Suite »). */
+  var SOUS = .61, COTE = .7, MINI = 3.6 / 6.2;
+  function var_(k, v) { pj.style.setProperty('--' + k, v); }
+  function place() { var c = getComputedStyle(scene); return scene.clientHeight - parseFloat(c.paddingTop) - parseFloat(c.paddingBottom); }
+  function large(x) { return x.scrollWidth > x.clientWidth + 2; }
+  function deborde() { return carte.offsetHeight > place() || large(zq) || large(vue); }
+  function tenir(mini) {
+    for (var f = 1; ; f = Math.max(mini, f - .04)) {   /* les figures diminuent plus vite que le texte */
+      var_('auto', f.toFixed(3)); var_('fig', Math.max(.5, 1 - (1 - f) * 1.8).toFixed(2));
+      if (!deborde()) return f;
+      if (f <= mini) return 0;
     }
-    pj.style.setProperty('--taille', taille);
-    var bas = carte.getBoundingClientRect().bottom, m = el('.pj-masc svg').getBoundingClientRect(), cb = carte.getBoundingClientRect();
-    pj.classList.toggle('plein', scene.scrollHeight > scene.clientHeight + 2 || (cb.right > m.left && bas > m.top));
+  }
+  function mettreACote() {
+    pj.classList.add('cote');
+    pj.classList.toggle('large', !!zq.querySelector('img, table, .as-choix, .tabx'));
+    var_('auto', 1); zc.style.display = 'none';
+    for (var t = .56; t > .39; t -= .03) {
+      var_('q', t.toFixed(2)); var_('figq', Math.round(40 - (.56 - t) * 110) + 'vh');
+      if (carte.offsetHeight <= place() && !large(zq)) break;
+    }
+    zc.style.display = '';
+  }
+  /* Une formule plus large que sa colonne est réduite, elle seule */
+  function reduireFormules() {
+    tous('.katex-display, .pj-q .katex, .corr .katex', carte).forEach(function (k) {
+      if (k.classList.contains('katex') && k.closest('.katex-display')) return;
+      var bloc = k.classList.contains('katex-display') ? k : k.closest('p, .corr-tout, .pj-q'), l = k.classList.contains('katex-display') ? k.scrollWidth : k.offsetWidth;
+      if (l > bloc.clientWidth + 2) { var x = k.classList.contains('katex') ? k : k.querySelector('.katex'); x.setAttribute('data-reduite', ''); x.style.fontSize = Math.max(.5, bloc.clientWidth / l * 1.02).toFixed(2) + 'em'; }
+    });
+  }
+  /* Endroits où l'on peut couper la correction : entre deux lignes, jamais au milieu d'une fraction, d'un tableau ou d'une figure */
+  function decouper() {
+    pages = [0]; pg = 0; vue.style.height = ''; tout.style.transform = ''; barre.hidden = true;
+    if (!pj.classList.contains('cote') || zc.offsetHeight <= place() + 1) return;
+    barre.hidden = false;
+    var h = place() - (zc.offsetHeight - vue.offsetHeight), o = tout.getBoundingClientRect().top, R = [];
+    var w = document.createTreeWalker(tout, NodeFilter.SHOW_TEXT), t, r = document.createRange();
+    function ajouter(x, marge) { if (x.height > 1 && x.width > 0) R.push([x.top - o + x.height * marge, x.bottom - o - x.height * marge]); }
+    while ((t = w.nextNode())) {
+      if (!t.nodeValue.trim() || t.parentElement.closest('.katex-mathml')) continue;
+      r.selectNodeContents(t); [].forEach.call(r.getClientRects(), function (x) { ajouter(x, .2); });
+    }
+    tous('img, tr, .tabx, .mfrac, .sqrt, .delimsizing', tout).forEach(function (e) { ajouter(e.getBoundingClientRect(), 0); });
+    /* Lignes : éléments qui se chevauchent en hauteur */
+    var L = [];
+    R.sort(function (a, b) { return a[0] - b[0]; }).forEach(function (x) {
+      var d = L[L.length - 1];
+      if (d && x[0] < d[1]) d[1] = Math.max(d[1], x[1]); else L.push([x[0], x[1]]);
+    });
+    if (!L.length) return;
+    /* De préférence entre deux paragraphes, et sans finir une partie sur « … : » */
+    var blocs = [].slice.call(tout.children).filter(function (e) { return e.previousElementSibling && getComputedStyle(e).display !== 'inline' && e.tagName !== 'BR'; })
+      .map(function (e) { return [e.getBoundingClientRect().top - o, !/[:,]\s*$/.test(e.previousElementSibling.textContent)]; });
+    var y = 0, i = 0, fin = L[L.length - 1][1];
+    while (fin + 4 - y > h && pages.length < 12) {
+      var der = i, bon = 0, note = -1;
+      while (der + 1 < L.length && L[der + 1][1] + 4 - y <= h) der++;
+      if (der === L.length - 1) break;
+      for (var k = der; k >= i && L[k][1] - y > h * .45; k--) {
+        var n = 1, bl = blocs.filter(function (b) { return b[0] > L[k][0] && b[0] <= L[k + 1][0] + 6; })[0];
+        if (bl) n = bl[1] ? 3 : 2;
+        if (n > note) { note = n; bon = k; }
+      }
+      if (note < 0) bon = der;
+      i = bon + 1; y = (L[bon][1] + L[i][0]) / 2; pages.push(y);
+    }
+    pages.push(fin + 8); hpage = h;
+  }
+  function montrerPartie(i) {
+    pg = i;
+    var n = pages.length - 1, plusieurs = n > 1;   /* n = 0 : la correction tient sans découpage */
+    if (n) { vue.style.height = Math.min(hpage, pages[i + 1] - pages[i]) + 'px'; tout.style.transform = 'translateY(' + -pages[i] + 'px)'; }
+    barre.hidden = !plusieurs;
+    barre.firstChild.textContent = 'Partie ' + (i + 1) + ' sur ' + n;
+    el('[data-a="avant"]').disabled = i === 0; el('[data-a="apres"]').disabled = i >= n - 1;
+    el('[data-a="corr"]').textContent = !corr ? 'Afficher la correction' : i < n - 1 ? 'Suite de la correction' : 'Cacher la correction';
+  }
+  function ajuster() {
+    var garde = pg;
+    carte.classList.remove('pop'); zc.classList.remove('pop');   /* on mesure sans animation */
+    tous('.katex[data-reduite]', carte).forEach(function (k) { k.style.fontSize = ''; k.removeAttribute('data-reduite'); });
+    var_('taille', 1); pj.classList.remove('cote', 'large', 'moitie');
+    vue.style.height = ''; tout.style.transform = ''; barre.hidden = true;
+    if (!corr) { tenir(.6); var_('taille', taille); }
+    else {
+      var grand = window.innerWidth > 1100;
+      if (!tenir(grand ? 1 : .7) && grand) {
+        mettreACote();
+        /* Longue formule dans la question : elle serait minuscule dans la petite colonne, on essaie dessous */
+        var longue = tous('.katex-display', zq).some(function (k) { return k.scrollWidth > k.clientWidth * 1.45; });
+        if (longue) { pj.classList.remove('cote', 'large'); if (!tenir(MINI / SOUS)) { longue = false; pj.classList.add('moitie'); mettreACote(); } }
+        if (!longue) tenir(MINI / COTE);
+      }
+      var_('taille', taille);
+      if (grand && !pj.classList.contains('cote') && deborde()) { mettreACote(); tenir(MINI / COTE); var_('taille', taille); }
+    }
+    reduireFormules();
+    decouper();
+    /* Dernière partie presque vide : on réduit un peu pour gagner une partie */
+    var n = pages.length;
+    if (n > 2 && pages[n - 1] - pages[n - 2] < place() * .22) {
+      var avant = pj.style.getPropertyValue('--auto');
+      var_('auto', avant * .93); decouper();
+      if (pages.length >= n) { var_('auto', avant); decouper(); }
+    }
+    montrerPartie(Math.min(garde, Math.max(0, pages.length - 2)));
+    pj.classList.remove('plein');
+    var m = el('.pj-masc svg').getBoundingClientRect(), gene = [zq, zc].some(function (z) {
+      var b = z.getBoundingClientRect(); return b.width && b.right > m.left && b.left < m.right && b.bottom > m.top;
+    });
+    pj.classList.toggle('plein', gene || scene.scrollHeight > scene.clientHeight + 2);
   }
   function rendre(nouvelle) {
     var x = qs[q], fin = q === qs.length - 1;
@@ -203,11 +317,11 @@
         tous('.xo-rep', c).forEach(function (r) { r.className = 'xo-rep'; r.disabled = false; r.tabIndex = -1; });
         zq.appendChild(c);
       }
-      carte.classList.remove('pop'); void carte.offsetWidth; carte.classList.add('pop');
     }
     tous('.as-choix .xo-rep', zq).forEach(function (r) { r.classList.toggle('juste', corr && r.dataset.rep === x.choix.dataset.bonne); });
     zc.hidden = !corr;
-    if (corr) { copier(x.c, zc); zc.classList.add('pop'); } else zc.innerHTML = '';
+    if (corr) { copier(x.c, tout); if (!pj.classList.contains('sombre')) foncer(tout); } else tout.innerHTML = '';
+    pg = 0;
     points.innerHTML = '';
     qs.forEach(function (_, i) {
       var b = document.createElement('button');
@@ -217,22 +331,25 @@
       points.appendChild(b);
     });
     var bc = el('[data-a="corr"]');
-    bc.textContent = corr ? 'Cacher la correction' : 'Afficher la correction';
     bc.style.visibility = x.c ? '' : 'hidden';
     el('[data-a="prec"]').disabled = q === 0;
     el('[data-a="suiv"]').disabled = fin;
     el('.pj-masc').innerHTML = !corr ? MASC.question : fin ? '<span class="pj-mono pj-fin pop">' + (ici.id === 'devoir' ? 'Devoir<br>terminé !' : 'Séance<br>terminée !') + '</span>' + MASC.fin : MASC.bravo;
     ajuster();
+    void carte.offsetWidth;
+    (corr ? zc : carte).classList.add('pop');
     if (nouvelle) scene.scrollTop = 0;
-    else if (corr && scene.scrollHeight > scene.clientHeight + 2) scene.scrollTop = Math.max(0, zc.offsetTop - scene.offsetTop - 12);
+    else if (corr && !pj.classList.contains('cote') && scene.scrollHeight > scene.clientHeight + 2) scene.scrollTop = Math.max(0, zc.offsetTop - scene.offsetTop - 12);
   }
   function aller(i) { if (i < 0 || i >= qs.length || i === q) return; q = i; corr = false; rendre(true); }
   function basculer() {
     if (!qs[q].c) return;
+    if (corr && pg < pages.length - 2) { montrerPartie(pg + 1); return; }
     avecCode(ici, function () { corr = !corr; rendre(false); });
   }
   function regler(t) { taille = Math.round(Math.max(.6, Math.min(2, t)) * 10) / 10; garder('mabemat-pj-taille', taille); ajuster(); }
   function sombre(oui) { pj.classList.toggle('sombre', oui); garder('mabemat-pj-sombre', oui ? '1' : '0'); }
+  function basculerSombre() { sombre(!pj.classList.contains('sombre')); if (corr) rendre(false); }
   function plein() {
     if (document.fullscreenElement) document.exitFullscreen();
     else if (racine.requestFullscreen) racine.requestFullscreen().catch(function () {});
@@ -254,7 +371,7 @@
   }
   var ACTIONS = {
     moins: function () { regler(taille - .1); }, plus: function () { regler(taille + .1); },
-    sombre: function () { sombre(!pj.classList.contains('sombre')); }, plein: plein, quitter: quitter,
+    sombre: basculerSombre, avant: function () { if (pg > 0) montrerPartie(pg - 1); }, apres: function () { if (pg < pages.length - 2) montrerPartie(pg + 1); }, plein: plein, quitter: quitter,
     prec: function () { aller(q - 1); }, suiv: function () { aller(q + 1); }, corr: basculer
   };
   tous('[data-projeter]').forEach(function (b) { b.addEventListener('click', ouvrir); });
@@ -282,7 +399,9 @@
     else if (k === '+' || k === '=') regler(taille + .1);
     else if (k === '-' || k === '_') regler(taille - .1);
     else if (k === '0') regler(1);
-    else if (k === 'c' || k === 'C') sombre(!pj.classList.contains('sombre'));
+    else if (k === 'c' || k === 'C') basculerSombre();
+    else if (k === 'ArrowDown' && corr) ACTIONS.apres();
+    else if (k === 'ArrowUp' && corr) ACTIONS.avant();
     else if (k === 'f' || k === 'F') plein();
     else if (k >= '1' && k <= '9') aller(+k - 1);
     else fait = false;
