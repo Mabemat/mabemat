@@ -23,6 +23,10 @@ semaine.json décrit, pour chaque niveau, l'interro de la semaine et les blocs �
 « dropbox » : "auto" cherche le dossier 2026-2027 aux endroits habituels.
 « jusquau » : date de la dernière séance prise en compte (lue par outils/vendredi, non publiée).
 Semaine à cheval sur deux chapitres : ajouter "fichier" et "num" dans les blocs de l'autre chapitre.
+Bloc trop gros : ajouter "parties" au bloc pour en faire plusieurs petites définitions. Chaque partie a
+un "titre", un "item" (0 = le texte avant la liste, 1 = la première puce, 2 = la deuxième, etc.), et au choix
+un "type" (« Définition » par défaut) et une "figure" : {"sans": [...], "points": "C,O"} reprend la figure
+du poly sans les morceaux qui suivent ces commentaires (% Corde...) et ne marque que ces points.
 « ligne » est le numéro de la ligne \begin{...}[c] dans le fichier chapitre (version prof).
 Les énoncés sont recopiés mot pour mot ; les figures TikZ du bloc deviennent des SVG
 (static/images/lecon/), les formules restent en LaTeX et sont affichées par KaTeX.
@@ -87,7 +91,7 @@ def tikz_en_svg(code, defs, nom):
     if os.path.exists(os.path.join(SORTIE_IMG, fichier)):
         return fichier
     doc = (r'\documentclass[border=4pt]{standalone}' '\n'
-           r'\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{amsmath,amssymb}' '\n'
+           r'\usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage[utf8]{inputenc}\usepackage{amsmath,amssymb}' '\n'
            r'\usepackage{tikz}\usetikzlibrary{calc,positioning,arrows.meta,decorations.pathreplacing,decorations.markings,shapes.misc,shapes.geometric}' '\n'
            r'\renewcommand{\familydefault}{\sfdefault}' '\n'
            + defs + '\n' r'\begin{document}' '\n' + code + '\n' r'\end{document}' '\n')
@@ -147,6 +151,27 @@ def bloc_en_html(corps, defs, nom):
     return html
 
 
+def decouper(corps, p):
+    """Une seule définition d'un bloc qui en contient plusieurs (voir "parties" en tête de fichier)."""
+    m = re.search(r'\\begin\{itemize\}(\[.*?\$\}?\])?(.*?)\\end\{itemize\}', corps, flags=re.S)
+    if not m:
+        raise SystemExit(f"« {p['titre']} » : pas de liste à découper dans ce bloc")
+    puces = [x.strip() for x in re.split(r'\\item\b', m.group(2))[1:]]
+    if not 0 <= p['item'] <= len(puces):
+        raise SystemExit(f"« {p['titre']} » : le bloc n'a que {len(puces)} puces")
+    texte = puces[p['item'] - 1] if p['item'] else corps[:m.start()]
+    if 'figure' not in p:
+        return texte
+    f = re.search(r'\\begin\{tikzpicture\}.*?\\end\{tikzpicture\}', corps, flags=re.S).group(0)
+    for nom in p['figure'].get('sans', []):
+        f, n = re.subn(r'(?m)^[ \t]*% ' + re.escape(nom) + r'[ \t]*\n(?:(?![ \t]*%|\\end).*\n)*', '', f)
+        if n != 1:
+            raise SystemExit(f"« {p['titre']} » : « % {nom} » introuvable dans la figure")
+    if 'points' in p['figure']:
+        f = re.sub(r'(\\foreach \\point in )\{[^}]*\}', lambda x: x.group(1) + '{' + p['figure']['points'] + '}', f)
+    return texte + '\n\n' + f
+
+
 def main(conf_path):
     conf = json.load(open(conf_path))
     base = dossier_cours(conf['dropbox'])
@@ -160,10 +185,19 @@ def main(conf_path):
             if 'fichier' in b:
                 src = open(os.path.join(base, b['fichier']), encoding='utf8').readlines()
             typ, corps = lire_bloc(src, b['ligne'])
+            nom = f'{niv}-ch{b.get("num", c.get("num", ""))}-{b["ligne"]}'
+            for p in b.get('parties', []):
+                items.append({
+                    'type': p.get('type', 'Définition'),
+                    'titre': p['titre'],
+                    'html': bloc_en_html(decouper(corps, p), defs, f'{nom}-{p["item"]}'),
+                })
+            if b.get('parties'):
+                continue
             items.append({
                 'type': b.get('type', typ),
                 'titre': b['titre'],
-                'html': bloc_en_html(corps, defs, f'{niv}-ch{b.get("num", c.get("num", ""))}-{b["ligne"]}'),
+                'html': bloc_en_html(corps, defs, nom),
             })
         sortie['niveaux'][niv] = {k: v for k, v in c.items() if k not in ('fichier', 'preambule', 'blocs', 'jusquau')}
         sortie['niveaux'][niv]['items'] = items
