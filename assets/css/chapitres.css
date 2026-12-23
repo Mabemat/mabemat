@@ -372,13 +372,34 @@ html[data-mp="on"] .xo-carte .xo-voir { font-size: 10px; padding: 6px 10px; min-
 @media (prefers-reduced-motion: reduce) { .rf-loupe, .rf-bouche { animation: none; } }
 
 /* ── Filtres par thème et recherche (page Chapitres) ── */
-.ch-filtres { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; margin-bottom: 28px; }
-.ch-filtres-themes { display: flex; flex-wrap: wrap; gap: 8px; }
-.ch-filtre { cursor: pointer; font-family: var(--font-mono); font-size: 12.5px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; padding: 10px 16px; border-radius: 999px; border: 1.5px solid var(--niv-filet, #E2DCEB); background: #FFFFFF; color: var(--ink); transition: background .2s ease, color .2s ease; }
-.ch-filtre:hover { border-color: var(--niv-fonce); }
-.ch-filtre[aria-pressed="true"] { background: var(--niv-fonce); border-color: var(--niv-fonce); color: #FFFFFF; }
+.ch-filtres { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px 28px; margin-bottom: 34px; padding: 20px 22px; background: #FFFFFF; border-radius: 32px; }
+.ch-filtres-themes { flex: 1 1 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.ch-filtres-label { width: 100%; margin: 0 0 4px 4px; font-family: var(--font-mono); font-size: 11.5px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--lvl-ink); }
+.ch-filtre { cursor: pointer; font-family: var(--font-sans); font-size: 15px; line-height: 1.2; padding: 9px 16px; border-radius: 999px; border: 0; background: var(--lvl-tint); color: var(--ink); white-space: nowrap; transition: background .25s ease, color .25s ease, transform .4s var(--ease-bounce); }
+.ch-filtre:hover { transform: translateY(-2px); }
+.ch-filtre[aria-pressed="true"] { background: var(--niv-fonce); color: #FFFFFF; }
 .ch-filtre:focus-visible, .ch-recherche input:focus-visible { outline: 2px solid var(--niv-fonce); outline-offset: 2px; }
-.ch-recherche input { font: inherit; font-size: 16px; min-width: 260px; padding: 11px 18px; border-radius: 999px; border: 1.5px solid var(--niv-filet, #E2DCEB); background: #FFFFFF; color: var(--ink); }
+.ch-recherche { position: relative; display: block; flex: 0 0 auto; margin-top: 22px; }
+.ch-recherche::before { content: ""; position: absolute; left: 17px; top: 50%; width: 16px; height: 16px; transform: translateY(-50%); background: var(--ink); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='M15.5 15.5 21 21'/%3E%3C/svg%3E") center/contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='M15.5 15.5 21 21'/%3E%3C/svg%3E") center/contain no-repeat; pointer-events: none; }
+.ch-recherche input { font: inherit; font-size: 15px; width: 260px; padding: 11px 18px 11px 43px; border-radius: 999px; border: 1.5px solid var(--niv-filet, #E2DCEB); background: #FFFFFF; color: var(--ink); -webkit-appearance: none; appearance: none; transition: border-color .2s ease; }
+.ch-recherche input:hover { border-color: var(--niv-fonce); }
+.ch-recherche input::placeholder { color: #6B6570; }
 .ch-ligne[hidden] { display: none; }
 .ch-aucun { margin-top: 18px; font-size: 18px; color: var(--lvl-ink); }
-@media (max-width: 640px) { .ch-recherche, .ch-recherche input { width: 100%; min-width: 0; } }
+@media (max-width: 860px) {
+  .ch-filtres { flex-direction: column-reverse; align-items: stretch; padding: 16px; border-radius: 28px; }
+  .ch-recherche { margin-top: 0; }
+  .ch-recherche input { width: 100%; }
+  .ch-filtres-themes { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+  .ch-filtres-themes::-webkit-scrollbar { display: none; }
+  .ch-filtres-label { display: none; }
+}
+
+/* ── Leçons : texte et titres un peu plus petits, formules jamais coupées ── */
+.lecon { font-size: 17.5px; }
+.lecon .katex { font-size: 1.05em; }
+.lecon h2 { font-size: clamp(26px, 2.8vw, 34px); margin: 56px 0 20px; }
+.lecon h3 { font-size: clamp(21px, 2vw, 25px); margin: 36px 0 14px; }
+.lecon h4 { font-size: 19px; margin: 26px 0 12px; }
+.lecon .env-sous-titre { font-size: 19px; }
+@media (min-width: 700px) { .lecon .katex { white-space: nowrap; } }
