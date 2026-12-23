@@ -28,11 +28,26 @@
     {{- end }}
   </div>
 </section>
+{{- /* Thèmes du niveau, dans l'ordre de première apparition (pour les filtres) */ -}}
+{{- $themes := slice -}}
+{{- range $chap }}{{ $t := .Params.categorie }}{{ if not (reflect.IsSlice $t) }}{{ $t = slice $t }}{{ end }}{{ range $t }}{{ if and . (not (in $themes .)) }}{{ $themes = $themes | append . }}{{ end }}{{ end }}{{ end -}}
 <section class="rf-bloc rf-bloc-liste">
+  <div class="rf-large ch-filtres" data-ch-filtres>
+    <div class="ch-filtres-themes" role="group" aria-label="Filtrer par thème">
+      <button type="button" class="ch-filtre" data-theme="" aria-pressed="true">Tous</button>
+      {{- range $themes }}
+      <button type="button" class="ch-filtre" data-theme="{{ . }}" aria-pressed="false">{{ . }}</button>
+      {{- end }}
+    </div>
+    <label class="ch-recherche"><span class="rf-sr">Chercher un chapitre</span>
+      <input type="search" placeholder="Chercher un chapitre…" autocomplete="off" data-ch-recherche>
+    </label>
+  </div>
   <ol class="rf-large ch-liste">
     {{- range $chap }}
     {{- $theme := .Params.categorie }}{{ if reflect.IsSlice $theme }}{{ $theme = delimit $theme " · " }}{{ end }}
-    <li class="ch-ligne">
+    {{- $liste := .Params.categorie }}{{ if not (reflect.IsSlice $liste) }}{{ $liste = slice $liste }}{{ end }}
+    <li class="ch-ligne" data-themes="{{ delimit $liste "|" }}" data-num="{{ .Params.chapter_number }}" data-titre="{{ .Title | lower }}">
       <span class="ch-num" aria-hidden="true">{{ printf "%02d" .Params.chapter_number }}</span>
       <span class="ch-texte">
         <a class="ch-lien" href="{{ .RelPermalink }}"><span class="rf-sr">Chapitre {{ .Params.chapter_number }} : </span>{{ .Title }}</a>
@@ -50,4 +65,33 @@
     </li>
     {{- end }}
   </ol>
+  <p class="rf-large ch-aucun" data-ch-aucun hidden>Aucun chapitre ne correspond.</p>
 </section>
+<script>
+(function () {
+  var zone = document.querySelector('[data-ch-filtres]'); if (!zone) return;
+  var boutons = zone.querySelectorAll('.ch-filtre');
+  var champ = zone.querySelector('[data-ch-recherche]');
+  var lignes = document.querySelectorAll('.ch-liste .ch-ligne');
+  var aucun = document.querySelector('[data-ch-aucun]');
+  var theme = '', texte = '';
+  function sansAccents(t) { return t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+  function filtrer() {
+    var q = sansAccents(texte.trim()), vus = 0;
+    lignes.forEach(function (li) {
+      var okT = !theme || li.dataset.themes.split('|').indexOf(theme) !== -1;
+      var okQ = !q || sansAccents(li.dataset.titre).indexOf(q) !== -1 || li.dataset.num === q.replace(/^0+/, '');
+      li.hidden = !(okT && okQ); if (!li.hidden) vus++;
+    });
+    aucun.hidden = vus > 0;
+  }
+  boutons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      theme = b.dataset.theme;
+      boutons.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      filtrer();
+    });
+  });
+  champ.addEventListener('input', function () { texte = champ.value; filtrer(); });
+})();
+</script>

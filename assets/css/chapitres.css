@@ -370,3 +370,15 @@ html[data-mp="on"] .xo-carte .xo-voir { font-size: 10px; padding: 6px 10px; min-
   .nf .rf-mascotte { margin: 0; }
 }
 @media (prefers-reduced-motion: reduce) { .rf-loupe, .rf-bouche { animation: none; } }
+
+/* ── Filtres par thème et recherche (page Chapitres) ── */
+.ch-filtres { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; margin-bottom: 28px; }
+.ch-filtres-themes { display: flex; flex-wrap: wrap; gap: 8px; }
+.ch-filtre { cursor: pointer; font-family: var(--font-mono); font-size: 12.5px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; padding: 10px 16px; border-radius: 999px; border: 1.5px solid var(--niv-filet, #E2DCEB); background: #FFFFFF; color: var(--ink); transition: background .2s ease, color .2s ease; }
+.ch-filtre:hover { border-color: var(--niv-fonce); }
+.ch-filtre[aria-pressed="true"] { background: var(--niv-fonce); border-color: var(--niv-fonce); color: #FFFFFF; }
+.ch-filtre:focus-visible, .ch-recherche input:focus-visible { outline: 2px solid var(--niv-fonce); outline-offset: 2px; }
+.ch-recherche input { font: inherit; font-size: 16px; min-width: 260px; padding: 11px 18px; border-radius: 999px; border: 1.5px solid var(--niv-filet, #E2DCEB); background: #FFFFFF; color: var(--ink); }
+.ch-ligne[hidden] { display: none; }
+.ch-aucun { margin-top: 18px; font-size: 18px; color: var(--lvl-ink); }
+@media (max-width: 640px) { .ch-recherche, .ch-recherche input { width: 100%; min-width: 0; } }
