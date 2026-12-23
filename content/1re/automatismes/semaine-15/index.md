@@ -102,7 +102,6 @@ Donner le premier quartile de la série statistique suivante :
 $$5\ ;\ 17\ ;\ 14\ ;\ 6\ ;\ 20\ ;\ 23\ ;\ 8\ ;\ 16\ ;\ 15$$
 ---CORR---
 La série triée par ordre croissant est : $5$ ; $6$ ; $8$ ; $14$ ; $15$ ; $16$ ; $17$ ; $20$ ; $23$. <br>
-<img src="corrige-q05-devoir.svg" alt="Courbe au-dessus de l'axe sur [3,3 ; 5,9]" style="display:block;margin:1rem auto;width:100%;max-width:404px">
 La série contient $9$ valeurs. <br>
 
 Pour trouver le rang de $Q_1$, on calcule le quart de 9 qui vaut
