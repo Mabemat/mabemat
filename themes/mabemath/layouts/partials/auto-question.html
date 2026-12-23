@@ -1,0 +1,21 @@
+{{/* Une question d'automatismes (maquette 10.1), la même pour les 4 niveaux.
+     Entrée : niveau, q (énoncé en HTML), corr (correction en HTML ou ""), choix (QCM : liste de HTML), bonne (indice).
+     Les numéros sont comptés par la feuille de style.
+     Les repères « corr » servent à seances.html pour protéger les corrections du lycée. */}}
+<article class="xo as-q">
+  <span class="as-num" aria-hidden="true"></span>
+  <div class="as-corps">
+    <span class="as-label">Question </span>
+    <div class="as-enonce">{{ .q | safeHTML }}</div>
+    {{- with .choix }}
+    <div class="xo-choix as-choix" data-bonne="{{ $.bonne }}">
+      {{- range $i, $c := . }}
+      <button type="button" class="xo-rep" data-rep="{{ $i }}"><span class="xo-rep-l">{{ index (slice "A" "B" "C" "D" "E") $i }}</span><span>{{ $c | safeHTML }}</span></button>
+      {{- end }}
+    </div>
+    {{- end }}
+    {{- if trim .corr " \n\r\t" }}
+    {{ "<!--corr-->" | safeHTML }}{{ partial "auto-corr.html" (dict "niveau" .niveau "corr" .corr) | safeHTML }}{{ "<!--/corr-->" | safeHTML }}
+    {{- end }}
+  </div>
+</article>

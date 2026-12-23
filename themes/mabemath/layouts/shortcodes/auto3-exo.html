@@ -1,28 +1,4 @@
-{{ $num := .Get "num" }}
-{{ $large := .Get "large" }}
-{{ $raw := .Inner }}
-
-{{ $parts := split $raw "---Q---" }}
-{{ $afterQ := index $parts 1 }}
-{{ $parts2 := split $afterQ "---CORR---" }}
-{{ $question := index $parts2 0 }}
-{{ $correction := index $parts2 1 }}
-
-{{/* Extraire le chiffre du paramètre num (ex: "Exercice 1 " → "01") */}}
-{{ $numClean := replaceRE "[^0-9]" "" $num }}
-{{ $numFmt := "??" }}
-{{ if $numClean }}{{ $numFmt = printf "%02d" (int $numClean) }}{{ end }}
-
-<article class="exo{{ if eq $large `true` }} has-figure{{ end }}">
-  <div class="exo-head">
-    <div class="exo-num">{{ $numFmt }}</div>
-    <div class="exo-label">Question</div>
-  </div>
-  <div class="exo-enonce">{{ $question | safeHTML }}</div>
-  {{ if $correction }}
-  <button class="exo-btn" onclick="toggleCorr(this)">
-    <span class="arrow">▸</span><span class="lbl">Voir la correction</span>
-  </button>
-  <div class="exo-corr">{{ $correction | safeHTML }}</div>
-  {{ end }}
-</article>
+{{/* Automatismes du collège. Grammaire : ---Q--- énoncé ---CORR--- correction (HTML et LaTeX) */}}
+{{- $parts := split (index (split .Inner "---Q---") 1) "---CORR---" -}}
+{{- $corr := "" }}{{ if gt (len $parts) 1 }}{{ $corr = index $parts 1 }}{{ end -}}
+{{ partial "auto-question.html" (dict "niveau" .Page.Section "q" (index $parts 0) "corr" $corr) }}

@@ -86,7 +86,7 @@ Les deux termes ont la même partie irrationnelle $\sqrt{2}$ : on peut les soust
 Une droite passe par les points $A(-1\,;\,5)$ et $B(3\,;\,3)$.
 
 Son coefficient directeur est :
-
+---CORR---
 Le coefficient directeur se calcule par la formule suivante, dans laquelle on remplace les coordonnées :
 
 $$\begin{aligned}
@@ -205,7 +205,7 @@ Les deux termes ont la même partie irrationnelle $\sqrt{5}$ : on peut les soust
 Une droite passe par les points $A(2\,;\,7)$ et $B(6\,;\,1)$.
 
 Son coefficient directeur est :
-
+---CORR---
 Le coefficient directeur se calcule par la formule suivante, dans laquelle on remplace les coordonnées :
 
 $$\begin{aligned}

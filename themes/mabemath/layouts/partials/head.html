@@ -29,6 +29,10 @@
 {{- $chapitres := resources.Get "css/chapitres.css" | resources.Fingerprint "sha256" }}
 <link rel="stylesheet" href="{{ $chapitres.RelPermalink }}" integrity="{{ $chapitres.Data.Integrity }}" crossorigin="anonymous">
 {{- end }}
+{{- if hasPrefix .Layout "automatismes" }}
+{{- $auto := resources.Get "css/automatismes.css" | resources.Fingerprint "sha256" }}
+<link rel="stylesheet" href="{{ $auto.RelPermalink }}" integrity="{{ $auto.Data.Integrity }}" crossorigin="anonymous">
+{{- end }}
 {{- if .IsHome }}
 {{- $accueil := resources.Get "css/accueil.css" | resources.Fingerprint "sha256" }}
 <link rel="stylesheet" href="{{ $accueil.RelPermalink }}" integrity="{{ $accueil.Data.Integrity }}" crossorigin="anonymous">
@@ -45,7 +49,7 @@
           KaTeX mesure les \\widehat / \\cancel à la largeur du viewport,
           produisant des barres et chapeaux qui débordent largement. */
     var hiddenPanels = [];
-    document.querySelectorAll('.seance-panel, .mode-panel').forEach(function(p) {
+    document.querySelectorAll('.seance-panel, .mode-panel, .as-seance').forEach(function(p) {
       if (getComputedStyle(p).display === 'none') {
         var w = p.parentElement ? p.parentElement.getBoundingClientRect().width : 0;
         hiddenPanels.push(p);

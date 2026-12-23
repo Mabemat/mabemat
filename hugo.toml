@@ -11,6 +11,7 @@ theme = "mabemath"
 [params.levels]
   [params.levels.6e]
     name = "6ème"
+    intro_auto = "Des séances courtes, pour ne rien oublier. Reprends là où ta classe en est."
     color = "#D36740"
     color2 = "#C5607A"
     bouton1 = "#DB3E56"
@@ -36,6 +37,7 @@ theme = "mabemath"
 
   [params.levels.3e]
     name = "3ème"
+    intro_auto = "Sans calculatrice, comme la partie 1 du brevet. Reprends là où ta classe en est."
     color = "#8B3C52"
     color2 = "#C5607A"
     bouton1 = "#8B3C52"
@@ -61,6 +63,7 @@ theme = "mabemath"
 
   [params.levels.2nde]
     name = "2nde"
+    intro_auto = "Un thème par semaine, et le devoir à faire à la maison."
     color = "#4A5D7A"
     color2 = "#8A9CC1"
     bouton1 = "#4A5D7A"
@@ -86,6 +89,7 @@ theme = "mabemath"
 
   [params.levels.1re]
     name = "1ère Spécialité"
+    intro_auto = "Questions ouvertes, un thème par semaine."
     color = "#758467"
     color2 = "#B85C5C"
     bouton1 = "#758467"
@@ -110,6 +114,13 @@ theme = "mabemath"
   # Bouton citron « La leçon à apprendre » dans l'en-tête et les menus
   # (section de l'accueil, contenu dans data/lecon.json).
   lecon = true
+
+[params.automatismes]
+  # Corrections des automatismes du lycée protégées par le code :
+  #   "devoir" : seulement celles du devoir (celles de la séance restent libres)
+  #   "tout"   : séance et devoir
+  # Au collège, toutes les corrections sont libres.
+  code_lycee = "devoir"
 
 [params.snt]
   hidden = true

@@ -1,0 +1,13 @@
+{{/* Correction d'automatismes sur fond prune : couleurs claires équivalentes (affichage seulement,
+     les fichiers ne changent pas). Entrée : niveau, corr */}}
+{{- $c := .corr -}}
+{{- $c = replaceRE `background:\s*#FDF2F4` "background:rgba(255,255,255,.12)" $c -}}
+{{- $c = replaceRE `#ddb8c0` "#A9748F" $c -}}
+{{- $c = replaceRE `color:\s*#2D2226` "color:#FEFDFB" $c -}}
+{{- $c = partial "exo-corr.html" $c -}}
+{{- $c = replace $c "#EB7F73" "#EEF773" -}}
+{{- $c = replace $c "#5E9B4B" "#A9E5B4" -}}
+{{- $c = replace $c "#B85C5C" "#FFB3B3" -}}
+{{- $c = replace $c "#4A5D7A" "#EEF773" -}}
+{{- $c = replace $c "#D36740" (cond (eq .niveau "6e") "#FCC9AB" "#FFB68A") -}}
+{{- return $c -}}

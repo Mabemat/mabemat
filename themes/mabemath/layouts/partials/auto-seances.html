@@ -1,0 +1,11 @@
+{{/* Séances contenues dans une page semaine-NN du collège, lues dans les titres du fichier.
+     Renvoie une liste de dict : n (numéro), sous (« Construction au compas » ou ""), nb (questions), url */}}
+{{- $page := . -}}{{- $r := slice -}}
+{{- range after 1 (split .RawContent "-seance titre=\"") -}}
+  {{- $titre := index (split . "\"") 0 -}}
+  {{- $n := int (strings.TrimLeft "0" (index (findRE `\d+` $titre) 0)) -}}
+  {{- $sous := trim (replaceRE `^Séance \d+` "" $titre) " -–:" -}}
+  {{- $nb := len (findRE `-exo num=` .) -}}
+  {{- $r = $r | append (dict "n" $n "sous" $sous "nb" $nb "url" (printf "%s#seance-%d" $page.RelPermalink $n)) -}}
+{{- end -}}
+{{- return $r -}}

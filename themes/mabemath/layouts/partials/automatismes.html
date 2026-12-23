@@ -1,0 +1,77 @@
+{{/* Page « Automatismes » d'un niveau (maquette, planches 9.1 à 9.4).
+     Collège : une pastille par séance, un repère par classe (data/automatismes.toml).
+     Lycée : une ligne par semaine, la semaine en cours est choisie d'après la date du jour. */}}
+{{- $s := .Section -}}
+{{- $lv := index site.Params.levels $s -}}
+{{- $data := hugo.Data.automatismes -}}
+{{- $college := in (slice "6e" "3e") $s -}}
+<section class="rf-hero">
+  <p class="rf-fil"><a href="{{ "" | relURL }}">Accueil</a> / <a href="{{ printf "%s/" $s | relURL }}">{{ $s }}</a> / Automatismes</p>
+  <div class="rf-tete rf-tete-niveau">
+    <span class="rf-grand" aria-hidden="true">{{ $s }}</span>
+    <div class="rf-tete-texte">
+      <h1>Les automatismes<span class="rf-sr"> de {{ $s }}</span></h1>
+      <p class="rf-sous">{{ $lv.intro_auto }}</p>
+    </div>
+  </div>
+  <div class="rf-boutons">
+    <a class="rf-pill" href="{{ printf "%s/" $s | relURL }}">Chapitres {{ partial "fleche.html" . }}</a>
+    <a class="rf-pill rf-pill-plein" href="{{ .RelPermalink }}" aria-current="page">Automatismes</a>
+    {{- if and site.Params.refonte.lecon $lv.lecon }}
+    <a class="rf-pill" href="{{ "" | relURL }}#lecon-{{ $s }}">La leçon à apprendre {{ partial "fleche.html" . }}</a>
+    {{- end }}
+    {{- with .Params.livret_pdf }}{{ with $.Resources.GetMatch . }}
+    <a class="rf-pill" href="{{ .RelPermalink }}" target="_blank" rel="noopener">Livret d'automatismes (PDF) ↓</a>
+    {{- end }}{{ end }}
+  </div>
+</section>
+<section class="rf-bloc rf-bloc-liste as-bloc">
+  <div class="rf-large as-large">
+  {{- if $college }}
+    {{- $toutes := slice }}{{ range .Pages.ByWeight }}{{ $toutes = $toutes | append (partial "auto-seances.html" .) }}{{ end }}
+    {{- $reperes := index $data.college $s }}
+    {{- $mini := 999 }}{{ range $reperes }}{{ $mini = math.Min $mini .prochaine }}{{ end }}
+    <div class="as-reperes">
+      {{- range $r := $reperes }}{{ range where $toutes "n" $r.prochaine }}
+      {{ partial "auto-repere.html" (dict "url" .url "unite" "Séance" "num" .n "etiquette" $r.classe "titre" "Prochaine séance" "detail" (.sous | default (printf "%d questions · sans calculatrice" .nb)) "bouton" "Reprendre ici") }}
+      {{- end }}{{ end }}
+    </div>
+    <div class="as-titre">
+      <h2>Toutes les séances</h2>
+      <span class="as-mono">{{ len $toutes }} séances{{ if gt (len $reperes) 1 }} · deux classes, deux repères{{ end }}</span>
+    </div>
+    <ol class="as-grille">
+      {{- range $x := $toutes }}
+      {{- $qui := slice }}{{ range where $reperes "prochaine" $x.n }}{{ $qui = $qui | append .classe }}{{ end }}
+      <li><a class="as-pastille{{ if $qui }} as-ici{{ else if lt $x.n $mini }} as-faite{{ end }}" href="{{ $x.url }}" aria-label="Séance {{ $x.n }}{{ with $x.sous }}, {{ . }}{{ end }}{{ if $qui }}, prochaine séance de {{ delimit $qui " et " }}{{ else if lt $x.n $mini }}, déjà faite{{ end }}"{{ with $x.sous }} title="{{ . }}"{{ end }}>
+        <span class="as-pastille-n">{{ printf "%02d" $x.n }}</span>
+        {{- if $qui }}<span class="as-qui">{{ delimit $qui " · " }}</span>{{ end }}
+      </a></li>
+      {{- end }}
+    </ol>
+    <p class="as-mono as-legende">Estompé : déjà fait · citron : prochaine séance</p>
+  {{- else }}
+    {{- $sem := .Pages.ByWeight }}
+    {{- $premiere := index $sem 0 }}
+    <div class="as-reperes" data-semaine-repere data-lundis="{{ $data.lycee.lundis | jsonify }}">
+      {{ partial "auto-repere.html" (dict "url" $premiere.RelPermalink "unite" "Semaine" "num" 1 "etiquette" "Cette semaine" "titre" (partial "auto-theme.html" $premiere) "detail" (cond (eq $s "2nde") "La séance et le devoir à faire à la maison" "Questions ouvertes · la séance et le devoir") "bouton" "Commencer") }}
+    </div>
+    <div class="as-titre">
+      <h2>Toutes les semaines</h2>
+      <span class="as-mono">{{ len $sem }} semaines · correction {{ if eq site.Params.automatismes.code_lycee "devoir" }}du devoir {{ end }}avec code</span>
+    </div>
+    <ol class="as-semaines">
+      {{- range $sem }}
+      <li><a class="as-semaine" href="{{ .RelPermalink }}" data-n="{{ .Params.auto_number }}">
+        <span class="as-semaine-n" aria-hidden="true">{{ printf "%02d" .Params.auto_number }}</span>
+        <span class="as-semaine-t"><span data-theme>{{ partial "auto-theme.html" . }}</span><span class="as-mono" data-detail>Semaine {{ .Params.auto_number }}</span></span>
+        {{ partial "fleche.html" . }}
+      </a></li>
+      {{- end }}
+    </ol>
+  {{- end }}
+  </div>
+</section>
+{{- if not $college }}
+<script src="{{ "js/automatismes.js" | relURL }}?v={{ now.Unix }}"></script>
+{{- end }}

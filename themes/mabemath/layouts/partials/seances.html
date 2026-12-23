@@ -1,0 +1,100 @@
+{{/* Page de séance (maquette 10.1), les 4 niveaux.
+     Collège : le fichier semaine-NN contient 2 ou 3 séances ; une seule est affichée, choisie par
+     l'adresse (…/semaine-14/#seance-39), et « Projeter » projette celle qui est affichée.
+     Lycée : la séance et le devoir de la semaine (…/semaine-14/#devoir). */}}
+{{- $page := . -}}{{- $s := .Section -}}
+{{- $lv := index site.Params.levels $s -}}
+{{- $data := hugo.Data.automatismes -}}
+{{- $college := in (slice "6e" "3e") $s -}}
+{{- $idx := .Parent -}}
+{{- $num := .Params.auto_number -}}
+
+{{/* Séances de la page : id, n, tags, titre, nb, devoir, protege, html, prec, suiv */}}
+{{- $vues := slice -}}
+{{- if $college -}}
+  {{- $toutes := slice }}{{ range $idx.Pages.ByWeight }}{{ $toutes = $toutes | append (partial "auto-seances.html" .) }}{{ end -}}
+  {{- $blocs := after 1 (split (string .Content) "<!--seance-->") -}}
+  {{- range $i, $x := partial "auto-seances.html" . -}}
+    {{- $tags := slice -}}
+    {{- range where (index $data.college $s) "prochaine" $x.n }}{{ $tags = $tags | append (dict "t" (printf "Prochaine séance · %s" .classe) "c" "rf-tag-citron") }}{{ end -}}
+    {{- $tags = $tags | append (dict "t" (printf "%d questions · sans calculatrice" $x.nb) "c" "") -}}
+    {{- with $x.sous }}{{ $tags = $tags | append (dict "t" . "c" "") }}{{ end -}}
+    {{- $prec := false }}{{ $suiv := false -}}
+    {{- range $toutes }}{{ if lt .n $x.n }}{{ $prec = . }}{{ end }}{{ if and (gt .n $x.n) (not $suiv) }}{{ $suiv = . }}{{ end }}{{ end -}}
+    {{- $qui := slice }}{{ range where (index $data.college $s) "prochaine" $x.n }}{{ $qui = $qui | append .classe }}{{ end -}}
+    {{- $vues = $vues | append (dict "id" (printf "seance-%d" $x.n) "n" $x.n "tags" $tags "titre" (printf "Séance %d" $x.n) "fil" (printf "Séance %d" $x.n)
+        "projete" (printf "Séance %d%s" $x.n (cond (gt (len $qui) 0) (printf " · %s" (delimit $qui " · ")) "")) "protege" false "html" (index $blocs $i)
+        "prec" (cond (ne $prec false) (dict "t" (printf "Séance %d" (or (and $prec $prec.n) 0)) "url" (or (and $prec $prec.url) "")) false)
+        "suiv" (cond (ne $suiv false) (dict "t" (printf "Séance %d" (or (and $suiv $suiv.n) 0)) "url" (or (and $suiv $suiv.url) "")) false)) -}}
+  {{- end -}}
+{{- else -}}
+  {{- $brut := string .Content -}}
+  {{- $brut = replaceRE `<div class="auto1-open"[^>]*>` "<!--seance--><div>" $brut -}}
+  {{- $blocs := after 1 (split $brut "<!--seance-->") -}}
+  {{- $prec := false }}{{ $suiv := false -}}
+  {{- range $idx.Pages.ByWeight }}{{ if lt .Params.auto_number $num }}{{ $prec = . }}{{ end }}{{ if and (gt .Params.auto_number $num) (not $suiv) }}{{ $suiv = . }}{{ end }}{{ end -}}
+  {{- $lp := false }}{{ with $prec }}{{ $lp = dict "t" (printf "Semaine %d" .Params.auto_number) "url" .RelPermalink }}{{ end -}}
+  {{- $ls := false }}{{ with $suiv }}{{ $ls = dict "t" (printf "Semaine %d" .Params.auto_number) "url" .RelPermalink }}{{ end -}}
+  {{- $ouvert := in ($idx.Params.correction_devoir | default slice) $num -}}
+  {{- range $i, $b := $blocs -}}
+    {{- $devoir := eq $i 1 -}}
+    {{- $nb := len (findRE `<article class="xo as-q"` $b) -}}
+    {{- $tags := slice (dict "t" "Cette semaine" "c" "rf-tag-citron as-tag-semaine") (dict "t" (printf "%d questions · sans calculatrice" $nb) "c" "") -}}
+    {{- $vues = $vues | append (dict "id" (cond $devoir "devoir" "seance") "n" $num "tags" $tags "titre" (partial "auto-theme.html" $page) "fil" (printf "Semaine %d" $num)
+        "projete" (printf "Semaine %d · %s" $num (cond $devoir "Devoir" "Séance")) "protege" (and (not $ouvert) (or $devoir (eq site.Params.automatismes.code_lycee "tout"))) "html" $b "prec" $lp "suiv" $ls) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- range $i, $v := $vues }}
+{{/* Corrections protégées : absentes du texte de la page (ni Ctrl+F, ni impression), affichées avec le code */}}
+{{- $html := $v.html -}}
+{{- $k := 0 -}}
+{{- range findRESubmatch `(?s)<!--corr-->(.*?)<!--/corr-->` $html -}}
+  {{- $k = add $k 1 -}}
+  {{- $cid := printf "c-%s-%d" $v.id $k -}}
+  {{- $titre := `<span class="xo-corr-titre">Correction</span>` -}}
+  {{- $boite := "" -}}
+  {{- if $v.protege -}}
+    {{- $boite = printf `<div class="corr-box" id="%s">%s<div data-c="%s"></div></div>` $cid $titre (index . 1 | base64Encode) -}}
+  {{- else -}}
+    {{- $boite = printf `<div class="corr-box" id="%s">%s<div>%s</div></div>` $cid $titre (index . 1) -}}
+  {{- end -}}
+  {{- $boite = printf `%s<button type="button" class="rf-pill xo-voir" data-voir="%s" aria-expanded="false" aria-controls="%s">Voir la correction</button>` $boite $cid $cid -}}
+  {{- $html = replace $html (index . 0) $boite 1 -}}
+{{- end -}}
+{{- if $v.protege }}{{ $html = replaceRE ` data-bonne="[^"]*"` "" $html }}{{ end }}
+<div class="as-seance" id="{{ $v.id }}" data-projete="{{ $v.projete }}" data-titre="{{ if $college }}{{ $v.titre }}{{ else }}{{ $v.fil }}{{ end }}"{{ if $v.protege }} data-protege{{ end }}{{ if not $college }} data-semaine="{{ $num }}"{{ end }}>
+  <section class="rf-hero">
+    <p class="rf-fil"><a href="{{ "" | relURL }}">Accueil</a> / <a href="{{ printf "%s/" $s | relURL }}">{{ $s }}</a> / <a href="{{ $idx.RelPermalink }}">Automatismes</a> / {{ $v.fil }}</p>
+    <div class="rf-tete">
+      <span class="rf-grand" aria-hidden="true">{{ $v.n }}</span>
+      <div class="rf-tete-texte">
+        <div class="rf-tags">{{ range $v.tags }}<span class="rf-tag {{ .c }}">{{ .t }}</span>{{ end }}</div>
+        <h1{{ if not $college }} class="as-h1-theme"{{ end }}>{{ $v.titre }}</h1>
+      </div>
+      <button type="button" class="as-projeter" data-projeter><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 20h6M12 16v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Projeter en classe</button>
+    </div>
+    <div class="rf-barre as-barre">
+      <div class="rf-boutons">
+        {{- with $v.prec }}<a class="rf-pill" href="{{ .url }}">← {{ .t }}</a>{{ end }}
+        {{- if not $college }}
+        {{- range $j, $w := $vues }}
+        <a class="rf-pill{{ if eq $i $j }} rf-pill-plein{{ end }}" href="#{{ $w.id }}"{{ if eq $i $j }} aria-current="true"{{ end }}>{{ if eq $w.id "devoir" }}Le devoir{{ else }}La séance{{ end }}</a>
+        {{- end }}{{ end }}
+      </div>
+      <div class="rf-boutons">
+        <button type="button" class="rf-pill rf-pill-doux" data-tout aria-pressed="false">Afficher toutes les corrections</button>
+        {{- with $v.suiv }}<a class="rf-pill" href="{{ .url }}">{{ .t }} {{ partial "fleche.html" . }}</a>{{ end }}
+      </div>
+    </div>
+  </section>
+  <section class="rf-bloc">
+    <div class="rf-moyen as-liste">{{ $html | safeHTML }}</div>
+  </section>
+</div>
+{{- end }}
+<script>
+window.MB_AUTO = { niveau: {{ $s }}, code: {{ hash.FNV32a (printf "mabemat-%s" (site.Params.projection_pin | default "0000")) }}, lundis: {{ if $college }}null{{ else }}{{ $data.lycee.lundis }}{{ end }} };
+</script>
+<script src="{{ "js/automatismes.js" | relURL }}?v={{ now.Unix }}"></script>
+<script src="{{ "js/seance.js" | relURL }}?v={{ now.Unix }}"></script>

@@ -30,7 +30,7 @@ t &= {\color{#EB7F73}\boldsymbol{9}}
 ---Q---
 Déterminer la valeur de $25~\%$ de $95$.
 ---CORR---
-Pour calculer $25~\%$ de $95$, on calcule :<br>$\dfrac{25}{100}\times 95=\dfrac{25\times 95}{100}=\dfrac{{\color{#C5607A}\boldsymbol{25}} \times 95}{{\color{#C5607A}\boldsymbol{25}} \times 4}=\dfrac{95}{4}={\color{#EB7F73}\boldsymbol{23{,}75}}$<br>Donc $25~\%$ de $95$ est égal à {\color{#EB7F73}\boldsymbol{23{,}75}}.
+Pour calculer $25~\%$ de $95$, on calcule :<br>$\dfrac{25}{100}\times 95=\dfrac{25\times 95}{100}=\dfrac{{\color{#C5607A}\boldsymbol{25}} \times 95}{{\color{#C5607A}\boldsymbol{25}} \times 4}=\dfrac{95}{4}={\color{#EB7F73}\boldsymbol{23{,}75}}$<br>Donc $25~\%$ de $95$ est égal à ${\color{#EB7F73}\boldsymbol{23{,}75}}$.
 {{< /auto3-exo >}}
 
 {{< auto3-exo num="Exercice 4" >}}4

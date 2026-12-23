@@ -34,6 +34,11 @@
   {{ end }}
 {{ end }}
 
+{{ if eq .Page.Layout "automatismes-1re" }}
+{{/* QCM au milieu des automatismes de 1re : même carte que les autres questions */}}
+{{ $choix := slice }}{{ range $options }}{{ $choix = $choix | append (string (. | markdownify)) }}{{ end }}
+{{ partial "auto-question.html" (dict "niveau" .Page.Section "q" (.Page.RenderString $questionText) "corr" (string (.Page.RenderString $correctionRaw)) "choix" $choix "bonne" (.Get "correct")) }}
+{{ else }}
 <div class="qcm-q{{ if $isAuto }} qcm-auto{{ end }}" data-correct="{{ .Get "correct" }}">
   <div class="qcm-question">
     {{ .Page.RenderString $questionText }}
@@ -68,3 +73,4 @@
   </div>
   {{ end }}
 </div>
+{{ end }}

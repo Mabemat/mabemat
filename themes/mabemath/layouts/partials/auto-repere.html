@@ -1,0 +1,10 @@
+{{/* Bandeau prune « Prochaine séance » / « Cette semaine » */}}
+<a class="as-repere" href="{{ .url }}">
+  <span class="as-repere-g"><span class="as-mono">{{ .unite }}</span><span class="as-repere-n" data-r="n">{{ .num }}</span></span>
+  <span class="as-repere-d">
+    <span class="as-repere-qui" data-r="qui">{{ .etiquette }}</span>
+    <span class="as-repere-t" data-r="titre">{{ .titre }}</span>
+    <span class="as-repere-s">{{ .detail }}</span>
+    <span class="as-repere-b">{{ .bouton }} {{ partial "fleche.html" . }}</span>
+  </span>
+</a>
