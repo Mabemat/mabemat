@@ -56,7 +56,8 @@
     {{- $lettre := index $lettres $i }}{{ $e := $q.enonce }}
     {{- with findRESubmatch `^\$([A-Z])\s*=\s*` $e 1 }}{{ $lettre = index (index . 0) 1 }}{{ $e = replaceRE `^\$[A-Z]\s*=\s*` "$$" $e }}{{ end }}
     {{- $cid := printf "%s-c%d" $id $i }}
-    {{- $large := or (gt (partial "exo-longueur.html" $q.corr) $place) (in $q.corr "$$") }}
+    {{- /* Toutes les corrections s'ouvrent sous les cartes, sur toute la largeur : même présentation partout */ -}}
+    {{- $large := true }}
     <div class="xo-carte">
       <span class="xo-n">{{ $lettre }}</span>
       <div class="xo-calcul">{{ $e | safeHTML }}</div>
