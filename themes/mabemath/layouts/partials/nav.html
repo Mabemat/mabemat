@@ -17,9 +17,6 @@
           <span class="mb-menu-head"><span class="mb-menu-lvl">{{ $key }}</span><span class="mb-menu-sous">{{ $sous }}</span></span>
           <a class="mb-mi" href="{{ printf "%s/automatismes/" $key | relURL }}">Automatismes <span class="mb-arrow" aria-hidden="true"><i>→</i><i>→</i></span></a>
           <a class="mb-mi" href="{{ printf "%s/" $key | relURL }}">Chapitres <span class="mb-arrow" aria-hidden="true"><i>→</i><i>→</i></span></a>
-          {{- if and $lecon $lv.lecon }}
-          <a class="mb-mi" href="{{ "" | relURL }}#lecon-{{ $key }}">La leçon à apprendre <span class="mb-arrow" aria-hidden="true"><i>→</i><i>→</i></span></a>
-          {{- end }}
           {{- with site.GetPage (printf "/%s" $key) }}{{ range where .Sections "Layout" "courses" }}
           <a class="mb-mi" href="{{ .RelPermalink }}">{{ .LinkTitle }} <span class="mb-arrow" aria-hidden="true"><i>→</i><i>→</i></span></a>
           {{- end }}{{ end }}
