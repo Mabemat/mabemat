@@ -19,7 +19,7 @@ On peut aussi dire que $56$ est divisible par $8$ ; $56$ est un multiple de $8$ 
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété — <strong>Critères de divisibilité</strong></div>
 <div class="environment-content">
 Un nombre entier est divisible par :
@@ -45,7 +45,7 @@ Un nombre entier est divisible par :
 </div>
 </div>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Effectuer la <strong>division euclidienne</strong> d'un nombre entier (le <strong>dividende</strong>) par un nombre entier différent de $0$ (le <strong>diviseur</strong>), c'est déterminer les deux uniques nombres entiers, le <strong>quotient</strong> et le <strong>reste</strong>, tels que :

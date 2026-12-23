@@ -128,7 +128,7 @@ Comme $46,2 \% \text{ de } 67 = 0,462 \times 67 = 30,954$, la France compte envi
 
 <h3 class="subsubsection-title">3.2.1 Calculer une évolution</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriétés</div>
 <div class="environment-content">
 <ul>
@@ -153,7 +153,7 @@ $\left(1-\dfrac{20}{100}\right)\times 21=0{,}8\times 21= 16{,}8$€.</li>
 
 <h3 class="subsubsection-title">3.2.2 Calculer un taux d'évolution</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définitions</div>
 <div class="environment-content">
 On considère une valeur $V_0$ qui subit une évolution pour arriver à une valeur $V_1$.
@@ -228,7 +228,7 @@ $80\times (1+T)=80\times 0{,}9= 72$€.</li>
 
 <h3 class="subsubsection-title">3.2.4 Évolutions réciproques</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété</div>
 <div class="environment-content">
 <div style="display:flex; align-items:center; gap:3%;">
@@ -325,7 +325,7 @@ L'effectif marginal du Sport est la somme de la colonne Sport : $22 + 30 = \math
 
 <h3 class="subsubsection-title">3.3.2 Fréquence marginale</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition</div>
 <div class="environment-content">
 La <strong>fréquence marginale</strong> d'une valeur $A$ d'un caractère est le quotient de l'effectif marginal de cette valeur $A$ par l'effectif total de la population.
@@ -347,7 +347,7 @@ $f_{(\text{Lecture})} = \dfrac{40}{120} \approx 0{,}33$.</li>
 
 <h3 class="subsubsection-title">3.3.3 Fréquence conditionnelle</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition</div>
 <div class="environment-content">
 Soit $A$ une valeur d'un des deux caractères et $B$ une valeur de l'autre caractère. La <strong>fréquence conditionnelle</strong> de la valeur $A$ parmi les individus présentant la valeur $B$, notée $f_B(A)$, est le quotient du nombre d'individus présentant à la fois les valeurs $A$ et $B$ par l'effectif marginal de la valeur $B$.

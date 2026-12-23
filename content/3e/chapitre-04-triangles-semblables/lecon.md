@@ -4,7 +4,7 @@ title: "Leçon complète"
 
 <h2 class="subsection-title">4.1 Triangles semblables et longueurs</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Deux triangles sont semblables si leurs côtés sont deux à deux proportionnels.
@@ -62,7 +62,7 @@ Les rapports sont égaux, donc les triangles IJK et WXV sont semblables.
 
 <h2 class="subsection-title">4.2 Triangles semblables et angles</h2>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Deux triangles semblables ont leurs angles deux à deux de même mesure.

@@ -6,7 +6,7 @@ title: "Leçon complète"
 
 <div style="display:flex; align-items:center; gap:2rem; flex-wrap:wrap;">
 <div style="flex:2; min-width:260px;">
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriétés :</div>
 <div class="environment-content">
 <ul>
@@ -27,7 +27,7 @@ title: "Leçon complète"
 La somme des mesures d'angles supplémentaires est donc égale à 180°.
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Deux angles <strong>opposés par le sommet</strong> ont la même mesure.
@@ -56,7 +56,7 @@ Méthode en vidéo : <a href="https://LLS.fr/M6Methode24" target="_blank">LLS.fr
 
 <h2 class="section-title">III. Bissectrice</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 La <strong>bissectrice</strong> d'un angle est la demi-droite qui partage cet angle en deux angles adjacents égaux.

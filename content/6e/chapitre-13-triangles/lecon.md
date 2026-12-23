@@ -12,7 +12,7 @@ weight: 1
   </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
   <div class="environment-title">Propriété — Inégalité triangulaire</div>
   <div class="environment-content">
     Dans un triangle $ABC$ non plat, on a les inégalités suivantes :
@@ -24,7 +24,7 @@ weight: 1
   </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
   <div class="environment-title">Propriété</div>
   <div class="environment-content">
     Un triangle est constructible lorsque la longueur de son plus grand côté est strictement inférieure à la somme des longueurs des deux autres côtés.
@@ -61,7 +61,7 @@ weight: 1
   </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
   <div class="environment-title">Propriété</div>
   <div class="environment-content">
     Dans un triangle, la somme des angles est égale à $180$°.<br>
@@ -93,7 +93,7 @@ weight: 1
         Le <strong>cercle circonscrit</strong> à un triangle est le cercle passant par les trois sommets du triangle.
       </div>
     </div>
-    <div class="environment propriete">
+    <div class="environment propriete coeur">
       <div class="environment-title">Propriété</div>
       <div class="environment-content">
         Le centre du cercle circonscrit à un triangle est le point de concours des trois <strong>médiatrices</strong> de ce triangle.
@@ -121,7 +121,7 @@ weight: 1
 
 <h2>II. Triangles rectangles</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
   <div class="environment-title">Définition</div>
   <div class="environment-content">
     Un <strong>triangle rectangle</strong> est un triangle possédant un angle droit.<br>
@@ -129,7 +129,7 @@ weight: 1
   </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
   <div class="environment-title">Propriété</div>
   <div class="environment-content">
     Dans un triangle rectangle, l'hypoténuse est toujours le plus grand côté.
@@ -154,7 +154,7 @@ weight: 1
 
 <h2>III. Triangles isocèles et équilatéraux</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
   <div class="environment-title">Définition</div>
   <div class="environment-content">
     Un triangle <strong>isocèle</strong> est un triangle possédant deux côtés de même longueur.<br>
@@ -163,7 +163,7 @@ weight: 1
   </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
   <div class="environment-title">Propriété</div>
   <div class="environment-content">
     Dans un triangle isocèle, les angles à la base ont la même mesure.
@@ -191,13 +191,13 @@ weight: 1
 
 <div style="display:flex; align-items:flex-start; gap:2em; flex-wrap:wrap; margin: 1.5em 0;">
   <div style="flex:2; min-width:260px;">
-    <div class="environment definition">
+    <div class="environment definition coeur">
       <div class="environment-title">Définition</div>
       <div class="environment-content">
         Un triangle <strong>équilatéral</strong> est un triangle possédant trois côtés de même longueur.
       </div>
     </div>
-    <div class="environment propriete">
+    <div class="environment propriete coeur">
       <div class="environment-title">Propriété</div>
       <div class="environment-content">
         Dans tout triangle équilatéral, chaque angle mesure $60$°.

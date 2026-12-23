@@ -1,0 +1,6 @@
+{{/* Pages « chapitre » d'un niveau, dans l'ordre de l'année */}}
+{{- $l := slice -}}
+{{- range .RegularPages.ByWeight -}}
+  {{- if and .Params.chapter_number (not .Layout) -}}{{- $l = $l | append . -}}{{- end -}}
+{{- end -}}
+{{- return $l -}}

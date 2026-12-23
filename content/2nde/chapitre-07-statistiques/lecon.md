@@ -6,7 +6,7 @@ title: "Leçon complète"
 
 <h3 class="subsubsection-title">7.1.1 Vocabulaire</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définitions :</div>
 <div class="environment-content">
 <ul>
@@ -24,7 +24,7 @@ title: "Leçon complète"
 Lorsque les valeurs du caractère sont nombreuses et dispersées, on les regroupe en <strong>classes</strong> $[a\,;\,b[$.<br>
 La <strong>longueur</strong> (ou amplitude) d'une classe $[a\,;\,b[$ est $b - a$.
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Le <strong>centre de classe</strong> d'une classe $[a\,;\,b[$ est la valeur $c_i = \dfrac{a+b}{2}$, utilisée pour représenter toutes les valeurs de la classe dans les calculs.
@@ -197,7 +197,7 @@ Les indicateurs de tendance centrale (ou <strong>indicateurs de position</strong
 
 <h3 class="subsubsection-title">7.2.1 Moyenne</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 La <strong>moyenne</strong> d'une série statistique dont les valeurs sont $x_1, x_2, \dots, x_k$ avec les effectifs correspondants $n_1, n_2, \dots, n_k$ (et $N = n_1 + \cdots + n_k$) est :
@@ -234,7 +234,7 @@ En moyenne, une course en taxi dans cette ville fait $8$ km.
 
 <h3 class="subsubsection-title">7.2.2 Linéarité de la moyenne</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Si une série de valeurs $x_i$ a pour moyenne $\overline{x}$, alors la série de valeurs $ax_i + b$ (avec $a$ et $b$ réels) a pour moyenne $a\overline{x} + b$.
@@ -254,7 +254,7 @@ En moyenne, une course dans cette ville coûte $20$ €.
 
 <h3 class="subsubsection-title">7.2.3 Médiane</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 La <strong>médiane</strong> $Me$ est une valeur telle qu'au moins $50\,\%$ des données sont inférieures ou égales à $Me$, et au moins $50\,\%$ sont supérieures ou égales à $Me$.<br>
@@ -301,7 +301,7 @@ Les indicateurs de dispersion mesurent l'étalement des valeurs autour d'un indi
 
 <h3 class="subsubsection-title">7.3.1 Étendue</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 L'<strong>étendue</strong> d'une série statistique est la différence entre la valeur maximale et la valeur minimale de la série.
@@ -322,7 +322,7 @@ Il y a $12$ km d'écart entre la course la plus courte et la plus longue.
 
 <h3 class="subsubsection-title">7.3.2 Quartiles et écart interquartile</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 <ul>
@@ -393,7 +393,7 @@ Au moins $25\,\%$ des courses font au plus $6$ km, et au moins $75\,\%$ font au 
 
 <h3 class="subsubsection-title">7.3.3 Variance et écart-type</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Soit une série de valeurs $x_1, x_2, \dots, x_k$ d'effectifs $n_1, n_2, \dots, n_k$ et de moyenne $\overline{x}$.

@@ -51,7 +51,7 @@
 </div>
 
 {{/* ── La leçon à apprendre ── */}}
-{{- with site.Data.lecon }}
+{{- with hugo.Data.lecon }}
 {{- $data := . }}
 {{- $onglets := slice }}
 {{- range $key := $niveaux }}{{ if index $data.niveaux $key }}{{ $onglets = $onglets | append $key }}{{ end }}{{ end }}

@@ -1,0 +1,39 @@
+{{/* Haut de page commun : page de chapitre, exercices type brevet, vers la 2nde.
+     chap : page du chapitre · actif : lecon | brevet | lycee · fil : fin du fil d'Ariane
+     tags : liste de dict (t, c) · sous : phrase sous le titre · toutes : bouton « toutes les corrections »
+     plus : liste de dict (bouton, url) ajoutés après les boutons */}}
+{{- $c := .chap -}}{{- $s := $c.Section -}}{{- $actif := .actif -}}
+{{- $n := printf "%02d" $c.Params.chapter_number -}}
+<section class="rf-hero">
+  <p class="rf-fil"><a href="{{ "" | relURL }}">Accueil</a> / <a href="{{ printf "%s/" $s | relURL }}">{{ $s }}</a> / {{ if .fil }}<a href="{{ $c.RelPermalink }}">Chapitre {{ $n }}</a> / {{ .fil }}{{ else }}Chapitre {{ $n }}{{ end }}</p>
+  <div class="rf-tete">
+    <span class="rf-grand" aria-hidden="true">{{ $n }}</span>
+    <div class="rf-tete-texte">
+      <div class="rf-tags">{{ range .tags }}{{ if .t }}<span class="rf-tag {{ .c }}">{{ .t }}</span>{{ end }}{{ end }}</div>
+      <h1>{{ $c.Title }}</h1>
+      {{- with .sous }}<p class="rf-sous rf-sous-petit">{{ . }}</p>{{ end }}
+    </div>
+  </div>
+  <div class="rf-barre">
+    <div class="rf-boutons">
+      {{- range partial "ressources.html" $c }}
+      {{- if eq .cle $actif }}
+      <a class="rf-pill rf-pill-plein" href="{{ .url }}" aria-current="page">{{ .bouton }}</a>
+      {{- else if eq .sorte "code" }}
+      <a class="rf-pill js-pin-pdf" href="#" data-pdf="{{ .url }}">{{ .bouton }} (code)</a>
+      {{- else if eq .sorte "pdf" }}
+      <a class="rf-pill" href="{{ .url }}" target="_blank" rel="noopener">{{ .bouton }} ↓</a>
+      {{- else }}
+      <a class="rf-pill" href="{{ .url }}">{{ .bouton }} {{ partial "fleche.html" . }}</a>
+      {{- end }}{{ end }}
+      {{- range .plus }}
+      <a class="rf-pill" href="{{ .url }}" target="_blank" rel="noopener">{{ .bouton }} ↓</a>
+      {{- end }}
+    </div>
+    <div class="rf-boutons rf-boutons-droite" data-mp-ici>
+      {{- if .toutes }}
+      <button type="button" class="rf-pill rf-pill-doux" data-toutes aria-pressed="false">Afficher toutes les corrections</button>
+      {{- end }}
+    </div>
+  </div>
+</section>

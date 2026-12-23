@@ -14,6 +14,6 @@ competences:
   - "Reconnaître des vecteurs égaux et des vecteurs opposés"
   - "Construire l'image d'une figure par une translation"
   - "Additionner des vecteurs et appliquer la relation de Chasles"
-categorie: Géométrie
+categorie: Espace et géométrie
 
 ---

@@ -6,14 +6,14 @@ Dans cette partie, $f$ est une fonction définie sur un intervalle $I$. $a$ et $
 
 <h2 class="subsection-title">3.1 Nombre dérivé de $f$ en $a$</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Soient $x_1$ et $x_2$ deux réels distincts de $I$. Le <strong>taux de variation</strong> (ou <strong>taux d'accroissement</strong>) de la fonction $f$ entre $x_1$ et $x_2$ est le quotient $\dfrac{f(x_2)-f(x_1)}{x_2-x_1}$.
 </div>
 </div>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Le <strong>taux d'accroissement</strong> (ou <strong>taux de variation</strong>) de la fonction $f$ entre $a$ et $a+h$ est le quotient $\dfrac{f(a+h)-f(a)}{h}$.
@@ -33,7 +33,7 @@ Le coefficient directeur de la sécante $(AB)$ est égal à $\dfrac{y_B-y_A}{x_B
 En cinématique, la variable est le temps et dans ce cas, le taux d'accroissement est la vitesse moyenne du mobile entre les instants $a$ et $a + h$ (lorsque son mouvement est décrit par la fonction $f$).
 </div>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Si le quotient $\dfrac{f(a+h)-f(a)}{h}$ tend vers un nombre réel lorsque $h$ tend vers $0$, on dit alors que la fonction $f$ est <strong>dérivable</strong> en $a$.<br>
@@ -70,14 +70,14 @@ Et géométriquement, lorsque $h \rightarrow 0$, le point $M$ se rapproche de $A
 </div>
 <img src="/mabemat/figures/1re/chapitre-03/Tangente.png" alt="Tangente" style="flex:1 1 0; min-width:0; max-height:200px; object-fit:contain;">
 </div>
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 La <strong>tangente à la courbe $\mathcal{C}$ au point $A$ d'abscisse $a$</strong> est la droite passant par $A$ dont le coefficient directeur est le nombre dérivé de $f$ en $a$.
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Son équation est : $y =f'(a)(x-a )+ f(a)$
@@ -115,7 +115,7 @@ Soit $f$ une fonction dérivable en $a$. La fonction affine $x \mapsto f(a) + f'
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Pour $h$ proche de $0$, on a l'<strong>approximation affine</strong> :

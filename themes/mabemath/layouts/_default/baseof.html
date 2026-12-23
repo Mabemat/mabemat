@@ -3,12 +3,17 @@
 <head>
   {{ partial "head.html" . }}
 </head>
-<body>
+{{- $rf := partial "page-refonte.html" . }}
+<body{{ if $rf }} class="rf"{{ end }}>
   {{ partial "nav.html" . }}
   {{ if .IsHome }}
     <div class="page-home">
       {{ block "main" . }}{{ end }}
     </div>
+  {{ else if $rf }}
+    <main class="rf-page">
+      {{ block "main" . }}{{ end }}
+    </main>
   {{ else }}
     <div class="container">
       {{ block "main" . }}{{ end }}

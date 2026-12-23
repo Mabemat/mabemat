@@ -40,7 +40,7 @@ Sur la figure ci-contre, $M'$ est l'image de $M$ par la rotation de centre $O$ e
 </div>
 
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Une figure et son image par rotation sont superposables. Ainsi les longueurs, les mesures d'angles, le parallélisme et les aires sont conservés.
@@ -82,7 +82,7 @@ Le point O et le rapport k sont les éléments caractéristiques de l'homothéti
 Si $k = 1$ alors $M$ et $M'$ sont confondus. Si $k = -1$ alors $M$ et $M'$ sont symétriques par rapport au point $O$.
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriétés : $ $</div>
 <div class="environment-content">
 

@@ -1,0 +1,10 @@
+{{/* Adresse d'un PDF du dossier de la page (avec empreinte, pour que les élèves aient
+     toujours la dernière version), ou "" s'il n'existe pas.
+     Appel : partial "pdf.html" (dict "page" . "noms" (slice "cours.pdf")) */}}
+{{- $url := "" -}}
+{{- range .noms -}}
+  {{- if and . (not $url) -}}
+    {{- with $.page.Resources.GetMatch . -}}{{- $url = (. | fingerprint "md5").RelPermalink -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $url -}}

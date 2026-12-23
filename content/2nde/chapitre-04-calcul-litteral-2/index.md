@@ -15,6 +15,6 @@ competences:
   - "Utiliser les propriétés des inégalités"
   - "Résoudre une inéquation du premier degré"
   
-categorie: Nombre et calcul
+categorie: Nombres et calculs
 
 ---

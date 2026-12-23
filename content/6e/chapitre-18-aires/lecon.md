@@ -5,7 +5,7 @@ weight: 1
 
 <h2>I. Aire</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
   <div class="environment-title">Définition</div>
   <div class="environment-content">
     L'<strong>aire</strong> d'une figure est la mesure de sa surface.
@@ -51,7 +51,7 @@ weight: 1
   </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
   <div class="environment-title">Propriété — Formulaire</div>
   <div class="environment-content">
     <ul>

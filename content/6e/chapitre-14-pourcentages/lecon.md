@@ -13,7 +13,7 @@ weight: 1
   </div>
 </div>
 
-<div class="environment definition">
+<div class="environment definition coeur">
   <div class="environment-title">Définitions</div>
   <div class="environment-content">
     <ul>
@@ -87,7 +87,7 @@ weight: 1
 
 <h2>III. Appliquer un pourcentage</h2>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
   <div class="environment-title">Règle</div>
   <div class="environment-content">
     Calculer $p\,\%$ d'un nombre revient à multiplier ce nombre par $\dfrac{p}{100}$.

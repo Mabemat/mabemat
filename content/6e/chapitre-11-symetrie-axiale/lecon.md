@@ -4,7 +4,7 @@ title: "Leçon complète"
 
 <h2 class="section-title">I. Symétrie axiale</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Deux figures sont symétriques par rapport à une droite si ces figures se superposent par pliage le long de cette droite. Cette droite est l'<strong>axe de symétrie</strong>.
@@ -77,7 +77,7 @@ Ou à l'aide du compas seulement : <a href="https://youtu.be/fjM6sK8NXas?si=xb4M
 
 <h2 class="section-title">III. Propriétés de la symétrie axiale</h2>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriétés :</div>
 <div class="environment-content">
 Soit A, B et C trois points ayant respectivement pour symétriques par rapport à une droite $(d)$ les points A', B' et C'.

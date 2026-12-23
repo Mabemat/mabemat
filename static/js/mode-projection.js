@@ -1,9 +1,9 @@
 /* ============================================================
    MaBémat — Mode projection « document agrandi »
    Cible automatiquement :
-     · l'overlay leçon        (#lesson-overlay > #lesson-main)
-     · les pages d'exercices  (.exercices-brevet : brevet,
-                               objectif lycée, livret d'automatismes)
+     · la leçon d'une page de chapitre      (.rf-lecon)
+     · les exercices brevet et vers la 2nde  (.rf-exos)
+     · le livret d'automatismes             (.exercices-brevet)
 
    Réglages, mémorisés dans le navigateur :
      · taille    A− / A+ / touches + et −, de 100 % à 300 %,
@@ -48,6 +48,14 @@
         var t = ov.querySelector('.lesson-h1');
         return { zone: z, key: 'lecon', sub: 'Leçon' + (t ? ' · ' + t.textContent.trim() : '') };
       }
+    }
+    /* Pages de la refonte : page de chapitre (leçon), brevet, vers la 2nde */
+    var lecon = document.querySelector('.rf-lecon .lecon'), exos = document.querySelector('.rf-exos');
+    if (lecon || exos) {
+      var h1 = document.querySelector('.rf-hero h1'), tag = document.querySelector('.rf-tag');
+      return { zone: lecon ? document.querySelector('.rf-corps') : exos.firstElementChild,
+               key: lecon ? 'lecon' : 'exos',
+               sub: (lecon ? 'Leçon' : tag ? tag.textContent.trim() : 'Exercices') + (h1 ? ' · ' + h1.textContent.trim() : '') };
     }
     if (document.querySelector('.exercices-brevet')) {
       var eyebrow = document.querySelector('.br-hero .eyebrow');
@@ -192,6 +200,8 @@
   }
 
   function init() {
+    var ici = document.querySelector('[data-mp-ici]');
+    if (ici && document.querySelector('.rf-lecon .lecon, .rf-exos')) ici.appendChild(makeLaunch('rf-pill rf-pill-doux mp-ouvrir'));
     if (document.querySelector('.exercices-brevet')) {
       var hero = document.querySelector('.br-hero');
       if (hero && !hero.querySelector('.mp-launch')) hero.appendChild(makeLaunch('mp-launch'));

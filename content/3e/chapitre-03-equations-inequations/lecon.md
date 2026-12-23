@@ -41,7 +41,7 @@ Deux équations sont dites équivalentes :
 </div>
 </div>
 
-<div class="environment methode">
+<div class="environment methode coeur">
 <div class="environment-title">Méthode - Résoudre l'équation $2x + 7 = 15$.</div>
 <div class="environment-content">
 On isole l'inconnue $x$ étape par étape, en appliquant la même transformation aux deux membres.
@@ -92,7 +92,7 @@ Donc $\mathcal{S} = \{6\}$.
 
 <h2 class="subsection-title">3.3 Notion d'inéquation</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 <ul>
@@ -102,7 +102,7 @@ Donc $\mathcal{S} = \{6\}$.
 </div>
 </div>
 
-<div class="environment vocabulaire">
+<div class="environment vocabulaire coeur">
 <div class="environment-title">Vocabulaire</div>
 <div class="environment-content">
 Les quatre symboles d'inégalité :
@@ -133,7 +133,7 @@ Contrairement à une équation, une inéquation a en général une infinité de 
 
 <h2 class="subsection-title">3.4 Résoudre une inéquation du premier degré</h2>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété - Règles de transformation d'une inéquation.</div>
 <div class="environment-content">
 On ne change pas les solutions d'une inéquation :
@@ -158,7 +158,7 @@ Le sens de l'inégalité a changé !</li>
 </div>
 </div>
 
-<div class="environment methode">
+<div class="environment methode coeur">
 <div class="environment-title">Méthode - Résoudre l'inéquation $3x + 4 \leq 19$ et représenter ses solutions.</div>
 <div class="environment-content">
 

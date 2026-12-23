@@ -4,7 +4,7 @@ title: "Leçon complète"
 
 <h2 class="subsection-title">8.1 Définition et représentation graphique</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 $a$ et $b$ sont deux réels donnés.<br>
@@ -36,7 +36,7 @@ Pour chacune des fonctions affines suivantes, déterminer $a$ et $b$ puis repré
 
 <h2 class="subsection-title">8.2 Sens de variation</h2>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriétés :</div>
 <div class="environment-content">
 Soit $f$ une fonction affine définie par $f(x)=ax+b$, alors :
@@ -53,7 +53,7 @@ Soient $m$ et $p$ deux nombres réels tels que $m < p$. $f(p)-f(m) = (ap +b ) - 
 On sait que $m < p$ donc $p - m > 0$.
 Le signe de $f(p) - f(m)$ est le même que celui de $a$.
 <ul>
-<li>Si $a>0$, alors $f(p)-f(m)>0$ soit $f(m)<f(p)$.
+<li>Si $a>0$, alors $f(p)-f(m)>0$ soit $f(m)< f(p)$.
 Donc $f$ est croissante sur $\R$.</li>
 <li>Si $a<0$, alors $f(p)-f(m)<0$ soit $f(m)>f(p)$.
 Donc $f$ est décroissante sur $\R$.</li>
@@ -172,7 +172,7 @@ L'ensemble des solutions de l'inéquation $\dfrac{2-6x}{3x-2}\leq 0$ est $S= \le
 
 <h3 class="subsubsection-title">8.4.1 Déterminer les coefficients à partir de la représentation graphique</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Si $A(x_A ; y_A)$ et $ B(x_B ; y_B)$ sont deux points distincts de la droite $(d)$ représentant la

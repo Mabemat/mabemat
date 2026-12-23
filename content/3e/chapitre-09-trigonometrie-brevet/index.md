@@ -1,6 +1,7 @@
 ---
 title: "Exercices type brevet - Trigonométrie"
 layout: "brevet"
+conseil_theoreme: true
 level: "3e"
 chapter: "chapitre-09-trigonometrie"
 has_brevetcorr: false

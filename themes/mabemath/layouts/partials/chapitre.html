@@ -1,0 +1,65 @@
+{{/* Page de chapitre (maquette, planche 10.3) : la leçon est directement dans la page */}}
+{{- $s := .Section -}}
+{{- $lv := index site.Params.levels $s -}}
+{{- $n := .Params.chapter_number -}}
+{{- $theme := .Params.categorie }}{{ if reflect.IsSlice $theme }}{{ $theme = delimit $theme " · " }}{{ end -}}
+{{/* « Chapitre en cours » et « Les réviser » : chapitre de la leçon à apprendre (data/lecon.json) */}}
+{{- $enCours := false -}}
+{{- with hugo.Data.lecon }}{{ with index .niveaux $s }}{{ $enCours = eq (int .num) (int $n) }}{{ end }}{{ end -}}
+{{- $tags := slice (dict "t" $theme "c" "") -}}
+{{- if $enCours }}{{ $tags = $tags | append (dict "t" "Chapitre en cours" "c" "rf-tag-citron") }}{{ end -}}
+{{- partial "chapitre-hero.html" (dict "chap" . "actif" "lecon" "tags" $tags) -}}
+
+{{- $lecon := "" -}}
+{{- if .Params.has_cours }}{{ with .Resources.GetMatch "lecon.md" }}{{ $lecon = partial "lecon-html.html" (string .Content) }}{{ end }}{{ end -}}
+<section class="rf-bloc rf-lecon" id="lecon">
+  <div class="rf-large rf-colonnes">
+    {{- if $lecon }}
+    <aside class="rf-cote">
+      <details class="rf-plan" open>
+        <summary>Dans ce chapitre</summary>
+        <ol id="plan-lecon"></ol>
+      </details>
+    </aside>
+    {{- end }}
+    <div class="rf-corps">
+      {{- if $lecon }}
+      <div class="lecon niveau-{{ $s }}" id="texte-lecon">{{ $lecon | safeHTML }}</div>
+      {{- else }}
+      <p class="rf-vide">La leçon de ce chapitre n'est pas encore en ligne.</p>
+      {{- end }}
+
+      {{- if in $lecon " coeur\"" }}
+      <div class="rf-prune rf-coeurs">
+        {{ partial "mascotte.html" "sourit" }}
+        <p class="rf-prune-texte">
+          {{- if $lv.lecon }}<span class="rf-prune-sur">Interro de leçon</span>{{ end -}}
+          Les blocs marqués d'un <span class="rf-coeur" role="img" aria-label="cœur"></span> sont à savoir par cœur.
+        </p>
+        {{- if and $enCours site.Params.refonte.lecon }}
+        <a class="rf-pill rf-pill-citron" href="{{ "" | relURL }}#lecon-{{ $s }}">Les réviser {{ partial "fleche.html" . }}</a>
+        {{- end }}
+      </div>
+      {{- end }}
+
+      <nav class="rf-suite" aria-label="Autres chapitres">
+        {{- $prec := false }}{{ $suiv := false }}
+        {{- range partial "liste-chapitres.html" .Parent }}
+          {{- if lt .Params.chapter_number $n }}{{ $prec = . }}{{ end }}
+          {{- if and (gt .Params.chapter_number $n) (not $suiv) }}{{ $suiv = . }}{{ end }}
+        {{- end }}
+        {{- with $prec }}
+        <a href="{{ .RelPermalink }}"><span class="rf-suite-sens">← Chapitre précédent</span><span class="rf-suite-titre"><b>{{ printf "%02d" .Params.chapter_number }}</b> {{ .Title }}</span></a>
+        {{- end }}
+        {{- with $suiv }}
+        <a class="rf-suite-apres" href="{{ .RelPermalink }}"><span class="rf-suite-sens">Chapitre suivant →</span><span class="rf-suite-titre"><b>{{ printf "%02d" .Params.chapter_number }}</b> {{ .Title }}</span></a>
+        {{- end }}
+      </nav>
+    </div>
+  </div>
+</section>
+{{- if $lecon }}
+<script src="{{ "js/chapitre.js" | relURL }}?v={{ now.Unix }}"></script>
+{{- end }}
+<script>window.MB_CODE = "{{ site.Params.projection_pin | default "0000" }}";</script>
+<script src="{{ "js/code-pdf.js" | relURL }}"></script>

@@ -32,7 +32,7 @@ On dit que $f(x)=42x+77$ est une fonction.
 
 <h3 class="subsubsection-title">5.1.2 Image et antécédent</h3>
 
-<div class="environment vocabulaire">
+<div class="environment vocabulaire coeur">
 <div class="environment-title">Vocabulaire</div>
 <div class="environment-content">
 Soit $f$ une fonction telle que $f(4) = 8$.
@@ -47,7 +47,7 @@ Soit $f$ une fonction telle que $f(4) = 8$.
 
 <h3 class="subsubsection-title">5.2.1 Calcul de l'image</h3>
 
-<div class="environment methode">
+<div class="environment methode coeur">
 <div class="environment-title">Méthode - Calculer l'image d'un nombre par une fonction revient à remplacer $x$ par ce nombre.</div>
 <div class="environment-content">
 Calculer l'image de 3 par la fonction $f$ où $f(x) = 5x - 2$. On remplace $x$ par 3.
@@ -72,7 +72,7 @@ On obtient toujours un seul nombre à l'arrivée : l'image d'un nombre par une f
 
 <h3 class="subsubsection-title">5.2.2 Calcul des antécédents</h3>
 
-<div class="environment methode">
+<div class="environment methode coeur">
 <div class="environment-title">Méthode - Calculer le ou les antécédent(s) d'un nombre par une fonction revient à résoudre une équation.</div>
 <div class="environment-content">
 Calculer le ou les antécédent(s) de 8 par la fonction $f$ définie par $f(x) = 5x - 2$. <br>
@@ -150,7 +150,7 @@ $ x $</th>
 
 <h3 class="subsubsection-title">5.4.1 Courbe représentative</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Dans un repère, la courbe représentative d'une fonction $f$ (notée $C_f$) est l'ensemble des points de coordonnées $(x; f(x))$ où $x$ est un nombre.
@@ -182,7 +182,7 @@ Ici, $(3;-1)\notin C_f$ donc $f(3)\neq -1$.</li>
 
 <h3 class="subsubsection-title">5.4.2 Lectures graphiques</h3>
 
-<div class="environment methode">
+<div class="environment methode coeur">
 <div class="environment-title">Méthode - Lire graphiquement une image.</div>
 <div class="environment-content">
 <div style="display:inline-block; vertical-align:top; width:calc(49% - 12px);">
@@ -198,7 +198,7 @@ Ici, $(3;-1)\notin C_f$ donc $f(3)\neq -1$.</li>
 </div>
 </div>
 
-<div class="environment methode">
+<div class="environment methode coeur">
 <div class="environment-title">Méthode - Lire graphiquement des antécédents.</div>
 <div class="environment-content"> 
 <div style="display:inline-block; vertical-align:top; width:calc(49% - 12px);">

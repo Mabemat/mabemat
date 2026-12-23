@@ -4,7 +4,7 @@ title: "Leçon complète"
 
 <h2 class="subsection-title">17.1 Notion de vecteur</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Un vecteur est un objet mathématique caractérisé par trois informations :
@@ -37,7 +37,7 @@ Le vecteur $\overrightarrow{HU}$ a pour direction la droite $(HU)$, son sens est
 
 </div>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Deux vecteurs sont <strong>égaux</strong> s'ils ont même direction, même sens et même norme.
@@ -67,7 +67,7 @@ On a $\overrightarrow{p}=\overrightarrow{s}$.
 
 <div style="display:grid; grid-template-columns:65% 33%; gap:1rem; align-items:center;">
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soient $A$, $B$, $C$ et $D$ quatre points du plan.<br><br>
@@ -91,7 +91,7 @@ Pour tout point $A$ du plan, $\overrightarrow{AA}=\overrightarrow{0}$.
 
 <div style="display:grid; grid-template-columns:55% 43%; gap:1rem; align-items:center;">
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soient $A$, $B$ et $I$ trois points du plan.<br><br>
@@ -150,7 +150,7 @@ Construire l'image $A'B'C'D'$ du trapèze $ABCD$ par la translation de vecteur $
 
 <h3 class="subsubsection-title">17.3.1 Opposé d'un vecteur</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Deux vecteurs sont <strong>opposés</strong> s'ils ont même norme, même direction et des sens contraires.<br>
@@ -224,7 +224,7 @@ Soient $\overrightarrow{u}$, $\overrightarrow{v}$ et $\overrightarrow{w}$ trois 
 </div>
 </div>
 
-<div class="environment theoreme">
+<div class="environment theoreme coeur">
 <div class="environment-title">Théorème : Relation de Chasles</div>
 <div class="environment-content">
 Pour tous points $A$, $B$ et $C$ du plan :
@@ -282,7 +282,7 @@ $$\overrightarrow{AB}+\overrightarrow{CD}=\overrightarrow{AB}+\overrightarrow{BE
 
 </div>
 
-<div class="environment theoreme">
+<div class="environment theoreme coeur">
 <div class="environment-title">Théorème : Règle du parallélogramme</div>
 <div class="environment-content">
 $ABCD$ est un parallélogramme si et seulement si $\overrightarrow{AB}+\overrightarrow{AD}=\overrightarrow{AC}$.

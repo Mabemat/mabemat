@@ -6,7 +6,7 @@ title: "Leçon complète"
 
 <h3 class="subsubsection-title">1.1.1 Notations</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition </div>
 <div class="environment-content">
 
@@ -53,7 +53,7 @@ title: "Leçon complète"
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Un nombre rationnel est caractérisé soit par une écriture décimale ayant un nombre fini de décimales, soit par une écriture décimale comportant une suite de chiffres qui se répète (période).
@@ -73,7 +73,7 @@ Justifier en quoi ces deux nombres sont des nombres rationnels.
 
 <h3 class="subsubsection-title">1.1.2 Inclusions</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété : $ $</div>
 <div class="environment-content">
 <div style="display:flex; align-items:flex-start; gap:3%;">
@@ -190,7 +190,7 @@ Voici quelques notations très utiles.
 
 <h3 class="subsubsection-title">1.2.2 Réunion et intersection d'intervalles</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 <strong>L'intersection</strong> de deux intervalles est l'ensemble des réels qui appartiennent à l'un <strong>et</strong> l'autre des intervalles. <br>
@@ -212,7 +212,7 @@ On la note $\cap$ .
 </div>
 </div>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 <strong>La réunion</strong> de deux intervalles est l'ensemble des réels qui appartiennent à l'un <strong>ou</strong> l'autre des intervalles. <br>

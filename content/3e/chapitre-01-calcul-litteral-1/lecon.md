@@ -6,7 +6,7 @@ title: "Leçon complète"
 
 <h3 class="subsubsection-title">1.1.1 Développer une expression littérale</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Développer une expression, c'est transformer un produit en somme.
@@ -21,7 +21,7 @@ ${\color{#EB7F73}\boldsymbol{24}} \times 101 = {\color{#EB7F73}\boldsymbol{24}} 
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété - Distributivité simple</div>
 <div class="environment-content">
 On considère $a, b, k$ trois nombres.
@@ -57,14 +57,14 @@ $$
 
 <h3 class="subsubsection-title">1.1.2 Factoriser une expression</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Factoriser une expression, c'est transformer une somme en un produit.
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété - Factorisation</div>
 <div class="environment-content">
 On considère $a, b, k$ trois nombres.
@@ -128,7 +128,7 @@ $\phantom{A}={ \color{#EB7F73}\boldsymbol{(2x-4)}}{ {(3x-5)}}$
 
 <h2 class="subsection-title">1.2 Double distributivité</h2>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 On considère $a, b, c, d$ quatre nombres.

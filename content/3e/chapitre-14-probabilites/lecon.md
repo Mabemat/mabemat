@@ -4,7 +4,7 @@ title: "Leçon complète"
 
 <h2 class="subsection-title">14.1 Vocabulaire et notations ensemblistes</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définitions :</div>
 <div class="environment-content">
 <ul>
@@ -41,7 +41,7 @@ L'univers est $\Omega = \{R_1, R_2, R_3, B_1, B_2, B_3\}$ : il contient 6 issues
 </div>
 </div>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définitions :</div>
 <div class="environment-content">
 <ul>
@@ -81,7 +81,7 @@ Lorsqu'on répète un grand nombre de fois une expérience aléatoire (de façon
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 <ul>
@@ -93,7 +93,7 @@ Lorsqu'on répète un grand nombre de fois une expérience aléatoire (de façon
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Pour tout événement $A$ : $P(\overline{A}) = 1 - P(A)$
@@ -110,7 +110,7 @@ Il y a donc $73\,\%$ de chances que l'élève choisi ne soit pas en 3ème.
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Pour tous événements $A$ et $B$ : $P(A \cup B) + P(A \cap B) = P(A) + P(B)$.<br>
@@ -133,14 +133,14 @@ Cas particulier : si $A$ et $B$ sont incompatibles ($A \cap B = \emptyset$), alo
 
 <h2 class="subsection-title">14.3 Équiprobabilité</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 On dit qu'il y a <strong>équiprobabilité</strong> lorsque tous les événements élémentaires d'une expérience aléatoire ont la même probabilité d'être réalisés.
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Dans une situation d'équiprobabilité :

@@ -4,14 +4,14 @@ title: "Leçon complète"
 
 <h2 class="section-title">I. Tableaux</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Une <strong>série statistique</strong> est un ensemble de valeurs collectées. Le <strong>caractère</strong> est l'élément que l'on étudie au sein de la <strong>population</strong> présentée par la série. On peut organiser ces données dans des <strong>tableaux simples</strong> (un seul caractère) ou bien des <strong>tableaux à double entrée</strong> (deux caractères).
 </div>
 </div>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 L'<strong>effectif</strong> d'une valeur correspond au nombre de fois où cette valeur apparaît dans la série statistique. L'<strong>effectif total</strong> est le nombre total de valeurs, il correspond à la somme des effectifs.

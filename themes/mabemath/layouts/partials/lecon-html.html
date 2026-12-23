@@ -1,0 +1,12 @@
+{{/* Met en forme le HTML d'un lecon.md pour la refonte, sans toucher à son texte :
+     numéros de section à part, étiquette du bloc séparée de son titre, « $ $ » du poly retirés. */}}
+{{/* « $ $ » seul sur sa ligne ou juste après un titre de bloc ; jamais entre deux formules */}}
+{{- $h := replaceRE `(?m)^\s*\$ +\$\s*(<br>)?\s*$` "" . -}}
+{{- $h = replaceRE `\$ +\$\s*</div>` "</div>" $h -}}
+{{- $h = replaceRE `(?s)<h[2-4][^>]*>\s*(\d+\.\d+\.\d+\.\d+)\s+(.*?)</h[2-4]>` `<h4 class="lc-t3"><span class="lc-n">$1</span><span class="lc-tx">$2</span></h4>` $h -}}
+{{- $h = replaceRE `(?s)<h[2-4][^>]*>\s*(\d+\.\d+\.\d+|[a-z])\.?\s+(.*?)</h[2-4]>` `<h3 class="lc-t2"><span class="lc-n">$1</span><span class="lc-tx">$2</span></h3>` $h -}}
+{{- $h = replaceRE `(?s)<h[2-4][^>]*>\s*(\d+\.\d+|[IVX]+)\.?\s+(.*?)</h[2-4]>` `<h2 class="lc-t1"><span class="lc-n">$1</span><span class="lc-tx">$2</span></h2>` $h -}}
+{{- $genres := `Définitions?|Propriétés?|Théorèmes?|Corollaires?|Méthodes?|Règles?|Notations?|Vocabulaire|Exemples?|Exercices?|Preuve` -}}
+{{- $h = replaceRE (printf `(?s)<div class="environment-title"[^>]*>\s*(%s)\s*[:—–-]?\s*</div>` $genres) `<div class="environment-title">$1</div>` $h -}}
+{{- $h = replaceRE (printf `<div class="environment-title"[^>]*>\s*(%s)\s*[:—–-]\s*(\S.*?)\s*</div>` $genres) `<div class="environment-title">$1</div><div class="env-sous-titre">$2</div>` $h -}}
+{{- return $h -}}

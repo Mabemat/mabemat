@@ -52,7 +52,7 @@ En comptant les carreaux de chaque motif : $u_1=1$, $u_2=4$ et $u_3=8$.
 
 Une suite $(u_n)$ est définie par <strong>récurrence</strong> si elle est définie par la donnée de son <strong>premier terme</strong> et par une relation permettant de calculer <strong>chaque terme à partir du terme précédent</strong> (ou parfois des précédents).
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Soit $f$ une fonction définie sur un intervalle $I$, à valeurs dans $I$, $a$ un réel de $I$ et $n_0$ un entier naturel.<br>
@@ -131,7 +131,7 @@ $v_2=\sqrt{2\times 2-4}=\sqrt{0}=0$ et $v_{10}=\sqrt{2\times 10 -4}=\sqrt{16}=4$
 
 <h2 class="subsection-title">2.2 Sens de variation d'une suite</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition : $ $</div>
 <div class="environment-content">
 <ul>
@@ -143,7 +143,7 @@ Si $(u_n)$ est croissante ou décroissante, on dit qu'elle est <strong>monotone<
 </div>
 </div>
 
-<div class="environment methode">
+<div class="environment methode coeur">
 <div class="environment-title">Méthode :</div>
 <div class="environment-content">
 Pour étudier le sens de variation d'une suite, une méthode consiste à étudier <strong>le signe de $u_{n+1}-u_n$</strong>.
@@ -179,7 +179,7 @@ on dit qu'une suite $(u_n)$ est croissante (resp. décroissante) à partir d'un 
 </ul>
 </div>
 
-<div class="environment methode">
+<div class="environment methode coeur">
 <div class="environment-title">Méthode :</div>
 <div class="environment-content">
 Si la suite est à termes strictement positifs et si la formule définissant la suite comporte des produits et des quotients, il est souvent facile de calculer le rapport $\dfrac{u_{n+1}}{u_n}$.

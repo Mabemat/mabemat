@@ -1,0 +1,29 @@
+{{/* Découpe le contenu d'un exercice (---INTRO---, ---Q---, ---CORR---, ---PART---, ---SUB-Q---, ---SUB-CORR---).
+     Renvoie intro et questions (type part | q, label, enonce, corr, sous). */}}
+{{- $intro := "" -}}{{- $qs := slice -}}
+{{- if strings.Contains . "---INTRO---" -}}
+  {{- $blocs := split (index (split . "---INTRO---") 1) "---Q---" -}}
+  {{- $intro = replaceRE `^([\s]|<br>)+` "" (strings.TrimSpace (index $blocs 0)) -}}
+  {{- range after 1 $blocs -}}
+    {{- $b := strings.TrimSpace . -}}
+    {{- if not $b -}}
+    {{- else if strings.HasPrefix $b "---PART---" -}}
+      {{- $qs = $qs | append (dict "type" "part" "label" (strings.TrimSpace (strings.TrimPrefix "---PART---" $b))) -}}
+    {{- else if strings.Contains $b "---SUB-Q---" -}}
+      {{- $m := split $b "---SUB-Q---" -}}{{- $sous := slice -}}
+      {{- range after 1 $m -}}
+        {{- $x := split (strings.TrimSpace .) "---SUB-CORR---" -}}
+        {{- if index $x 0 -}}
+          {{- $c := "" -}}{{- if gt (len $x) 1 -}}{{- $c = strings.TrimSpace (index $x 1) -}}{{- end -}}
+          {{- $sous = $sous | append (dict "enonce" (strings.TrimSpace (index $x 0)) "corr" $c) -}}
+        {{- end -}}
+      {{- end -}}
+      {{- $qs = $qs | append (dict "type" "q" "enonce" (strings.TrimSpace (index $m 0)) "corr" "" "sous" $sous) -}}
+    {{- else -}}
+      {{- $x := split $b "---CORR---" -}}{{- $c := "" -}}
+      {{- if gt (len $x) 1 -}}{{- $c = strings.TrimSpace (index $x 1) -}}{{- end -}}
+      {{- $qs = $qs | append (dict "type" "q" "enonce" (strings.TrimSpace (index $x 0)) "corr" $c "sous" slice) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return dict "intro" $intro "questions" $qs -}}

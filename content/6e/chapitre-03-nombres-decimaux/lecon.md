@@ -4,7 +4,7 @@ title: "Leçon complète"
 
 <h2 class="subsection-title">I. Écriture décimale</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Un nombre décimal est la somme de sa <strong>partie entière</strong> et de sa <strong>partie décimale</strong>.
@@ -68,14 +68,14 @@ Supprimer éventuellement les zéros « inutiles » :
 
 <h2 class="subsection-title">II. Fractions décimales</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Un <strong>nombre décimal</strong> est un nombre qui peut s'écrire sous la forme d'une <strong>fraction décimale</strong>, c'est-à-dire une fraction dont le numérateur est un nombre entier et le dénominateur est 1, 10, 100, 1 000, etc.
 </div>
 </div>
 
-<div class="environment exemple">
+<div class="environment exemple coeur">
 <div class="environment-title">Exemples</div>
 <div class="environment-content">
 <div style="overflow-x:auto;">
@@ -178,7 +178,7 @@ Sur une demi-droite graduée, l'ordre des points dans le sens de la flèche corr
 
 <h3 class="subsubsection-title">b. Comparer et ordonner</h3>
 
-<div class="environment vocabulaire">
+<div class="environment vocabulaire coeur">
 <div class="environment-title">Vocabulaire :</div>
 <div class="environment-content">
 <ol style="column-count:2; column-gap:1em;">
@@ -236,7 +236,7 @@ Donc $11{,}2 < 11{,}201$.</li>
 
 <h3 class="subsubsection-title">c. Encadrer, intercaler et arrondir</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 <strong>Encadrer</strong> un nombre revient à trouver deux autres nombres tels que l'un lui est inférieur et l'autre lui est supérieur.
@@ -254,7 +254,7 @@ On constate que le nombre 27 est entre les nombres 20 et 30. On écrit alors $20
 </div>
 </div>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 <strong>Intercaler</strong> un nombre entre deux autres revient à trouver un nombre compris entre les deux nombres donnés.
@@ -271,7 +271,7 @@ On peut par exemple intercaler 21,55 entre 21,5 et 21,6. Les nombres 21,51 et 21
 </div>
 </div>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 <strong>Arrondir</strong> un nombre à un rang donné, c'est trouver le nombre le plus proche du nombre initial dont l'écriture s'arrête à ce rang. On utilise le symbole « environ égal : $\simeq$ » entre le nombre et son arrondi.

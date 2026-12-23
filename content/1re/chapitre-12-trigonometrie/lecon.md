@@ -208,7 +208,7 @@ $\textcolor{#B8C5A6}{\bullet}\;\cos^2(x)+\sin^2(x)=1$
 
 <h3 class="subsubsection-title">12.2.3 Valeurs remarquables</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 <div style="display:grid; grid-template-columns:1fr 1fr; gap:2rem;">
@@ -286,7 +286,7 @@ On se servira ensuite du cercle trigonométrique pour obtenir les valeurs des co
 
 Résoudre une équation du type $\cos(x)=a$ revient à chercher les points du cercle trigonométrique dont l'<strong>abscisse</strong> vaut $a$, puis à lire les réels qui les repèrent.
 
-<div class="environment methode">
+<div class="environment methode coeur">
 <div class="environment-title">Méthode - Résoudre $\cos(x)=a$ sur un intervalle.</div>
 <div class="environment-content">
 <ul>

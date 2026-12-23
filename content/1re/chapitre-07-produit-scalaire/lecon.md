@@ -6,7 +6,7 @@ title: "Leçon complète"
 
 <h3 class="subsubsection-title">7.1.1 Pré-requis</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition : Norme d'un vecteur.</div>
 <div class="environment-content">
 Une unité de longueur étant choisie, la norme d'un vecteur $\overrightarrow{u} = \overrightarrow{AB}$ est la longueur $AB$.<br>
@@ -39,7 +39,7 @@ Dans ce cours, on le notera souvent $\overrightarrow{u_p}$.
 
 <h3 class="subsubsection-title">7.1.2 À l'aide du projeté orthogonal</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Soient $\overrightarrow{u}$ et $\overrightarrow{v}$ deux vecteurs.<br>
@@ -65,7 +65,7 @@ Par commodité, dans ces quatre exemples, on place $\overrightarrow{v}$ horizont
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Pour tout vecteur $\overrightarrow{u}$, on a $\overrightarrow{u}.\overrightarrow{u}=\vert \vert \overrightarrow{u} \vert \vert^2$ que l'on note aussi $\overrightarrow{u}^2$.<br>
@@ -75,7 +75,7 @@ De même $\overrightarrow{AB}^2=\overrightarrow{AB}.\overrightarrow{AB}=AB^2$.
 
 <h2 class="subsection-title">7.2 Autres expressions équivalentes du produit scalaire</h2>
 
-<div class="environment theoreme">
+<div class="environment theoreme coeur">
 <div class="environment-title">Théorème : $ $</div>
 <div class="environment-content">
 <div style="display:flex; gap:12px; align-items:flex-start;">
@@ -151,7 +151,7 @@ On a donc :<br>$\overrightarrow{AC}.\overrightarrow{CB}=-1\times (-5) + 3 \times
 
 <h3 class="subsubsection-title">7.3.1 Propriétés algébriques</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété : $ $</div>
 <div class="environment-content">
 
@@ -174,7 +174,7 @@ $\left(\overrightarrow{u}+3\overrightarrow{v}\right).\left(-2\overrightarrow{u}+
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Corollaire - Identités remarquables.</div>
 <div class="environment-content">
 
@@ -188,7 +188,7 @@ $\left(\overrightarrow{u}+3\overrightarrow{v}\right).\left(-2\overrightarrow{u}+
 
 <h3 class="subsubsection-title">7.3.2 Orthogonalité</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Pour tous vecteurs $\overrightarrow{u}$ et $\overrightarrow{v}$ non nuls, on a $\overrightarrow{u}\perp \overrightarrow{v} \Leftrightarrow \overrightarrow{u}.\overrightarrow{v}=0 \Leftrightarrow x_{\overrightarrow{u}}x_{\overrightarrow{v}}+y_{\overrightarrow{u}}y_{\overrightarrow{v}}=0$.

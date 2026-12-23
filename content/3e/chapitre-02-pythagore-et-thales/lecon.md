@@ -6,7 +6,7 @@ title: "Leçon complète"
 
 <h3 class="subsubsection-title">2.1.1 Le théorème de Pythagore</h3>
 
-<div class="environment theoreme" style="display:inline-block; vertical-align:top; width:calc(73% - 12px);">
+<div class="environment theoreme coeur" style="display:inline-block; vertical-align:top; width:calc(73% - 12px);">
 <div class="environment-title">Théorème - Théorème de Pythagore</div>
 <div class="environment-content">
 <ul>
@@ -49,7 +49,7 @@ Donc : $ BC = \sqrt{169} = 13 \, \text{cm} $
 
 <h3 class="subsubsection-title">2.1.2 La réciproque du théorème de Pythagore</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété - Réciproque du théorème de Pythagore</div>
 <div class="environment-content">
 Si le carré de la longueur du plus grand côté d'un triangle est égal à la somme des carrés des longueurs des deux autres côtés, alors ce triangle est rectangle.
@@ -112,7 +112,7 @@ Donc, d'après la contraposée du théorème de Pythagore, le triangle $PCB$ n'e
 
 <h3 class="subsubsection-title">2.2.1 Le théorème de Thalès</h3>
 
-<div class="environment theoreme">
+<div class="environment theoreme coeur">
 <div class="environment-title">Théorème - Théorème de Thalès</div>
 <div class="environment-content">
 Soit ABC un triangle. Si les droites (BM) et (CN) sont sécantes et si les droites (MN) et (BC) sont parallèles, alors :
@@ -156,7 +156,7 @@ Ainsi, $HI=\dfrac{2\times7}{5}=2{,}8$ cm et $GF=\dfrac{4{,}4\times5}{2}=11$ cm
 
 <h3 class="subsubsection-title">2.2.2 La réciproque du théorème de Thalès</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété : Réciproque du théorème de Thalès</div>
 <div class="environment-content">
 (BM) et (CN) sont deux droites sécantes en A. <br>

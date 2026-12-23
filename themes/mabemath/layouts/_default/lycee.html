@@ -1,51 +1,18 @@
 {{ define "main" }}
-{{ $section    := .Section }}
-{{ $levelData  := index .Site.Params.levels $section }}
-{{ $chapterKey := .Params.chapter }}
-{{ $chapterPage := "" }}
-{{ if $chapterKey }}
-  {{ $chapterPage = site.GetPage (printf "/%s/%s" $section $chapterKey) }}
-{{ end }}
-
-{{/* Titre affiché : après le " - " s'il existe, sinon le titre brut */}}
-{{ $titleParts   := split .Title " - " }}
-{{ $displayTitle := index $titleParts (sub (len $titleParts) 1) }}
-
-<div class="crumbs fade-up">
-  <a href="{{ .Site.BaseURL }}">Accueil</a>
-  <span class="sep">/</span>
-  {{ if $levelData }}
-  <a href="{{ $section | relURL }}/">{{ $levelData.name }}</a>
-  <span class="sep">/</span>
-  {{ end }}
-  {{ if $chapterPage }}
-  <a href="{{ $chapterPage.RelPermalink }}">{{ $chapterPage.Title }}</a>
-  <span class="sep">/</span>
-  {{ end }}
-  <span>Objectif lycée</span>
-</div>
-
-<section class="br-hero fade-up d1">
-  {{ if $chapterPage }}
-  <div class="eyebrow">Chapitre {{ $chapterPage.Params.chapter_number }} · Objectif Lycée</div>
-  {{ end }}
-  <h1>{{ $displayTitle }}</h1>
-  <div class="br-meta">
-    <span><span class="dot"></span>Aller plus loin</span>
-    <span><span class="dot"></span>Corrections détaillées</span>
-    {{ if and $chapterPage $chapterPage.Params.has_lyceeImpr }}
-    {{ $chapNum := int (index (split .Params.chapter "-") 1) }}
-    {{ end }}
+{{/* Vers la 2nde (maquette, planche 12.2) */}}
+{{- $chap := site.GetPage (printf "/%s/%s" .Section .Params.chapter) -}}
+{{- $nb := len (findRE `lycee-exo num=` .RawContent) -}}
+{{- partial "chapitre-hero.html" (dict "chap" $chap "actif" "lycee" "fil" "Vers la 2nde" "toutes" (.Params.has_lyceeCorr | default false)
+    "sous" "Pour celles et ceux qui visent la 2nde générale : des calculs plus longs, sans calculatrice, comme au lycée."
+    "tags" (slice (dict "t" "Vers la 2nde" "c" "rf-tag-lycee") (dict "t" (printf "%d exercices · un cran au-dessus du brevet" $nb) "c" ""))) -}}
+<section class="rf-bloc rf-exos">
+  <div class="rf-moyen rf-moyen-plus">
+    {{ .Content }}
+    <div class="rf-prune">
+      {{ partial "mascotte.html" "fete" }}
+      <p class="rf-prune-texte">Tu as tout réussi ? <span class="rf-tan">Direction la 2nde !</span></p>
+    </div>
   </div>
 </section>
-
-<div class="exercices-brevet fade-up d2">
-  {{ .Content }}
-</div>
-
-{{ if $chapterPage }}
-<div class="br-adjacent fade-up">
-  <a class="adj-link" href="{{ $chapterPage.RelPermalink }}">← Retour au chapitre</a>
-</div>
-{{ end }}
+<script src="{{ "js/exercices.js" | relURL }}?v={{ now.Unix }}"></script>
 {{ end }}

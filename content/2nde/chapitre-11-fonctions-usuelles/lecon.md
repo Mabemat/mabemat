@@ -6,7 +6,7 @@ title: "Leçon complète"
 
 <h3 class="subsubsection-title">11.1.1 Définition</h3>
 
-<div class="environment definition" style="display:inline-block;vertical-align:middle;width:calc(64% - 12px);margin-right:12px;">
+<div class="environment definition coeur" style="display:inline-block;vertical-align:middle;width:calc(64% - 12px);margin-right:12px;">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 La fonction carrée est la fonction définie sur $\R$ par $f:x\mapsto x^2$.
@@ -52,13 +52,13 @@ La fonction carrée est la fonction définie sur $\R$ par $f:x\mapsto x^2$.
 <div style="display:flex;align-items:center;gap:12px;">
 <img src="/mabemat/figures/2nde/chapitre-11/parabole.svg" alt="figure 1" style="width:41%;max-height:400px;max-width:100%;">
 <div style="width:57%;">
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 La représentation graphique de la fonction carrée s'appelle une <b>parabole</b>. Le point $O(0;0)$, origine du repère, est appelé le sommet de la parabole.
 </div>
 </div>
-<div class="environment propriete" style="margin-top:12px;">
+<div class="environment propriete coeur" style="margin-top:12px;">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 La courbe représentative de la fonction carrée admet l'axe des ordonnées pour axe de symétrie.
@@ -71,7 +71,7 @@ La courbe représentative de la fonction carrée admet l'axe des ordonnées pour
 
 <div style="display:flex;align-items:center;gap:12px;">
 <div style="width:46%;">
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 La fonction carrée est décroissante sur $]-\infty;0]$ et croissante sur $[0;+\infty[$.
@@ -116,7 +116,7 @@ On en déduit que $(-3)^2\leq x^2\leq (-7)^2$, donc $9\leq x^2\leq 49$.</li>
 
 <div style="display:flex; gap:12px; align-items:center;">
 <div style="flex:7 1 0; min-width:0;">
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Pour tout réel $a$, l'équation $x^2=a$ admet :
@@ -204,7 +204,7 @@ Donc $S=\R$</li>
 
 <h3 class="subsubsection-title">11.2.1 Définition</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 La fonction <strong>inverse</strong> est la fonction $f$ définie sur $\mathbb{R}^\ast=]-\infty ; 0 [ \cup ]0 ; +\infty[$ par :
@@ -260,13 +260,13 @@ Pour que la fonction inverse soit définie, il faut que le dénominateur soit di
 </table>
 <br>
 <img src="/mabemat/figures/2nde/chapitre-11/hyperbole.svg" alt="figure 1" style="display:inline-block; vertical-align:middle; width:calc(41% - 12px); max-height:300px; max-width:100%;"><div style="display:inline-block; vertical-align:middle; width:calc(57% - 12px);">
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 La représentation graphique de la fonction inverse s'appelle une <strong>hyperbole</strong>.
 </div>
 </div>
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 La courbe représentative de la fonction inverse admet <br>l'origine $O(0;0)$ comme centre de symétrie.
@@ -276,7 +276,7 @@ La courbe représentative de la fonction inverse admet <br>l'origine $O(0;0)$ co
 
 <h3 class="subsubsection-title">11.2.3 Variations de la fonction inverse</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 La fonction inverse est décroissante sur $]-\infty ; 0 [ $ et sur $]0 ; +\infty [$.
@@ -313,7 +313,7 @@ On en déduit que $-\dfrac{1}{2}\leq \dfrac{1}{x}\leq -\dfrac{1}{6}$.</li>
 
 <h3 class="subsubsection-title">11.2.4 Équations et inéquations</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 <ul>
@@ -325,7 +325,7 @@ On en déduit que $-\dfrac{1}{2}\leq \dfrac{1}{x}\leq -\dfrac{1}{6}$.</li>
 
 <h4 class="subsubsection-title" style="font-size:1rem;">Résolution d'équations</h4>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Pour tout réel non nul $a$, l'équation $\dfrac{1}{x}=a$ admet pour unique solution $x=\dfrac{1}{a}$.
@@ -426,7 +426,7 @@ Donc $S=\left]0\,;\,\dfrac{1}{5}\right]$</li>
 
 <h3 class="subsubsection-title">11.3.1 Définition</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Soit $x$ un nombre réel. On appelle valeur absolue de $x$, notée $\vert x \vert$, le nombre égal à
@@ -445,7 +445,7 @@ $\vert 24 \vert =24$ &emsp;&emsp; $\vert -19,2 \vert =19,2$ &emsp;&emsp; $\vert 
 Pour un réel $x$, on a : $\vert -x \vert =\vert x \vert$.
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Pour tout réel $x$, $\sqrt{x^2}=\vert x\vert$.
@@ -505,7 +505,7 @@ La courbe représentative de la fonction valeur absolue admet l'axe des ordonné
 
 <h3 class="subsubsection-title">11.3.3 Distance entre deux réels</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Soit $a$ et $b$ deux nombres réels. On appelle distance entre $a$ et $b$ le nombre $\vert a-b \vert$.
@@ -519,7 +519,7 @@ La distance entre $-3$ et $7$ est $\vert -3 -7\vert =\vert -10\vert =10$.
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soient $a$ et $r$ deux réels avec $r \geq 0$. L'intervalle $[a-r;a+r]$ est l'ensemble des réels $x$ tels que $\vert x-a \vert \leq r$.
@@ -554,7 +554,7 @@ Sur une droite graduée, cela veut dire que la distance du point d'abscisse $x$ 
 
 <div style="display:flex; gap:12px; align-items:center;">
 <div style="flex:7 1 0; min-width:0;">
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Pour tout réel $k$, l'équation $\vert x\vert=k$ admet :

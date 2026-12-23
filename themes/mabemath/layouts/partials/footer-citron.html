@@ -2,7 +2,7 @@
      La phrase dépend de la période de l'année : voir data/periodes.toml.
      Hugo écrit la phrase du jour de la publication ; le petit script ci-dessous
      la remplace par celle du jour où l'élève ouvre la page. */}}
-{{- $data := site.Data.periodes -}}
+{{- $data := hugo.Data.periodes -}}
 {{- $auj := now.Format "2006-01-02" -}}
 {{- $p := $data.defaut -}}
 {{- range $data.periodes -}}

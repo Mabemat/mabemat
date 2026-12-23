@@ -5,7 +5,7 @@ title: "Leçon complète"
 <h2 class="subsection-title">13.1 Transformation de l'expression $\overrightarrow{MA}.\overrightarrow{MB}$</h2>
 
 <div style="display:flex; align-items:center; gap:20px;">
-<div class="environment theoreme" style="display:inline-block; vertical-align:top; width:calc(66% - 12px);">
+<div class="environment theoreme coeur" style="display:inline-block; vertical-align:top; width:calc(66% - 12px);">
 <div class="environment-title">Théorème :</div>
 <div class="environment-content">
 Soit deux points $A$ et $B$ et $I$ le milieu de $[AB]$.<br>
@@ -30,7 +30,7 @@ L'ensemble cherché est le cercle de centre $I$ et de rayon $4$.
 Ces formules permettent de calculer la longueur du côté d'un triangle lorsqu'on connaît l'angle opposé et les deux autres longueurs des côtés, ou de calculer les angles d'un triangle dont on connaît les longueurs des trois côtés.
 
 <div style="display:flex; align-items:center; gap:20px;">
-<div class="environment theoreme" style="display:inline-block; vertical-align:top; width:calc(55% - 12px);">
+<div class="environment theoreme coeur" style="display:inline-block; vertical-align:top; width:calc(55% - 12px);">
 <div class="environment-title">Théorème :</div>
 <div class="environment-content">
 On pose $AB = c$, $BC = a$ et $CA = b$. Alors :

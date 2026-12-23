@@ -20,7 +20,7 @@ Tout nombre entier naturel est un entier relatif. <br>On a $\mathbb{N}\subset\ma
 
 <h2 class="subsection-title">12.2 Multiples et diviseurs</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Soient $a$ et $b$ deux entiers. <br>On dit que $a$ est un <strong>multiple</strong> de $b$ s'il existe un entier $k$
@@ -39,7 +39,7 @@ tel que $a = k\times b$. On dit alors que $b$ est un <strong>diviseur</strong> d
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soient $a$, $n$ et $m$ trois entiers relatifs.
@@ -79,7 +79,7 @@ Donc l'hypothèse posée au départ est fausse et donc $\dfrac{1}{3}$ n'est pas 
 
 <h2 class="subsection-title">12.3 Nombres pairs et impairs</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 On considère un entier relatif $n$.
@@ -100,7 +100,7 @@ Sinon on dit que $n$ est <strong>impair</strong>, alors il existe $k\in \mathbb{
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 La somme (ou la différence) de deux nombres pairs est un nombre pair.<br>
@@ -116,7 +116,7 @@ $15$ et $37$ sont des nombres impairs et $37+15=52$ et $15-37=-22$ sont des nomb
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soit $n\in \mathbb{Z}$. <br>

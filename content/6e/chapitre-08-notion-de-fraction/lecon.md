@@ -37,7 +37,7 @@ Quelle fraction de la figure est colorée ?
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 La fraction $\dfrac{a}{b}$, avec $b \neq 0$, est le nombre qui, multiplié par $b$, donne $a$ : $\dfrac{a}{b} \times b = b \times \dfrac{a}{b} = a$
@@ -128,7 +128,7 @@ Le nombre représenté par une fraction ne change pas lorsque l'on <strong>multi
 
 <h2 class="section-title">V. Comparaisons de fractions</h2>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriétés :</div>
 <div class="environment-content">
 <ul>
@@ -151,7 +151,7 @@ On a $12 > 9$ donc $\dfrac{7}{12} < \dfrac{7}{9}$.</li>
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriétés :</div>
 <div class="environment-content">
 <ul>

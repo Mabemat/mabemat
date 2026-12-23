@@ -113,7 +113,7 @@ On résume souvent cela dans un tableau :
 
 <h2 class="subsection-title">8.3 Espérance et variance</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Soit $X$ une variable aléatoire, et soient $x_{1}, x_{2}, \ldots, x_{n}$ les valeurs prises par $X$. On appelle espérance de $X$ le nombre noté $E(X)$ défini par :
@@ -166,7 +166,7 @@ Si on y joue un grand nombre de fois, on gagne en moyenne $0,17$€ par partie. 
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété - Linéarité de l'espérance.</div>
 <div class="environment-content">
 Soit $X$ une variable aléatoire et $a$, $b$ deux réels. Alors :
@@ -183,14 +183,14 @@ Il est inutile de refaire toute la loi de probabilité.
 </div>
 </div>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 <strong>La variance de cette loi</strong> est le nombre noté V(X) défini par :<br> $$V(X)=(x_1-E(X))^2p_1+(x_2-E(X))^2p_2+\ldots + (x_n-E(X))^2p_n$$
 </div>
 </div>
 
-<div class="environment theoreme">
+<div class="environment theoreme coeur">
 <div class="environment-title">Théorème - Formule de König-Huygens.</div>
 <div class="environment-content">
 La variance est également obtenue par la formule
@@ -222,7 +222,7 @@ $V(X)= (-4)^2\times \dfrac{1}{3} +2^2 \times \dfrac{1}{2}+ 3^2 \times \dfrac{1}{
 </ul>
 </div>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 <strong>L'écart-type</strong> de cette loi, noté $\sigma$ , est la racine carrée de la variance : $\sigma=\sqrt{V(X)}$.

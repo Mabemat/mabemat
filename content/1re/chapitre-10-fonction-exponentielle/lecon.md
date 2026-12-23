@@ -22,7 +22,7 @@ On admet qu'il existe une fonction dérivable sur $\R$ telle que $f'=f$ et $f(0)
 </div>
 </div>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 On appelle <strong>fonction exponentielle</strong> l'unique fonction dérivable sur $\R$ telle que $f' =f$ et $f(0) = 1$. <br>
@@ -34,7 +34,7 @@ On note cette fonction $\mathbf{\exp}$.
 
 <div style="flex:1;">
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété : $ $</div>
 <div class="environment-content">
 <ul>
@@ -66,14 +66,14 @@ On dresse le tableau de variations de la fonction exponentielle.
 
 <h3 class="subsubsection-title">10.2.1 Relation fonctionnelle</h3>
 
-<div class="environment theoreme">
+<div class="environment theoreme coeur">
 <div class="environment-title">Théorème :</div>
 <div class="environment-content">
 Pour tout réel $x$ et $y$, on a $\exp(x+y)=\exp(x)\exp(y)$.
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 La fonction exponentielle est strictement positive sur $\R$.
@@ -82,7 +82,7 @@ La fonction exponentielle est strictement positive sur $\R$.
 
 <h3 class="subsubsection-title">10.2.2 Propriétés algébriques de la fonction exponentielle</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Pour tout réel $x$ et $y$, on a :
@@ -95,7 +95,7 @@ Pour tout réel $x$ et $y$, on a :
 
 <h3 class="subsubsection-title">10.2.3 Le nombre $e$</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 L'image de $1$ par la fonction exponentielle est notée $e$. On a ainsi $\exp(1)= e$ avec ($e \approx 2, 718281828$).
@@ -105,7 +105,7 @@ L'image de $1$ par la fonction exponentielle est notée $e$. On a ainsi $\exp(1)
 On note pour tout réel $x$, $\exp(x)=e^x$, on lit \og exponentielle $x$ \fg{}.<br>
 Avec cette nouvelle notation, on peut ainsi résumer l'ensemble des propriétés de la fonction exponentielle :
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Pour tout réel $x$ et $y$, on a :
@@ -137,7 +137,7 @@ Simplifier les expressions suivantes.
 
 <h3 class="subsubsection-title">10.3.1 Sens de variation</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété : $ $</div>
 <div class="environment-content">
 
@@ -148,7 +148,7 @@ Simplifier les expressions suivantes.
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Corollaire :</div>
 <div class="environment-content">
 Pour tout réel $a$ et $b$, on a : 
@@ -175,7 +175,7 @@ Résoudre dans $\R$ l'équation et l'inéquation suivantes.
 
 <h2 class="subsection-title">10.4 Fonctions de la forme $e^{ax+b}$</h2>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soit $a$ et $b$ deux nombres réels. La fonction $f(x)= e^{ax+b}$ est dérivable sur $\R$.<br>
@@ -195,7 +195,7 @@ Calculer la dérivée des fonctions suivantes.
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soit $k$ un réel strictement positif.
@@ -223,7 +223,7 @@ Dans les deux cas la fonction reste strictement positive, et vaut $1$ en $t=0$.
 
 <h2 class="subsection-title">10.5 Lien avec les suites géométriques</h2>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soit $k$ un réel et $f$ la fonction définie sur $\R$ par $f(t)=A\,e^{kt}$, où $A$ est un réel.<br>

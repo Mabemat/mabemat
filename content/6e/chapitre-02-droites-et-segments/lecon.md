@@ -37,7 +37,7 @@ On dit que :
 </div>
 </div>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 On dit que des points sont <strong>alignés</strong> lorsqu'ils appartiennent à une même droite.

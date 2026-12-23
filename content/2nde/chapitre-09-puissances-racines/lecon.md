@@ -6,7 +6,7 @@ title: "Leçon complète"
 
 <h3 class="subsubsection-title">9.1.1 Calculer avec les puissances</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 $ $
@@ -47,7 +47,7 @@ $ $
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soient $ a $ et $ b $ deux nombres réels et $m$ et $n$ deux nombres entiers positifs. <br>
@@ -68,7 +68,7 @@ Produit de puissances : $ a^n \times a^m = a^{n+m} $
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soient $ a $ et $ b $ deux nombres réels et $m$ et $n$ deux nombres entiers positifs. <br>
@@ -89,7 +89,7 @@ Quotient de puissances : $ \dfrac{a^n}{a^m} = a^{n-m} $
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soient $ a $ et $ b $ deux nombres réels et $m$ et $n$ deux nombres entiers positifs. <br>
@@ -110,7 +110,7 @@ Puissance de puissance : $ (a^n)^m = a^{n \times m} $
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soient $ a $ et $ b $ deux nombres réels et $m$ et $n$ deux nombres entiers positifs.<br>
@@ -131,7 +131,7 @@ Puissance d'un produit : $ (a \times b)^n = a^n \times b^n $
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soient $ a $ et $ b $ deux nombres réels et $m$ et $n$ deux nombres entiers positifs.<br>Puissance d'un quotient : $ \left( \dfrac{a}{b} \right)^n = \dfrac{a^n}{b^n} $
@@ -206,7 +206,7 @@ La notation scientifique d'un nombre décimal positif est l'écriture de ce nomb
 
 <h3 class="subsubsection-title">9.2.1 Calculs sur les racines carrées</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 La racine carrée d'un nombre réel positif $a$ est l'unique réel positif dont le carré vaut $a$. <br> On la note $\sqrt{a}$ , et on a donc $\sqrt{a}\geq 0$ .
@@ -276,7 +276,7 @@ La racine carrée d'un nombre réel positif $a$ est l'unique réel positif dont 
 $\sqrt{2}\approx 1,4142$ et $\sqrt{3}\approx 1,732$ sont des nombres irrationnels.
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Pour tous réels positifs $a$ et $b$, on a $\sqrt{ab}=\sqrt{a}\sqrt{b}$.
@@ -302,7 +302,7 @@ Réduire au maximum les nombres suivants :
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Pour tous réels positifs $a$ et $b$ avec $b\neq 0$, on a $\sqrt{\dfrac{a}{b}}=\dfrac{\sqrt{a}}{\sqrt{b}}$.
@@ -383,7 +383,7 @@ Finalement, $\left(\sqrt{a+b}\right)^2 -\left(\sqrt{a} +\sqrt{b}\right)^2 <0$ et
 
 <div style="display:flex; gap:12px; align-items:center;">
 <div style="flex:7 1 0; min-width:0;">
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Pour tout réel $a$, l'équation $\sqrt{x}=a$ admet pour ensemble de solutions :

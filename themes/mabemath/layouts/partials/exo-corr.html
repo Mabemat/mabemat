@@ -1,0 +1,11 @@
+{{/* Correction sur fond prune : les couleurs des calculs (pensées pour un fond clair)
+     sont remplacées par leurs équivalents clairs, au moment de l'affichage seulement. */}}
+{{- $c := . -}}
+{{- $c = replace $c "#C5607A" "#F8B9E4" -}}
+{{- $c = replace $c "#8B3C52" "#EEF773" -}}
+{{- $c = replace $c "#008002" "#A9E5B4" -}}
+{{- $c = replaceRE `\\(color|textcolor)\{green\}` `\$1{#A9E5B4}` $c -}}
+{{- $c = replaceRE `\\(color|textcolor)\{blue\}` `\$1{#BEDFFE}` $c -}}
+{{- $c = replaceRE `\\(color|textcolor)\{red\}` `\$1{#FFB3B3}` $c -}}
+{{- $c = replaceRE `\\(color|textcolor)\{black\}` `\$1{#FEFDFB}` $c -}}
+{{- return $c -}}

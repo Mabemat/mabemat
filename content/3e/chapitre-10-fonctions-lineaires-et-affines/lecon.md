@@ -4,7 +4,7 @@ title: "Leçon complète"
 
 <h2 class="subsection-title">10.1 Proportionnalité et fonction linéaire</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 $a$ est un nombre donné.
@@ -50,7 +50,7 @@ Ce tableau est un tableau de proportionnalité. Le coefficient de proportionnali
 On a donc $f(x) = 3x$
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriétés : $ $</div>
 <div class="environment-content">
 <ul>
@@ -115,7 +115,7 @@ Il s'agit donc d'une fonction linéaire de coefficient $2,5$.
 
 <h2 class="subsection-title">10.2 Représentation graphique</h2>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriétés :</div>
 <div class="environment-content">
 Dans un repère, la représentation graphique d'une fonction linéaire de coefficient $a$ est une droite qui passe par l'origine.<br>
@@ -147,7 +147,7 @@ On peut calculer $f(1) = 2$ et $g(2) = \dfrac{-2}{2} = -1$.
 
 <h2 class="subsection-title">10.3 Déterminer l'expression d'une fonction linéaire</h2>
 
-<div class="environment methode">
+<div class="environment methode coeur">
 <div class="environment-title">Méthode - En connaissant un nombre et son image</div>
 <div class="environment-content">
 Déterminons la fonction linéaire $f$ sachant que $f(2) = -7$.<br>
@@ -156,7 +156,7 @@ Donc $f(x) = -3,5x$.
 </div>
 </div>
 
-<div class="environment methode">
+<div class="environment methode coeur">
 <div class="environment-title">Méthode - En connaissant un point de sa représentation graphique</div>
 <div class="environment-content">
 Déterminons la fonction linéaire $g$ dont la représentation graphique passe par le point $M(-3;5)$.<br>

@@ -14,7 +14,7 @@ La flèche que l'on a tracée allant de $A$ jusqu'à $B$ indique la direction, l
 <img src="/mabemat/figures/2nde/chapitre-06/drapeau.png" alt="drapeau" style="flex:3 1 0; min-width:0; max-height:200px; object-fit:contain;">
 </div>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Soit $A$ et $B$ deux points distincts du plan. <br>
@@ -22,7 +22,7 @@ La translation qui transforme $A$ en $B$ est appelée <strong>translation de vec
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété : $ $</div>
 <div class="environment-content">
 <div style="display:flex; gap:12px; align-items:center;">
@@ -63,7 +63,7 @@ $D$ est l'image de $C$ par la translation de vecteur $\overrightarrow{AB}$.<br>
 On note $\overrightarrow{AB}=\overrightarrow{CD}$.
 </div>
 </div>
-<div class="environment propriete" style="margin-top:12px;">
+<div class="environment propriete coeur" style="margin-top:12px;">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 <ol>
@@ -80,7 +80,7 @@ On note $\overrightarrow{AB}=\overrightarrow{CD}$.
 Dans la propriété $\color{#8A9CC1}{3.}$, $ABDC$ peut être un parallélogramme aplati.
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 <div style="display:flex; gap:12px; align-items:center;">
@@ -128,7 +128,7 @@ La somme de deux vecteurs $\overrightarrow{u}$ et $\overrightarrow{v}$ est le ve
 </div>
 </div>
 
-<div class="environment theoreme">
+<div class="environment theoreme coeur">
 <div class="environment-title">Théorème :</div>
 <div class="environment-content">
 Pour tous les points $A$, $B$, $C$ et $D$ :
@@ -166,7 +166,7 @@ Soit $\overrightarrow{u}$, $\overrightarrow{v}$ et $\overrightarrow{w}$ trois ve
 
 <h2 class="subsection-title">5.3 Produit d'un vecteur par un réel</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition</div>
 <div class="environment-content">
 <ul>
@@ -193,7 +193,7 @@ Soit $\overrightarrow{u}$, $\overrightarrow{v}$ et $\overrightarrow{w}$ trois ve
 Les droites portées par les vecteurs $\overrightarrow{u}$ et $k\overrightarrow{u}$ sont parallèles.
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soit $\overrightarrow{u}$, $\overrightarrow{v}$ deux vecteurs, et $k$, $k'$ deux réels.
@@ -229,7 +229,7 @@ Soit $\overrightarrow{u}$, $\overrightarrow{v}$ deux vecteurs.
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété : $ $</div>
 <div class="environment-content">
 <div style="display:flex; gap:12px; align-items:center;">

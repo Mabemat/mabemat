@@ -1,133 +1,80 @@
-{{/* ───────────────────────────────────────────────
-     PARAMÈTRES
-──────────────────────────────────────────────── */}}
-{{ $num      := .Get "num" }}
-{{ $source   := .Get "source" }}
-{{ $raw      := .Inner }}
-{{ $showCorr := .Page.Params.has_lyceeCorr | default false }}
-
-{{/* ───────────────────────────────────────────────
-     EXTRACTION INTRO + QUESTIONS
-──────────────────────────────────────────────── */}}
-
-{{ $intro := "" }}
-{{ $questions := slice }}
-
-{{ if strings.Contains $raw "---INTRO---" }}
-  {{ $parts := split $raw "---INTRO---" }}
-  {{ $afterIntro := index $parts 1 }}
-
-  {{ $introParts := split $afterIntro "---Q---" }}
-  {{ $intro = strings.TrimSpace (index $introParts 0) }}
-
-  {{ $qRaw := strings.TrimSpace (replace $afterIntro (print $intro) "") }}
-  {{ $blocs := split $qRaw "---Q---" }}
-
-  {{ range $bloc := $blocs }}
-    {{ $trimmed := strings.TrimSpace $bloc }}
-    {{ if $trimmed }}
-
-      {{/* Séparateur de partie (PARTIE A / PARTIE B …) */}}
-      {{ if strings.HasPrefix $trimmed "---PART---" }}
-        {{ $partLabel := strings.TrimSpace (strings.TrimPrefix "---PART---" $trimmed) }}
-        {{ $questions = $questions | append (dict "type" "part" "label" $partLabel "enonce" "" "corr" "" "sub_questions" slice) }}
-
-      {{ else if strings.Contains $trimmed "---SUB-Q---" }}
-        {{ $mainAndSubs := split $trimmed "---SUB-Q---" }}
-        {{ $qEnonce := strings.TrimSpace (index $mainAndSubs 0) }}
-        {{ $subQs := slice }}
-        {{ range $si, $spart := after 1 $mainAndSubs }}
-          {{ $strimmed := strings.TrimSpace $spart }}
-          {{ if $strimmed }}
-            {{ $scparts := split $strimmed "---SUB-CORR---" }}
-            {{ $senonce := strings.TrimSpace (index $scparts 0) }}
-            {{ $scorr   := "" }}
-            {{ if gt (len $scparts) 1 }}{{ $scorr = strings.TrimSpace (index $scparts 1) }}{{ end }}
-            {{ $subQs = $subQs | append (dict "enonce" $senonce "corr" $scorr) }}
-          {{ end }}
-        {{ end }}
-        {{ $questions = $questions | append (dict "type" "q" "enonce" $qEnonce "corr" "" "sub_questions" $subQs) }}
-
-      {{ else }}
-        {{ $qparts := split $trimmed "---CORR---" }}
-        {{ $enonce := strings.TrimSpace (index $qparts 0) }}
-        {{ $corr := "" }}
-        {{ if gt (len $qparts) 1 }}{{ $corr = strings.TrimSpace (index $qparts 1) }}{{ end }}
-        {{ $questions = $questions | append (dict "type" "q" "enonce" $enonce "corr" $corr "sub_questions" slice) }}
-      {{ end }}
-
-    {{ end }}
-  {{ end }}
-{{ end }}
-
-{{/* ───────────────────────────────────────────────
-     RENDU HTML — nouveau design maquette
-──────────────────────────────────────────────── */}}
-
-{{ $numFmt := printf "%02d" (int $num) }}
-{{ $letters := slice "a" "b" "c" "d" "e" "f" "g" "h" "i" "j" }}
-
-<article class="exo-brevet" id="exo-{{ $num }}">
-
-  <header class="exo-brevet-head">
-    <div class="exo-brevet-num">{{ $numFmt }}</div>
-    <div class="exo-brevet-meta">
-      <div class="exo-brevet-label">Exercice</div>
-    </div>
-    {{ if $source }}
-    <div class="exo-brevet-chip">
-      <span class="dot"></span> {{ $source }}
-    </div>
-    {{ end }}
+{{/* Exercice « Vers la 2nde » (maquette, planche 12.2).
+     num     numéro de l'exercice · source  consigne, affichée à côté du numéro
+     La présentation est choisie toute seule :
+       - réponses A. B. C. D. dans l'énoncé        -> QCM cliquable
+       - toutes les questions courtes (un calcul)  -> cartes
+       - sinon                                     -> une question par ligne */}}
+{{- $num := .Get "num" -}}
+{{- $id := printf "ex%v" $num -}}
+{{- $consigne := .Get "source" | default "" -}}
+{{- $voir := .Page.Params.has_lyceeCorr | default false -}}
+{{- $x := partial "exo-lire.html" .Inner -}}
+{{- $reQcm := `(?s)^(.*?)(?:<br>|[\s\p{Zs}])[\s\p{Zs}]*A\.[\s\p{Zs}]+(.*?)(?:<br>|[\s\p{Zs}])[\s\p{Zs}]*B\.[\s\p{Zs}]+(.*?)(?:<br>|[\s\p{Zs}])[\s\p{Zs}]*C\.[\s\p{Zs}]+(.*?)(?:<br>|[\s\p{Zs}])[\s\p{Zs}]*D\.[\s\p{Zs}]+(.*)$` -}}
+{{/* 1. Nature des questions */}}
+{{- $qcm := gt (len $x.questions) 0 -}}{{- $court := gt (len $x.questions) 0 -}}{{- $max := 0 -}}
+{{- range $x.questions -}}
+  {{- $e := .enonce | default "" -}}
+  {{- if not (and $voir (findRE $reQcm $e) (findRE `class="rep">[A-D]<` (.corr | default ""))) }}{{ $qcm = false }}{{ end -}}
+  {{- $l := partial "exo-longueur.html" $e -}}
+  {{- if or (ne .type "q") .sous (findRE `<(br|img|table|div|ul|ol)` $e) (findRE `[a-zà-ÿ]{4,}` (replaceRE `\\[a-zA-Z]+` "" (replace $e "&thinsp;" ""))) (gt $l 34) }}{{ $court = false }}{{ end -}}
+  {{- if gt $l $max }}{{ $max = $l }}{{ end -}}
+{{- end -}}
+{{- if and $qcm (or (not $consigne) (hasPrefix $consigne "QCM")) }}{{ $consigne = "QCM · une seule bonne réponse" }}{{ end -}}
+<article class="xo" id="{{ $id }}">
+  <header class="xo-tete">
+    <span class="xo-num" aria-hidden="true">{{ $num }}</span>
+    <h2 class="{{ if $consigne }}xo-consigne{{ else }}xo-mono{{ end }}"><span{{ if $consigne }} class="rf-sr"{{ end }}>Exercice {{ $num }}{{ if $consigne }} : {{ end }}</span>{{ $consigne | safeHTML }}</h2>
   </header>
+  {{- with $x.intro }}<div class="xo-intro">{{ . | safeHTML }}</div>{{ end }}
 
-  {{ if $intro }}
-  <div class="exo-intro">{{ $intro | safeHTML }}</div>
-  {{ end }}
-
-  <div class="q-list">
-    {{ range $i, $q := $questions }}
-
-    {{ if eq $q.type "part" }}
-    <div class="partie-header">{{ $q.label | safeHTML }}</div>
-
-    {{ else }}
-    <div class="q-item">
-      <div class="q-enonce">
-        {{ $q.enonce | safeHTML }}
-
-        {{ if and $showCorr $q.corr }}
-        <button class="corr-btn" onclick="toggleCorr(this)">
-          <span class="arrow">▸</span><span class="lbl">Voir la correction</span>
-        </button>
-        <div class="corr-box">{{ $q.corr | safeHTML }}</div>
-        {{ end }}
-
-        {{ if $q.sub_questions }}
-        <div class="sub-list">
-          {{ range $si, $sq := $q.sub_questions }}
-          {{ $letter := index $letters $si }}
-          <div class="sub-q">
-            <span class="sub-letter">{{ $letter }}.</span>
-            <div>
-              <div class="sub-enonce">{{ $sq.enonce | safeHTML }}</div>
-              {{ if and $showCorr $sq.corr }}
-              <button class="corr-btn" onclick="toggleCorr(this)">
-                <span class="arrow">▸</span><span class="lbl">Voir la correction</span>
-              </button>
-              <div class="corr-box">{{ $sq.corr | safeHTML }}</div>
-              {{ end }}
-            </div>
-          </div>
-          {{ end }}
-        </div>
-        {{ end }}
-
-      </div>
+  {{- if $qcm }}
+  {{- range $i, $q := $x.questions }}
+  {{- $m := index (findRESubmatch $reQcm $q.enonce 1) 0 }}
+  {{- $bonne := index (index (findRESubmatch `class="rep">([A-D])<` $q.corr 1) 0) 1 }}
+  <div class="xo-qcm" data-qcm data-bonne="{{ $bonne }}">
+    <div class="xo-enonce">{{ replaceRE `([\s\p{Zs}]|<br>)+$` "" (index $m 1) | safeHTML }}</div>
+    <div class="xo-choix">
+      {{- range $j, $l := slice "A" "B" "C" "D" }}
+      <button type="button" class="xo-rep" data-rep="{{ $l }}" aria-pressed="false"><span class="xo-rep-l">{{ $l }}</span><span>{{ replaceRE `([\s\p{Zs}]|<br>)+$` "" (index $m (add $j 2)) | safeHTML }}</span></button>
+      {{- end }}
     </div>
-    {{ end }}
+    <div class="corr-box" role="status"><span class="xo-corr-titre" data-verdict>Correction</span>{{ partial "exo-corr.html" $q.corr | safeHTML }}</div>
+  </div>
+  {{- end }}
 
-    {{ end }}
+  {{- else if $court }}
+  {{/* 2. Nombre de colonnes selon la longueur des calculs et le nombre de cartes */}}
+  {{- $n := len $x.questions }}{{ $cols := 2 }}
+  {{- if le $max 10 }}{{ $cols = 5 }}{{ else if le $max 16 }}{{ $cols = 4 }}{{ else if le $max 19 }}{{ $cols = 3 }}{{ end }}
+  {{- if and (eq $cols 5) (ne $n 5) }}{{ $cols = 4 }}{{ end }}
+  {{- if and (eq $cols 4) (in (slice 5 6 9) $n) }}{{ $cols = 3 }}{{ end }}
+  {{- if lt $n $cols }}{{ $cols = $n }}{{ end }}
+  {{- $place := index (dict "5" 24 "4" 22 "3" 60 "2" 90 "1" 200) (string $cols) }}
+  <div class="xo-cartes" style="--cols: {{ $cols }}">
+    {{- $lettres := slice "a" "b" "c" "d" "e" "f" "g" "h" "i" "j" "k" "l" }}
+    {{- range $i, $q := $x.questions }}
+    {{- $lettre := index $lettres $i }}{{ $e := $q.enonce }}
+    {{- with findRESubmatch `^\$([A-Z])\s*=\s*` $e 1 }}{{ $lettre = index (index . 0) 1 }}{{ $e = replaceRE `^\$[A-Z]\s*=\s*` "$$" $e }}{{ end }}
+    {{- $cid := printf "%s-c%d" $id $i }}
+    {{- $large := or (gt (partial "exo-longueur.html" $q.corr) $place) (in $q.corr "$$") }}
+    <div class="xo-carte">
+      <span class="xo-n">{{ $lettre }}</span>
+      <div class="xo-calcul">{{ $e | safeHTML }}</div>
+      {{- if and $voir $q.corr }}
+      {{- if $large }}
+      <button type="button" class="rf-pill xo-voir" data-corr="{{ $cid }}" aria-expanded="false" aria-controls="{{ $cid }}">Voir la correction</button>
+      {{- else }}
+      {{ partial "exo-bouton.html" (dict "id" $cid "corr" $q.corr) }}
+      {{- end }}
+      {{- end }}
+    </div>
+    {{- if and $voir $q.corr $large }}
+    <div class="corr-box xo-corr-large" id="{{ $cid }}"><span class="xo-corr-titre">Correction · {{ $lettre }}</span>{{ partial "exo-corr.html" $q.corr | safeHTML }}</div>
+    {{- end }}
+    {{- end }}
   </div>
 
+  {{- else }}
+  {{ partial "exo-questions.html" (dict "id" $id "questions" $x.questions "corr" $voir) }}
+  {{- end }}
 </article>

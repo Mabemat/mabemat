@@ -4,7 +4,7 @@ title: "Leçon complète"
 
 <h2 class="subsection-title">1.1 Polynômes du second degré, trinômes</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Un <strong>trinôme</strong> est un polynôme de degré $2$, c'est-à-dire une fonction de la forme : <br>
@@ -47,7 +47,7 @@ On en déduit que : $f(x)=a\left[\left(x+ \dfrac{b}{2a}\right)^2-\dfrac{b^2}{4a^
 
 
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Tout trinôme $P$ peut se mettre sous la forme $P(x)=a(x-\alpha)^2+\beta$ <br>
@@ -66,7 +66,7 @@ On remplace : $P(x)=3\left(x-(-4)\right)^2-47=3(x+4)^2-47$
 
 <h3 class="subsubsection-title">1.1.2 Courbe représentative d'un trinôme et variations</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété : $ $</div>
 <div class="environment-content">
 
@@ -120,7 +120,7 @@ Il s'agit de la droite d'équation $x=-\dfrac{b}{2a}$.
 
 Dans toute cette partie, on considère le trinôme $P(x)=ax^2+bx+c$.
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 On dit que le réel $r$ est une <strong>racine</strong> du polynôme $P$ si $P(r)=0$.
@@ -131,7 +131,7 @@ Chercher les racines du trinôme $P$ revient à résoudre l'équation $P(x) = 0$
 
 <h3 class="subsubsection-title">1.2.1 Discriminant</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 On appelle <strong>discriminant</strong> de $P$ le nombre : $\Delta=b^2-4ac$.
@@ -158,7 +158,7 @@ $\left[\left(x+ \dfrac{b}{2a}\right)^2-\dfrac{\Delta}{4a^2}\right]$ est aussi st
 Il n'y a donc <strong>pas de solution</strong>.</li>
 </ul>
 
-<div class="environment theoreme">
+<div class="environment theoreme coeur">
 <div class="environment-title">Théorème : </div>
 <div class="environment-content">
 <ul>
@@ -304,7 +304,7 @@ Comme $a=1>0$, le trinôme est positif à l'extérieur des racines et négatif e
 <strong>Étape 3 : on conclut.</strong>
 <ul>
 <li>Sur $]-\infty;1[$ et sur $]3;+\infty[$ : $f(x)-g(x)>0$, donc $f(x)>g(x)$ et $C_f$ est <strong>au-dessus</strong> de $C_g$.</li>
-<li>Sur $]1;3[$ : $f(x)-g(x)<0$, donc $f(x)<g(x)$ et $C_f$ est <strong>en dessous</strong> de $C_g$.</li>
+<li>Sur $]1;3[$ : $f(x)-g(x)<0$, donc $f(x)< g(x)$ et $C_f$ est <strong>en dessous</strong> de $C_g$.</li>
 <li>Pour $x=1$ et $x=3$ : $f(x)-g(x)=0$, donc les deux courbes <strong>se coupent</strong>. <br>
 Comme $f(1)=2-3+1=0$ et $f(3)=18-9+1=10$, les points d'intersection sont $A(1;0)$ et $B(3;10)$.</li>
 </ul>
@@ -322,7 +322,7 @@ $\Delta=11^2-4\times 2 \times (-6)=169>0$ donc $X_1=\dfrac{-11-\sqrt{169}}{4}=\d
 
 <h3 class="subsubsection-title">1.3.4 Équations se ramenant à du second degré</h3>
 
-<div class="environment theoreme">
+<div class="environment theoreme coeur">
 <div class="environment-title">Théorème :</div>
 <div class="environment-content">
 Si $P(x)=ax^2+bx+c$ admet des racines $x_1$ et $x_2$, alors $x_1+x_2=\dfrac{-b}{a}$ et $x_1 \times x_2=\dfrac{c}{a}$.

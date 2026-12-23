@@ -1,0 +1,50 @@
+{{/* Page « Chapitres » d'un niveau (maquette, planches 8.1 à 8.4) */}}
+{{- $s := .Section -}}
+{{- $lv := index site.Params.levels $s -}}
+{{- $chap := partial "liste-chapitres.html" . -}}
+<section class="rf-hero">
+  <p class="rf-fil"><a href="{{ "" | relURL }}">Accueil</a> / {{ $s }} / Chapitres</p>
+  <div class="rf-tete rf-tete-niveau">
+    <span class="rf-grand" aria-hidden="true">{{ $s }}</span>
+    <div class="rf-tete-texte">
+      <h1>Les chapitres<span class="rf-sr"> de {{ $s }}</span></h1>
+      <p class="rf-sous">{{ $lv.accroche }} · {{ len $chap }} chapitres, dans l'ordre de l'année</p>
+    </div>
+  </div>
+  <div class="rf-boutons">
+    <a class="rf-pill rf-pill-plein" href="{{ .RelPermalink }}" aria-current="page">Chapitres</a>
+    <a class="rf-pill" href="{{ printf "%s/automatismes/" $s | relURL }}">Automatismes {{ partial "fleche.html" . }}</a>
+    {{- if and site.Params.refonte.lecon $lv.lecon }}
+    <a class="rf-pill" href="{{ "" | relURL }}#lecon-{{ $s }}">La leçon à apprendre {{ partial "fleche.html" . }}</a>
+    {{- end }}
+    {{- range .Pages }}{{ if in (slice "livret-index" "courses") .Layout }}
+    <a class="rf-pill" href="{{ .RelPermalink }}">{{ .Title }} {{ partial "fleche.html" . }}</a>
+    {{- end }}{{ end }}
+    {{- with .Resources.GetMatch "PolyEleve.pdf" }}
+    <a class="rf-pill" href="{{ (. | fingerprint "md5").RelPermalink }}" target="_blank" rel="noopener">Poly élève (PDF) ↓</a>
+    {{- end }}
+  </div>
+</section>
+<section class="rf-bloc rf-bloc-liste">
+  <ol class="rf-large ch-liste">
+    {{- range $chap }}
+    {{- $theme := .Params.categorie }}{{ if reflect.IsSlice $theme }}{{ $theme = delimit $theme " · " }}{{ end }}
+    <li class="ch-ligne">
+      <span class="ch-num" aria-hidden="true">{{ printf "%02d" .Params.chapter_number }}</span>
+      <span class="ch-texte">
+        <a class="ch-lien" href="{{ .RelPermalink }}"><span class="rf-sr">Chapitre {{ .Params.chapter_number }} : </span>{{ .Title }}</a>
+        <span class="ch-theme">{{ $theme }}</span>
+      </span>
+      <span class="ch-tags">
+        {{- range partial "ressources.html" . }}{{ if .etiquette }}
+        {{- if eq .cle "lecon" }}
+        <span class="ch-tag">{{ .etiquette }}</span>
+        {{- else }}
+        <a class="ch-tag ch-tag-{{ .cle }}" href="{{ .url }}"{{ if eq .sorte "pdf" }} target="_blank" rel="noopener" title="Ouvrir le PDF"{{ end }}>{{ .etiquette }}</a>
+        {{- end }}{{ end }}{{ end }}
+      </span>
+      <span class="ch-fleche">{{ partial "fleche.html" . }}</span>
+    </li>
+    {{- end }}
+  </ol>
+</section>

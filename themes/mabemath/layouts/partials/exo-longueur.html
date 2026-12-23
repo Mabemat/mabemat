@@ -1,0 +1,6 @@
+{{/* Longueur approximative d'un calcul une fois affiché (les commandes LaTeX ne comptent pas) */}}
+{{- $t := replaceRE `\\(color|textcolor)\{[^}]*\}` "" . -}}
+{{- $t = replaceRE `\\dfrac\{([^{}]*)\}\{([^{}]*)\}` "$1" $t -}}
+{{- $t = replace $t "\\sqrt" "r" -}}
+{{- $t = replaceRE `\\[a-zA-Z]+|&thinsp;|<[^>]*>` "" $t -}}
+{{- return strings.RuneCount (replaceRE `[{}$^_\\\s]` "" $t) -}}

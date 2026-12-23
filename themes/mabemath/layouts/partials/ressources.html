@@ -1,0 +1,52 @@
+{{/* Tout ce qu'un chapitre propose, dans l'ordre d'affichage.
+     Sert aux étiquettes de la page Chapitres et aux boutons de la page de chapitre.
+     cle, etiquette (page Chapitres, "" = pas d'étiquette), bouton (page de chapitre), url, sorte (page | pdf) */}}
+{{- $p := . -}}
+{{- $r := slice -}}
+{{- $racine := strings.TrimSuffix "/" .RelPermalink -}}
+{{- if .Params.has_cours -}}
+  {{- $r = $r | append (dict "cle" "lecon" "etiquette" "Leçon" "bouton" "Leçon" "url" .RelPermalink "sorte" "page") -}}
+  {{- with partial "pdf.html" (dict "page" $p "noms" (slice "Leçon Eleve (glissés).pdf" "Polycopie Eleves (glissés).pdf" "Polycopie Eleve (glissées).pdf" "Polycopie Eleves (glissées).pdf" "cours.pdf")) -}}
+    {{- $r = $r | append (dict "cle" "cours" "etiquette" "" "bouton" "Cours en PDF" "url" . "sorte" "pdf") -}}
+  {{- end -}}
+{{- end -}}
+{{- if .Params.has_exercices -}}
+  {{- with partial "pdf.html" (dict "page" $p "noms" (slice "exercices.pdf")) -}}
+    {{- $r = $r | append (dict "cle" "exercices" "etiquette" "Exercices" "bouton" "Exercices" "url" . "sorte" "pdf") -}}
+  {{- end -}}
+{{- end -}}
+{{- if .Params.has_revisions -}}
+  {{- with partial "pdf.html" (dict "page" $p "noms" (slice .Params.lien_revisions "revision.pdf")) -}}
+    {{- $r = $r | append (dict "cle" "revision" "etiquette" "Révision" "bouton" "Révision" "url" . "sorte" "pdf") -}}
+  {{- end -}}
+{{- end -}}
+{{- if .Params.has_revision_qcm -}}
+  {{- with partial "pdf.html" (dict "page" $p "noms" (slice "revision-qcm.pdf")) -}}
+    {{- $r = $r | append (dict "cle" "revision" "etiquette" "Révision" "bouton" "Révision pour le QCM" "url" . "sorte" "pdf") -}}
+  {{- end -}}
+{{- end -}}
+{{- if .Params.has_fiche_methode -}}
+  {{- with partial "pdf.html" (dict "page" $p "noms" (slice "fiche-methode.pdf")) -}}
+    {{- $r = $r | append (dict "cle" "methodo" "etiquette" "Méthodo" "bouton" "Méthodo" "url" . "sorte" "pdf") -}}
+  {{- end -}}
+{{- end -}}
+{{- if .Params.has_qcm -}}
+  {{- $r = $r | append (dict "cle" "qcm" "etiquette" "QCM" "bouton" "QCM" "url" (printf "%s-qcm/" $racine) "sorte" "page") -}}
+{{- end -}}
+{{- if .Params.has_pixelart -}}
+  {{- with partial "pdf.html" (dict "page" $p "noms" (slice "pixelart.pdf")) -}}
+    {{- $r = $r | append (dict "cle" "pixelart" "etiquette" "" "bouton" "Pixel art" "url" . "sorte" "pdf") -}}
+  {{- end -}}
+{{- end -}}
+{{- if .Params.has_brevet -}}
+  {{- $r = $r | append (dict "cle" "brevet" "etiquette" "Brevet" "bouton" "Brevet" "url" (printf "%s-brevet/" $racine) "sorte" "page") -}}
+{{- end -}}
+{{- if .Params.has_lycee -}}
+  {{- $r = $r | append (dict "cle" "lycee" "etiquette" "Vers la 2nde" "bouton" "Vers la 2nde" "url" (printf "%s-lycee/" $racine) "sorte" "page") -}}
+{{- end -}}
+{{- if ne .Params.has_correction false -}}
+  {{- with partial "pdf.html" (dict "page" $p "noms" (slice "correction.pdf")) -}}
+    {{- $r = $r | append (dict "cle" "correction" "etiquette" "" "bouton" "Correction" "url" . "sorte" "code") -}}
+  {{- end -}}
+{{- end -}}
+{{- return $r -}}

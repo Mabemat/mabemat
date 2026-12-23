@@ -6,7 +6,7 @@ title: "Leçon complète"
 
 <h3 class="subsubsection-title">13.1.1 Univers, issues et évènements</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 <ul>
@@ -43,7 +43,7 @@ L'évènement $D$ contient 4 issues, donc card($D$) = 4.</li>
 </div>
 </div>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 <ul>
@@ -59,7 +59,7 @@ L'évènement $D$ contient 4 issues, donc card($D$) = 4.</li>
 
 Dans tout ce paragraphe, $A$ et $B$ sont deux évènements liés à une expérience aléatoire d'univers $\Omega$.
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content" style="display:flex; align-items:center; gap:12px;">
 <div style="flex:1;">
@@ -70,7 +70,7 @@ On dit aussi que $\overline{A}$ est le <strong>complémentaire</strong> de $A$.
 </div>
 </div>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content" style="display:flex; align-items:center; gap:12px;">
 <div style="flex:1;">
@@ -84,7 +84,7 @@ On dit aussi que $\overline{A}$ est le <strong>complémentaire</strong> de $A$.
 Si $A$ et $B$ n'ont aucune issue en commun, alors $A\cap B=\emptyset$. On dit que $A$ et $B$ sont <strong>disjoints</strong> ou <strong>incompatibles</strong>.
 </div>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content" style="display:flex; align-items:center; gap:12px;">
 <div style="flex:1;">
@@ -162,7 +162,7 @@ La <strong>probabilité</strong> d'un évènement $E$, notée $P(E)$, est la som
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Pour tout évènement $E$ d'une expérience aléatoire dont l'univers est $\Omega$, on a :
@@ -245,7 +245,7 @@ Ainsi, $P(E)=\dfrac{4}{12}=\dfrac{1}{3}$.
 
 <h3 class="subsubsection-title">13.2.3 Calculs de probabilités</h3>
 
-<div class="environment theoreme">
+<div class="environment theoreme coeur">
 <div class="environment-title">Théorème :</div>
 <div class="environment-content">
 <ul>
@@ -285,7 +285,7 @@ Donc la probabilité vaut $0,42$.</li>
 
 <h3 class="subsubsection-title">13.3.1 Probabilité conditionnelle</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Soient $A$ et $B$ deux évènements d'un même univers $\Omega$, avec $P(A)\neq 0$.<br>
@@ -294,7 +294,7 @@ $$P_A(B)=\dfrac{P(A\cap B)}{P(A)}$$
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 On admet que $P_A$ est elle-même une probabilité : elle suit donc les mêmes règles que $P$.<br>
@@ -363,7 +363,7 @@ Lorsqu'on réalise une expérience aléatoire mettant en jeu deux événements $
 <img src="/mabemat/figures/2nde/chapitre-13/fig5.svg" alt="figure 5" style="max-height:220px; max-width:100%;">
 </div>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 On appelle chemin une succession de branches, partant de l'origine jusqu'à une extrémité.<br>
@@ -378,7 +378,7 @@ Un nœud est l'intersection entre plusieurs branches.
 </ul>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 La probabilité d'un chemin complet est égale au produit des probabilités des branches qui le composent.

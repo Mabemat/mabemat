@@ -4,7 +4,7 @@ title: "Leçon complète"
 
 <h2 class="subsection-title">7.1 Calculer avec les puissances</h2>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 $ $
@@ -45,7 +45,7 @@ $ $
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soient $ a $ et $ b $ deux nombres  et $m$ et $n$ deux nombres entiers positifs. <br>
@@ -67,7 +67,7 @@ Produit de puissances : $ a^n \times a^m = a^{n+m} $
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soient $ a $ et $ b $ deux nombres  et $m$ et $n$ deux nombres entiers positifs. <br>
@@ -88,7 +88,7 @@ Quotient de puissances : $ \dfrac{a^n}{a^m} = a^{n-m} $
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soient $ a $ et $ b $ deux nombres  et $m$ et $n$ deux nombres entiers positifs. <br>
@@ -109,7 +109,7 @@ Puissance de puissance : $ (a^n)^m = a^{n \times m} $
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soient $ a $ et $ b $ deux nombres  et $m$ et $n$ deux nombres entiers positifs.<br>
@@ -130,7 +130,7 @@ Puissance d'un produit : $ (a \times b)^n = a^n \times b^n $
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soient $ a $ et $ b $ deux nombres  et $m$ et $n$ deux nombres entiers positifs.<br>Puissance d'un quotient : $ \left( \dfrac{a}{b} \right)^n = \dfrac{a^n}{b^n} $
@@ -179,7 +179,7 @@ $$
 
 <h2 class="subsection-title">7.2 Notation scientifique</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 La notation scientifique d'un nombre décimal positif est l'écriture de ce nombre sous la forme $a \times 10^n$ avec :

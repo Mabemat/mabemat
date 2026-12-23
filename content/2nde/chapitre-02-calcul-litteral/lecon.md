@@ -4,7 +4,7 @@ title: "Leçon complète"
 
 <h2 class="subsection-title">2.1 Simple et double distributivité</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définitions</div>
 <div class="environment-content">
 <strong>Développer</strong> un produit signifie écrire ce produit sous la forme d'une somme (ou différence) de termes.<br>
@@ -12,7 +12,7 @@ title: "Leçon complète"
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soient $a$, $b$ et $k$ trois réels :
@@ -50,7 +50,7 @@ Factoriser, au maximum, les expressions suivantes :
 
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soient $a$, $b$, $c$ et $d$ quatre réels :
@@ -75,7 +75,7 @@ Développer les expressions suivantes :
 
 <h2 class="subsection-title">2.2 Identités remarquables</h2>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriétés :</div>
 <div class="environment-content">
 Soient $a$ et $b$ deux réels alors :

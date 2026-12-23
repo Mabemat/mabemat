@@ -6,7 +6,7 @@ title: "Leçon complète"
 
 <h3 class="subsubsection-title">6.1.1 Avec un tableau</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Deux grandeurs sont <strong>proportionnelles</strong> lorsque l'on peut passer des valeurs de l'une aux valeurs de l'autre en multipliant par <strong>un même nombre non nul</strong>, appelé <strong>coefficient de proportionnalité</strong>. Pour les représenter, on utilise un <strong>tableau de proportionnalité</strong>.
@@ -75,7 +75,7 @@ Les quotients ne sont pas égaux, donc ce tableau n'est pas un tableau de propor
 
 <h3 class="subsubsection-title">6.1.2 Avec une représentation graphique</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété : $ $</div>
 <div class="environment-content">
 <ul>

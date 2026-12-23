@@ -1,147 +1,27 @@
-{{/* ───────────────────────────────────────────────
-     PARAMÈTRES
-     num    numero de l'exercice
-     source etiquette libre affichee dans la puce a droite
+{{/* Exercice type brevet (maquette, planche 12.1).
+     num    numéro de l'exercice · source  origine du sujet (« DNB Juin 2014 Polynésie »)
 
-     Interrupteur general de la page, puis filtre exercice par exercice
-     (meme convention que livret-exo) :
+     Corrections : interrupteur général de la page, puis filtre exercice par exercice
        has_brevetcorr: false            -> aucune correction
        has_brevetcorr: true             -> toutes les corrections
        has_brevetcorr: true
-       corrections_actives: [1, 3, 7]   -> seulement ces exercices
-──────────────────────────────────────────────── */}}
-{{ $num      := .Get "num" }}
-{{ $source   := .Get "source" }}
-{{ $raw      := .Inner }}
-{{ $showCorr := .Page.Params.has_brevetCorr | default false }}
-{{ with .Page.Params.corrections_actives }}
-  {{ $ouvert := false }}
-  {{ range . }}{{ if eq (printf "%v" .) (printf "%v" (int $num)) }}{{ $ouvert = true }}{{ end }}{{ end }}
-  {{ $showCorr = and $showCorr $ouvert }}
-{{ end }}
-
-{{/* ───────────────────────────────────────────────
-     EXTRACTION INTRO + QUESTIONS
-──────────────────────────────────────────────── */}}
-
-{{ $intro := "" }}
-{{ $questions := slice }}
-
-{{ if strings.Contains $raw "---INTRO---" }}
-  {{ $parts := split $raw "---INTRO---" }}
-  {{ $afterIntro := index $parts 1 }}
-
-  {{ $introParts := split $afterIntro "---Q---" }}
-  {{ $intro = strings.TrimSpace (index $introParts 0) }}
-
-  {{ $qRaw := strings.TrimSpace (replace $afterIntro (print $intro) "") }}
-  {{ $blocs := split $qRaw "---Q---" }}
-
-  {{ range $bloc := $blocs }}
-    {{ $trimmed := strings.TrimSpace $bloc }}
-    {{ if $trimmed }}
-
-      {{/* Séparateur de partie (PARTIE A / PARTIE B …) */}}
-      {{ if strings.HasPrefix $trimmed "---PART---" }}
-        {{ $partLabel := strings.TrimSpace (strings.TrimPrefix "---PART---" $trimmed) }}
-        {{ $questions = $questions | append (dict "type" "part" "label" $partLabel "enonce" "" "corr" "" "sub_questions" slice) }}
-
-      {{ else if strings.Contains $trimmed "---SUB-Q---" }}
-        {{ $mainAndSubs := split $trimmed "---SUB-Q---" }}
-        {{ $qEnonce := strings.TrimSpace (index $mainAndSubs 0) }}
-        {{ $subQs := slice }}
-        {{ range $si, $spart := after 1 $mainAndSubs }}
-          {{ $strimmed := strings.TrimSpace $spart }}
-          {{ if $strimmed }}
-            {{ $scparts := split $strimmed "---SUB-CORR---" }}
-            {{ $senonce := strings.TrimSpace (index $scparts 0) }}
-            {{ $scorr   := "" }}
-            {{ if gt (len $scparts) 1 }}{{ $scorr = strings.TrimSpace (index $scparts 1) }}{{ end }}
-            {{ $subQs = $subQs | append (dict "enonce" $senonce "corr" $scorr) }}
-          {{ end }}
-        {{ end }}
-        {{ $questions = $questions | append (dict "type" "q" "enonce" $qEnonce "corr" "" "sub_questions" $subQs) }}
-
-      {{ else }}
-        {{ $qparts := split $trimmed "---CORR---" }}
-        {{ $enonce := strings.TrimSpace (index $qparts 0) }}
-        {{ $corr := "" }}
-        {{ if gt (len $qparts) 1 }}{{ $corr = strings.TrimSpace (index $qparts 1) }}{{ end }}
-        {{ $questions = $questions | append (dict "type" "q" "enonce" $enonce "corr" $corr "sub_questions" slice) }}
-      {{ end }}
-
-    {{ end }}
-  {{ end }}
-{{ end }}
-
-{{/* ───────────────────────────────────────────────
-     RENDU HTML — nouveau design maquette
-──────────────────────────────────────────────── */}}
-
-{{ $numFmt := printf "%02d" (int $num) }}
-{{ $letters := slice "a" "b" "c" "d" "e" "f" "g" "h" "i" "j" }}
-
-<article class="exo-brevet" id="exo-{{ $num }}">
-
-  <header class="exo-brevet-head">
-    <div class="exo-brevet-num">{{ $numFmt }}</div>
-    <div class="exo-brevet-meta">
-      <div class="exo-brevet-label">Exercice</div>
-    </div>
-    {{ if $source }}
-    <div class="exo-brevet-chip">
-      <span class="dot"></span> {{ $source }}
-    </div>
-    {{ end }}
+       corrections_actives: [1, 3, 7]   -> seulement ces exercices */}}
+{{- $num := .Get "num" -}}
+{{- $voir := .Page.Params.has_brevetCorr | default false -}}
+{{- with .Page.Params.corrections_actives -}}
+  {{- $ouvert := false -}}
+  {{- range . }}{{ if eq (printf "%v" .) (printf "%v" (int $num)) }}{{ $ouvert = true }}{{ end }}{{ end -}}
+  {{- $voir = and $voir $ouvert -}}
+{{- end -}}
+{{- $x := partial "exo-lire.html" .Inner -}}
+{{- $source := replaceRE `^(DNB)(PRO)?\s+(\S+\s+\d{4})\s+(.+)$` `$1 $2 · $3 · $4` (.Get "source" | default "") -}}
+{{- $source = replace (replace $source "DNB  ·" "DNB ·") "DNB PRO" "DNB pro" -}}
+<article class="xo" id="ex{{ $num }}">
+  <header class="xo-tete">
+    <span class="xo-num" aria-hidden="true">{{ $num }}</span>
+    <h2 class="xo-mono">Exercice {{ $num }}</h2>
+    {{- with $source }}<span class="rf-tag">{{ . }}</span>{{ end }}
   </header>
-
-  {{ if $intro }}
-  <div class="exo-intro">{{ $intro | safeHTML }}</div>
-  {{ end }}
-
-  <div class="q-list">
-    {{ range $i, $q := $questions }}
-
-    {{ if eq $q.type "part" }}
-    <div class="partie-header">{{ $q.label | safeHTML }}</div>
-
-    {{ else }}
-    <div class="q-item">
-      <div class="q-enonce">
-        {{ $q.enonce | safeHTML }}
-
-        {{ if and $showCorr $q.corr }}
-        <button class="corr-btn" onclick="toggleCorr(this)">
-          <span class="arrow">▸</span><span class="lbl">Voir la correction</span>
-        </button>
-        <div class="corr-box">{{ $q.corr | safeHTML }}</div>
-        {{ end }}
-
-        {{ if $q.sub_questions }}
-        <div class="sub-list">
-          {{ range $si, $sq := $q.sub_questions }}
-          {{ $letter := index $letters $si }}
-          <div class="sub-q">
-            <span class="sub-letter">{{ $letter }}.</span>
-            <div>
-              <div class="sub-enonce">{{ $sq.enonce | safeHTML }}</div>
-              {{ if and $showCorr $sq.corr }}
-              <button class="corr-btn" onclick="toggleCorr(this)">
-                <span class="arrow">▸</span><span class="lbl">Voir la correction</span>
-              </button>
-              <div class="corr-box">{{ $sq.corr | safeHTML }}</div>
-              {{ end }}
-            </div>
-          </div>
-          {{ end }}
-        </div>
-        {{ end }}
-
-      </div>
-    </div>
-    {{ end }}
-
-    {{ end }}
-  </div>
-
+  {{- with $x.intro }}<div class="xo-intro">{{ . | safeHTML }}</div>{{ end }}
+  {{ partial "exo-questions.html" (dict "id" (printf "ex%v" $num) "questions" $x.questions "corr" $voir) }}
 </article>

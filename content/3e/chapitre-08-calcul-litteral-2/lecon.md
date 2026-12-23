@@ -6,7 +6,7 @@ title: "Leçon complète"
 
 <h3 class="subsubsection-title">8.1.1 Développer avec une identité remarquable</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 On considère $a, b, c, d$ quatre nombres.
@@ -51,7 +51,7 @@ Factoriser ces expressions à l'aide d'une identité remarquable.
 
 <h2 class="subsection-title">8.2 Équation produit</h2>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Un produit de facteur est nul si et seulement si l'un des facteurs est nul. Autrement dit,
@@ -137,7 +137,7 @@ $$
 
 <div style="display:flex; align-items:flex-start; gap:20px;">
 <div style="flex:3;">
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Pour tout nombre $a$,
@@ -158,7 +158,7 @@ L'équation $x^2 = -8$ n'a pas de solution car $-8 \leq 0$.
 <img src="/mabemat/figures/3e/chapitre-07/fig1.svg" alt="Parabole y=x²" style="height:160px; width:auto; flex-shrink:0; margin-top:8px;">
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Pour tout nombre $a$ positif, l'équation $x^2 = a$ a deux solutions : $\sqrt{a}$ et $-\sqrt{a}$.

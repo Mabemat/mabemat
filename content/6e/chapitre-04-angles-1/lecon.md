@@ -70,7 +70,7 @@ Sur une figure géométrique, l'angle droit est codé par un <strong>carré</str
 </div>
 </div>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définitions :</div>
 <div class="environment-content env-fig">
 <div>
@@ -82,7 +82,7 @@ Sur une figure géométrique, l'angle droit est codé par un <strong>carré</str
 </div>
 </div>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définitions :</div>
 <div class="environment-content">
 Deux angles sont dits :
@@ -110,7 +110,7 @@ Deux angles supplémentaires ne sont pas forcément adjacents.
 
 <h2 class="subsection-title">II. Mesurer un angle</h2>
 
-<div class="environment methode">
+<div class="environment methode coeur">
 <div class="environment-title">Méthode : Mesurer un angle avec un rapporteur.</div>
 <div class="environment-content env-fig-top">
 <div>

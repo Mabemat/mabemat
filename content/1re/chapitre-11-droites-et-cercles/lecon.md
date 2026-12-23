@@ -9,7 +9,7 @@ title: "Leçon complète"
 <div style="display:inline-block; vertical-align:top; width:calc(64% - 12px);">
 On munit le plan d'un repère <u>orthonormé</u>.
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 On considère une droite $(AB)$.<br>
@@ -19,7 +19,7 @@ On appelle vecteur normal à $(AB)$ tout vecteur orthogonal à $\overrightarrow{
 </div><img src="/mabemat/figures/1re/chapitre-11/fig3.svg" alt="vecteurs normaux à une droite" style="display:inline-block; vertical-align:top; width:calc(30% - 12px); max-height:200px; max-width:100%;">
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soit $(d)$ une droite passant par un point $A$ et de vecteur normal $\overrightarrow{n}$, et soit $M$ un point du plan.<br>
@@ -30,7 +30,7 @@ $M$ appartient à $(d)$ si et seulement si $\overrightarrow{AM}.\overrightarrow{
 On en déduit le théorème suivant, qui relie les coordonnées d'un vecteur normal aux coefficients d'une équation cartésienne de la droite.
 
 <div style="display:flex; align-items:center; gap:20px;">
-<div class="environment theoreme" style="display:inline-block; vertical-align:top; width:calc(74% - 12px);">
+<div class="environment theoreme coeur" style="display:inline-block; vertical-align:top; width:calc(74% - 12px);">
 <div class="environment-title">Théorème :</div>
 <div class="environment-content">
 Le plan est muni d'un repère orthonormé.
@@ -67,7 +67,7 @@ Une équation cartésienne de la droite $(d)$ est donc : $\boldsymbol{5x-5y-5=0}
 </div>
 </div>
 
-<div class="environment methode">
+<div class="environment methode coeur">
 <div class="environment-title">Méthode :</div>
 <div class="environment-content">
 Pour déterminer un vecteur normal à une droite $(d)$ dont on connaît une équation :
@@ -92,7 +92,7 @@ $y=5x-2 \Leftrightarrow 5x-y-2=0$, donc $a=5$ et $b=-1$ : un vecteur normal à $
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Deux droites sont perpendiculaires si et seulement si leurs vecteurs normaux sont orthogonaux, c'est-à-dire si et seulement si le produit scalaire de ces deux vecteurs est nul.
@@ -109,7 +109,7 @@ Or $\overrightarrow{n_1}.\overrightarrow{n_4}=4\times 3+(-3)\times 4=12-12=0$ : 
 
 <h3 class="subsubsection-title">11.1.1 Projeté orthogonal d'un point sur une droite</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Soit $(d)$ une droite et $M$ un point du plan.<br>
@@ -118,7 +118,7 @@ C'est aussi le point de $(d)$ le plus proche de $M$ : la distance $MH$ est la <s
 </div>
 </div>
 
-<div class="environment methode">
+<div class="environment methode coeur">
 <div class="environment-title">Méthode :</div>
 <div class="environment-content">
 Pour déterminer les coordonnées du projeté orthogonal $H$ d'un point $M$ sur une droite $(d)$ d'équation $ax+by+c=0$ :
@@ -152,7 +152,7 @@ On peut en déduire la distance de $M$ à $(d)$ : $MH=\sqrt{\left(3-\dfrac{9}{5}
 <h3 class="subsubsection-title">11.2.1 Cercle défini par son centre et son rayon</h3>
 
 <div style="display:flex; align-items:center; gap:20px;">
-<div class="environment theoreme" style="display:inline-block; vertical-align:top; width:calc(73% - 12px);">
+<div class="environment theoreme coeur" style="display:inline-block; vertical-align:top; width:calc(73% - 12px);">
 <div class="environment-title">Théorème :</div>
 <div class="environment-content">
 Dans un repère orthonormé, le cercle de centre $A ( x_A ; y_A )$ et de rayon $r \geq 0$ est l'ensemble des points $M(x;y)$ vérifiant l'équation :
@@ -203,7 +203,7 @@ Ce qui est impossible ; l'ensemble des points vérifiant cette relation est donc
 <h3 class="subsubsection-title">11.2.2 Cercle défini par son diamètre</h3>
 
 <div style="display:flex; align-items:center; gap:20px;">
-<div class="environment theoreme" style="display:inline-block; vertical-align:top; width:calc(73% - 12px);">
+<div class="environment theoreme coeur" style="display:inline-block; vertical-align:top; width:calc(73% - 12px);">
 <div class="environment-title">Théorème :</div>
 <div class="environment-content">
 Le cercle $(C)$ de diamètre $[AB]$ est l'ensemble des points $M$ tels que $[AM]$ et $[MB]$ soient perpendiculaires, c'est-à-dire tels que $\overrightarrow{MA}.\overrightarrow{MB}=0$.

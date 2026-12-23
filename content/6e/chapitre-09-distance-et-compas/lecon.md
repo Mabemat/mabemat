@@ -4,7 +4,7 @@ title: "Leçon complète"
 
 <h2 class="section-title">I. Cercles</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définitions :</div>
 <div class="environment-content">
 <div style="display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap;">
@@ -86,7 +86,7 @@ On a tracé le cercle et le disque de centre O et de rayon 4 cm.
 
 <h2 class="section-title">III. Médiatrice d'un segment</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 <div style="display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap;">

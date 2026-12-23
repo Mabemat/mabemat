@@ -6,7 +6,7 @@ title: "Leçon complète"
 
 Dans tout le chapitre, le plan est muni d'un repère orthonormé $(O;\overrightarrow{i},\overrightarrow{j})$.
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 On appelle vecteur directeur d'une droite $d$ tout vecteur non nul dont la direction est celle de $d$.
@@ -18,7 +18,7 @@ Une droite a une infinité de vecteurs directeurs, tous colinéaires.<br>
 Si $A$ et $B$ sont deux points distincts de la droite $d$, alors le vecteur $\overrightarrow{AB}$ est un vecteur directeur de $d$.
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Toute droite $d$ a une équation de la forme $ax+by+c=0$, avec $(a;b)\neq(0;0)$ appelée <strong>équation cartésienne</strong> de $d$.
@@ -99,7 +99,7 @@ Si $b=0$, alors $ax+c=0$ donc $x=\dfrac{-c}{a}$ est une droite parallèle à l'a
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soit $d$ une droite d'équation réduite $y=mx+p$ alors $\overrightarrow{u}\begin{pmatrix} 1 \\ m \end{pmatrix}$ est un vecteur directeur de la droite $d$.
@@ -164,7 +164,7 @@ On peut aussi soustraire les deux équations termes à termes en multipliant par
 
 <h2 class="subsection-title">14.4 Parallélisme et intersection de deux droites</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 <ul>
@@ -174,7 +174,7 @@ On peut aussi soustraire les deux équations termes à termes en multipliant par
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Deux droites $d$ et $d'$ sont parallèles si, et seulement si, deux de leurs vecteurs directeurs sont colinéaires.
@@ -192,7 +192,7 @@ Puisque leur déterminant est nul, $\overrightarrow{u}$ et $\overrightarrow{v}$ 
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Deux droites $d$ et $d'$ d'équations réduites $y=mx+p$ et $y=m'x+p'$ sont parallèles si, et seulement si, leurs pentes sont égales $m=m'$.

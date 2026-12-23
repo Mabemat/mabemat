@@ -21,7 +21,7 @@ weight: 1
 
 <h2>II. Périmètre</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
   <div class="environment-title">Définition</div>
   <div class="environment-content">
     Le <strong>périmètre</strong> d'un polygone est la somme des longueurs de ses côtés.
@@ -43,7 +43,7 @@ weight: 1
   </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
   <div class="environment-title">Propriété — Formulaire</div>
   <div class="environment-content">
     <ul>

@@ -4,7 +4,7 @@ title: "Leçon complète"
 
 <h2 class="section-title">I. Vocabulaire</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 <ul>
@@ -168,7 +168,7 @@ H &= 10
 
 <h2 class="section-title">III. Poser les calculs</h2>
 
-<div class="environment methode">
+<div class="environment methode coeur">
 <div class="environment-title">Méthode :</div>
 <div class="environment-content">
 Pour poser une <strong>addition</strong> ou une <strong>soustraction</strong> avec des nombres décimaux, il faut <strong>aligner les chiffres des unités</strong> et rajouter des 0 pour avoir le même nombre de décimales.
@@ -195,7 +195,7 @@ Pour poser une <strong>addition</strong> ou une <strong>soustraction</strong> av
 </div>
 </div>
 
-<div class="environment methode">
+<div class="environment methode coeur">
 <div class="environment-title">Méthode :</div>
 <div class="environment-content">
 Pour poser une <strong>multiplication</strong> avec des nombres décimaux, on pose la multiplication <strong>sans écrire la ou les virgules</strong>. Une fois le calcul fini, on rajoute la virgule en comptant le nombre de décimales présentes dans l'énoncé.

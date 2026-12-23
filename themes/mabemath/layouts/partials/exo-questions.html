@@ -1,0 +1,28 @@
+{{/* Questions l'une sous l'autre (brevet, et questions longues de « Vers la 2nde ») */}}
+{{- $id := .id -}}{{- $corr := .corr -}}{{- $k := 0 -}}
+{{- $lettres := slice "a" "b" "c" "d" "e" "f" "g" "h" "i" "j" -}}
+{{- range $i, $q := .questions }}
+{{- if eq $q.type "part" }}
+<div class="xo-partie{{ if not (in $q.label "<") }} xo-partie-titre{{ end }}">{{ $q.label | safeHTML }}</div>
+{{- else }}{{ $k = add $k 1 }}
+<div class="xo-q">
+  <span class="xo-n">{{ $k }}.</span>
+  <div class="xo-qc">
+    <div class="xo-enonce">{{ $q.enonce | safeHTML }}</div>
+    {{- if and $corr $q.corr }}
+    {{ partial "exo-bouton.html" (dict "id" (printf "%s-c%d" $id $i) "corr" $q.corr) }}
+    {{- end }}
+    {{- range $j, $sq := $q.sous }}
+    <div class="xo-sous">
+      <span class="xo-n">{{ index $lettres $j }}.</span>
+      <div class="xo-qc">
+        <div class="xo-enonce">{{ $sq.enonce | safeHTML }}</div>
+        {{- if and $corr $sq.corr }}
+        {{ partial "exo-bouton.html" (dict "id" (printf "%s-c%d-%d" $id $i $j) "corr" $sq.corr) }}
+        {{- end }}
+      </div>
+    </div>
+    {{- end }}
+  </div>
+</div>
+{{- end }}{{ end }}

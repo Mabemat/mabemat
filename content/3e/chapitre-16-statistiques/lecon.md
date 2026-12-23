@@ -36,7 +36,7 @@ Donc en moyenne, les élèves mettent environ 14 minutes pour venir au collège.
 
 <h2 class="subsection-title">16.2 Étendue</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 L'<strong>étendue</strong> d'une série statistique est la différence entre la plus grande valeur et la plus petite valeur de la série.
@@ -86,7 +86,7 @@ Compléter le tableau ci-dessous :
 
 <h3 class="subsubsection-title">16.4.1 Médiane</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 La <strong>médiane</strong> $M$ est une valeur qui partage la série ordonnée en deux groupes de même effectif : au moins la moitié des valeurs sont inférieures ou égales à $M$, et au moins la moitié des valeurs sont supérieures ou égales à $M$.
@@ -110,7 +110,7 @@ La médiane est moins sensible aux valeurs extrêmes que la moyenne $\overline{x
 
 <h3 class="subsubsection-title">16.4.2 Quartiles</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Le <strong>premier quartile</strong> $(Q_1)$ est la plus petite valeur de la série telle qu'au moins $25\,\%$ des valeurs de la série sont inférieures ou égales à cette valeur.<br>
@@ -146,7 +146,7 @@ Lors du calcul de la position d'un quartile, on arrondit toujours le résultat �
 
 <h2 class="subsection-title">16.5 Boîte à moustaches</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Une <strong>boîte à moustaches</strong> (ou diagramme en boîte) est un graphique qui représente visuellement les cinq valeurs caractéristiques d'une série :

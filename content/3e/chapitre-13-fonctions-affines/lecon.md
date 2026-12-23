@@ -6,7 +6,7 @@ title: "Leçon complète"
 
 <h3 class="subsubsection-title">13.1.1 Forme générale d'une fonction affine</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Soient $a$ et $b$ deux nombres donnés. La fonction $f$ définie sur $\mathbb{R}$ par $f(x) = ax + b$ est appelée fonction affine, elle est représentée par une droite où :
@@ -33,7 +33,7 @@ Soient $a$ et $b$ deux nombres donnés. La fonction $f$ définie sur $\mathbb{R}
 
 <h3 class="subsubsection-title">13.1.2 Représentation graphique</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 La représentation graphique d'une fonction affine est une droite non verticale.
@@ -132,7 +132,7 @@ Donc $f(x) = \dfrac{1}{3}x - 1$.
 
 <h3 class="subsubsection-title">13.2.2 Algébriquement</h3>
 
-<div class="environment methode">
+<div class="environment methode coeur">
 <div class="environment-title">Méthode :</div>
 <div class="environment-content">
 Pour déterminer algébriquement l'expression d'une fonction affine $f$ à partir de deux points de sa droite représentative :

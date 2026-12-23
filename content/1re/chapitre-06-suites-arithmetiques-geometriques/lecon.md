@@ -6,7 +6,7 @@ title: "Leçon complète"
 
 <h3 class="subsubsection-title">6.1.1 Définition</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Soit $r$ un nombre réel. Une  <strong>suite arithmétique </strong> $(u_n)_{n\geq n_0}$ de  <strong>raison </strong> $r$ est une suite numérique dont  <strong>chaque terme s'obtient en ajoutant au précédent le nombre réel $r$ </strong>. <br>
@@ -27,7 +27,7 @@ Alors $u_0=1$, $u_1=-1$, $u_2=-3$, $u_3=-5$, ...
 </div>
 </div>
 
-<div class="environment methode">
+<div class="environment methode coeur">
 <div class="environment-title">Méthode : </div>
 <div class="environment-content">
 Pour montrer qu'une suite $(u_n)_{n\geq n_0}$ est arithmétique, il suffit de montrer que pour tout entier naturel $n\geq n_0$, <br>
@@ -45,7 +45,7 @@ En effet, pour tout $n\in \N$, $u_{n+1}-u_n=4(n+1)-7-(4n-7)=4n+4-7-4n+7=4$.
 
 <h3 class="subsubsection-title">6.1.2 Propriétés</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété - Expression en fonction de $n$ du terme général d'une suite arithmétique.</div>
 <div class="environment-content">
 Soit $(u_n)$ une suite arithmétique de raison $r$ et de premier terme $u_0$. <br>
@@ -72,7 +72,7 @@ Démonstration. <br>
 
 <h3 class="subsubsection-title">6.1.3 Variations</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soit $(u_n)$ une suite arithmétique de raison $r$ et de premier terme $u_0$.<br>
@@ -87,7 +87,7 @@ Alors, pour tout $n\in \N$, $u_{n+1}-u_n=r$. Le sens de variation dépend du sig
 
 <h3 class="subsubsection-title">6.1.4 Somme des premiers termes</h3>
 
-<div class="environment theoreme">
+<div class="environment theoreme coeur">
 <div class="environment-title">Théorème :</div>
 <div class="environment-content">
 La somme de termes consécutifs d'une suite arithmétique est $$\dfrac{(\text{premier terme }+\text{ dernier terme}) \times (\text{nombre de termes})}{2}$$ En particulier, pour $(u_k)$ une suite arithmétique de premier terme $u_0$. Soit $n$ un entier naturel alors : 
@@ -96,7 +96,7 @@ $$ \sum_{k=0}^n u_k = u_0 + . . . + u_n = \dfrac{(u_0+u_n)\times (n+1)}{2}$$
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Corollaire - Somme des entiers strictement positifs.</div>
 <div class="environment-content">
 $$\sum_{k=1}^n k= 1+2+3+...+(n-1)+n=\dfrac{n(n+1)}{2}$$
@@ -133,7 +133,7 @@ Le coût total du forage est de $93\,900$ €.</li>
 
 <h3 class="subsubsection-title">6.2.1 Définition</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Soit $q$ un nombre réel. Une  <strong>suite géométrique </strong> $(u_n)_{n\geq n_0}$ de  <strong>raison $q$ </strong> est une suite numérique dont chaque terme s'obtient en multipliant le terme précédent par le nombre réel $q$.<br>
@@ -160,7 +160,7 @@ Alors $u_0=1$, $u_1=-2$, $u_2=4$, $u_3=-8$, ...
 </div>
 </div>
 
-<div class="environment methode">
+<div class="environment methode coeur">
 <div class="environment-title">Méthode : </div>
 <div class="environment-content">
 Pour montrer qu'une suite $(u_n)_{n\geq n_0}$ est géométrique, il suffit de montrer que pour tout entier naturel $n\geq n_0$ $\dfrac{u_{n+1}}{u_n}$ est  <strong>constante </strong>. Cette constante est la raison $q$ de la suite.<br>
@@ -179,7 +179,7 @@ Son premier terme est $u_0=5\times 3^0=5$.
 
 <h3 class="subsubsection-title">6.2.2 Propriétés</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété - Expression en fonction de $n$ du terme général d'une suite géométrique.</div>
 <div class="environment-content">
 Soit $(u_n)$ une suite géométrique de raison $q$ et de premier terme $u_0$. Pour tout entier naturel $n$, on a : $u_n=u_0\times q^n$
@@ -204,7 +204,7 @@ Démonstration. <br>
 
 <h3 class="subsubsection-title">6.2.3 Variations</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soit $(u_n)$ une suite géométrique de raison $q$ et de premier terme $u_0$. <br>
@@ -220,7 +220,7 @@ Pour tout $n\in \N$, $\dfrac{u_{n+1}}{u_n}=q$. Il faut donc comparer $q$ à $1$.
 
 <h3 class="subsubsection-title">6.2.4 Somme des premiers termes</h3>
 
-<div class="environment theoreme">
+<div class="environment theoreme coeur">
 <div class="environment-title">Théorème :</div>
 <div class="environment-content">
 La somme de termes consécutifs d'une suite géométrique est $$\text{premier terme }\times \dfrac{1-\text{raison}^\text{nombre de termes}}{1-\text{raison}}$$ En particulier, pour $(u_k)$ une suite géométrique de premier terme $u_0$ et de raison $q\neq 1$. Soit $n\in \N$ alors : 

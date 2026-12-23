@@ -44,7 +44,7 @@ Toute équation du type $P(x) \times Q(x) = 0$, où $P(x)$ et $Q(x)$ sont des ex
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété</div>
 <div class="environment-content">
 <ul>
@@ -91,7 +91,7 @@ Toute équation du type $\dfrac{P(x)}{Q(x)}=0$, où $P(x)$ et $Q(x)$ sont des ex
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété</div>
 <div class="environment-content">
 Pour tout $x$ qui n'annule pas l'expression $Q(x)$, l'équation-quotient $\dfrac{P(x)}{Q(x)}=0$ équivaut à $P(x)=0$.
@@ -126,7 +126,7 @@ On vérifie que $-\dfrac{1}{2}\neq 4$ et $3\neq 4$, donc les deux solutions sont
 
 <h2 class="subsection-title">4.2 Inégalités</h2>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété</div>
 <div class="environment-content">
 Si on ajoute ou soustrait un même nombre aux deux membres d'une inégalité, on ne change pas l'ordre de cette inégalité.
@@ -140,7 +140,7 @@ $4\leq 7$ alors $4+5\leq 7+5$ c'est-à-dire $9\leq 12$.
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété</div>
 <div class="environment-content">
 <ul>
@@ -160,7 +160,7 @@ $4\leq 7$ alors $4+5\leq 7+5$ c'est-à-dire $9\leq 12$.
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété</div>
 <div class="environment-content">
 Soient $a,b,c$ et $d$ quatre réels.

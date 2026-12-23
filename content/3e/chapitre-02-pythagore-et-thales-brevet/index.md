@@ -1,6 +1,7 @@
 ---
 title: "Exercices type brevet - Pythagore et Thalès"
 layout: "brevet"
+conseil_theoreme: true
 level: "3e"
 chapter: "chapitre-02-pythagore-et-thales"
 has_brevetcorr: true

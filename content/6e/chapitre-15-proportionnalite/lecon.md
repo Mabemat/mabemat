@@ -5,7 +5,7 @@ weight: 1
 
 <h2>I. Situation de proportionnalité</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition</div>
 <div class="environment-content">
 Deux grandeurs sont <strong>proportionnelles</strong> lorsque l'on peut passer des valeurs de l'une aux valeurs de l'autre en multipliant par <strong>un même nombre non nul</strong>, appelé <strong>coefficient de proportionnalité</strong>. Pour les représenter, on utilise un <strong>tableau de proportionnalité</strong>.
@@ -42,7 +42,7 @@ Deux grandeurs sont <strong>proportionnelles</strong> lorsque l'on peut passer d
 </div>
 </div>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition</div>
 <div class="environment-content">
     La <strong>proportion</strong> d'une partie d'un ensemble est définie par le quotient :

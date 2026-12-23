@@ -4,7 +4,7 @@ title: "Leçon complète"
 
 <h2 class="subsection-title">11.1 Divisibilité</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Un nombre entier $a$ est divisible par un nombre entier $b$ si le reste de la division euclidienne de $a$ par $b$ est nul.
@@ -24,7 +24,7 @@ On peut donc dire que $72$ est un multiple de $24$ et de $3$ ou que $24$ est un 
 </div>
 </div>
 
-<div class="environment methode">
+<div class="environment methode coeur">
 <div class="environment-title">Méthode : Critères de divisibilité.</div>
 <div class="environment-content">
 Un nombre est divisible par ...
@@ -41,7 +41,7 @@ Un nombre est divisible par ...
 
 <h2 class="subsection-title">11.2 Nombres premiers</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Un nombre est premier s'il possède exactement deux diviseurs qui sont 1 et lui même.
@@ -120,7 +120,7 @@ $$324 = 2 \times 2 \times 3 \times 3 \times 3 \times 3=2^2 \times 3^4$$
 </div>
 </div>
 
-<div class="environment methode">
+<div class="environment methode coeur">
 <div class="environment-title">Méthode - Trouver le plus grand diviseur commun.</div>
 <div class="environment-content">
 <ol>
@@ -151,7 +151,7 @@ Donc le plus grand diviseur commun de $72$ et $48$ est $24$.
 </div>
 </div>
 
-<div class="environment methode">
+<div class="environment methode coeur">
 <div class="environment-title">Méthode - Trouver le plus petit multiple commun.</div>
 <div class="environment-content">
 <ol>

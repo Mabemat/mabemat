@@ -34,7 +34,7 @@ le nombre 3562382598 s'écrit 3 562 382 598.
 
 <h2 class="subsection-title">II. Ranger les nombres entiers</h2>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 <div style="overflow-x:auto;">

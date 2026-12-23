@@ -76,7 +76,7 @@ On dit que l'on <strong>réduit</strong> deux fractions au même dénominateur l
 
 <h2 class="section-title">II. Fraction d'un nombre</h2>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Pour calculer une <strong>fraction d'un nombre</strong>, on multiplie cette fraction par ce nombre.

@@ -4,7 +4,7 @@ title: "Leçon complète"
 
 <h2 class="subsection-title">9.1 Cosinus, sinus et tangente d'un angle aigu</h2>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriétés : Relations trigonométriques dans un triangle rectangle</div>
 <div class="environment-content">
 Dans un triangle rectangle, voici les formules : <br>
@@ -104,7 +104,7 @@ Donc $\widehat{MNO}=\arctan\left(\dfrac{6{,}1}{4{,}9}\right)\approx {\color{#EB7
 
 <h2 class="subsection-title">9.3 Formules trigonométriques</h2>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété : Formules fondamentales</div>
 <div class="environment-content">
 Pour tout angle aigu $\widehat{A}$ : <br>

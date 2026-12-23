@@ -8,7 +8,7 @@ title: "Leçon complète"
 
 <h4 class="subsubsection-title" style="padding-left:150px;">6.1.1.1 Définition et exemples</h4>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Soit $D$ une partie de l'ensemble des réels $\R$. Définir une fonction sur $D$, c'est associer à chaque réel $x$ de $D$ un UNIQUE nombre réel, noté $f(x)$. <br>
@@ -23,7 +23,7 @@ On notera $f : x \mapsto f(x)$ pour la fonction qui à $x$ associe $f(x)$.
 </div>
 </div>
 
-<div class="environment methode">
+<div class="environment methode coeur">
 <div class="environment-title">Méthode</div>
 <div class="environment-content">
 Trouver l'ensemble de définition $D$ d'une fonction $f$ revient à chercher toutes les valeurs de $x$ telles que $f(x)$ existe.
@@ -52,7 +52,7 @@ On a donc $D = [3\,;\,+\infty[$.
 
 <h4 class="subsubsection-title" style="padding-left:150px;">6.1.1.2 Image, antécédents</h4>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Soit $f$ une fonction définie sur un domaine de définition $D$. Soit $x \in D$.
@@ -99,7 +99,7 @@ Dans toute la suite, on se place dans un repère $(O, \overrightarrow{i}, \overr
 
 <h3 class="subsubsection-title">6.2.1 Courbe représentative</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Soit $f$ une fonction et $D$ son domaine de définition. On appelle représentation graphique de $f$ (ou courbe représentative de $f$) l'ensemble des points $M$ de coordonnées $(x, f(x))$, pour tout $x \in D$. On note en général cette courbe $C_f$.

@@ -111,7 +111,7 @@ Soient $u$ et $v$ deux fonctions dérivables sur $D$. Soit $a$ un réel de $D$ e
 
 <h3 class="subsubsection-title">5.2.1 Somme de fonctions</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Si $f(x)=u(x)+v(x)$ alors $f$ est dérivable sur $D$, et, pour tout $x$ de $D$ : $f'(x)=u'(x)+v'(x)$.
@@ -128,7 +128,7 @@ Calculons la dérivée de $f(x)=2x^2+5x+3$.
 
 <h3 class="subsubsection-title">5.2.2 Produit de fonctions</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Si $f(x)= u(x).v(x)$, alors $f$ est dérivable sur $D$, et, pour tout $x$ de $D$ : $f'(x)= u'(x) v(x)+ u(x) v'(x)$.
@@ -155,7 +155,7 @@ D'après la propriété : $f'(x)=u'(x)v(x)+u(x)v'(x)=2(x^2+5x-4)+(2x-3)(2x+5)=6x
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété - Produit d'une fonction par un réel $k$ non nul.</div>
 <div class="environment-content">
 Soit $k$ un réel non nul.<br>
@@ -165,7 +165,7 @@ Si $f(x)=ku(x)$, alors $f$ est dérivable sur $D$ et, pour tout $x$ de $D$ : $f'
 
 <h3 class="subsubsection-title">5.2.3 Inverse d'une fonction</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 On suppose que $u(x)$ ne s'annule pas sur l'ensemble $D$.<br>
@@ -183,7 +183,7 @@ Soit $f(x)=\dfrac{1}{3x-4}$ définie et dérivable sur $\R \setminus \left\{\dfr
 
 <h3 class="subsubsection-title">5.2.4 Quotient de deux fonctions</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 On suppose que $v(x)$ ne s'annule pas sur l'ensemble $D$.<br>
@@ -204,7 +204,7 @@ $f'(x)=\dfrac{u'v-uv'}{v^2}=\dfrac{2(5x+3)-5(2x+1)}{(5x+3)^2}=\dfrac{1}{(5x+3)^2
 
 <h3 class="subsubsection-title">5.3.1 Fonction dérivée de $x\mapsto x^n$, où $n\in \Z$</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soit $n$ un entier relatif non nul. On considère la fonction $f$ définie par $f(x)=x^n$.<br>

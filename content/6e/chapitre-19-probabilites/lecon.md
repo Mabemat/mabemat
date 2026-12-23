@@ -5,7 +5,7 @@ weight: 1
 
 <h2>I. Vocabulaire</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
   <div class="environment-title">Définitions</div>
   <div class="environment-content">
     <ul>
@@ -31,7 +31,7 @@ weight: 1
 
 <h2>II. Probabilité d'un événement</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
   <div class="environment-title">Définition</div>
   <div class="environment-content">
     Dans une expérience aléatoire, la <strong>probabilité</strong> d'un événement donne une mesure de la « chance » que cet événement se produise. <br>

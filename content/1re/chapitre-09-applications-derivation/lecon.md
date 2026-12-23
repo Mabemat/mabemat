@@ -4,7 +4,7 @@ title: "Leçon complète"
 
 <h2 class="subsection-title">9.1 Fonctions paires et fonctions impaires</h2>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Soit $f$ une fonction définie sur un ensemble $D$ <strong>symétrique par rapport à $0$</strong> (c'est-à-dire que si $x\in D$ alors $-x\in D$).
@@ -19,7 +19,7 @@ Soit $f$ une fonction définie sur un ensemble $D$ <strong>symétrique par rappo
 Une fonction peut n'être ni paire ni impaire : c'est même le cas le plus fréquent. Par exemple $f(x)=x^2+x$ n'est ni l'un ni l'autre.
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Dans un repère orthogonal, on note $\mathcal{C}_f$ la courbe représentative de $f$.
@@ -30,7 +30,7 @@ Dans un repère orthogonal, on note $\mathcal{C}_f$ la courbe représentative de
 </div>
 </div>
 
-<div class="environment methode">
+<div class="environment methode coeur">
 <div class="environment-title">Méthode :</div>
 <div class="environment-content">
 Pour étudier la parité d'une fonction $f$ :
@@ -82,7 +82,7 @@ Toutes les tangentes ont un coefficient directeur négatif ; autrement dit, tous
 
 <h2 class="subsection-title">9.3 Théorèmes fondamentaux</h2>
 
-<div class="environment theoreme">
+<div class="environment theoreme coeur">
 <div class="environment-title">Théorème :</div>
 <div class="environment-content">
 Soit $f$ une fonction dérivable sur un intervalle $I$.
@@ -94,7 +94,7 @@ Soit $f$ une fonction dérivable sur un intervalle $I$.
 </div>
 </div>
 
-<div class="environment theoreme">
+<div class="environment theoreme coeur">
 <div class="environment-title">Théorème :</div>
 <div class="environment-content">
 Soit $f$ une fonction dérivable sur un intervalle $I$.
@@ -129,7 +129,7 @@ La fonction $f$ est donc strictement croissante sur chacun des intervalles où e
 
 <h2 class="subsection-title">9.4 Extremum</h2>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soit $f$ une fonction dérivable sur un intervalle $I$.<br>
@@ -163,7 +163,7 @@ Le maximum de $f$ sur $[-2;2]$ est atteint en $x=2$, et il vaut $f(2) = 13$.
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soit $f$ une fonction dérivable sur un intervalle $[a;b]$.<br>

@@ -12,7 +12,7 @@ Un <strong>événement</strong> $A$ est un sous-ensemble de $\Omega$.
 
 <p style="text-align:center;"><strong>La probabilité d'un événement est la somme des probabilités des événements élémentaires qui le constituent.</strong></p>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Lorsque toutes les issues ont la même probabilité, on parle de situation d'<strong>équiprobabilité</strong>. <br>
@@ -23,7 +23,7 @@ $$P(A)=\dfrac{\text{Card}(A)}{\text{Card}(\Omega)}=\dfrac{\text{nombre de cas fa
 
 On considère maintenant $A$ et $B$ deux événements d'un même univers $\Omega$.
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition : $ $</div>
 <div class="environment-content">
 <ul>
@@ -41,7 +41,7 @@ On considère maintenant $A$ et $B$ deux événements d'un même univers $\Omega
 <img src="/mabemat/figures/1re/chapitre-04/fig3.svg" alt="complémentaire de A" style="flex:1 1 0; min-width:0; max-height:200px; object-fit:contain;">
 </div>
 
-<div class="environment theoreme">
+<div class="environment theoreme coeur">
 <div class="environment-title">Théorème : $ $</div>
 <div class="environment-content">
 <ul>
@@ -67,7 +67,7 @@ On retrouve bien $A\cup B=\{2;4;5;6\}$, qui compte $4$ issues sur $6$.
 
 <h3 class="subsubsection-title">4.1.2 Conditionnement</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Si $P(A)\neq 0$, on appelle <strong>probabilité conditionnelle</strong> de $B$ sachant $A$ le nombre noté $P_A(B)$ défini par $$P_A(B)=\dfrac{P(A\cap B)}{P(A)}$$
@@ -167,7 +167,7 @@ Un arbre de probabilités respecte $2$ règles :<br><br>
 
 <strong>Règle 1 : règle des nœuds</strong>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété : </div>
 <div class="environment-content">
 La somme des probabilités affectées aux branches issues d'un même nœud est égale à $1$.
@@ -175,7 +175,7 @@ La somme des probabilités affectées aux branches issues d'un même nœud est �
 </div>
 
 <strong>Règle 2 : règle des chemins</strong>
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété : </div>
 <div class="environment-content">
 La probabilité d'un événement correspondant à un chemin est égale au produit des probabilités inscrites sur les branches de ce chemin.
@@ -220,7 +220,7 @@ On y lit directement $P_C(M)=\dfrac{32}{80}=0,4$ et $P(V\cap M)=\dfrac{42}{200}=
 
 <h3 class="subsubsection-title">4.2.1 Partition de l'univers</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition : $ $</div>
 <div class="environment-content">
 <div style="display:flex; align-items:center; gap:12px;">
@@ -246,7 +246,7 @@ Pour tout événement $A$ de probabilité non nulle et différent de $\Omega$, l
 
 <h3 class="subsubsection-title">4.2.2 Formule des probabilités totales</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Si $A_1$, $A_2$, ..., $A_n$ forment une partition de $\Omega$, alors la probabilité d'un événement quelconque $B$ est donnée par
@@ -259,7 +259,7 @@ C'est la <strong>formule des probabilités totales</strong>.
 On obtient ainsi une troisième règle de calcul des probabilités à l'aide d'un arbre pondéré.
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 <strong>Règle 3 :</strong> la probabilité d'un événement correspondant à plusieurs chemins est égale à la somme des probabilités de chacun de ces chemins.
@@ -316,7 +316,7 @@ L'apiculteur $A_3$ ne fournit que $20\%$ des pots, mais il est responsable de pr
 
 <h3 class="subsubsection-title">4.3.1 Indépendance de deux événements</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Soit $A$ et $B$ deux événements de probabilité non nulle. On dit que $A$ et $B$ sont <strong>indépendants</strong> lorsque
@@ -325,7 +325,7 @@ c'est-à-dire lorsque savoir que $B$ est réalisé ne change pas la probabilité
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soit $A$ et $B$ deux événements de probabilité non nulle. <br>
@@ -388,7 +388,7 @@ On peut le vérifier autrement : $P_I(S)=\dfrac{60}{100}=0,6=P(S)$. <br>
 
 <h3 class="subsubsection-title">4.3.2 Indépendance et événement contraire</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Si $A$ et $B$ sont deux événements indépendants, alors $\overline{A}$ et $B$ sont aussi indépendants.
@@ -403,7 +403,7 @@ En appliquant deux fois cette propriété, on obtient aussi que $\overline{A}$ e
 
 <h3 class="subsubsection-title">4.4.1 Épreuve de Bernoulli</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Une <strong>épreuve de Bernoulli</strong> de paramètre $p$ est une expérience aléatoire n'ayant que deux issues : l'une, appelée <strong>succès</strong> et notée $S$, de probabilité $p$ ; l'autre, appelée <strong>échec</strong> et notée $\overline{S}$, de probabilité $1-p$.
@@ -428,7 +428,7 @@ Le choix de ce qu'on appelle « succès » est libre : il dépend uniquement de 
 
 Dans tout ce paragraphe, on répète $n$ fois de suite la même épreuve de Bernoulli de paramètre $p$, avec $n\leq 4$, et les répétitions sont indépendantes : le résultat d'une épreuve ne modifie pas les probabilités des suivantes.
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriétés :</div>
 <div class="environment-content">
 Dans l'arbre pondéré représentant la répétition de $n$ épreuves de Bernoulli identiques et indépendantes :

@@ -1,0 +1,10 @@
+{{/* La page fait-elle partie de la refonte « pleine largeur » (étape 3) ?
+     Chapitres d'un niveau, page de chapitre, exercices type brevet, vers la 2nde. */}}
+{{- $r := false -}}
+{{- if index site.Params.levels .Section -}}
+  {{- if and .IsSection .FirstSection (eq .RelPermalink .FirstSection.RelPermalink) -}}{{- $r = true -}}
+  {{- else if in (slice "brevet" "lycee") .Layout -}}{{- $r = true -}}
+  {{- else if and .IsPage (not .Layout) .Params.chapter_number -}}{{- $r = true -}}
+  {{- end -}}
+{{- end -}}
+{{- return $r -}}

@@ -25,6 +25,10 @@
 <link rel="stylesheet" href="{{ $lecon.RelPermalink  }}" integrity="{{ $lecon.Data.Integrity  }}" crossorigin="anonymous">
 <link rel="stylesheet" href="{{ $mproj.RelPermalink  }}" integrity="{{ $mproj.Data.Integrity  }}" crossorigin="anonymous">
 <link rel="stylesheet" href="{{ $charte.RelPermalink }}" integrity="{{ $charte.Data.Integrity }}" crossorigin="anonymous">
+{{- if partial "page-refonte.html" . }}
+{{- $chapitres := resources.Get "css/chapitres.css" | resources.Fingerprint "sha256" }}
+<link rel="stylesheet" href="{{ $chapitres.RelPermalink }}" integrity="{{ $chapitres.Data.Integrity }}" crossorigin="anonymous">
+{{- end }}
 {{- if .IsHome }}
 {{- $accueil := resources.Get "css/accueil.css" | resources.Fingerprint "sha256" }}
 <link rel="stylesheet" href="{{ $accueil.RelPermalink }}" integrity="{{ $accueil.Data.Integrity }}" crossorigin="anonymous">

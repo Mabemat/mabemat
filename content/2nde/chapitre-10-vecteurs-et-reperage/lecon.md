@@ -58,7 +58,7 @@ De même, $\overrightarrow{CD}\begin{pmatrix} -2 \\ 5 \end{pmatrix}$ et $\overri
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soit $A$ et $B$ deux points de coordonnées $(x_A,y_A)$ et $(x_B,y_B)$ dans un repère $(O,\overrightarrow{i},\overrightarrow{j})$.<br>
@@ -76,7 +76,7 @@ $\overrightarrow{CD}\begin{pmatrix} -3-(-1) \\ 3-(-2) \end{pmatrix}=\begin{pmatr
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soit $\overrightarrow{u}$ et $\overrightarrow{v}$ deux vecteurs de coordonnées $\begin{pmatrix} x \\ y \end{pmatrix}$ et  $\begin{pmatrix} x' \\ y' \end{pmatrix}$ dans un repère $(O,\overrightarrow{i},\overrightarrow{j})$ et un réel $k$.
@@ -121,7 +121,7 @@ Soit $x_D=-1$ et $y_D=8$.
 
 <h3 class="subsubsection-title">10.2.1 Définitions et premières propriétés</h3>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Dire que deux vecteurs $\overrightarrow{u}$ et $\overrightarrow{v}$ sont colinéaires signifie qu'il existe un réel $k$ tel que $\overrightarrow{v}=k\overrightarrow{u}$.
@@ -146,7 +146,7 @@ ${\color{#E6B459}{\bullet}}$ Deux vecteurs $\overrightarrow{u}$ et $\overrightar
 
 <h3 class="subsubsection-title">10.2.2 Critère de colinéarité</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soit $\overrightarrow{u}$ et $\overrightarrow{v}$ deux vecteurs de coordonnées $\begin{pmatrix} x \\ y \end{pmatrix}$ et  $\begin{pmatrix} x' \\ y' \end{pmatrix}$ dans un repère $(O,\overrightarrow{i},\overrightarrow{j})$. <br>
@@ -191,7 +191,7 @@ Soit $y=\dfrac{xy'}{x'}=ky'$.
 Comme on a déjà $x=kx'$, on en déduit que $\overrightarrow{u}=k\overrightarrow{v}$.
 </div>
 
-<div class="environment definition">
+<div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Soit $\overrightarrow{u}\begin{pmatrix} x \\ y \end{pmatrix}$ et $\overrightarrow{v}\begin{pmatrix} x' \\ y' \end{pmatrix}$ deux vecteurs dans un repère $(O,\overrightarrow{i},\overrightarrow{j})$.<br>
@@ -200,7 +200,7 @@ On note : $\det(\overrightarrow{u};\overrightarrow{v})=\begin{vmatrix} x & x' \\
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Dire que $\overrightarrow{u}$ et $\overrightarrow{v}$ sont colinéaires, revient à dire que $\det(\overrightarrow{u};\overrightarrow{v})=0$.
@@ -223,7 +223,7 @@ Nous pouvons trouver le réel $k$ tel que $\overrightarrow{u}=k\overrightarrow{v
 
 <h3 class="subsubsection-title">10.2.3 Applications</h3>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 <ol>
@@ -261,7 +261,7 @@ $\det(\overrightarrow{BC};\overrightarrow{BE})=\begin{vmatrix} 8 & 12 \\ -4 & -6
 
 Pour toute cette partie, on se place dans un repère <strong>orthonormé</strong> $(O,\overrightarrow{i},\overrightarrow{j})$ du plan.
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soit un vecteur $\overrightarrow{u}\begin{pmatrix} x \\ y \end{pmatrix}$. La norme du vecteur $\overrightarrow{u}$ est $\Vert \overrightarrow{u} \Vert=\sqrt{x^2+y^2}$.
@@ -279,7 +279,7 @@ Le repère étant orthonormé, $\Vert \overrightarrow{i} \Vert^2=1=\Vert \overri
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soient $A$ et $B$ deux points du plan.<br>
@@ -309,7 +309,7 @@ $$
 </div>
 </div>
 
-<div class="environment propriete">
+<div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soient $A(x_A;y_A)$ et $B(x_B;y_B)$ deux points du plan. <br>
