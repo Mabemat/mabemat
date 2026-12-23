@@ -239,3 +239,41 @@ a.ac-puce:hover, a.ac-puce:focus-visible { background: var(--citron); }
   .ac-blob, .ac-bande, .ac-bande-label, .lc-feuille, .lc-carte, .ac-yeux { transition: none !important; transform: none !important; }
   .lc-m, .lc-verso:not([hidden]) { animation: none !important; }
 }
+
+/* ── Easter egg de la mascotte (static/js/mascotte.js) ── */
+.ac-blob-mascotte{position:relative;z-index:2;border:0;padding:0;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.ac-blob-mascotte:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+.ac-blob-mascotte.est-eveillee,.ac-blob-mascotte.est-eveillee:hover{transform:none}
+.ee-lilas{position:relative;z-index:2;display:block;overflow:visible;transform-origin:50% 90%}
+.ee-lilas [data-h]{display:none}
+.ee-lilas[data-humeur=calme] [data-h~=calme],.ee-lilas[data-humeur=cligne] [data-h~=cligne],.ee-lilas[data-humeur=etonnee] [data-h~=etonnee],.ee-lilas[data-humeur=rit] [data-h~=rit],.ee-lilas[data-humeur=baille] [data-h~=baille],.ee-lilas[data-humeur=louche] [data-h~=louche]{display:block}
+.ee-citron{position:absolute;inset:0;width:100%;height:100%;overflow:visible;visibility:hidden;z-index:1}
+.est-eveillee .ee-citron{visibility:visible}
+.ee-citron .ouverts,.ee-citron .bouche{display:none}
+.est-ravie .ee-citron .fermes{display:none}
+.est-ravie .ee-citron .ouverts,.est-ravie .ee-citron .bouche{display:block}
+.ee-bras{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .35s ease-out}
+.est-ravie .ee-bras{stroke-dashoffset:0}
+.ee-conf{position:absolute;left:50%;top:0;width:11px;height:6px;border-radius:3px;pointer-events:none;z-index:3}
+.ee-lilas[data-humeur=dort] [data-h~=dort],.ee-lilas[data-humeur=fraiche] [data-h~=fraiche]{display:block}
+/* 1 : de dos */
+.ee-lilas[data-humeur=dos] .joues{display:none}
+/* 3 : bulles molles */
+.ac-molles .ac-blob{transition:none;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;z-index:3}
+.ac-molles .ac-blob:active{cursor:grabbing}
+.ac-rangees .ac-blob{transition:transform .9s var(--ease-bounce)}
+/* 4 : accessoires */
+.acc{display:none}.ee-lilas[data-acc=hiver] .acc-hiver,.ee-lilas[data-acc=vacances] .acc-vacances,.ee-lilas[data-acc=juin] .acc-juin{display:block}
+.ee-lilas[data-acc=vacances] .corps{transform:translate(4px,-6px) rotate(-16deg);transform-origin:60px 60px}
+.ee-flocon,.ee-zz{position:absolute;pointer-events:none;z-index:4}
+.ee-flocon{border-radius:50%;background:#A9CDF5}
+.ee-zz{font:400 26px var(--font-display);color:var(--prune)}
+/* 5 : cache-cache */
+.ee-cachee{position:absolute;z-index:0;border:0;background:none;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.ee-cachee .ee-lilas{width:100%}
+.ee-cachee:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+.ac-cache .ac-blob{position:relative;z-index:1}
+.ac-cache .ac-bande{z-index:1}
+/* Repères pour les bulles, la neige et les cachettes ; l'en-tête et ses menus restent au-dessus */
+.page-home{position:relative;z-index:0;overflow-x:clip}
+@media (prefers-reduced-motion: reduce){.ee-bras,.ac-rangees .ac-blob{transition:none}}

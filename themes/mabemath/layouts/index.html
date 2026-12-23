@@ -1,6 +1,6 @@
 {{ define "main" }}
 {{/* Accueil de la refonte, d'après la planche « Fusion » de la maquette.
-     Styles : assets/css/accueil.css. Script : static/js/accueil.js.
+     Styles : assets/css/accueil.css. Scripts : static/js/accueil.js, static/js/mascotte.js (easter egg).
      Contenu de « La leçon à apprendre » : data/lecon.json (outils/lecon/extraire.py). */}}
 {{- $niveaux := slice "6e" "3e" "2nde" "1re" -}}
 
@@ -11,9 +11,7 @@
   <div class="ac-blobs">
     <a class="ac-blob" href="{{ "6e/" | relURL }}" aria-label="Chapitres de 6e" style="--w:170px;--fond:#F8B9E4;--r:44% 56% 48% 52%/52% 44% 56% 48%;color:#B4502B">6e</a>
     <a class="ac-blob" href="{{ "3e/" | relURL }}" aria-label="Chapitres de 3e" style="--w:210px;--fond:#C8BBFB;--r:58% 42% 40% 60%/55% 60% 40% 45%;color:#8B3C52">3e</a>
-    <div class="ac-blob ac-blob-mascotte" style="--w:150px;--fond:#EEF773;--r:50% 50% 46% 54%/56% 48% 52% 44%">
-      <svg class="ac-mascotte" aria-hidden="true" viewBox="0 0 120 112"><path d="M60 6C90 4 116 24 113 56c-3 31-25 50-55 50C28 106 5 86 8 56 11 26 31 8 60 6Z" fill="#C8BBFB"/><g class="ac-yeux"><ellipse cx="46" cy="50" rx="5" ry="7.5" fill="#1B1A18"/><ellipse cx="73" cy="50" rx="5" ry="7.5" fill="#1B1A18"/></g><path d="M52 67q8 8 16 0" stroke="#1B1A18" stroke-width="3.5" fill="none" stroke-linecap="round"/><circle cx="35" cy="65" r="6" fill="#FF70D2" opacity=".5"/><circle cx="85" cy="65" r="6" fill="#FF70D2" opacity=".5"/></svg>
-    </div>
+    {{ partial "mascotte-accueil.html" . }}
     <a class="ac-blob" href="{{ "2nde/" | relURL }}" aria-label="Chapitres de 2nde" style="--w:230px;--fond:#BEDFFE;--r:40% 60% 62% 38%/50% 42% 58% 50%;color:#4A5D7A">2nde</a>
     <a class="ac-blob" href="{{ "1re/" | relURL }}" aria-label="Chapitres de 1re" style="--w:170px;--fond:#DCE3D3;--r:56% 44% 52% 48%/44% 56% 44% 56%;color:#758467">1re</a>
   </div>
@@ -157,5 +155,6 @@
 </div>
 <script src="{{ "js/accueil.js" | relURL }}" defer></script>
 {{- end }}
+<script src="{{ "js/mascotte.js" | relURL }}?v={{ now.Unix }}" defer></script>
 
 {{ end }}
