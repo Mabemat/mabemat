@@ -36,11 +36,11 @@
         <span class="ac-bande-label" aria-hidden="true">{{ $key }}</span>
         <span class="ac-bande-texte">
           <span class="ac-bande-accroche">{{ $lv.accroche }}</span>
-          <span class="ac-bande-meta">{{ $nb }} chapitres · {{ $lv.meta }}</span>
+          <span class="ac-bande-meta">automatismes · {{ $nb }} chapitres · {{ $lv.meta }}</span>
         </span>
         <span class="ac-bande-boutons">
-          <a class="ac-puce" href="{{ printf "%s/" $key | relURL }}">Chapitres</a>
           <a class="ac-puce" href="{{ printf "%s/automatismes/" $key | relURL }}">Automatismes</a>
+          <a class="ac-puce" href="{{ printf "%s/" $key | relURL }}">Chapitres</a>
           <span class="ac-puce ac-puce-entrer" aria-hidden="true">Entrer <span class="mb-arrow"><i>→</i><i>→</i></span></span>
         </span>
       </div>
