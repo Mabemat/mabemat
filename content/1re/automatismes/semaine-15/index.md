@@ -29,21 +29,35 @@ Ranger dans l'ordre croissant les trois nombres suivants :
 $$A=0{,}375\qquad B=\dfrac{38}{100}\qquad C=\dfrac{7}{20}$$
 ---CORR---
 Pour comparer ces trois nombres, on les écrit sous forme décimale :
-$A = 0,375$<br>
+
+<div style="display:flex;flex-wrap:wrap;align-items:flex-start;gap:4px 56px">
+<div>
+
+$$A = 0{,}375$$
+
+</div>
+<div>
 
 $$\begin{aligned}
 B &= \dfrac{38}{100} \\
-&= 0,38
+&= 0{,}38
 \end{aligned}$$
+
+</div>
+<div>
 
 $$\begin{aligned}
 C &= \dfrac{7}{20} \\
 &= \dfrac{7 \times 5}{20\times 5} \\
 &= \dfrac{35}{100} \\
-&= 0,35
+&= 0{,}35
 \end{aligned}$$
 
-On a donc : $0,35 < 0,375 < 0,38$.
+</div>
+</div>
+
+
+On a donc : $0{,}35 < 0{,}375 < 0{,}38$.
 Finalement : $\boldsymbol{C < A < B}$.
 {{< /auto1-exo >}}
 
