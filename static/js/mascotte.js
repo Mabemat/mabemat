@@ -1,7 +1,7 @@
 /* MaBémat - easter egg de l'accueil : cliquer sur la mascotte du hero.
    À chaque ouverture de la page, une surprise est tirée au sort, jamais deux fois de suite la même.
    Elle ne se voit qu'au clic :
-     1. impatience   sept clics de suite, puis elle boude
+     1. impatience   un petit saut au premier clic ; au septième de suite, elle boude
      2. copine       la bulle citron se réveille et la porte sur sa tête
      3. bulles       les bulles de niveau tombent, on peut les lancer (un simple clic ouvre toujours la page)
      4. saison       bonnet, oreiller ou lunettes de soleil, seulement aux périodes concernées
@@ -29,6 +29,7 @@ function confettis(boite){
   p.animate([{transform:'translate(0,0)',opacity:1,easing:'cubic-bezier(.2,.7,.4,1)'},{transform:`translate(${x*.7}px,${-h}px) rotate(${x*2}deg)`,opacity:1,offset:.4,easing:'ease-in'},{transform:`translate(${x}px,130px) rotate(${x*5}deg)`,opacity:0}],{duration:1500+Math.random()*700,fill:'forwards'}).onfinish=()=>p.remove()}
 }
 const A={
+ saut:()=>bouger(lilas,T('none','scale(1.08,.88)','translateY(-20px) scale(.96,1.06)','scale(1.06,.92)','none'),600),
  gonfle:()=>bouger(lilas,T('none','scale(1.14)','scale(1.08)','none'),1100),
  baille:()=>bouger(lilas,T('none','scale(.97,1.1)','scale(.97,1.1)','none'),1600),
  non:()=>bouger(lilas,T('none','translateX(-7px)','translateX(7px)','translateX(-6px)','translateX(6px)','none'),600)
@@ -60,7 +61,7 @@ async function secret(){
  b.classList.remove('est-eveillee');l.dataset.humeur='cligne';await attendre(250);
  l.dataset.humeur='calme';n=0;occupee=false;
 }
-const impatience=[['cligne',220],['cligne',220],['etonnee',1200,A.gonfle],['louche',1100],['baille',1700,A.baille],['louche',1200,A.non],bouder];
+const impatience=[['rit',750,A.saut],['cligne',220],['etonnee',1200,A.gonfle],['louche',1100],['baille',1700,A.baille],['louche',1200,A.non],bouder];
 function suite(){
  if(occupee)return;clearTimeout(retour);clearTimeout(oubli);
  [masc,lilas].forEach(e=>e.getAnimations().forEach(a=>a instanceof CSSTransition||a.cancel()));
