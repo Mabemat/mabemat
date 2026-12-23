@@ -2,7 +2,9 @@
 #
 # COLLÈGE (6e, 3e) : la prochaine séance de chaque classe.
 #   prochaine = dernière séance faite + 1, lue dans le cahier de textes (ligne « Automatismes N »).
-#   À mettre à jour une fois par semaine. Rien d'autre à changer : bandeaux, pastilles citron,
+#   jusquau   = date de la dernière ligne « Automatismes » du cahier prise en compte.
+#   Mis à jour chaque vendredi par outils/vendredi/vendredi.py, qui ne compte jamais une ligne
+#   sans numéro : il la signale. Rien d'autre à changer : bandeaux, pastilles citron,
 #   pastilles estompées et étiquettes des pages de séance suivent tout seuls.
 #
 # LYCÉE (2nde, 1re) : rien à mettre à jour. Le site choisit la semaine d'après la date du jour,
@@ -13,15 +15,18 @@ maj = "2026-12-23"
 
 [[college.6e]]
   classe = "6e1"
-  prochaine = 33     # 31 faite le 14/12, automatismes notés le 18/12 : 32
+  prochaine = 33
+  jusquau = "2026-12-14"
 
 [[college.6e]]
   classe = "6e2"
-  prochaine = 30     # 21 notée le 19/11, puis 8 lignes sans numéro jusqu'au 17/12 : 29, À CONFIRMER
+  prochaine = 30
+  jusquau = "2026-11-19"
 
 [[college.3e]]
   classe = "3e4"
-  prochaine = 28     # dernière séance faite : 27
+  prochaine = 28
+  jusquau = "2026-12-18"
 
 [lycee]
   lundis = [

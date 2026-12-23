@@ -20,6 +20,9 @@ semaine.json décrit, pour chaque niveau, l'interro de la semaine et les blocs �
       }
     }
 
+« dropbox » : "auto" cherche le dossier 2026-2027 aux endroits habituels.
+« jusquau » : date de la dernière séance prise en compte (lue par outils/vendredi, non publiée).
+Semaine à cheval sur deux chapitres : ajouter "fichier" et "num" dans les blocs de l'autre chapitre.
 « ligne » est le numéro de la ligne \begin{...}[c] dans le fichier chapitre (version prof).
 Les énoncés sont recopiés mot pour mot ; les figures TikZ du bloc deviennent des SVG
 (static/images/lecon/), les formules restent en LaTeX et sont affichées par KaTeX.
@@ -40,6 +43,14 @@ TYPES = {  # nom d'environnement -> étiquette affichée
     'Corollaire': 'Corollaire', 'Méthode': 'Méthode', 'Méthodes': 'Méthodes',
     'Exemples': 'Exemples', 'Exemple': 'Exemple',
 }
+
+
+def dossier_cours(chemin):
+    essais = [chemin, '~/mnt/2026-2027', '~/Dropbox/Prof/2026-2027', '/mnt/user-data/uploads/2026-2027']
+    for e in map(os.path.expanduser, essais):
+        if os.path.isdir(e):
+            return e
+    raise SystemExit('Dossier des cours 2026-2027 introuvable : ' + ', '.join(essais))
 
 
 def lire_bloc(lignes, n):
@@ -109,10 +120,13 @@ def nettoyer(tex):
 
 
 def en_html(tex):
-    r = subprocess.run(['pandoc', '-f', 'latex', '-t', 'html', '--wrap=none', '--mathjax'],
+    r = subprocess.run(['pandoc', '--verbose', '-f', 'latex', '-t', 'html', '--wrap=none', '--mathjax'],
                        input=tex, capture_output=True, text=True)
     if r.returncode:
         raise SystemExit('pandoc : ' + r.stderr)
+    for l in r.stderr.splitlines():
+        if 'Skipped' in l:                                  # du texte du poly a pu être perdu
+            print('ATTENTION, commande LaTeX ignorée :', l.strip(), file=sys.stderr)
     h = r.stdout.strip()
     # pandoc --mathjax écrit \( \) et \[ \] : KaTeX auto-render les reconnaît.
     return h
@@ -135,20 +149,23 @@ def bloc_en_html(corps, defs, nom):
 
 def main(conf_path):
     conf = json.load(open(conf_path))
-    base = conf['dropbox']
+    base = dossier_cours(conf['dropbox'])
     sortie = {'maj': conf.get('maj', ''), 'niveaux': {}}
     for niv, c in conf['niveaux'].items():
         lignes = open(os.path.join(base, c['fichier']), encoding='utf8').readlines()
         defs = couleurs(open(os.path.join(base, c['preambule']), encoding='utf8').read())
         items = []
         for k, b in enumerate(c.get('blocs', [])):
-            typ, corps = lire_bloc(lignes, b['ligne'])
+            src = lignes
+            if 'fichier' in b:
+                src = open(os.path.join(base, b['fichier']), encoding='utf8').readlines()
+            typ, corps = lire_bloc(src, b['ligne'])
             items.append({
                 'type': b.get('type', typ),
                 'titre': b['titre'],
-                'html': bloc_en_html(corps, defs, f'{niv}-ch{c.get("num", "")}-{b["ligne"]}'),
+                'html': bloc_en_html(corps, defs, f'{niv}-ch{b.get("num", c.get("num", ""))}-{b["ligne"]}'),
             })
-        sortie['niveaux'][niv] = {k: v for k, v in c.items() if k not in ('fichier', 'preambule', 'blocs')}
+        sortie['niveaux'][niv] = {k: v for k, v in c.items() if k not in ('fichier', 'preambule', 'blocs', 'jusquau')}
         sortie['niveaux'][niv]['items'] = items
     os.makedirs(os.path.dirname(SORTIE_JSON), exist_ok=True)
     json.dump(sortie, open(SORTIE_JSON, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
