@@ -3,7 +3,7 @@ title: "Exercices type brevet - Généralités sur les fonctions"
 layout: "brevet"
 level: "3e"
 chapter: "chapitre-05-generalites-sur-les-fonctions"
-has_brevetcorr: false
+has_brevetcorr: true
 ---
 {{< brevet-exo num="1" source="DNB Septembre 2022 Polynésie" >}}
 ---INTRO---

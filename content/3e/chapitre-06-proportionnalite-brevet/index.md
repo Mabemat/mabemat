@@ -3,7 +3,7 @@ title: "Exercices type brevet - Proportionnalité"
 layout: "brevet"
 level: "3e"
 chapter: "chapitre-06-proportionnalite"
-has_brevetcorr: false
+has_brevetcorr: true
 ---
 {{< brevet-exo num="1" source="DNB Juin 2025 Amérique du Nord" >}}
 ---INTRO---
@@ -100,7 +100,8 @@ On a $\dfrac{80}{16} = 5$, $\quad\dfrac{60}{12} = 5\quad$ et $\quad\dfrac{50}{8}
 L'agriculteur souhaite semer le mélange de graines sur la partie du champ représentée par le triangle CDE dont l'aire mesure 48&nbsp;600&nbsp;m². Il a calculé qu'il doit prévoir 388,80&nbsp;kg de blé pour respecter la répartition indiquée dans l'énoncé.<br><br>
 Justifier le calcul de l'agriculteur.
 ---CORR---
-Il faut 80&nbsp;kg de blé pour 10&nbsp;000&nbsp;m², soit $\dfrac{80}{10\,000}$&nbsp;kg pour 1&nbsp;m² et enfin $\dfrac{80}{10\,000} \times 48\,600 = 80 \times 4{,}86 = 388{,}8$&nbsp;(kg) pour le terrain CDE.
+Il faut 80&nbsp;kg de blé pour 10&nbsp;000&nbsp;m², soit $\dfrac{80}{10\,000}$&nbsp;kg pour 1&nbsp;m² et enfin, pour le terrain CDE :
+$$\dfrac{80}{10\,000} \times 48\,600 = 80 \times 4{,}86 = 388{,}8 \text{ (kg)}$$
 ---Q---
 L'agriculteur dispose d'un budget de 1&nbsp;500&nbsp;€ pour semer le mélange de graines sur la totalité des 48&nbsp;600&nbsp;m² de terrain. Il a calculé qu'il doit acheter 388,80&nbsp;kg de blé, 291,6&nbsp;kg de seigle et 243&nbsp;kg de pois pour respecter la répartition indiquée dans l'énoncé.<br><br>
 L'agriculteur dispose-t-il d'un budget suffisant ?
