@@ -4,7 +4,14 @@
 {{- $lecon := site.Params.refonte.lecon -}}
 <header class="mb-header">
   <a class="mb-logo" href="{{ "" | relURL }}" aria-label="MaBémat, accueil"><span class="brand-ma">Ma</span><span class="brand-bemat">Bémat</span></a>
-  <nav class="mb-nav" aria-label="Niveaux">
+  {{/* Téléphone : une seule ligne, le menu s'ouvre en panneau prune (assets/css/telephone.css) */}}
+  <div class="mb-tel tel">
+    {{- if $lecon }}
+    <a class="mb-pill mb-pill-citron" href="{{ "" | relURL }}#lecon">La leçon</a>
+    {{- end }}
+    <button type="button" class="mb-pill mb-bascule" aria-expanded="false" aria-controls="mb-niveaux">Menu</button>
+  </div>
+  <nav class="mb-nav" id="mb-niveaux" aria-label="Niveaux">
     {{- range $key := slice "6e" "3e" "2nde" "1re" }}
     {{- $lv := index site.Params.levels $key }}
     {{- $sous := $lv.sous }}
@@ -27,6 +34,7 @@
     {{- if $lecon }}
     <a class="mb-pill mb-pill-citron" href="{{ "" | relURL }}#lecon">La leçon à apprendre <span class="mb-arrow" aria-hidden="true"><i>→</i><i>→</i></span></a>
     {{- end }}
+    <a class="mb-accueil tel" href="{{ "" | relURL }}">Accueil</a>
   </nav>
 </header>
 <script>
@@ -55,7 +63,17 @@
     });
   });
   document.addEventListener('touchstart', function (e) { if (!e.target.closest('.mb-nv')) fermer(null); }, { passive: true });
+  /* Téléphone : bouton « Menu » */
+  var tete = document.querySelector('.mb-header'), bascule = tete.querySelector('.mb-bascule');
+  function menu(oui) {
+    tete.classList.toggle('menu-ouvert', oui);
+    bascule.setAttribute('aria-expanded', oui ? 'true' : 'false');
+    bascule.textContent = oui ? 'Fermer' : 'Menu';
+  }
+  bascule.addEventListener('click', function () { menu(!tete.classList.contains('menu-ouvert')); });
+  document.addEventListener('click', function (e) { if (!e.target.closest('.mb-header') || e.target.closest('.mb-header a')) menu(false); });
   document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && tete.classList.contains('menu-ouvert')) { menu(false); bascule.focus(); }
     if (e.key === 'Escape') {
       var ouvert = document.activeElement && document.activeElement.closest('.mb-nv');
       fermer(null);

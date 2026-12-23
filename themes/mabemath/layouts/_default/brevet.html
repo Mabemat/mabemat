@@ -8,6 +8,11 @@
 {{- partial "chapitre-hero.html" (dict "chap" $chap "actif" "brevet" "fil" "Exercices type brevet" "toutes" $corr "plus" $plus
     "tags" (slice (dict "t" "Exercices type brevet" "c" "rf-tag-plein") (dict "t" (printf "%d sujets du DNB%s" $nb (cond $corr " · corrections" "")) "c" ""))) -}}
 <section class="rf-bloc rf-exos">
+  {{- if gt $nb 1 }}
+  <nav class="xo-aller tel" aria-label="Aller à un exercice">
+    {{- range findRESubmatch `brevet-exo num="?(\w+)` .RawContent }}<a href="#ex{{ index . 1 }}" aria-label="Exercice {{ index . 1 }}">{{ index . 1 }}</a>{{ end -}}
+  </nav>
+  {{- end }}
   <div class="rf-moyen">
     {{ .Content }}
   </div>

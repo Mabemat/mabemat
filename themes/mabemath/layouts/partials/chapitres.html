@@ -2,7 +2,11 @@
 {{- $s := .Section -}}
 {{- $lv := index site.Params.levels $s -}}
 {{- $chap := partial "liste-chapitres.html" . -}}
-<section class="rf-hero">
+{{/* Chapitre en cours : ouvert d'office sur téléphone */}}
+{{- $cours := 0 -}}
+{{- with hugo.Data.lecon }}{{ with index .niveaux $s }}{{ $cours = int .num }}{{ end }}{{ end -}}
+{{- with hugo.Data.chapitres }}{{ with index .en_cours $s }}{{ $cours = int . }}{{ end }}{{ end -}}
+<section class="rf-hero rf-hero-niv">
   <p class="rf-fil"><a href="{{ "" | relURL }}">Accueil</a> / {{ $s }} / Chapitres</p>
   <div class="rf-tete rf-tete-niveau">
     <span class="rf-grand" aria-hidden="true">{{ $s }}</span>
@@ -47,7 +51,7 @@
     {{- range $chap }}
     {{- $theme := .Params.categorie }}{{ if reflect.IsSlice $theme }}{{ $theme = delimit $theme " · " }}{{ end }}
     {{- $liste := .Params.categorie }}{{ if not (reflect.IsSlice $liste) }}{{ $liste = slice $liste }}{{ end }}
-    <li class="ch-ligne" data-themes="{{ delimit $liste "|" }}" data-num="{{ .Params.chapter_number }}" data-titre="{{ .Title | lower }}">
+    <li class="ch-ligne{{ if eq (int .Params.chapter_number) $cours }} ouvert{{ end }}" data-themes="{{ delimit $liste "|" }}" data-num="{{ .Params.chapter_number }}" data-titre="{{ .Title | lower }}">
       <span class="ch-num" aria-hidden="true">{{ printf "%02d" .Params.chapter_number }}</span>
       <span class="ch-texte">
         <a class="ch-lien" href="{{ .RelPermalink }}"><span class="rf-sr">Chapitre {{ .Params.chapter_number }} : </span>{{ .Title }}</a>
@@ -56,16 +60,32 @@
       <span class="ch-tags">
         {{- range partial "ressources.html" . }}{{ if .etiquette }}
         {{- if eq .cle "lecon" }}
-        <span class="ch-tag">{{ .etiquette }}</span>
+        <span class="ch-tag">{{ .etiquette }}</span><a class="ch-tag ch-tag-tel tel" href="{{ .url }}">{{ .etiquette }}</a>
         {{- else }}
         <a class="ch-tag ch-tag-{{ .cle }}" href="{{ .url }}"{{ if eq .sorte "pdf" }} target="_blank" rel="noopener" title="Ouvrir le PDF"{{ end }}>{{ .etiquette }}</a>
         {{- end }}{{ end }}{{ end }}
       </span>
       <span class="ch-fleche">{{ partial "fleche.html" . }}</span>
+      <button type="button" class="ch-ouvrir tel" aria-expanded="{{ if eq (int .Params.chapter_number) $cours }}true{{ else }}false{{ end }}" aria-label="Chapitre {{ .Params.chapter_number }}, {{ .Title }}"><svg aria-hidden="true" viewBox="0 0 12 12"><path d="M2 4.5l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg></button>
     </li>
     {{- end }}
   </ol>
   <p class="rf-large ch-aucun" data-ch-aucun hidden>Aucun chapitre ne correspond.</p>
+  <div class="ch-aussi tel">
+    <h2>Aussi en <em>{{ $s }}</em></h2>
+    <div class="rf-boutons">
+      <a class="rf-pill" href="{{ printf "%s/automatismes/" $s | relURL }}">Automatismes →</a>
+      {{- if and site.Params.refonte.lecon $lv.lecon }}
+      <a class="rf-pill" href="{{ "" | relURL }}#lecon-{{ $s }}">La leçon →</a>
+      {{- end }}
+      {{- range .Pages }}{{ if in (slice "livret-index" "courses") .Layout }}
+      <a class="rf-pill" href="{{ .RelPermalink }}">{{ .LinkTitle }} →</a>
+      {{- end }}{{ end }}
+      {{- with .Resources.GetMatch "PolyEleve.pdf" }}
+      <a class="rf-pill" href="{{ (. | fingerprint "md5").RelPermalink }}" target="_blank" rel="noopener">Poly PDF ↓</a>
+      {{- end }}
+    </div>
+  </div>
 </section>
 <script>
 (function () {
@@ -93,5 +113,23 @@
     });
   });
   champ.addEventListener('input', function () { texte = champ.value; filtrer(); });
+})();
+</script>
+<script>
+/* Téléphone : on touche un chapitre, il s'ouvre avec ses boutons (un seul ouvert à la fois) */
+(function () {
+  var l = document.querySelector('.ch-liste');
+  l.classList.add('js-ch');
+  l.addEventListener('click', function (e) {
+    var b = e.target.closest('.ch-ouvrir');
+    if (!b) return;
+    var li = b.parentElement, oui = !li.classList.contains('ouvert');
+    l.querySelectorAll('.ch-ligne').forEach(function (x) {
+      x.classList.toggle('ouvert', oui && x === li);
+      x.querySelector('.ch-ouvrir').setAttribute('aria-expanded', oui && x === li ? 'true' : 'false');
+    });
+    var r = li.getBoundingClientRect();
+    if (r.top < 0) li.scrollIntoView({ block: 'start' });
+  });
 })();
 </script>

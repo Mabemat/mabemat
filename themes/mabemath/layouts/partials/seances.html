@@ -76,15 +76,16 @@
     </div>
     <div class="rf-barre as-barre">
       <div class="rf-boutons">
-        {{- with $v.prec }}<a class="rf-pill" href="{{ .url }}">← {{ .t }}</a>{{ end }}
+        {{- with $v.prec }}<a class="rf-pill as-prec" href="{{ .url }}"><span>← <span class="as-mot">{{ index (split .t " ") 0 }} </span>{{ index (split .t " ") 1 }}</span></a>{{ end }}
         {{- if not $college }}
+        <span class="as-onglets">
         {{- range $j, $w := $vues }}
         <a class="rf-pill{{ if eq $i $j }} rf-pill-plein{{ end }}" href="#{{ $w.id }}"{{ if eq $i $j }} aria-current="true"{{ end }}>{{ if eq $w.id "devoir" }}Le devoir{{ else }}La séance{{ end }}</a>
-        {{- end }}{{ end }}
+        {{- end }}</span>{{ end }}
       </div>
       <div class="rf-boutons">
         <button type="button" class="rf-pill rf-pill-doux" data-tout aria-pressed="false">Afficher toutes les corrections</button>
-        {{- with $v.suiv }}<a class="rf-pill" href="{{ .url }}">{{ .t }} {{ partial "fleche.html" . }}</a>{{ end }}
+        {{- with $v.suiv }}<a class="rf-pill as-suiv" href="{{ .url }}"><span><span class="as-mot">{{ index (split .t " ") 0 }} </span>{{ index (split .t " ") 1 }}</span> {{ partial "fleche.html" . }}</a>{{ end }}
       </div>
     </div>
   </section>

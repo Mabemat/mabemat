@@ -32,6 +32,8 @@
   function lire(cle) { try { return JSON.parse(localStorage.getItem(cle) || 'null'); } catch (e) { return null; } }
   function ecrire(cle, v) { try { localStorage.setItem(cle, JSON.stringify(v)); } catch (e) { /* navigation privée */ } }
 
+  section.classList.add('js-lecon');
+
   var onglets = Array.prototype.slice.call(section.querySelectorAll('.ac-onglet'));
   var panneaux = Array.prototype.slice.call(section.querySelectorAll('.lc-panneau'));
 
@@ -118,6 +120,34 @@
       carte.querySelector('.lc-basculer').addEventListener('click', function () { basculer(i); });
     });
 
+    /* Téléphone : énoncés à déplier, et une seule carte à la fois (assets/css/telephone.css) */
+    p.querySelectorAll('.lc-deplier').forEach(function (b, k) {
+      function deplier(oui) {
+        b.parentElement.classList.toggle('est-ouverte', oui);
+        b.setAttribute('aria-expanded', oui ? 'true' : 'false');
+      }
+      b.addEventListener('click', function () { deplier(!b.parentElement.classList.contains('est-ouverte')); });
+      if (k === 0) deplier(true);
+    });
+    function carteTel(k) {
+      cartes.forEach(function (c, j) { c.classList.toggle('est-active', j === k); });
+    }
+    cartes.forEach(function (carte, k) {
+      function suite(su) {
+        var i = carte.getAttribute('data-i');
+        if (su) sues[i] = true; else delete sues[i];
+        ecrire(cle, sues);
+        maj();
+        montrer(carte, false);
+        var suivante = (k + 1) % cartes.length;
+        carteTel(suivante);
+        cartes[suivante].querySelector('.lc-retourner').focus({ preventScroll: true });
+      }
+      carte.querySelector('.lc-su').addEventListener('click', function () { suite(true); });
+      carte.querySelector('.lc-revoir').addEventListener('click', function () { suite(false); });
+    });
+    carteTel(0);
+
     var liste = p.querySelector('.lc-liste'), jeu = p.querySelector('.lc-cartes');
     var boutons = p.querySelectorAll('.lc-mode');
     /* « La liste » et « Me tester » : deux onglets, une seule vue affichée à la fois */
@@ -130,7 +160,7 @@
       });
       liste.hidden = mode !== 'liste';
       jeu.hidden = mode !== 'test';
-      if (mode === 'test') cartes.forEach(function (c) { montrer(c, false); });  // on repart cartes cachées
+      if (mode === 'test') { cartes.forEach(function (c) { montrer(c, false); }); carteTel(0); }  // on repart cartes cachées, à la première
       if (focus) b.focus();
     }
     boutons.forEach(function (b, i) {

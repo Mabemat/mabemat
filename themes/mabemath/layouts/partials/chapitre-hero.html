@@ -4,13 +4,14 @@
      plus : liste de dict (bouton, url) ajoutés après les boutons */}}
 {{- $c := .chap -}}{{- $s := $c.Section -}}{{- $actif := .actif -}}
 {{- $n := printf "%02d" $c.Params.chapter_number -}}
-<section class="rf-hero">
+<section class="rf-hero rf-hero-chap">
   <p class="rf-fil"><a href="{{ "" | relURL }}">Accueil</a> / <a href="{{ printf "%s/" $s | relURL }}">{{ $s }}</a> / {{ if .fil }}<a href="{{ $c.RelPermalink }}">Chapitre {{ $n }}</a> / {{ .fil }}{{ else }}Chapitre {{ $n }}{{ end }}</p>
   <div class="rf-tete">
     <span class="rf-grand" aria-hidden="true">{{ $n }}</span>
     <div class="rf-tete-texte">
       <div class="rf-tags">{{ range .tags }}{{ if .t }}<span class="rf-tag {{ .c }}">{{ .t }}</span>{{ end }}{{ end }}</div>
       <h1>{{ $c.Title }}</h1>
+      <a class="rf-retour tel" href="{{ printf "%s/" $s | relURL }}">Chapitres de {{ $s }}</a>
       {{- with .sous }}<p class="rf-sous rf-sous-petit">{{ . }}</p>{{ end }}
     </div>
   </div>

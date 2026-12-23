@@ -24,6 +24,7 @@
   {{ else }}
     {{ partial "footer.html" . }}
   {{ end }}
+  <script src="{{ "js/telephone.js" | relURL }}?v={{ now.Unix }}" defer></script>
   <script src="{{ "js/qcm.js" | relURL }}"></script>
   <script src="{{ "js/mode-projection.js" | relURL }}"></script>
   <script src="https://cdn.jsdelivr.net/npm/scratchblocks@3.6.4/build/scratchblocks.min.js"></script>

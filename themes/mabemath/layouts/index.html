@@ -87,6 +87,7 @@
               <span class="lc-mono">Interro de leçon</span>
               <span class="lc-tuile-n">n° {{ $n.numero }}</span>
             </span>
+            <span class="lc-tuile-tel tel"><span class="lc-mono">Interro n° {{ $n.numero }} · {{ replaceRE `^Semaine du ([^·]*?)\s*·.*$` "$1" $n.semaine }}</span><span class="lc-tuile-ch">{{ $n.chapitre }}</span></span>
             <span class="lc-masc" aria-hidden="true">
               <svg class="lc-m lc-m-rien" viewBox="-20 -24 170 140"><path d="M60 6C90 4 116 24 113 56c-3 31-25 50-55 50C28 106 5 86 8 56 11 26 31 8 60 6Z" fill="#EEF773"/><ellipse cx="46" cy="50" rx="5" ry="7.5" fill="#1B1A18"/><ellipse cx="73" cy="50" rx="5" ry="7.5" fill="#1B1A18"/><path d="M53 70h14" stroke="#1B1A18" stroke-width="3.5" stroke-linecap="round"/><circle cx="35" cy="65" r="6" fill="#FF70D2" opacity=".45"/><circle cx="85" cy="65" r="6" fill="#FF70D2" opacity=".45"/></svg>
               <svg class="lc-m lc-m-encours" viewBox="-20 -24 170 140"><path d="M60 6C90 4 116 24 113 56c-3 31-25 50-55 50C28 106 5 86 8 56 11 26 31 8 60 6Z" fill="#EEF773"/><path d="M40 52q6-7 12 0M67 52q6-7 12 0" stroke="#1B1A18" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M52 67q8 8 16 0" stroke="#1B1A18" stroke-width="3.5" fill="none" stroke-linecap="round"/><circle cx="35" cy="65" r="6" fill="#FF70D2" opacity=".45"/><circle cx="85" cy="65" r="6" fill="#FF70D2" opacity=".45"/></svg>
@@ -116,6 +117,7 @@
             <span class="lc-pastille {{ $classe }}">{{ $it.type }}</span>
             <span class="lc-ligne-titre">{{ $it.titre }}</span>
           </label>
+          <button type="button" class="lc-deplier tel" aria-expanded="false" aria-label="Énoncé : {{ $it.titre }}">{{ $it.titre }}</button>
           <div class="lc-enonce">{{ $it.html | safeHTML }}</div>
         </div>
         {{- end }}
@@ -126,6 +128,7 @@
         <div class="lc-carte" data-i="{{ $k }}">
           <span class="lc-carte-haut">
             <span class="lc-pastille lc-pastille-blanche">{{ $it.type }}</span>
+            <span class="lc-rang lc-mono tel">Carte {{ add $k 1 }} sur {{ $nb }}</span>
             <span class="lc-sue lc-mono">✓ Sue</span>
           </span>
           <div class="lc-recto">
@@ -138,6 +141,8 @@
             <span class="lc-carte-boutons">
               <button type="button" class="lc-btn lc-btn-plein lc-basculer">Je la sais</button>
               <button type="button" class="lc-btn lc-btn-ligne lc-cacher">Cacher</button>
+              <button type="button" class="lc-btn lc-btn-ligne lc-revoir tel">À revoir</button>
+              <button type="button" class="lc-btn lc-btn-plein lc-su tel">Je la sais</button>
             </span>
           </div>
         </div>
