@@ -10,7 +10,7 @@
   <div class="rf-tete rf-tete-niveau">
     <span class="rf-grand" aria-hidden="true">{{ $s }}</span>
     <div class="rf-tete-texte">
-      <h1>Les automatismes<span class="rf-sr"> de {{ $s }}</span></h1>
+      <h1>Les <em>automatismes</em><span class="rf-sr"> de {{ $s }}</span></h1>
       <p class="rf-sous">{{ $lv.intro_auto }}</p>
     </div>
     {{- if eq $s "3e" }}
@@ -48,7 +48,7 @@
       {{- end }}{{ end }}
     </div>
     <div class="as-titre">
-      <h2>Toutes les séances</h2>
+      <h2>Toutes les <em>séances</em></h2>
       <span class="as-mono">{{ len $toutes }} séances{{ if gt (len $reperes) 1 }} · deux classes, deux repères{{ end }}</span>
     </div>
     <ol class="as-grille">
@@ -70,7 +70,7 @@
       <div data-attente hidden>{{ partial "auto-attente.html" (dict "etiquette" "Cette semaine" "detail" "La semaine arrive bientôt." "url" $der.RelPermalink "bouton" (printf "Revoir la semaine %d" $der.Params.auto_number)) }}</div>
     </div>
     <div class="as-titre">
-      <h2>Toutes les semaines</h2>
+      <h2>Toutes les <em>semaines</em></h2>
       <span class="as-mono">{{ len $sem }} semaines · correction {{ if eq site.Params.automatismes.code_lycee "devoir" }}du devoir {{ end }}avec code</span>
     </div>
     <ol class="as-semaines">

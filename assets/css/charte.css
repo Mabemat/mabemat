@@ -229,6 +229,23 @@ footer.mb-footer {
 html[data-mp="on"] .mb-header,
 html[data-mp="on"] .mb-footer { display: none !important; }
 
+/* ── Titres de section : Instrument Serif, fin en italique ──
+   « Choisis ta classe », « Les chapitres », « Toutes les séances »… et les titres des pages.
+   Le logo, les niveaux et les grands numéros restent en Tan Nimbus. */
+body .ac-h2,
+body .rf-tete h1,
+body .as-titre h2,
+body .as-code h2,
+body .can-titre,
+body .can-panneau h2,
+body .nf h1 {
+  font-family: var(--font-titre);
+  font-weight: 400;
+  letter-spacing: -.01em;
+  line-height: 1.02;
+}
+body .ac-h2 em, body .rf-tete h1 em, body .as-titre h2 em, body .can-titre em { font-style: italic; }
+
 /* ── Impression ── */
 @media print {
   .mb-header nav, .mb-footer { display: none !important; }
