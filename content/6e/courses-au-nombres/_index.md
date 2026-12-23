@@ -1,8 +1,11 @@
 ---
-title: "Courses aux nombres"
+title: "Course aux nombres"
 linkTitle: "Course aux nombres"
 description: "Calcul mental chronométré · 6ème"
 layout: "courses"
+# Seuls les PDF des courses faites (has_correction: true) sont mis en ligne.
+build:
+  publishResources: false
 courses:
   - num: 1
     date: "2026-09-07"
@@ -68,18 +71,14 @@ courses:
 ---
 
 <!--
-  Pour ajouter une nouvelle course :
-  - copie un bloc dans la liste `courses:` ci-dessus
-  - dépose le PDF dans `static/pdf/courses-au-nombres/` avec le nom :
-       course-01.pdf            (énoncé)
-       course-01-correction.pdf (correction, si has_correction: true)
-  - les noms sont basés sur `num` (zéro-padding sur 2 chiffres)
+  Après une course : passer has_correction à true pour cette course. Son énoncé et sa
+  correction apparaissent sur la page, et la suivante devient « Prochaine course ».
+  Tant que has_correction est à false, ni l'énoncé ni la correction ne sont mis en ligne.
 
-  Champs disponibles par course :
-    num            (obligatoire)  numéro de la course
-    title          (optionnel)    titre — sinon "Course n°X"
-    date           (optionnel)    semaine du, format YYYY-MM-DD
-    has_correction (obligatoire)  true / false
-    enonce_pdf     (optionnel)    nom de fichier custom pour l'énoncé
-    correction_pdf (optionnel)    nom de fichier custom pour la correction
+  Champs de chaque course :
+    num            numéro de la course
+    date           AAAA-MM-JJ (sans date, la page affiche « Date à venir »)
+    has_correction true / false
+
+  PDF, dans ce dossier : « CAN 6e V8 (glissés).pdf » (énoncé) et « CAN 6e V8 (glissés) 2.pdf » (correction).
 -->

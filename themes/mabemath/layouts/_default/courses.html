@@ -1,136 +1,86 @@
 {{ define "main" }}
-{{ $section   := .Section }}
-{{ $levelData := index .Site.Params.levels $section }}
-{{ $pdfBase   := .RelPermalink }}
-
-{{ $css := resources.Get "css/courses-au-nombres.css" | resources.Fingerprint "sha256" }}
-<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}" crossorigin="anonymous">
-
-<a class="back-link" href="{{ $section | relURL }}/">← {{ with $levelData }}{{ .name }}{{ else }}Retour{{ end }}</a>
-
-<div class="level-header" style="--lc:{{ with $levelData }}{{ .color }}{{ end }};">
-  <div class="bar" style="background: {{ with $levelData }}{{ .color }}{{ end }};"></div>
-  <div>
-    <h1>{{ .Title }}</h1>
-    <p>{{ .Params.description }}</p>
-  </div>
-  <div class="lvl-tag" style="margin-left: auto;">
-    <div class="lvl-swatch">
-      <span style="background: {{ with $levelData }}{{ .color }}{{ end }};"></span>
-      <span style="background: {{ with $levelData }}{{ .color2 }}{{ end }};"></span>
+{{/* Course aux nombres (maquette, planche 14.1 bis). Une course est « faite » quand has_correction est à true :
+     avant, ses PDF ne sont ni affichés ni mis en ligne (build.publishResources: false dans _index.md,
+     seuls ceux dont on demande l'adresse ici sont publiés). */}}
+{{- $s := .Section -}}
+{{- $lv := index site.Params.levels $s -}}
+{{- $mois := slice "" "janvier" "février" "mars" "avril" "mai" "juin" "juillet" "août" "septembre" "octobre" "novembre" "décembre" -}}
+{{- $courses := slice -}}
+{{- $derniere := false }}{{ $prochaine := false -}}
+{{- range sort .Params.courses "num" "asc" -}}
+  {{- $date := "" -}}
+  {{- with .date }}{{ $d := time . }}{{ $date = printf "%s %s" (cond (eq $d.Day 1) "1er" (string $d.Day)) (index $mois (int $d.Month)) }}{{ end -}}
+  {{- $enonce := "" }}{{ $corr := "" -}}
+  {{- if .has_correction -}}
+    {{- $debut := printf "V%d (" (int .num) -}}
+    {{- range $.Resources.ByType "application" -}}
+      {{- if in .Name $debut }}{{ if strings.HasSuffix .Name " 2.pdf" }}{{ $corr = .RelPermalink }}{{ else }}{{ $enonce = .RelPermalink }}{{ end }}{{ end -}}
+    {{- end -}}
+    {{- if not (and $enonce $corr) }}{{ errorf "Course aux nombres %d : énoncé ou correction introuvable" (int .num) }}{{ end -}}
+  {{- end -}}
+  {{- $c := dict "num" (int .num) "date" $date "faite" .has_correction "enonce" $enonce "corr" $corr -}}
+  {{- if .has_correction }}{{ $derniere = $c }}{{ else if not $prochaine }}{{ $prochaine = $c }}{{ end -}}
+  {{- $courses = $courses | append $c -}}
+{{- end }}
+<section class="rf-hero">
+  <p class="rf-fil"><a href="{{ "" | relURL }}">Accueil</a> / <a href="{{ printf "%s/" $s | relURL }}">{{ $s }}</a> / {{ .LinkTitle }}</p>
+  <div class="rf-tete rf-tete-niveau">
+    <span class="rf-grand" aria-hidden="true">{{ $s }}</span>
+    <div class="rf-tete-texte">
+      <h1>La course aux nombres<span class="rf-sr"> de {{ $s }}</span></h1>
+      <p class="rf-sous">30 questions, 9 minutes, sans calculatrice.</p>
     </div>
   </div>
-</div>
-
-{{ if .Params.courses }}
-<div class="filter-bar">
-  <div class="tabs" role="tablist">
-    <button class="active" data-filter="*">Toutes</button>
-    <button data-filter="todo">À faire</button>
-    <button data-filter="done">Avec correction</button>
+  <div class="rf-boutons">
+    <a class="rf-pill" href="{{ printf "%s/automatismes/" $s | relURL }}">Automatismes {{ partial "fleche.html" . }}</a>
+    <a class="rf-pill" href="{{ printf "%s/" $s | relURL }}">Chapitres {{ partial "fleche.html" . }}</a>
+    {{- if and site.Params.refonte.lecon $lv.lecon }}
+    <a class="rf-pill" href="{{ "" | relURL }}#lecon-{{ $s }}">La leçon à apprendre {{ partial "fleche.html" . }}</a>
+    {{- end }}
+    <a class="rf-pill rf-pill-plein" href="{{ .RelPermalink }}" aria-current="page">{{ .LinkTitle }}</a>
   </div>
-</div>
-
-<div class="course-list" id="course-list">
-  {{/* Ordre : dernière corrigée en haut · sans correction · anciennes corrigées en bas */}}
-  {{ $done := sort (where .Params.courses "has_correction" true)  "num" "asc" }}
-  {{ $todo := sort (where .Params.courses "has_correction" false) "num" "asc" }}
-  {{ $ordered := slice }}
-  {{ if $done }}
-    {{ $lastDone  := last 1 $done }}
-    {{ $olderDone := first (sub (len $done) 1) $done }}
-    {{ range $lastDone  }}{{ $ordered = $ordered | append . }}{{ end }}
-    {{ range $todo      }}{{ $ordered = $ordered | append . }}{{ end }}
-    {{ range $olderDone }}{{ $ordered = $ordered | append . }}{{ end }}
-  {{ else }}
-    {{ range $todo }}{{ $ordered = $ordered | append . }}{{ end }}
-  {{ end }}
-  {{ range $ordered }}
-  {{ $num     := .num }}
-  {{ $numPad  := printf "%02d" $num }}
-  {{ $enonce  := or .enonce_pdf (printf "CAN 6e V%d (glissés).pdf" $num) }}
-  {{ $correc  := or .correction_pdf (printf "CAN 6e V%d (glissés) 2.pdf" $num) }}
-  {{ $hasCorr := .has_correction }}
-
-  <div class="course-row" data-state="{{ if $hasCorr }}done{{ else }}todo{{ end }}">
-    <div class="course-num">{{ $numPad }}</div>
-    <div class="course-info">
-      <div class="course-title">{{ with .title }}{{ . }}{{ else }}Course n°{{ $num }}{{ end }}</div>
-      <div class="course-meta">
-        {{ with .date }}
-        {{ $d := time . }}
-        {{ $mois := slice "" "janv." "févr." "mars" "avr." "mai" "juin" "juil." "août" "sept." "oct." "nov." "déc." }}
-        <span>{{ $d.Day }} {{ index $mois (int $d.Month) }} {{ $d.Year }}</span><span class="sep">·</span>
-        {{ end }}
-        {{ if $hasCorr }}<span class="tag-done">Corrigée</span>{{ else }}<span class="tag-todo">À venir</span>{{ end }}
+</section>
+<section class="rf-bloc rf-bloc-liste">
+  <div class="rf-large can-large">
+    <div class="can-duo">
+      {{- with $derniere }}
+      <div class="can-panneau can-derniere">
+        <span class="can-n" aria-hidden="true">{{ .num }}</span>
+        <div class="can-texte">
+          <h2>Dernière course</h2>
+          <p>Course n° {{ .num }}{{ with .date }}, le {{ . }}{{ end }}</p>
+          <div class="rf-boutons">
+            <a class="rf-pill rf-pill-citron" href="{{ .corr }}" target="_blank" rel="noopener">Correction {{ partial "fleche.html" . }}</a>
+            <a class="rf-pill can-pill-clair" href="{{ .enonce }}" target="_blank" rel="noopener">Énoncé</a>
+          </div>
+        </div>
       </div>
+      {{- end }}
+      {{- with $prochaine }}
+      <div class="can-panneau can-prochaine">
+        <div class="can-texte">
+          <h2>Prochaine course</h2>
+          <p class="can-date">{{ .date | default "Bientôt" }}</p>
+          <p>Course n° {{ .num }}</p>
+        </div>
+        {{ partial "mascotte.html" "course" }}
+      </div>
+      {{- end }}
     </div>
-    <div class="course-actions">
-      {{ $enonceEnc := replace $enonce " " "%20" }}
-      {{ $enonceEnc = replace $enonceEnc "é" "%C3%A9" }}
-      {{ $enonceEnc = replace $enonceEnc "(" "%28" }}
-      {{ $enonceEnc = replace $enonceEnc ")" "%29" }}
-      <a class="pdf-btn enonce" href="{{ printf "%s%s" $pdfBase $enonceEnc }}" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-        Énoncé
-      </a>
-      {{ if $hasCorr }}
-      {{ $correcEnc := replace $correc " " "%20" }}
-      {{ $correcEnc = replace $correcEnc "é" "%C3%A9" }}
-      {{ $correcEnc = replace $correcEnc "(" "%28" }}
-      {{ $correcEnc = replace $correcEnc ")" "%29" }}
-      <a class="pdf-btn correction" href="{{ printf "%s%s" $pdfBase $correcEnc }}" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-        Correction
-      </a>
-      {{ else }}
-      <span class="pdf-btn disabled" title="La correction sera publiée bientôt">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-        Correction à venir
-      </span>
-      {{ end }}
-    </div>
+    <h2 class="can-titre">Toutes les courses</h2>
+    <ol class="can-grille">
+      {{- range $courses }}
+      {{- $ici := and $prochaine (eq .num $prochaine.num) }}
+      <li class="can-tuile{{ if .faite }} can-faite{{ else if $ici }} can-ici{{ end }}">
+        <span class="can-tuile-n"><span class="rf-sr">Course </span>{{ printf "%02d" .num }}</span>
+        <span class="can-tuile-d">{{ .date | default "Date à venir" }}{{ if $ici }}<span class="rf-sr">, prochaine course</span>{{ end }}</span>
+        {{- if .faite }}
+        <a class="can-lien can-corr" href="{{ .corr }}" target="_blank" rel="noopener" aria-label="Correction de la course {{ .num }}">Correction</a>
+        <a class="can-lien can-enonce" href="{{ .enonce }}" target="_blank" rel="noopener" aria-label="Énoncé de la course {{ .num }}">Énoncé</a>
+        {{- end }}
+      </li>
+      {{- end }}
+    </ol>
   </div>
-  {{ end }}
-</div>
-
-<div class="empty-state" id="empty-state" style="display:none;">
-  <div class="glyph">~</div>
-  <p>Aucune course pour ce filtre.</p>
-</div>
-
-{{ else }}
-<div class="empty-state">
-  <div class="glyph">~</div>
-  <p>Les courses aux nombres seront disponibles prochainement.</p>
-</div>
-{{ end }}
-
-<script>
-(function(){
-  var tabs = document.querySelectorAll('.filter-bar .tabs button');
-  var rows = document.querySelectorAll('#course-list .course-row');
-  var empty = document.getElementById('empty-state');
-  if (!tabs.length) return;
-
-  function apply(filter) {
-    var visible = 0;
-    rows.forEach(function(row) {
-      var state = row.dataset.state;
-      var show = filter === '*' || filter === state;
-      row.style.display = show ? '' : 'none';
-      if (show) visible++;
-    });
-    if (empty) empty.style.display = visible === 0 ? 'block' : 'none';
-  }
-
-  tabs.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      tabs.forEach(function(b){ b.classList.remove('active'); });
-      btn.classList.add('active');
-      apply(btn.dataset.filter);
-    });
-  });
-})();
-</script>
+</section>
 {{ end }}

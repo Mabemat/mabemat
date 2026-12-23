@@ -23,6 +23,9 @@
     {{- if and site.Params.refonte.lecon $lv.lecon }}
     <a class="rf-pill" href="{{ "" | relURL }}#lecon-{{ $s }}">La leçon à apprendre {{ partial "fleche.html" . }}</a>
     {{- end }}
+    {{- with .FirstSection }}{{ range where .Sections "Layout" "courses" }}
+    <a class="rf-pill" href="{{ .RelPermalink }}">{{ .LinkTitle }} {{ partial "fleche.html" . }}</a>
+    {{- end }}{{ end }}
     {{- with .Params.livret_pdf }}{{ with $.Resources.GetMatch . }}
     <a class="rf-pill" href="{{ .RelPermalink }}" target="_blank" rel="noopener">Livret d'automatismes (PDF) ↓</a>
     {{- end }}{{ end }}

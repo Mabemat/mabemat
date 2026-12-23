@@ -33,6 +33,10 @@
 {{- $auto := resources.Get "css/automatismes.css" | resources.Fingerprint "sha256" }}
 <link rel="stylesheet" href="{{ $auto.RelPermalink }}" integrity="{{ $auto.Data.Integrity }}" crossorigin="anonymous">
 {{- end }}
+{{- if eq .Layout "courses" }}
+{{- $courses := resources.Get "css/courses-au-nombres.css" | resources.Fingerprint "sha256" }}
+<link rel="stylesheet" href="{{ $courses.RelPermalink }}" integrity="{{ $courses.Data.Integrity }}" crossorigin="anonymous">
+{{- end }}
 {{- if .IsHome }}
 {{- $accueil := resources.Get "css/accueil.css" | resources.Fingerprint "sha256" }}
 <link rel="stylesheet" href="{{ $accueil.RelPermalink }}" integrity="{{ $accueil.Data.Integrity }}" crossorigin="anonymous">
