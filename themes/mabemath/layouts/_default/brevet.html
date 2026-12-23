@@ -10,15 +10,6 @@
 <section class="rf-bloc rf-exos">
   <div class="rf-moyen">
     {{ .Content }}
-    <div class="rf-prune">
-      <span class="rf-humeur" data-sauf="courage">{{ partial "mascotte.html" "sourit" }}</span>
-      <span class="rf-humeur" data-quand="courage" hidden>{{ partial "mascotte.html" "courage" }}</span>
-      {{- if .Params.conseil_theoreme }}
-      <p class="rf-prune-texte">Au brevet, on rédige : <span class="rf-tan">nomme le théorème</span> et vérifie ses conditions avant de calculer.</p>
-      {{- else }}
-      <p class="rf-prune-texte">Au brevet, on rédige : <span class="rf-tan">écris tes calculs</span> et termine par une phrase de réponse.</p>
-      {{- end }}
-    </div>
   </div>
 </section>
 <script src="{{ "js/exercices.js" | relURL }}?v={{ now.Unix }}"></script>

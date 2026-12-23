@@ -1,5 +1,6 @@
 ---
 title: "Courses aux nombres"
+linkTitle: "Course aux nombres"
 description: "Calcul mental chronométré · 6ème"
 layout: "courses"
 courses:

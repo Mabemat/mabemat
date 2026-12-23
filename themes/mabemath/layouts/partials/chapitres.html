@@ -21,7 +21,7 @@
     <a class="rf-pill" href="{{ "" | relURL }}#lecon-{{ $s }}">La leçon à apprendre {{ partial "fleche.html" . }}</a>
     {{- end }}
     {{- range .Pages }}{{ if in (slice "livret-index" "courses") .Layout }}
-    <a class="rf-pill" href="{{ .RelPermalink }}">{{ .Title }} {{ partial "fleche.html" . }}</a>
+    <a class="rf-pill" href="{{ .RelPermalink }}">{{ .LinkTitle }} {{ partial "fleche.html" . }}</a>
     {{- end }}{{ end }}
     {{- with .Resources.GetMatch "PolyEleve.pdf" }}
     <a class="rf-pill" href="{{ (. | fingerprint "md5").RelPermalink }}" target="_blank" rel="noopener">Poly élève (PDF) ↓</a>

@@ -8,14 +8,14 @@
 <section class="ac-hero">
   <p class="ac-eyebrow">{{ site.Params.author }} · Collège &amp; Lycée · {{ site.Params.annee | default "2026-2027" }}</p>
   <h1 class="ac-titre">Les maths de la classe, rangées par niveau et <span class="ac-accent">prêtes à réviser.</span></h1>
-  <div class="ac-blobs" aria-hidden="true">
-    <div class="ac-blob" style="--w:170px;--fond:#F8B9E4;--r:44% 56% 48% 52%/52% 44% 56% 48%;color:#B4502B">6e</div>
-    <div class="ac-blob" style="--w:210px;--fond:#C8BBFB;--r:58% 42% 40% 60%/55% 60% 40% 45%;color:#8B3C52">3e</div>
+  <div class="ac-blobs">
+    <a class="ac-blob" href="{{ "6e/" | relURL }}" aria-label="Chapitres de 6e" style="--w:170px;--fond:#F8B9E4;--r:44% 56% 48% 52%/52% 44% 56% 48%;color:#B4502B">6e</a>
+    <a class="ac-blob" href="{{ "3e/" | relURL }}" aria-label="Chapitres de 3e" style="--w:210px;--fond:#C8BBFB;--r:58% 42% 40% 60%/55% 60% 40% 45%;color:#8B3C52">3e</a>
     <div class="ac-blob ac-blob-mascotte" style="--w:150px;--fond:#EEF773;--r:50% 50% 46% 54%/56% 48% 52% 44%">
-      <svg class="ac-mascotte" viewBox="0 0 120 112"><path d="M60 6C90 4 116 24 113 56c-3 31-25 50-55 50C28 106 5 86 8 56 11 26 31 8 60 6Z" fill="#C8BBFB"/><g class="ac-yeux"><ellipse cx="46" cy="50" rx="5" ry="7.5" fill="#1B1A18"/><ellipse cx="73" cy="50" rx="5" ry="7.5" fill="#1B1A18"/></g><path d="M52 67q8 8 16 0" stroke="#1B1A18" stroke-width="3.5" fill="none" stroke-linecap="round"/><circle cx="35" cy="65" r="6" fill="#FF70D2" opacity=".5"/><circle cx="85" cy="65" r="6" fill="#FF70D2" opacity=".5"/></svg>
+      <svg class="ac-mascotte" aria-hidden="true" viewBox="0 0 120 112"><path d="M60 6C90 4 116 24 113 56c-3 31-25 50-55 50C28 106 5 86 8 56 11 26 31 8 60 6Z" fill="#C8BBFB"/><g class="ac-yeux"><ellipse cx="46" cy="50" rx="5" ry="7.5" fill="#1B1A18"/><ellipse cx="73" cy="50" rx="5" ry="7.5" fill="#1B1A18"/></g><path d="M52 67q8 8 16 0" stroke="#1B1A18" stroke-width="3.5" fill="none" stroke-linecap="round"/><circle cx="35" cy="65" r="6" fill="#FF70D2" opacity=".5"/><circle cx="85" cy="65" r="6" fill="#FF70D2" opacity=".5"/></svg>
     </div>
-    <div class="ac-blob" style="--w:230px;--fond:#BEDFFE;--r:40% 60% 62% 38%/50% 42% 58% 50%;color:#4A5D7A">2nde</div>
-    <div class="ac-blob" style="--w:170px;--fond:#DCE3D3;--r:56% 44% 52% 48%/44% 56% 44% 56%;color:#758467">1re</div>
+    <a class="ac-blob" href="{{ "2nde/" | relURL }}" aria-label="Chapitres de 2nde" style="--w:230px;--fond:#BEDFFE;--r:40% 60% 62% 38%/50% 42% 58% 50%;color:#4A5D7A">2nde</a>
+    <a class="ac-blob" href="{{ "1re/" | relURL }}" aria-label="Chapitres de 1re" style="--w:170px;--fond:#DCE3D3;--r:56% 44% 52% 48%/44% 56% 44% 56%;color:#758467">1re</a>
   </div>
 </section>
 
@@ -101,14 +101,14 @@
           <h3 class="lc-chapitre">{{ $n.chapitre }}</h3>
           <p class="lc-combien">{{ $nb }} {{ if eq $nb 1 }}chose{{ else }}choses{{ end }} à savoir par cœur</p>
           <p class="lc-consigne">Relis la liste, coche ce que tu sais, puis teste-toi : la carte cache l'énoncé, à toi de le réciter avant de la retourner.</p>
-          <div class="lc-modes">
-            <button type="button" class="lc-mode" data-mode="liste" aria-pressed="true">La liste</button>
-            <button type="button" class="lc-mode" data-mode="test" aria-pressed="false">Me tester <span class="mb-arrow" aria-hidden="true"><i>→</i><i>→</i></span></button>
+          <div class="lc-modes" role="tablist" aria-label="La liste ou me tester">
+            <button type="button" role="tab" class="lc-mode" id="lc-mode-liste-{{ $key }}" aria-controls="lc-liste-{{ $key }}" aria-selected="true" data-mode="liste">La liste</button>
+            <button type="button" role="tab" class="lc-mode" id="lc-mode-test-{{ $key }}" aria-controls="lc-cartes-{{ $key }}" aria-selected="false" tabindex="-1" data-mode="test">Me tester</button>
           </div>
         </div>
       </article>
 
-      <div class="lc-liste">
+      <div class="lc-liste" id="lc-liste-{{ $key }}" role="tabpanel" aria-labelledby="lc-mode-liste-{{ $key }}">
         {{- range $k, $it := $n.items }}
         <div class="lc-ligne">
           <input type="checkbox" class="lc-case" id="lc-{{ $key }}-{{ $k }}" data-i="{{ $k }}">
@@ -122,7 +122,7 @@
         {{- end }}
       </div>
 
-      <div class="lc-cartes" hidden>
+      <div class="lc-cartes" id="lc-cartes-{{ $key }}" role="tabpanel" aria-labelledby="lc-mode-test-{{ $key }}" hidden>
         {{- range $k, $it := $n.items }}
         <div class="lc-carte" data-i="{{ $k }}">
           <span class="lc-carte-haut">
@@ -148,7 +148,6 @@
     </div>
     {{- end }}
 
-    <p class="lc-pied">Pas d'interro de leçon en 1re · les cases cochées restent sur cet appareil</p>
   </div>
 </section>
 </div>

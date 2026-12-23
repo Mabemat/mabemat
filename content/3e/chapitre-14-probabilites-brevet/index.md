@@ -121,7 +121,7 @@ On a donc effectivement autant de chance de tirer une boule portant la lettre A 
 ---INTRO---
 Caroline souhaite s'équiper pour faire du roller. <br>
  
-Elle a le choix entre une paire de rollers gris à 87&nbsp;€ ? et une paire de rollers noirs à 99&nbsp;€.<br>
+Elle a le choix entre une paire de rollers gris à 87&nbsp;€ et une paire de rollers noirs à 99&nbsp;€.<br>
  
 Elle doit aussi acheter un casque et hésite entre trois modèles qui coûtent respectivement 45&nbsp;€, 22&nbsp;€ et 29&nbsp;€.
 

@@ -120,13 +120,25 @@
 
     var liste = p.querySelector('.lc-liste'), jeu = p.querySelector('.lc-cartes');
     var boutons = p.querySelectorAll('.lc-mode');
-    boutons.forEach(function (b) {
-      b.addEventListener('click', function () {
-        var mode = b.getAttribute('data-mode');
-        boutons.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
-        liste.hidden = mode !== 'liste';
-        jeu.hidden = mode !== 'test';
-        if (mode === 'test') cartes.forEach(function (c) { montrer(c, false); });  // on repart cartes cachées
+    /* « La liste » et « Me tester » : deux onglets, une seule vue affichée à la fois */
+    function ouvrir(b, focus) {
+      if (b.getAttribute('aria-selected') === 'true') return;
+      var mode = b.getAttribute('data-mode');
+      boutons.forEach(function (x) {
+        x.setAttribute('aria-selected', x === b ? 'true' : 'false');
+        x.tabIndex = x === b ? 0 : -1;
+      });
+      liste.hidden = mode !== 'liste';
+      jeu.hidden = mode !== 'test';
+      if (mode === 'test') cartes.forEach(function (c) { montrer(c, false); });  // on repart cartes cachées
+      if (focus) b.focus();
+    }
+    boutons.forEach(function (b, i) {
+      b.addEventListener('click', function () { ouvrir(b); });
+      b.addEventListener('keydown', function (e) {
+        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+        e.preventDefault();
+        ouvrir(boutons[(i + 1) % boutons.length], true);
       });
     });
 
