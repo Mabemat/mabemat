@@ -8,8 +8,7 @@ has_cours: true
 has_exercices: true
 has_qcm: false
 has_correction: false
-has_revisions: true
-lien_revisions: "revision.pdf"
+has_fiche_methode: true
 competences:
   - "Calculer le taux de variation d'une fonction en un point"
   - "Définir et interpréter le nombre dérivé $f'(a)$"
