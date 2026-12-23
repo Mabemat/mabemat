@@ -4,108 +4,427 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cartons réponses · MaBémat</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600&family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..800&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
 <style>
-/* VOICE: celle du site MaBémat, sobre et soignée, un peu joueuse pendant la partie.
-   IDEA: une page du site, papier chaud et filets fins, où les cartons deviennent un jeu.
-   PICTURE: la question en grand Fraunces, quatre réponses sur papier, un chrono en filet.
-   COLOUR and TYPE: tokens MaBémat (papier #FBF8F3, encre #2A2A2A, filet #D9D2C3), accent du niveau de la classe. Fraunces, Inter, JetBrains Mono.
-   LAYOUT: colonne de 1200px en préparation, plein écran sans cadre en partie. */
+/* Refonte MaBémat, étape 6 : habillage d'après les planches 13.1 (réglages) et 13.2 (écran projeté).
+   Page volontairement cachée : aucun lien depuis le site, ne pas en ajouter.
+   Couleurs des réponses à l'écran : A citron, B lilas, C rose, D pêche.
+   Les cartons imprimés gardent leur dessin (Fraunces, JetBrains Mono), chargé pour l'impression seulement. */
+@font-face{font-family:"Tan Nimbus";src:url(../fonts/tan-nimbus.otf) format("opentype");font-display:swap}
 :root{color-scheme:light;
---font-serif:"Fraunces","Times New Roman",serif;--font-sans:"Inter",-apple-system,system-ui,sans-serif;--font-mono:"JetBrains Mono",ui-monospace,monospace;
---paper:#FBF8F3;--paper-2:#F4EFE6;--paper-3:#E8E1D3;--ink:#2A2A2A;--ink-2:#3A342B;--ink-3:#6B6356;--ink-4:#9A9084;--rule:#D9D2C3;--surface:#fff;
---accent:#1A1713;--A:#D36740;--B:#4A5D7A;--C:#8B3C52;--D:#758467;
---shadow-1:0 1px 2px rgba(26,23,19,.06),0 2px 6px rgba(26,23,19,.04);--ease:cubic-bezier(.22,1,.36,1)}
-.lvl-6e{--accent:#D36740}.lvl-3e{--accent:#8B3C52}.lvl-2nde{--accent:#4A5D7A}.lvl-1re{--accent:#758467}
+--font-sans:"Hanken Grotesk",-apple-system,system-ui,sans-serif;--font-mono:"DM Mono",ui-monospace,monospace;--font-display:"Tan Nimbus","Hanken Grotesk",serif;
+--paper:#FEFDFB;--paper-2:#F7F4FD;--ink:#1B1A18;--ink-2:#3C3A36;--ink-3:#5A4E6B;--ink-4:#8A867E;--rule:#E2DCEB;--surface:#fff;
+--citron:#EEF773;--prune:#46022F;--prune-2:#2A1424;--prune-line:#6B2A55;--lilas:#C8BBFB;--lilas-pale:#EFEAFB;--framboise:#C5607A;
+--accent:#46022F;--A:#EEF773;--B:#C8BBFB;--C:#FF9EDE;--D:#FCC9AB;--ok:#3F6B2E;--err:#A8264A;
+--ease:cubic-bezier(.16,1,.3,1);--bounce:cubic-bezier(.34,1.56,.64,1)}
+.lvl-6e{--accent:#B4502B}.lvl-3e{--accent:#8B3C52}.lvl-2nde{--accent:#4A5D7A}.lvl-1re{--accent:#5D6B50}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--font-sans);overflow-x:clip}
-h1,h2,h3{font-family:var(--font-serif);font-weight:400;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
-h1 em,h2 em,h3 em{font-style:italic;color:var(--accent)}
-.eyebrow{font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
-button,select,input,textarea{font:inherit;color:inherit}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:8px 18px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;font-size:14px;font-weight:500;cursor:pointer;transition:background .2s,transform .15s;white-space:nowrap}
-.btn:hover{background:var(--paper-2);transform:translateY(-1px)}
-.btn.fill{background:var(--accent);border-color:var(--accent);color:#fff}
-.btn.fill:hover{background:color-mix(in oklab,var(--accent) 85%,#2A2A2A)}
-.btn.ghost{border-color:transparent;color:var(--ink-3)}
-.btn.sm{min-height:36px;padding:4px 12px;font-size:13px;border-width:1px;border-color:var(--rule)}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--font-sans);letter-spacing:-.01em;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+.katex{letter-spacing:0}
+h1,h2,h3{font-weight:300;letter-spacing:-.03em;line-height:1.05;margin:0;text-wrap:balance}
+h1 em,h2 em,h3 em{font-family:var(--font-display);font-style:normal;font-weight:400;letter-spacing:0;color:var(--framboise)}
+.eyebrow{font-family:var(--font-mono);font-weight:500;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+button,select,input,textarea{font:inherit;color:inherit;letter-spacing:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:10px 20px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;font-family:var(--font-mono);font-size:13px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .2s,transform .35s var(--bounce);white-space:nowrap}
+.btn:hover{background:var(--lilas-pale);transform:translateY(-2px)}
+.btn.fill{background:var(--citron);border-color:var(--citron);color:var(--ink)}
+.btn.fill:hover{background:#F4FB95;border-color:#F4FB95}
+.btn.ghost{border-color:transparent}
+.btn.big{min-height:62px;padding:18px 30px;font-size:15px}
+.btn.sm{min-height:40px;padding:6px 14px;font-size:12px}
 .btn:disabled{opacity:.45;cursor:default;transform:none}
-:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-input,select,textarea{background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:9px 11px;font-size:16px;width:100%}
-textarea{font-family:var(--font-mono);font-size:14px;line-height:1.55;resize:vertical}
-label{display:block;margin:14px 0 5px}
-label.eyebrow{margin-top:16px}
+.arrow{display:inline-flex;width:.9em;height:.9em;overflow:hidden;position:relative}
+.arrow i{position:absolute;inset:0;font-style:normal;line-height:.9em;transition:transform .35s var(--ease)}
+.arrow i+i{transform:translateX(-100%)}
+.btn:hover .arrow i{transform:translateX(100%)}.btn:hover .arrow i+i{transform:none}
+:focus-visible{outline:2.5px solid var(--prune);outline-offset:3px}
+input,select,textarea{background:var(--surface);border:1.5px solid var(--rule);border-radius:16px;padding:11px 14px;font-size:16px;width:100%}
+textarea{font-family:var(--font-mono);font-size:14px;line-height:1.55;letter-spacing:0;border-radius:20px;resize:vertical}
+label{display:block;margin:14px 0 6px}
+label.eyebrow{margin-top:18px}
 [hidden]{display:none!important}
-.small{font-size:13.5px;color:var(--ink-3)}
+.small{font-size:14.5px;line-height:1.5;color:var(--ink-3)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.masc{display:block;overflow:visible;flex:none;animation:flotte 4s ease-in-out infinite}
+@keyframes flotte{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-10px) rotate(3deg)}}
+@keyframes pop{from{transform:scale(.94) translateY(8px);opacity:.3}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* ============ EN-TÊTE ============ */
+.top{max-width:1280px;margin:0 auto;padding:24px 40px;display:flex;align-items:center;justify-content:space-between;gap:16px 24px;flex-wrap:wrap}
+.top .id{display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap}
+.logo{font-family:var(--font-display);font-size:30px;line-height:1;letter-spacing:0;text-decoration:none;white-space:nowrap}
+.logo span{color:#DC8A60}.logo span+span{color:#EEC7B2}
+.secret{font-family:var(--font-mono);font-weight:500;letter-spacing:.08em;text-transform:uppercase;font-size:10.5px;letter-spacing:.06em;padding:7px 12px;border-radius:999px;background:var(--prune);color:var(--citron)}
+.top nav{display:flex;gap:4px;flex-wrap:wrap}
+.top nav button{min-height:44px;padding:10px 14px;border-radius:999px;border:1.5px solid transparent;background:transparent;font-family:var(--font-mono);font-weight:500;letter-spacing:.06em;text-transform:uppercase;font-size:12px;cursor:pointer;transition:background .2s}
+.top nav button:hover{background:var(--paper-2)}
+.top nav button[aria-current=page]{background:var(--lilas-pale)}
+.top nav #b-cards{border-color:var(--ink)}
+
+/* ============ RÉGLAGES (planche 13.1) ============ */
+.hero{max-width:1280px;margin:0 auto;padding:8px 40px 48px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.hero h1{margin-top:24px;font-size:clamp(56px,8vw,120px);line-height:.95;letter-spacing:-.04em}
+.hero h1 em{display:block}
+.hero p{margin:0 0 14px;font-size:21px;line-height:1.5;max-width:460px;color:#4A4744}
+.band{background:var(--lilas-pale);border-radius:48px 48px 0 0;padding:56px 40px 96px}
+.cols{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px;align-items:start}
+.panel{background:var(--paper-2);border-radius:32px;padding:34px;display:flex;flex-direction:column;gap:26px;scroll-margin-top:16px}
+.panel>h2{font-size:40px}
+.fld{display:flex;flex-direction:column;gap:12px;scroll-margin-top:24px;border-radius:20px}
+.fld>.small{margin:0}
+.flash{animation:flash 1.2s var(--ease)}
+@keyframes flash{0%{box-shadow:0 0 0 0 rgba(200,187,251,.9)}100%{box-shadow:0 0 0 20px transparent}}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{margin:0;position:relative}
+.opts input{position:absolute;opacity:0;width:1px;height:1px}
+.opts span{display:inline-flex;align-items:center;min-height:44px;padding:9px 16px;border-radius:999px;border:1.5px solid var(--rule);font-size:15px;cursor:pointer;background:var(--surface);transition:border-color .2s,background .2s}
+.opts label:hover span{border-color:var(--lilas)}
+.opts input:checked+span{background:var(--prune);border-color:var(--prune);color:var(--paper)}
+.opts input:focus-visible+span{outline:2.5px solid var(--prune);outline-offset:3px}
+.opts small{font:500 12px var(--font-mono);margin-left:8px;opacity:.7}
+#q-flt span,#q-cflt span{min-height:36px;padding:5px 13px;font-size:14px}
+.chk{display:flex;gap:10px;align-items:center;font-size:16px;margin:12px 0 0}
+.chk input{width:20px;height:20px;flex:none;accent-color:var(--prune)}
+.rowf{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:24px}
+.panel .rowf{margin:0}
+/* le bouton de lancement reste visible en bas de l'écran pendant les réglages */
+.panel .golaunch{position:sticky;bottom:14px;z-index:3;background:var(--surface);border-radius:999px;padding:8px;box-shadow:0 10px 30px rgba(70,2,47,.12)}
+@media(max-width:600px){.panel .golaunch{position:static;box-shadow:none;background:none;padding:0}}
+.more{border-top:1.5px solid var(--rule);padding-top:18px}
+.more summary{cursor:pointer;list-style:none;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.more summary::-webkit-details-marker{display:none}
+.more summary .eyebrow::after{content:" +"}
+.more[open] summary .eyebrow::after{content:" −"}
+.sess{padding:16px 20px;border-radius:20px;background:var(--surface);font-size:16px}
+.sess .eyebrow{display:block;margin-bottom:4px}
+.lnk{border:0;background:none;padding:2px 0;font:inherit;color:var(--prune);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--lilas);cursor:pointer}
+.lnk:hover{text-decoration-color:currentColor}
+/* listes (quiz, historique) */
+.idx{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+.idx li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;padding:12px 18px;border-radius:20px}
+.idx li.small{display:block}
+.idx .num{font-family:var(--font-display);font-size:26px;line-height:1;color:var(--lc,var(--framboise));white-space:nowrap;min-width:66px}
+.idx .nm{display:block;font-size:19px;line-height:1.25;overflow-wrap:anywhere;text-wrap:balance}
+.idx .meta{display:block;font-family:var(--font-mono);font-weight:500;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin-top:4px}
+.idx .b{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tagc{font-family:var(--font-mono);font-weight:500;letter-spacing:.08em;text-transform:uppercase;font-size:11px;padding:7px 11px;border-radius:999px;background:var(--citron)}
+#l-quiz{max-height:330px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--lilas) transparent;margin:0 -8px;padding:4px 8px}
+#l-quiz .qrow:not(.sel):hover{background:var(--lilas-pale)}
+/* le quiz choisi reste en haut de la liste, même quand on la fait défiler */
+#l-quiz .sel{position:sticky;top:0;z-index:2;background:var(--surface);outline:2px solid var(--prune)}
+.qrow .acts{display:flex;gap:14px;margin-top:4px;font-size:14px}
+/* colonne de droite */
+.side-c{display:flex;flex-direction:column;gap:24px}
+.card{background:var(--surface);border-radius:32px;padding:30px}
+.c-cart{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.c-cart>svg{width:200px;height:auto;flex:none}
+.c-cart>div{flex:1 1 170px;display:flex;flex-direction:column;align-items:flex-start;gap:12px;font-size:19px;line-height:1.45}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.steps div{display:flex;flex-direction:column;gap:6px;padding-top:16px;border-top:1.5px solid var(--rule);font-size:15px;color:var(--ink-3)}
+.steps b{font-family:var(--font-display);font-weight:400;font-size:40px;line-height:1;color:var(--lilas)}
+.steps strong{font-size:19px;font-weight:400;line-height:1.25;color:var(--ink)}
+.last-g{background:var(--prune);color:var(--paper);display:flex;align-items:center;gap:20px;font-size:19px;line-height:1.45}
+.last-g strong{color:var(--citron);font-weight:500}
+.save .b{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.save p{margin:8px 0 0}
+@media(max-width:960px){.cols{grid-template-columns:1fr}}
+@media(max-width:600px){.top,.hero{padding-inline:20px}.band{padding:32px 12px 64px;border-radius:32px 32px 0 0}.panel,.card{padding:22px;border-radius:26px}.idx li{grid-template-columns:auto minmax(0,1fr);padding-inline:12px}.idx .b{grid-column:2;justify-content:flex-start}.idx .num{min-width:52px;font-size:22px}.steps{grid-template-columns:1fr}}
+
+/* ============ ÉDITEURS, ÉQUIPES, HISTORIQUE ============ */
+.wrap{max-width:1280px;margin:0 auto;padding:16px 40px 80px}
+@media(max-width:600px){.wrap{padding-inline:20px}}
+.ehead{display:flex;align-items:flex-end;gap:10px;flex-wrap:wrap;padding-bottom:26px}
+.ehead>div:first-child{flex:1 1 320px}
+.ehead h1{margin-top:10px;font-size:clamp(40px,5vw,68px)}
+.ehead .sp{display:none}
+.ed{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.ed>div{background:var(--paper-2);border-radius:32px;padding:20px 28px 28px}
+@media(max-width:860px){.ed{grid-template-columns:1fr}}
+.ed textarea{min-height:440px}
+.pv{display:grid;gap:12px}
+.pq{padding:18px 20px;border-radius:20px;background:var(--surface);border:1.5px solid var(--rule)}
+.pq.err .qt{color:var(--err)}
+.pq.off{opacity:.45}
+.pq.off .qt{text-decoration:line-through}
+.pq .qt{font-size:19px;white-space:pre-line}
+.pq ol{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}
+.pq li{display:flex;gap:10px;align-items:center;font-size:16px}
+.pq li.ok{font-weight:600}
+.pq li.ok::after{content:"bonne";font:500 11px var(--font-mono);letter-spacing:.08em;text-transform:uppercase;background:var(--citron);padding:4px 8px;border-radius:999px}
+.lt{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;color:var(--ink);font:500 13px var(--font-mono);flex:none}
+.lA{background:var(--A)}.lB{background:var(--B)}.lC{background:var(--C)}.lD{background:var(--D)}
+.help{font-size:14.5px;color:var(--ink-2);background:var(--surface);border-radius:20px;padding:16px 20px;margin-top:14px}
+.help code{font-family:var(--font-mono);font-size:13px;letter-spacing:0;background:var(--lilas-pale);padding:1px 6px;border-radius:6px}
+.roster{list-style:none;margin:0;padding:0;columns:2;column-gap:24px}
+.roster li{display:flex;gap:12px;align-items:baseline;padding:7px 2px;border-bottom:1.5px solid var(--rule);break-inside:avoid}
+.roster b{font:400 20px var(--font-display);color:var(--accent);min-width:1.7em;text-align:right}
+@media(max-width:520px){.roster{columns:1}.pq ol{grid-template-columns:1fr}}
+.tm{display:grid;gap:8px;margin-top:18px}
+.tr{display:grid;grid-template-columns:130px 1fr auto;gap:14px;align-items:center;padding:12px 18px;border-radius:20px;background:var(--paper-2)}
+@media(max-width:600px){.tr{grid-template-columns:1fr}}
+.tr .cn{font-size:17px}
+.tr .cn b{font-family:var(--font-display);font-weight:400;font-size:32px;color:var(--accent);margin-right:8px}
+.tr .sl{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px}
+.tr select{padding:9px 12px;font-size:15px}
+.free{margin-top:20px;font-size:16px}
+.free span:not(.eyebrow){display:inline-block;padding:7px 14px;margin:8px 6px 0 0;border-radius:999px;background:var(--lilas-pale)}
+#v-hist .idx li{background:var(--paper-2)}
+#v-hist .idx{gap:8px}
+
+/* ============ CARTONS À IMPRIMER ============ */
+.sheets{display:flex;flex-wrap:wrap;gap:16px;margin-top:22px;background:var(--lilas-pale);border-radius:32px;padding:28px}
+.sheet{width:210mm;height:297mm;background:#fff;color:#000;display:flex;flex-wrap:wrap;align-content:flex-start;flex:none;letter-spacing:0}
+.sheets .sheet{zoom:.3}
+.sheets .sheet.back{margin-left:-12px}
+.sheet svg{display:block;width:100%;height:100%}
+#print{display:none}
+@media print{
+  @page{size:A4 portrait;margin:0}
+  body{background:#fff}
+  body>*{display:none!important}
+  #print{display:block!important}
+  #print .sheet{zoom:1;box-shadow:none;break-after:page}
+}
+
+/* ============ ÉCRAN PROJETÉ (planche 13.2) ============ */
+#v-game{position:fixed;inset:0;display:flex;flex-direction:column;background:var(--prune);color:var(--paper)}
+#v-game :focus-visible,#v-scan :focus-visible{outline-color:var(--citron)}
+#v-game .eyebrow,#v-game .small{color:var(--lilas)}
+#v-game .btn{border-color:var(--paper);color:var(--paper)}
+#v-game .btn:hover{background:var(--prune-line)}
+#v-game .btn.fill{background:var(--citron);border-color:var(--citron);color:var(--ink)}
+#v-game .btn.fill:hover{background:#F4FB95}
+#v-game h2 em,#v-game h3 em{color:var(--citron)}
+.gbar{display:flex;align-items:center;gap:clamp(6px,.7vw,10px);padding:clamp(12px,2.4vh,26px) clamp(16px,3.3vw,48px) 0}
+.gbar>*{flex:none}
+.gbar .logo{font-size:26px;margin-right:6px}
+@media(max-width:1150px){.gbar .logo{display:none}}
+@media(max-width:1400px){.gbar:has(#g-live:not(:empty)) .t{display:none}}
+@media(max-width:760px){.gbar{flex-wrap:wrap}}
+.gbar .sp{flex:1 1 0}
+.gbar .t,.gbar #g-step,.gp{font-family:var(--font-mono);font-weight:500;letter-spacing:.08em;text-transform:uppercase;font-size:clamp(13px,1.05vw,16px);line-height:1.3;padding:9px 15px;border-radius:999px;background:var(--prune-2);color:var(--paper)!important;white-space:nowrap}
+.gbar .t{overflow:hidden;text-overflow:ellipsis;flex:0 1 auto;max-width:32vw}
+.gbar>:empty{display:none!important}.gbar .sp:empty{display:block!important}
+#g-live{display:flex;gap:10px;align-items:center}
+.gp.chr{background:var(--citron);color:var(--ink)!important}
+#g-live .gp{font-size:clamp(16px,1.5vw,24px);letter-spacing:.03em}
+#v-game #g-fps{font-size:13px;white-space:nowrap}
+.gp.chr:has(.low){background:var(--C)}
+#v-game .gbar .btn{min-height:38px;padding:5px 12px;font-size:11.5px;border-color:var(--prune-line)}
+#g-fps.off{color:var(--C)}
+.stage{flex:1;display:flex;flex-direction:column;padding:clamp(12px,2.2vh,24px) clamp(16px,3.3vw,48px) clamp(14px,2.8vh,28px);overflow:auto;scrollbar-color:var(--prune-line) transparent}
+.timer{flex:none;height:8px;border-radius:999px;background:var(--prune-line);position:relative;overflow:hidden}
+.timer i{position:absolute;inset:0;transform-origin:left;background:var(--citron);border-radius:999px}
+.stageWrap,.rgrid{flex:1 0 auto;display:grid;grid-template-columns:minmax(0,1fr) clamp(200px,23vw,330px);gap:clamp(18px,2.8vw,40px);align-items:center;padding:clamp(8px,1.6vh,18px) 0}
+.rgrid{grid-template-columns:minmax(0,1fr) clamp(270px,29vw,430px)}
+.qtext{font-weight:300;font-size:clamp(30px,4.45vw,72px);line-height:1.1;letter-spacing:-.03em;white-space:pre-line;margin:0 0 clamp(14px,2.8vh,28px);text-wrap:balance}
+.qtext .katex,.ch .katex,.pq .katex,.nw{white-space:nowrap}
+.qtext code,.ch code,.pq code{font-family:var(--font-mono);font-size:.78em;letter-spacing:0;border-radius:8px;padding:.05em .3em;background:rgba(200,187,251,.28)}
+.qcode{font:400 clamp(17px,1.9vw,32px)/1.45 var(--font-mono);letter-spacing:0;background:var(--paper);color:var(--ink);border-radius:24px;padding:.7em 1.1em;margin:0 0 clamp(12px,2.4vh,24px);max-width:100%;width:max-content;text-align:left;white-space:pre;overflow:auto}
+.qcode.sm,.qcode.pv{font-size:clamp(14px,1.3vw,20px)}
+.qcode.pv{background:var(--lilas-pale);border-radius:14px;margin:8px 0}
+/* figures : toujours sur fond clair, elles sont dessinées à l'encre */
+.qfig{display:flex;justify-content:center;width:fit-content;max-width:100%;margin:0 0 clamp(12px,2.4vh,24px);background:var(--paper);border-radius:24px;padding:14px 22px;color:var(--ink)}
+.qfig svg{display:block;max-width:100%;height:34vh;width:auto}
+.qfig.sm svg{height:24vh}
+.qfig.pv{padding:0;margin:10px 0;background:none}.qfig.pv svg{height:170px}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.2vw,18px)}
+.ch{display:flex;align-items:center;gap:.5em;border-radius:28px;padding:.52em .62em;min-height:2.1em;font-size:clamp(24px,3.3vw,52px);line-height:1.15;color:var(--ink);transition:opacity .4s}
+.ch.A{background:var(--A)}.ch.B{background:var(--B)}.ch.C{background:var(--C)}.ch.D{background:var(--D)}
+.ch .L{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--ink);font:500 22px/1 var(--font-mono);letter-spacing:0}
+.ch.A .L{color:var(--A)}.ch.B .L{color:var(--B)}.ch.C .L{color:var(--C)}.ch.D .L{color:var(--D)}
+.ch .tx{flex:0 1 auto;min-width:min-content}
+.ch .rs{flex:none;margin-left:auto;display:flex;align-items:center;justify-content:flex-end;gap:10px;font:500 clamp(16px,1.4vw,22px)/1 var(--font-mono);letter-spacing:0}
+.ch .rt{flex:none;width:clamp(40px,7vw,150px);height:14px;display:flex;justify-content:flex-end}
+.ch .bar{display:block;height:14px;min-width:0;width:0;border-radius:999px;background:var(--ink);transition:width .9s var(--ease)}
+.ch.good{outline:4px solid var(--paper);outline-offset:4px}
+.ch.dim{opacity:.38}
+.qaside{display:flex;flex-direction:column;gap:14px}
+.qaside .masc{width:110px}
+.answered{display:grid;grid-template-columns:repeat(auto-fill,44px);gap:8px}
+.answered span{height:44px;border-radius:50%;display:grid;place-items:center;font:500 15px var(--font-mono);letter-spacing:0;color:#B9A9B5;background:var(--prune-2);transition:background .2s,color .2s}
+.answered span.on{background:var(--citron);color:var(--ink);animation:pop .45s var(--bounce)}
+.answered span.blk{outline:2px dashed var(--C);outline-offset:-2px}
+.answered.tight{grid-template-columns:repeat(auto-fill,34px);gap:6px}.answered.tight span{height:34px;font-size:13px}
+.answered.tight~.masc{display:none}
+@media(max-height:640px){.qaside .masc{display:none}}
+/* petit écran avec figure ou programme : l'énoncé en haut, la figure à gauche, les réponses à droite */
+.stageWrap.side .qmain{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);column-gap:clamp(14px,2vw,28px);align-items:center}
+.stageWrap.side .qtext{grid-column:1/-1}
+.stageWrap.side .qfig,.stageWrap.side .qcode{grid-column:1;margin:0}
+.stageWrap.side .qfig{width:100%}.stageWrap.side .qfig svg{width:100%;max-width:620px;height:auto;max-height:44vh}
+.stageWrap.side .choices{grid-column:2;grid-template-columns:1fr;gap:8px}
+.stageWrap.side .ch{padding-block:.35em;min-height:0}
+.next{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin-top:auto;padding-top:clamp(10px,1.8vh,18px);flex-wrap:wrap}
+#v-game .next .btn{min-height:50px;padding:12px 24px;font-size:14px}
+.dots{display:flex;gap:8px;flex:0 1 560px;margin-right:auto}
+.dots i{flex:0 1 28px;height:8px;border-radius:999px;background:var(--prune-line)}
+.dots i.on{background:var(--citron)}
+@media(max-width:1100px){.dots{gap:4px;flex-basis:300px}}
+#pv{position:fixed;right:16px;bottom:96px;width:min(340px,30vw);border-radius:20px;background:#000;z-index:5;overflow:hidden}
+#pv canvas{display:block;width:100%;height:auto}
+#pv .st{position:absolute;left:12px;top:8px;color:#fff;font:11px var(--font-mono);text-shadow:0 1px 2px #000}
+/* réponse révélée */
+.fast{display:flex;flex-direction:column;gap:clamp(8px,1.6vh,16px);animation:pop .45s var(--bounce)}
+.say{display:flex;align-items:flex-end;gap:6px}
+.say .masc{width:clamp(84px,9vw,130px)}
+.bulle{background:var(--paper);color:var(--ink);border-radius:24px 24px 6px 24px;padding:14px 20px;font-size:clamp(18px,1.7vw,25px);line-height:1.3}
+.fast h3{font-size:clamp(24px,2.4vw,36px);margin-top:4px}
+.fast p{margin:0}
+#v-game .fast .stat{font-size:clamp(14px,1.05vw,16px);line-height:1.45;color:var(--lilas)}
+.frs{max-height:max(150px,calc(100vh - 480px));overflow:auto;scrollbar-width:thin;scrollbar-color:var(--prune-line) transparent}
+.fr{display:grid;grid-template-columns:1.4em minmax(0,1fr) auto auto;gap:12px;align-items:baseline;padding:8px 2px;border-bottom:1px solid var(--prune-line);font-size:clamp(18px,1.6vw,24px)}
+.fr .r{font-family:var(--font-mono);font-weight:500;font-size:.8em;color:var(--lilas)}
+.fr .n{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fr .t,.fr .p{font-family:var(--font-mono);font-size:.8em;white-space:nowrap}
+.fr .p{color:var(--citron);min-width:3.4em;text-align:right}
+.frs.many .fr{padding:4px 2px;font-size:clamp(17px,1.4vw,21px)}
+/* classement */
+.btitle{font-size:clamp(34px,3.9vw,64px);margin:0}
+.bgrid{flex:1 0 auto;display:grid;grid-template-columns:minmax(0,1fr) clamp(260px,26vw,380px);gap:clamp(20px,3.4vw,48px);align-items:end;animation:pop .45s var(--bounce)}
+.podium{display:flex;align-items:flex-end;gap:clamp(8px,1.25vw,18px);width:100%;max-width:820px;margin-top:clamp(18px,4vh,44px)}
+.pd{flex:1 1 0;max-width:280px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;animation:rise .8s var(--ease) both}
+.pd .nm{font-size:clamp(22px,2.3vw,38px);line-height:1.1;overflow-wrap:anywhere}
+.pd .who{font-size:clamp(14px,1.15vw,18px);line-height:1.3;color:var(--lilas)}
+.pd .pt{font-family:var(--font-mono);font-weight:500;font-size:clamp(14px,1.15vw,18px);letter-spacing:.06em;color:var(--lilas)}
+.pd .ev{font-family:var(--font-mono);font-size:clamp(13px,1vw,16px);min-height:1.5em}
+.pd .rk{width:100%;margin-top:4px;border-radius:24px 24px 0 0;display:flex;justify-content:center;padding-top:14px;font:400 clamp(44px,4.5vw,72px)/1 var(--font-display);color:var(--ink)}
+.pd.r1 .rk{height:clamp(110px,24vh,230px);background:var(--citron)}
+.pd.r2 .rk{height:clamp(86px,18vh,172px);background:var(--lilas)}
+.pd.r3 .rk{height:clamp(68px,13.5vh,128px);background:var(--C)}
+.pd.p1{order:2}.pd.p2{order:1;animation-delay:.25s}.pd.p3{order:3;animation-delay:.5s}
+.bsuite{display:flex;flex-direction:column;gap:12px}
+.bsuite .masc{width:clamp(110px,11vw,160px)}
+.br{display:grid;grid-template-columns:1.4em minmax(0,1fr) auto;gap:4px 12px;align-items:baseline;padding:12px 4px;border-bottom:1px solid var(--prune-line);font-size:clamp(22px,2vw,30px)}
+.br .rk{font-family:var(--font-mono);font-weight:500;font-size:.65em;color:var(--lilas)}
+.br .n small{display:block;font-size:.6em;color:var(--lilas)}
+.br .sc{font-family:var(--font-mono);font-weight:500;font-size:.7em;white-space:nowrap}
+.br .ev{grid-column:2/4;font-family:var(--font-mono);font-size:.55em}
+.ev .add{color:var(--paper)}.ev .up{color:var(--citron)}.ev .dn{color:var(--C)}.ev .eq{color:var(--lilas)}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+@media(max-width:760px){.bgrid,.stageWrap,.rgrid{grid-template-columns:1fr}.choices{grid-template-columns:1fr}}
+/* fin de partie */
+.fin{display:flex;align-items:flex-end;justify-content:center;gap:clamp(12px,2vw,30px);margin-bottom:clamp(18px,4vh,36px)}
+.fin .masc{width:clamp(100px,11vw,160px)}
+.fin .podium{margin-top:0}
+.fhead{text-align:center;margin-bottom:clamp(14px,3vh,30px)}
+.fhead .btitle{margin-top:8px}
+table.full{width:100%;max-width:1000px;margin:0 auto;border-collapse:collapse;font-size:18px}
+table.full th{font:500 12px var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--lilas);text-align:left;padding:8px 10px;border-bottom:1.5px solid var(--lilas)}
+table.full td{padding:10px;border-bottom:1px solid var(--prune-line)}
+table.full .num{text-align:right;white-space:nowrap}
+/* salle d'attente */
+.lobby{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,440px);gap:clamp(20px,3vw,44px);align-items:start;margin-top:clamp(12px,3vh,28px)}
+@media(max-width:860px){.lobby{grid-template-columns:1fr}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
+.tile{display:grid;grid-template-columns:auto minmax(0,1fr) 30px;gap:12px;align-items:center;padding:7px 12px 7px 7px;border-radius:999px;background:var(--prune-2);cursor:pointer;transition:background .25s,color .25s}
+.tile b{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:500 14px var(--font-mono);background:var(--prune-line);color:var(--paper)}
+.tile span{font-size:17px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tile i{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:var(--ink);font:500 14px var(--font-mono);border:1.5px solid transparent}
+.tile.on{background:var(--citron);color:var(--ink)}
+.tile.on b{background:var(--ink);color:var(--citron)}
+.tile.on i{border-color:var(--ink)!important}
+.tile.live i{box-shadow:0 0 0 3px var(--prune)}
+.tile.off{opacity:.5}.tile.off span{text-decoration:line-through}
+#lob-c{width:100%;height:auto;display:block;border-radius:24px;background:#000}
+#lob-sel{color:var(--ink);border-color:transparent}
+.note{font-size:15.5px;background:var(--prune-2);border-radius:20px;padding:16px 20px;margin-top:14px}
+.note.warn{background:var(--C);color:var(--ink)}
+.qr{background:#fff;border-radius:24px;padding:16px;max-width:300px}
+.qr svg{display:block;width:100%;height:auto}
+.lk-on{display:flex;align-items:center;gap:12px;font-size:24px;padding:6px 0}
+.lk-more{margin-top:8px}.lk-more summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px}.lk-more .qr{margin-top:10px}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--C);flex:none}.dot.ok{background:var(--citron)}
+/* corrections détaillées : texte sombre sur fond clair, comme les corrections du site */
+.corr{background:var(--paper);color:var(--ink);border-radius:28px;padding:clamp(16px,1.8vw,28px) clamp(18px,2vw,32px);font-size:clamp(18px,1.6vw,25px);line-height:1.5;overflow-x:auto}
+.corr p{margin:0 0 .7em}
+.corr ul{margin:0 0 .7em;padding-left:1.2em}
+.corr .small{color:var(--ink-3)!important}
+.corr .rep{display:inline-block;margin:.3em 0 0;font:500 14px var(--font-mono);letter-spacing:.08em;text-transform:uppercase;background:var(--citron);padding:8px 14px;border-radius:999px}
+.corr .katex-display{margin:.5em 0;overflow-x:auto;overflow-y:hidden}
+.pcorr{font-size:15px;padding:14px 18px;margin-top:12px;border-radius:16px;background:var(--lilas-pale)}
+.corrv{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:start}
+.corrv .choices{grid-template-columns:1fr}
+.corrv .ch{font-size:clamp(20px,2.2vw,34px)}
+.corrv .qtext{font-size:clamp(26px,3vw,46px)}
+.chead{display:flex;align-items:center;gap:10px 24px;flex-wrap:wrap}
+.qnav{display:flex;flex-wrap:wrap;gap:6px}
+.qn{min-width:42px;height:40px;padding:0 10px;border-radius:999px;border:2px solid transparent;background:var(--prune-2);color:var(--paper);font:500 15px var(--font-mono);letter-spacing:0;cursor:pointer}
+.qn.hi{background:var(--citron);color:var(--ink)}.qn.mid{background:var(--lilas);color:var(--ink)}.qn.lo{background:var(--C);color:var(--ink)}
+.qn.cur{box-shadow:0 0 0 2px var(--prune),0 0 0 5px var(--paper)}
+.qleg{display:flex;gap:6px 16px;flex-wrap:wrap;font-size:14px;color:var(--lilas)}
+.qleg i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px}
+/* dialogue */
+#dlg{position:fixed;inset:0;background:rgba(42,20,36,.6);display:grid;place-items:center;z-index:20;padding:16px}
+#dlg>div{background:var(--paper);border-radius:32px;padding:30px;max-width:480px;width:100%;animation:pop .35s var(--bounce)}
+#dlg p{margin:0 0 22px;font-size:21px;line-height:1.35}
+
+/* ============ SCANNER (téléphone) ============ */
+#v-scan{position:fixed;inset:0;display:flex;flex-direction:column;background:var(--prune);color:var(--paper);padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+#v-scan .eyebrow,#v-scan .small{color:var(--lilas)}
+#v-scan em{font-family:var(--font-display);font-style:normal;color:var(--citron)}
+#v-scan .btn{border-color:var(--paper);color:var(--paper)}
+#v-scan .btn.fill{background:var(--citron);border-color:var(--citron);color:var(--ink)}
+.sc-top{padding:12px 16px;display:flex;align-items:center;gap:10px}
+.sc-top .t{font-size:17px;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#sc-c{flex:1;width:100%;min-height:0;object-fit:contain;display:block;background:#000}
+.sc-bot{padding:14px 18px 18px}
+.sc-bot .big{font-weight:300;font-size:30px;line-height:1.15;letter-spacing:-.03em}
+.lensw{display:flex;gap:4px;flex:none}
+.lens{font:500 14px var(--font-sans);min-width:46px;height:36px;border-radius:18px;border:1.5px solid var(--prune-line);background:var(--prune-2);color:var(--paper)}
+.lens.flip{padding:0 12px 0 30px;background:var(--prune-2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FEFDFB' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 11a8 8 0 0 0-14.3-4.9L4 8'/%3E%3Cpath d='M4 3v5h5'/%3E%3Cpath d='M4 13a8 8 0 0 0 14.3 4.9L20 16'/%3E%3Cpath d='M20 21v-5h-5'/%3E%3C/svg%3E") 9px center/16px no-repeat}
+.lens.on{background:var(--citron);color:var(--ink);border-color:var(--citron)}
+@media(max-width:440px){#sc-fps{display:none}}
+.sc-act{display:flex;gap:8px;margin-top:12px}.sc-act .btn{flex:1;min-height:54px;font-size:14px;white-space:normal}
+.sc-start{flex:1;display:grid;place-items:center;text-align:center;padding:24px}
+.sc-start .masc{width:130px;margin:0 auto 20px}
+.sc-start h1{font-size:52px;margin:10px 0 14px}
+.sc-start h1 em{display:block}
 </style>
 </head>
 <body>
 
 <!-- ============ ACCUEIL ============ -->
-<style>
-.wrap{max-width:1200px;margin:0 auto;padding:clamp(28px,5vw,64px) 32px 72px}
-@media(max-width:600px){.wrap{padding-inline:16px}}
-.hero{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;border-bottom:1px solid var(--rule);padding-bottom:22px;margin-bottom:8px}
-.hero h1{font-weight:300;font-size:clamp(44px,7vw,92px);line-height:.92;letter-spacing:-.035em}
-.hero h1 em{color:#C5607A}
-.hero .acts{display:flex;gap:8px;flex-wrap:wrap}
-.cols{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(24px,4vw,56px);margin-top:36px}
-@media(max-width:860px){.cols{grid-template-columns:1fr}}
-.sec h2{font-size:clamp(26px,3vw,36px);margin:6px 0 6px}
-.opts{display:flex;flex-wrap:wrap;gap:6px}
-.opts label{margin:0}
-.opts input{position:absolute;opacity:0;width:1px;height:1px}
-.opts span{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--rule);font-size:14px;cursor:pointer;background:var(--surface)}
-.opts input:checked+span{background:var(--accent);border-color:var(--accent);color:#fff}
-.opts input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}
-.chk{display:flex;gap:10px;align-items:center;font-size:15px;margin:10px 0 0}
-.chk input{width:18px;height:18px;accent-color:var(--accent)}
-.rowf{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:24px}
-.idx{list-style:none;margin:8px 0 14px;padding:0;border-top:1px solid var(--rule)}
-.idx li{display:grid;grid-template-columns:minmax(52px,auto) minmax(0,1fr) auto;align-items:center;gap:14px;padding:12px 4px;border-bottom:1px solid var(--rule)}
-.idx .num{font-family:var(--font-serif);font-style:italic;font-weight:300;font-size:24px;line-height:1;color:var(--lc,var(--ink-4));white-space:nowrap}
-.idx .nm{display:block;font-family:var(--font-serif);font-size:20px;line-height:1.2;overflow-wrap:anywhere;text-wrap:balance}
-.idx .meta{display:block;font-family:var(--font-mono);font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-3);margin-top:3px}
-.idx .b{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
-@media(max-width:520px){.idx li{grid-template-columns:minmax(40px,auto) minmax(0,1fr)}.idx .b{grid-column:2;justify-content:flex-start}}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:56px;border-top:1px solid var(--rule)}
-@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}
-@media(max-width:520px){.steps{grid-template-columns:1fr}}
-.steps div{padding:18px 18px 0 0;font-size:14.5px;color:var(--ink-2)}
-.steps b{display:block;font-family:var(--font-serif);font-style:italic;font-weight:300;font-size:34px;color:var(--ink-4);line-height:1;margin-bottom:8px}
-.foot{display:flex;gap:8px;flex-wrap:wrap;margin-top:40px;padding-top:18px;border-top:1px solid var(--rule);align-items:center}
-.foot .small{flex:1 1 280px}
-</style>
-<section id="v-home" class="wrap">
-  <div class="hero">
-    <div><div class="eyebrow">MaBémat · outil de classe</div><h1>Cartons <em>réponses</em></h1></div>
-    <div class="acts"><button class="btn" id="b-cards">Imprimer les cartons</button><button class="btn" id="b-hist">Historique</button></div>
-  </div>
-  <div class="cols home-cols">
-    <div class="sec" id="launch">
-      <div class="eyebrow">Nouvelle partie</div>
-      <h2>Lancer un <em>quiz</em></h2>
-      <label class="eyebrow" for="s-class">Classe</label><select id="s-class"></select>
-      <div class="small" id="s-cinfo" style="margin-top:6px"></div>
-      <label class="eyebrow" for="s-quiz">Quiz</label><select id="s-quiz"></select>
-      <div class="small" id="s-qinfo" style="margin-top:6px"></div>
-      <div class="eyebrow" style="margin:16px 0 6px">Les élèves jouent</div>
-      <div class="opts" id="s-team">
+<header class="top" id="top">
+  <div class="id"><a class="logo" href="../" aria-label="MaBémat, accueil du site"><span>Ma</span><span>Bémat</span></a><span class="secret">Page cachée · réservée à Mme Bertail</span></div>
+  <nav aria-label="Outil"><button type="button" id="n-new">Nouvelle partie</button><button type="button" id="n-quiz">Mes quiz</button><button type="button" id="n-class">Mes classes</button><button type="button" id="b-hist">Historique</button><button type="button" id="b-cards">Imprimer les cartons</button></nav>
+</header>
+<section id="v-home">
+  <div class="hero"><h1>Cartons <em>réponses</em></h1><p>Un QCM en classe : chaque élève lève son carton, tu scannes, le classement s'affiche.</p></div>
+  <div class="band"><div class="cols">
+    <div class="panel" id="launch">
+      <h2>Lancer un quiz</h2>
+      <div class="fld" id="f-class"><span class="eyebrow">Classe</span>
+        <select id="s-class" hidden></select><div class="opts" id="s-classp" role="radiogroup" aria-label="Classe"></div>
+        <div class="small" id="s-cinfo"></div></div>
+      <div class="fld" id="f-quiz"><span class="eyebrow">Quiz</span><select id="s-quiz" hidden></select>
+        <div class="fld" id="lib">
+          <input id="q-search" type="search" placeholder="Rechercher un quiz (titre ou contenu)" aria-label="Rechercher un quiz">
+          <div class="opts" id="q-flt"></div>
+          <div class="opts" id="q-cflt"></div>
+          <ul class="idx" id="l-quiz"></ul>
+          <div class="rowf"><button class="btn sm" id="b-newquiz">Nouveau quiz</button><span class="small" id="q-count"></span></div>
+        </div>
+        <div class="small" id="s-qinfo"></div></div>
+      <div class="fld"><span class="eyebrow">Les élèves jouent</span><div class="opts" id="s-team">
         <label><input type="radio" name="team" value="1"><span>Seuls</span></label>
         <label><input type="radio" name="team" value="2"><span>Par 2</span></label>
         <label><input type="radio" name="team" value="3"><span>Par 3</span></label>
         <label><input type="radio" name="team" value="4"><span>Par 4</span></label>
-      </div>
-      <div class="eyebrow" style="margin:16px 0 6px">Temps par question</div>
-      <div class="opts" id="s-dur">
+      </div></div>
+      <div class="fld"><span class="eyebrow">Temps par question</span><div class="opts" id="s-dur">
         <label><input type="radio" name="dur" value="10"><span>10 s</span></label>
         <label><input type="radio" name="dur" value="20"><span>20 s</span></label>
         <label><input type="radio" name="dur" value="30"><span>30 s</span></label>
@@ -113,85 +432,48 @@ label.eyebrow{margin-top:16px}
         <label><input type="radio" name="dur" value="60"><span>60 s</span></label>
         <label><input type="radio" name="dur" value="90"><span>90 s</span></label>
         <label><input type="radio" name="dur" value="0"><span>Sans limite</span></label>
-      </div>
-      <div class="eyebrow" style="margin:16px 0 6px">Points</div>
-      <div class="opts" id="s-mode">
+      </div></div>
+      <div class="fld"><span class="eyebrow">Points</span><div class="opts" id="s-mode">
         <label><input type="radio" name="mode" value="speed"><span>Bonus de rapidité</span></label>
         <label><input type="radio" name="mode" value="fixed"><span>500 points par bonne réponse</span></label>
-      </div>
-      <div class="small" id="s-modeh" style="margin-top:6px"></div>
-      <details class="more" id="s-more"><summary><span class="eyebrow">Autres réglages</span> <span class="small" id="s-msum"></span></summary>
-      <div class="eyebrow" style="margin:12px 0 6px">Lecture des cartons</div>
-      <div class="opts" id="s-src">
+      </div><div class="small" id="s-modeh"></div></div>
+      <div class="fld"><span class="eyebrow">Lecture des cartons</span><div class="opts" id="s-src">
         <label><input type="radio" name="src" value="phone"><span>Avec mon téléphone</span></label>
         <label><input type="radio" name="src" value="local"><span>Webcam de l'ordinateur</span></label>
-      </div>
-      <div class="eyebrow" style="margin:16px 0 6px">Précision du chrono</div>
-      <div class="opts" id="s-step">
+      </div></div>
+      <details class="more" id="s-more"><summary><span class="eyebrow">Autres réglages</span> <span class="small" id="s-msum"></span></summary>
+        <div class="fld" style="margin-top:18px"><span class="eyebrow">Précision du chrono</span><div class="opts" id="s-step">
         <label><input type="radio" name="step" value="0.1"><span>Au dixième</span></label>
         <label><input type="radio" name="step" value="1"><span>À la seconde</span></label>
         <label><input type="radio" name="step" value="3"><span>Par 3 s</span></label>
         <label><input type="radio" name="step" value="5"><span>Par 5 s</span></label>
       </div>
-      <p class="small" style="margin:6px 0 0">Les réponses lues dans la même tranche de temps sont ex æquo. Par 3 ou 5 s, un balayage de la classe ne départage pas les élèves au hasard.</p>
-      <label class="chk"><input type="checkbox" id="s-shuffle"> Mélanger l'ordre des questions</label>
-      <label class="chk"><input type="checkbox" id="s-auto"> Fermer la question dès que tout le monde a répondu</label>
-      <label class="chk"><input type="checkbox" id="s-sim"> Simulation sans caméra, pour essayer</label>
+        <p class="small">Les réponses lues dans la même tranche de temps sont ex æquo. Par 3 ou 5 s, un balayage de la classe ne départage pas les élèves au hasard.</p></div>
+        <label class="chk"><input type="checkbox" id="s-shuffle"> Mélanger l'ordre des questions</label>
+        <label class="chk"><input type="checkbox" id="s-auto"> Fermer la question dès que tout le monde a répondu</label>
+        <label class="chk"><input type="checkbox" id="s-sim"> Simulation sans caméra, pour essayer</label>
       </details>
       <div class="sess" id="s-sess" hidden></div>
-      <div class="rowf"><button class="btn fill" id="b-play">Ouvrir la partie</button><button class="btn" id="b-test">Tester la caméra</button></div>
+      <div class="rowf golaunch"><button class="btn fill big" id="b-play">Lancer la partie <span class="arrow" aria-hidden="true"><i>→</i><i>→</i></span></button><button class="btn" id="b-test">Tester la caméra</button></div>
     </div>
-    <div>
-      <div class="sec">
-        <div class="eyebrow">Bibliothèque de quiz</div>
-        <input id="q-search" type="search" placeholder="Rechercher un quiz (titre ou contenu)" style="margin:10px 0 8px" aria-label="Rechercher un quiz">
-        <div class="opts" id="q-flt"></div>
-        <div class="opts" id="q-cflt" style="margin-top:6px"></div>
-        <ul class="idx" id="l-quiz"></ul>
-        <div class="qmore" id="q-count"></div>
-        <button class="btn sm" id="b-newquiz">Nouveau quiz</button>
+    <div class="side-c">
+      <div class="card c-cart"><svg role="img" aria-label="Exemple de carton réponse, numéro 12" viewBox="8 8 204 204"><rect x="10" y="10" width="200" height="200" rx="18" fill="#fff" stroke="#1B1A18" stroke-width="2"/><rect x="50" y="50" width="120" height="120" fill="#1B1A18"/><rect x="130" y="70" width="20.4" height="20.4" fill="#fff"/><rect x="130" y="90" width="20.4" height="20.4" fill="#fff"/><rect x="70" y="110" width="20.4" height="20.4" fill="#fff"/><rect x="110" y="110" width="20.4" height="20.4" fill="#fff"/><rect x="90" y="130" width="20.4" height="20.4" fill="#fff"/><rect x="110" y="130" width="20.4" height="20.4" fill="#fff"/><rect x="130" y="130" width="20.4" height="20.4" fill="#fff"/><text x="110" y="34" transform="rotate(0 110 34)" text-anchor="middle" dominant-baseline="central" font-family="DM Mono, monospace" font-size="18" fill="#1B1A18">A</text><text x="186" y="110" transform="rotate(90 186 110)" text-anchor="middle" dominant-baseline="central" font-family="DM Mono, monospace" font-size="18" fill="#1B1A18">B</text><text x="110" y="186" transform="rotate(180 110 186)" text-anchor="middle" dominant-baseline="central" font-family="DM Mono, monospace" font-size="18" fill="#1B1A18">C</text><text x="34" y="110" transform="rotate(-90 34 110)" text-anchor="middle" dominant-baseline="central" font-family="DM Mono, monospace" font-size="18" fill="#1B1A18">D</text><text x="24" y="32" font-family="Hanken Grotesk, sans-serif" font-size="17" fill="#1B1A18">12</text></svg><div><span class="eyebrow">Un carton par élève</span><span>La lettre tournée vers le haut, c'est sa réponse.</span><button class="btn sm" id="b-cards2">Imprimer</button></div></div>
+      <div class="card steps">
+        <div><b>1</b><strong>Distribue les cartons</strong>Chaque élève a son numéro. En équipe, un seul carton par équipe.</div>
+        <div><b>2</b><strong>Projette la question</strong>La classe voit les réponses, de A à D.</div>
+        <div><b>3</b><strong>Les cartons se lèvent</strong>La lettre choisie en haut. Une fois lu, le carton peut être baissé.</div>
+        <div><b>4</b><strong>Scanne la classe</strong>Avec ton téléphone ou la webcam.</div>
       </div>
+      <div class="card last-g" id="last-g" hidden><svg width="96" aria-hidden="true" viewBox="0 -6 128 118"><path d="M60 6C90 4 116 24 113 56c-3 31-25 50-55 50C28 106 5 86 8 56 11 26 31 8 60 6Z" fill="#EEF773"/><path d="M39 51q7-5 13 0" stroke="#1B1A18" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M48 72q5-3 10 0" stroke="#1B1A18" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M95 68l22 24" stroke="#C8BBFB" stroke-width="9" stroke-linecap="round"/><circle cx="76" cy="50" r="19" fill="#FEFDFB" stroke="#46022F" stroke-width="5"/><ellipse cx="77" cy="51" rx="8" ry="11" fill="#1B1A18"/><circle cx="80" cy="46" r="3" fill="#FEFDFB"/><circle cx="35" cy="65" r="6" fill="#FF70D2" opacity=".45"/><circle cx="85" cy="65" r="6" fill="#FF70D2" opacity=".45"/></svg><span id="last-t"></span></div>
+      <div class="card save"><span class="eyebrow">Sauvegarde</span>
+        <p class="small">Quiz, classes et équipes sont gardés dans ce navigateur, sur cet ordinateur. Une sauvegarde de temps en temps évite les mauvaises surprises.</p>
+        <div class="b"><button class="btn sm" id="b-export">Sauvegarder (.json)</button><button class="btn sm" id="b-import">Restaurer ou importer des classes</button></div>
+        <input type="file" id="f-import" accept=".json,application/json" hidden></div>
     </div>
-  </div>
-  <div class="steps">
-    <div><b>1</b>Chaque élève a un numéro de carton dans sa classe. Les mêmes 30 cartons servent à toutes les classes.</div>
-    <div><b>2</b>En équipe, un seul carton par équipe : tu choisis au lancement qui est avec qui.</div>
-    <div><b>3</b>On tourne le carton pour mettre la lettre choisie en haut et on le lève. Une fois lu, il peut être baissé : la réponse est gardée.</div>
-    <div><b>4</b>Bonne réponse : de 1000 points (immédiate) à 500 points (à la dernière seconde).</div>
-  </div>
-  <div class="foot">
-    <span class="small">Quiz, classes et équipes sont gardés dans ce navigateur, sur cet ordinateur. Une sauvegarde de temps en temps évite les mauvaises surprises.</span>
-    <button class="btn sm" id="b-export">Sauvegarder (.json)</button>
-    <button class="btn sm" id="b-import">Restaurer ou importer des classes</button>
-    <input type="file" id="f-import" accept=".json,application/json" hidden>
-  </div>
+  </div></div>
 </section>
 
 <!-- ============ EDITEURS ============ -->
-<style>
-.ehead{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--rule);padding-bottom:18px;margin-bottom:8px}
-.ehead h1{font-weight:300;font-size:clamp(38px,5vw,64px);letter-spacing:-.03em}
-.ehead .sp{flex:1}
-.ed{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,44px);align-items:start}
-@media(max-width:860px){.ed{grid-template-columns:1fr}}
-.ed textarea{min-height:440px}
-.pv{display:grid;gap:0;border-top:1px solid var(--rule)}
-.pq{padding:14px 4px;border-bottom:1px solid var(--rule)}
-.pq.err .qt{color:var(--C)}
-.pq .qt{font-family:var(--font-serif);font-size:19px;white-space:pre-line}
-.pq ol{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:4px 14px}
-.pq li{display:flex;gap:8px;align-items:center;font-size:15px}
-.pq li.ok{font-weight:600}
-.pq li.ok::after{content:"bonne";font:500 10px var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--D)}
-.lt{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;color:#fff;font:italic 500 14px var(--font-serif);flex:none}
-.lA{background:var(--A)}.lB{background:var(--B)}.lC{background:var(--C)}.lD{background:var(--D)}
-.help{font-size:14px;color:var(--ink-2);background:var(--paper-2);border:1px solid var(--rule);border-radius:12px;padding:12px 16px;margin-top:12px}
-.help code{font-family:var(--font-mono);font-size:13px;background:var(--surface);border:1px solid var(--rule);padding:0 5px;border-radius:5px}
-.roster{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule);columns:2;column-gap:28px}
-.roster li{display:flex;gap:12px;align-items:baseline;padding:7px 2px;border-bottom:1px solid var(--rule);break-inside:avoid}
-.roster b{font:italic 300 22px var(--font-serif);color:var(--accent);min-width:1.4em;text-align:right}
-@media(max-width:520px){.roster{columns:1}}
-</style>
 <section id="v-quiz" class="wrap" hidden>
   <div class="ehead"><div><div class="eyebrow">Quiz</div><h1>Questions</h1></div><div class="sp"></div><button class="btn ghost" data-home>Retour</button><button class="btn" id="q-del">Supprimer</button><button class="btn fill" id="q-save">Enregistrer</button></div>
   <div class="ed">
@@ -210,7 +492,7 @@ label.eyebrow{margin-top:16px}
         Les lignes qui commencent par <code>&gt;</code>, après les réponses, forment la correction détaillée (une ligne <code>&gt;</code> vide sépare deux paragraphes, <code>**gras**</code>, formules centrées entre <code>$$...$$</code>).
       </div>
     </div>
-    <div><div class="eyebrow" style="margin:16px 0 5px">Aperçu</div><div class="pv" id="q-pv"></div></div>
+    <div><div class="eyebrow" style="margin:18px 0 12px">Aperçu</div><div class="pv" id="q-pv"></div></div>
   </div>
 </section>
 
@@ -226,22 +508,11 @@ label.eyebrow{margin-top:16px}
       <textarea id="c-src" spellcheck="false" placeholder="Prénom Nom"></textarea>
       <p class="small">Garde le même ordre toute l'année, chaque élève garde son numéro. Pour un élève parti, remplace son nom par un tiret plutôt que de supprimer la ligne.</p>
     </div>
-    <div><div class="eyebrow" style="margin:16px 0 5px">Numéros de carton</div><ul class="roster" id="c-pv"></ul></div>
+    <div><div class="eyebrow" style="margin:18px 0 12px">Numéros de carton</div><ul class="roster" id="c-pv"></ul></div>
   </div>
 </section>
 
 <!-- ============ EQUIPES ============ -->
-<style>
-.tm{border-top:1px solid var(--rule);margin-top:10px}
-.tr{display:grid;grid-template-columns:110px 1fr auto;gap:14px;align-items:center;padding:10px 2px;border-bottom:1px solid var(--rule)}
-@media(max-width:600px){.tr{grid-template-columns:1fr}}
-.tr .cn{font-family:var(--font-serif);font-size:18px}
-.tr .cn b{font-style:italic;font-weight:300;font-size:32px;color:var(--accent);margin-right:6px}
-.tr .sl{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px}
-.tr select{padding:7px 9px;font-size:15px}
-.free{margin-top:18px;font-size:15px}
-.free span{display:inline-block;padding:3px 10px;margin:3px 4px 0 0;border:1px solid var(--rule);border-radius:999px;background:var(--surface)}
-</style>
 <section id="v-teams" class="wrap" hidden>
   <div class="ehead"><div><div class="eyebrow" id="t-sub">Équipes</div><h1 id="t-h">Qui est avec qui ?</h1></div><div class="sp"></div><button class="btn ghost" data-home>Retour</button><button class="btn fill" id="t-go">Valider et ouvrir la partie</button></div>
   <div class="rowf" style="margin-top:16px">
@@ -256,21 +527,6 @@ label.eyebrow{margin-top:16px}
 </section>
 
 <!-- ============ CARTONS A IMPRIMER ============ -->
-<style>
-.sheets{display:flex;flex-wrap:wrap;gap:16px;margin-top:22px}
-.sheet{width:210mm;height:297mm;background:#fff;color:#000;display:flex;flex-wrap:wrap;align-content:flex-start;flex:none}
-.sheets .sheet{zoom:.3;box-shadow:0 0 0 1px var(--rule),var(--shadow-1)}
-.sheets .sheet.back{margin-left:-12px}
-.sheet svg{display:block;width:100%;height:100%}
-#print{display:none}
-@media print{
-  @page{size:A4 portrait;margin:0}
-  body{background:#fff}
-  body>*{display:none!important}
-  #print{display:block!important}
-  #print .sheet{zoom:1;box-shadow:none;break-after:page}
-}
-</style>
 <section id="v-cards" class="wrap" hidden>
   <div class="ehead"><div><div class="eyebrow">Impression</div><h1>Cartons</h1></div><div class="sp"></div><button class="btn ghost" data-home>Retour</button><button class="btn fill" id="k-print">Imprimer</button></div>
   <div class="rowf" style="align-items:flex-end;margin-top:8px">
@@ -295,180 +551,12 @@ label.eyebrow{margin-top:16px}
 </section>
 
 <!-- ============ JEU ============ -->
-<style>
-#v-game{position:fixed;inset:0;display:flex;flex-direction:column;background:var(--paper)}
-.gbar{display:flex;align-items:center;gap:10px;padding:10px 22px;border-bottom:1px solid var(--rule);flex-wrap:wrap}
-.gbar .t{font-family:var(--font-serif);font-size:19px}
-.gbar .sp{flex:1}
-.stage{flex:1;display:flex;flex-direction:column;padding:clamp(12px,2vh,26px) clamp(16px,3vw,56px) clamp(16px,2.5vh,32px);overflow:auto}
-.qtext{font-family:var(--font-serif);font-weight:400;font-size:clamp(30px,4.2vw,66px);line-height:1.1;letter-spacing:-.02em;text-align:center;white-space:pre-line;margin:clamp(4px,1.5vh,20px) auto clamp(14px,2.5vh,30px);max-width:1500px;text-wrap:balance}
-.qtext .katex,.ch .katex,.pq .katex,.nw{white-space:nowrap}
-.qtext code,.ch code{font-family:var(--font-mono);font-size:.78em;letter-spacing:0;background:#EFE9DD;border-radius:6px;padding:.05em .3em}
-.qcode{font:400 clamp(17px,1.9vw,32px)/1.45 var(--font-mono);background:#F3EEE4;border:1px solid var(--rule);border-radius:10px;padding:.6em 1em;margin:0 auto clamp(10px,2vh,22px);max-width:min(100%,1100px);width:max-content;text-align:left;white-space:pre;overflow:auto;color:var(--ink)}
-.qcode.sm,.qcode.pv{font-size:clamp(14px,1.3vw,20px)}
-.clock{display:flex;align-items:baseline;gap:18px;margin-bottom:clamp(12px,2vh,22px)}
-.clock .sec{font:italic 300 clamp(44px,5vw,80px)/1 var(--font-serif);min-width:1.6em;color:var(--accent)}
-.clock .low{color:var(--A)}
-.timer{flex:1;height:4px;background:var(--rule);position:relative;align-self:center}
-.timer i{position:absolute;inset:0;transform-origin:left;background:var(--ink)}
-.clock .cnt{font-family:var(--font-mono);font-size:clamp(13px,1.1vw,16px);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);white-space:nowrap}
-.choices{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.3vw,18px);flex:1;min-height:180px}
-.ch{display:flex;align-items:center;gap:clamp(14px,1.6vw,26px);border-radius:12px;padding:clamp(12px,1.6vw,26px) clamp(14px,1.8vw,30px);background:var(--surface);border:1px solid var(--rule);font-size:clamp(24px,2.9vw,46px);position:relative;overflow:hidden;box-shadow:var(--shadow-1)}
-.ch .L{flex:none;width:1.55em;height:1.55em;border-radius:50%;display:grid;place-items:center;color:#fff;font:italic 400 .95em/1 var(--font-serif);position:relative;z-index:1}
-.ch .tx{flex:1;position:relative;z-index:1}
-.ch.A .L{background:var(--A)}.ch.B .L{background:var(--B)}.ch.C .L{background:var(--C)}.ch.D .L{background:var(--D)}
-.ch .bar{position:absolute;left:0;top:0;bottom:0;width:0;transition:width .9s var(--ease);opacity:.12}
-.ch.A .bar{background:var(--A)}.ch.B .bar{background:var(--B)}.ch.C .bar{background:var(--C)}.ch.D .bar{background:var(--D)}
-.ch .num{font:italic 300 1.1em/1 var(--font-serif);position:relative;z-index:1;white-space:nowrap}
-.ch.good{border:2px solid var(--D)}
-.ch.good .tag{font:500 .32em var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--D);position:relative;z-index:1}
-.ch.dim{opacity:.45;box-shadow:none}
-.answered{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:clamp(12px,2vh,22px)}
-.answered span{min-width:42px;height:36px;padding:0 6px;border-radius:999px;display:grid;place-items:center;font:500 16px var(--font-mono);border:1px solid var(--rule);color:var(--ink-4);background:var(--surface);transition:all .2s}
-.answered span.on{background:var(--ink);border-color:var(--ink);color:#fff}
-.answered span.blk{border:2px dashed var(--A)}
-.count{position:fixed;inset:0;z-index:6;background:var(--paper);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(12px,3vh,36px);padding:24px;text-align:center}
-.count .cq{font:500 clamp(13px,1.3vw,18px) var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
-.count .cn{font:italic 300 clamp(120px,min(42vh,30vw),340px)/1 var(--font-serif);color:var(--accent);min-width:1ch;animation:pop .9s var(--ease) both}
-.count .cl{margin:0;font:500 clamp(13px,1.2vw,17px) var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);background:var(--surface);border:1px solid var(--rule);padding:10px 20px;border-radius:999px}
-@keyframes pop{from{opacity:0;transform:scale(.85)}}
-.stageWrap{position:relative;flex:1;display:flex;flex-direction:column}
-.stageWrap.side{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);grid-template-rows:auto auto 1fr auto;column-gap:clamp(14px,2vw,32px);align-content:start}
-.stageWrap.side>.qtext{grid-column:1/-1}
-.stageWrap.side>.qfig,.stageWrap.side>.qcode{grid-column:1;grid-row:2/4;align-self:center;margin:0 auto}
-.stageWrap.side>.qfig{width:100%}.stageWrap.side>.qfig svg{width:100%;max-width:620px;height:auto;max-height:54vh}
-.stageWrap.side .ch .tx{hyphens:none}
-.stageWrap.side>.clock{grid-column:2;grid-row:2}
-.stageWrap.side>.choices{grid-column:2;grid-row:3;grid-template-columns:1fr;gap:8px}
-.stageWrap.side .ch{min-height:0;padding-top:.45em;padding-bottom:.45em}
-.stageWrap.side>.answered{grid-column:1/-1}
-.answered.tight{gap:4px}.answered.tight span{min-width:32px;height:28px;font-size:13px}
-.next{display:flex;justify-content:flex-end;gap:10px;margin-top:18px;flex-wrap:wrap}
-#pv{position:fixed;right:16px;bottom:16px;width:min(340px,30vw);border-radius:12px;background:#000;box-shadow:0 10px 30px rgba(26,23,19,.25);z-index:5;overflow:hidden}
-#pv canvas{display:block;width:100%;height:auto}
-#pv .st{position:absolute;left:10px;top:6px;color:#fff;font:11px var(--font-mono);text-shadow:0 1px 2px #000}
-/* résultats */
-.res{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(18px,3vw,48px);flex:1;align-items:start}
-@media(max-width:860px){.res{grid-template-columns:1fr}}
-.res .choices{grid-template-columns:1fr;min-height:0}
-.res .ch{font-size:clamp(20px,2.2vw,34px);padding:clamp(10px,1.1vw,16px) clamp(14px,1.4vw,22px)}
-.fast .stat{font-family:var(--font-mono);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);margin:6px 0 10px}
-.fast h3{font-size:clamp(26px,2.6vw,40px)}
-.fr{display:grid;grid-template-columns:1.6em 1fr auto auto;gap:14px;align-items:baseline;padding:12px 2px;border-bottom:1px solid var(--rule);font-size:clamp(18px,1.8vw,28px)}
-.fr:first-of-type{border-top:1px solid var(--rule)}
-.fr .r{font:italic 300 1.4em/1 var(--font-serif);color:var(--accent)}
-.fr .n{font-family:var(--font-serif);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.fr .t{font-family:var(--font-mono);font-size:.7em;white-space:nowrap}
-.fr .p{font-family:var(--font-mono);font-size:.7em;color:var(--ink-3);white-space:nowrap;min-width:3.4em;text-align:right}
-/* classement */
-.btitle{text-align:center;font-weight:300;font-size:clamp(36px,4.4vw,68px);letter-spacing:-.03em;margin:clamp(4px,1.5vh,18px) 0 clamp(14px,2.5vh,30px)}
-.board{max-width:1100px;width:100%;margin:0 auto;border-top:1px solid var(--rule)}
-.br{display:grid;grid-template-columns:2.2em 1fr auto auto auto;gap:clamp(12px,1.6vw,28px);align-items:center;padding:clamp(8px,1.1vh,14px) 6px;border-bottom:1px solid var(--rule);font-size:clamp(20px,2.1vw,34px);animation:rise .55s var(--ease) both}
-.br .rk{font:italic 300 1.55em/.9 var(--font-serif);color:var(--accent);text-align:right}
-.br .n{font-family:var(--font-serif);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.br .n small{display:block;font:400 .45em var(--font-sans);color:var(--ink-3);overflow:hidden;text-overflow:ellipsis}
-.br .mv,.br .add{font-family:var(--font-mono);font-size:.55em;white-space:nowrap;text-align:right;min-width:3.6em}
-.mv.up{color:var(--D)}.mv.dn{color:var(--A)}.mv.eq{color:var(--ink-4)}
-.br .add{color:var(--ink-3)}
-.br .sc{font-family:var(--font-serif);min-width:3.6em;text-align:right;white-space:nowrap}
-@keyframes rise{from{opacity:0;transform:translateY(12px)}}
-/* podium */
-.podium{display:grid;grid-template-columns:1fr 1.15fr 1fr;align-items:end;gap:clamp(12px,2vw,36px);max-width:1000px;width:100%;margin:clamp(6px,2vh,26px) auto 30px}
-.pd{text-align:center;animation:rise .8s var(--ease) both;border-bottom:4px solid var(--accent);padding-bottom:16px}
-.pd .rk{font:italic 300 clamp(70px,9vw,150px)/.85 var(--font-serif);color:var(--accent)}
-.pd .nm{font-family:var(--font-serif);font-size:clamp(22px,2.4vw,38px);line-height:1.1;margin-top:10px}
-.pd .who{font-size:clamp(13px,1.1vw,16px);color:var(--ink-3);margin-top:4px}
-.pd .pt{font-family:var(--font-mono);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);margin-top:8px}
-.pd.p1{order:2}.pd.p1 .rk{font-size:clamp(100px,13vw,210px)}
-.pd.p2{order:1;animation-delay:.25s;border-color:var(--ink-4)}.pd.p2 .rk{color:var(--ink-3)}
-.pd.p3{order:3;animation-delay:.5s;border-color:var(--paper-3)}.pd.p3 .rk{color:var(--ink-4)}
-table.full{width:100%;max-width:1100px;margin:0 auto;border-collapse:collapse;font-size:15.5px}
-table.full th{font:500 11px var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);text-align:left;padding:8px 10px;border-bottom:1px solid var(--ink)}
-table.full td{padding:9px 10px;border-bottom:1px solid var(--rule)}
-table.full .num{text-align:right;white-space:nowrap}
-/* salle d'attente */
-.lobby{display:grid;grid-template-columns:1fr minmax(300px,500px);gap:clamp(20px,3vw,44px);align-items:start}
-@media(max-width:860px){.lobby{grid-template-columns:1fr}}
-.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:0 18px;border-top:1px solid var(--rule)}
-.tile{display:grid;grid-template-columns:2em 1fr 28px;gap:10px;align-items:center;padding:9px 4px;border-bottom:1px solid var(--rule);cursor:pointer;transition:background .2s}
-.tile b{font:italic 300 24px/1 var(--font-serif);color:var(--ink-4);text-align:right}
-.tile span{font-size:14.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.tile i{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;color:#fff;font:italic 400 15px var(--font-serif);border:1px solid var(--rule)}
-.tile.on{background:color-mix(in oklab,var(--accent) 9%,var(--paper))}
-.tile.on b{color:var(--accent)}
-.tile.live i{box-shadow:0 0 0 3px color-mix(in oklab,var(--accent) 35%,transparent)}
-.tile.off span{text-decoration:line-through;color:var(--ink-4)}
-#lob-c{width:100%;height:auto;display:block;border-radius:12px;background:#000}
-.note{font-size:14.5px;color:var(--ink-2);border-left:2px solid var(--rule);padding:4px 0 4px 14px;margin-top:14px}
-.note.warn{border-color:var(--A)}
-/* accueil */
-.home-cols{grid-template-columns:minmax(320px,1fr) minmax(0,1.2fr)}
-@media(min-width:861px){#launch{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto;padding-right:6px}}
-.more{margin-top:16px;border-top:1px solid var(--rule);padding-top:10px}
-.more summary{cursor:pointer;list-style:none;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
-.more summary::-webkit-details-marker{display:none}
-.more summary .eyebrow::after{content:" +";color:var(--ink-4)}
-.more[open] summary .eyebrow::after{content:" −"}
-/* liste des quiz */
-.idx li.qrow{grid-template-columns:minmax(44px,auto) minmax(0,1fr) auto;padding:9px 4px}
-.idx li.qrow .nm{font-size:18px}
-.idx li.qrow .b{flex-wrap:nowrap}
-.idx li.qrow .nm{overflow-wrap:normal;word-break:normal;hyphens:manual}
-.qrow.sel{background:color-mix(in oklab,var(--accent) 7%,var(--paper))}
-.idx .meta .last{color:var(--accent)}
-#l-quiz{max-height:min(520px,62vh);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--rule) transparent;border-bottom:1px solid var(--rule)}
-#l-quiz li:last-child{border-bottom:0}
-.qmore{font-size:12.5px;color:var(--ink-3);margin:6px 0 10px}
-.sess{margin:18px 0 0;padding:12px 14px;border:1px solid var(--rule);border-left:3px solid var(--accent);border-radius:6px;background:var(--surface);font-size:14px;line-height:1.5}
-.sess .eyebrow{display:block;margin-bottom:2px}
-.qrow .acts{display:flex;gap:14px;margin-top:3px;font-size:13px}
-.qrow .acts .lnk{color:var(--ink-3);text-decoration-color:var(--rule)}
-.qrow .acts .lnk:hover{color:var(--accent)}
-#q-flt span,#q-cflt span,#launch .opts span{min-height:34px;padding:4px 12px;font-size:13.5px}
-.figtag{border:1px solid var(--rule);border-radius:999px;padding:0 6px}
-.lnk{border:0;background:none;padding:0;font:inherit;color:var(--accent);text-decoration:underline;cursor:pointer}
-#launch.flash{animation:flash 1.2s var(--ease)}
-@keyframes flash{0%{box-shadow:0 0 0 0 color-mix(in oklab,var(--accent) 45%,transparent)}100%{box-shadow:0 0 0 18px transparent}}
-#launch{border-radius:12px}
-.pq.off{opacity:.45}
-.pq.off .qt{text-decoration:line-through}
-/* figures */
-.qfig{display:flex;justify-content:center;margin:0 auto clamp(10px,1.6vh,20px);max-width:100%}
-.qfig svg{display:block;max-width:min(100%,1000px);height:34vh;width:auto}
-.qfig.sm svg{height:24vh}
-.qfig.pv{justify-content:flex-start;margin:8px 0}.qfig.pv svg{height:170px}
-/* corrections */
-.corr{background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:clamp(14px,1.6vw,26px) clamp(16px,1.8vw,30px);font-size:clamp(17px,1.5vw,23px);line-height:1.5;box-shadow:var(--shadow-1);overflow-x:auto}
-.corr p{margin:0 0 .7em}
-.corr ul{margin:0 0 .7em;padding-left:1.2em}
-.corr .rep{margin:.4em 0 0;font:500 13px var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
-.corr .katex-display{margin:.5em 0;overflow-x:auto;overflow-y:hidden}
-.qnav{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:0 auto clamp(10px,1.6vh,18px);max-width:1200px}
-.qn{min-width:40px;height:36px;padding:0 8px;border-radius:999px;border:1px solid var(--rule);background:var(--surface);font:500 15px var(--font-mono);cursor:pointer;color:var(--ink-2)}
-.qn.hi{border-color:color-mix(in oklab,var(--D) 60%,var(--rule));background:color-mix(in oklab,var(--D) 12%,var(--surface))}
-.qn.mid{border-color:color-mix(in oklab,var(--C) 40%,var(--rule));background:color-mix(in oklab,var(--C) 8%,var(--surface))}
-.qn.lo{border-color:color-mix(in oklab,var(--A) 60%,var(--rule));background:color-mix(in oklab,var(--A) 14%,var(--surface))}
-.qn.cur{background:var(--ink);border-color:var(--ink);color:#fff}
-.qn:hover{transform:translateY(-1px)}
-.qleg{display:flex;gap:14px;justify-content:center;font-size:13px;color:var(--ink-3);margin:-6px 0 12px}
-.qleg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle}
-.pcorr{font-size:14.5px;padding:10px 14px;margin-top:8px;box-shadow:none;background:var(--paper-2)}
-.corrv{grid-template-columns:1fr 1.2fr}
-@media(max-width:860px){.corrv{grid-template-columns:1fr}}
-/* liaison */
-.qr{background:#fff;border:1px solid var(--rule);border-radius:12px;padding:14px;max-width:300px}
-.qr svg{display:block;width:100%;height:auto}
-.lk-on{display:flex;align-items:center;gap:10px;font:400 24px var(--font-serif);padding:14px 0;border-bottom:1px solid var(--rule)}
-.dot{width:10px;height:10px;border-radius:50%;background:var(--A);flex:none}.dot.ok{background:var(--D)}
-/* dialogue */
-#dlg{position:fixed;inset:0;background:rgba(26,23,19,.35);display:grid;place-items:center;z-index:20;padding:16px}
-#dlg>div{background:var(--paper);border:1px solid var(--rule);border-radius:12px;padding:24px;max-width:460px;width:100%;box-shadow:0 24px 60px rgba(26,23,19,.18)}
-#dlg p{margin:0 0 18px;font:400 20px/1.3 var(--font-serif)}
-</style>
 <section id="v-game" hidden>
   <div class="gbar">
+    <span class="logo" aria-hidden="true"><span>Ma</span><span>Bémat</span></span>
     <span class="t" id="g-title"></span><span class="eyebrow" id="g-step"></span><div class="sp"></div>
-    <span class="eyebrow" id="g-fps"></span>
+    <span id="g-live"></span>
+    <span class="small" id="g-fps"></span>
     <button class="btn sm" id="g-cam">Caméra</button>
     <button class="btn sm" id="g-fs">Plein écran</button>
     <button class="btn sm" id="g-quit">Quitter</button>
@@ -476,27 +564,9 @@ table.full .num{text-align:right;white-space:nowrap}
   <div class="stage" id="g-stage"></div>
 </section>
 <!-- ============ SCANNER (téléphone) ============ -->
-<style>
-#v-scan{position:fixed;inset:0;display:flex;flex-direction:column;background:#111;color:#FBF8F3;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
-.sc-top{padding:12px 16px;display:flex;align-items:center;gap:10px;background:var(--paper);color:var(--ink);border-bottom:1px solid var(--rule)}
-.sc-top .t{font-family:var(--font-serif);font-size:18px;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.dot{width:10px;height:10px;border-radius:50%;background:var(--A);flex:none}
-.dot.ok{background:var(--D)}
-#sc-c{flex:1;width:100%;min-height:0;object-fit:contain;display:block}
-.sc-bot{padding:12px 16px 16px;background:var(--paper);color:var(--ink);border-top:1px solid var(--rule)}
-.sc-bot .big{font:italic 300 30px/1.1 var(--font-serif)}
-.sc-bot .big em{color:var(--accent)}
-.lk-more{margin-top:8px}.lk-more summary{cursor:pointer;text-decoration:underline;text-decoration-color:var(--rule)}.lk-more .qr{margin-top:10px}
-.lensw{display:flex;gap:4px;flex:none}.lens{font:500 14px var(--font-sans);min-width:46px;height:34px;border-radius:17px;border:1px solid var(--rule);background:var(--paper);color:var(--ink)}.lens.flip{padding:0 12px 0 30px;background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232A2A2A' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 11a8 8 0 0 0-14.3-4.9L4 8'/%3E%3Cpath d='M4 3v5h5'/%3E%3Cpath d='M4 13a8 8 0 0 0 14.3 4.9L20 16'/%3E%3Cpath d='M20 21v-5h-5'/%3E%3C/svg%3E") no-repeat 9px center/16px}
-@media(max-width:440px){#sc-fps{display:none}}
-.lens.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.sc-act{display:flex;gap:8px;margin-top:10px}.sc-act .btn{flex:1;min-height:52px;font-size:16px}
-.sc-start{flex:1;display:grid;place-items:center;text-align:center;padding:24px;background:var(--paper);color:var(--ink)}
-.sc-start h1{font-weight:300;font-size:44px;margin-bottom:12px}
-</style>
 <section id="v-scan" hidden>
   <div class="sc-top"><span class="dot" id="sc-dot"></span><span class="t" id="sc-t">Connexion à l'ordinateur...</span><span class="lensw" id="sc-lens"></span><span class="eyebrow" id="sc-fps"></span></div>
-  <div class="sc-start" id="sc-start"><div><div class="eyebrow">MaBémat · scanner</div><h1>Cartons <em>réponses</em></h1><p class="small" style="max-width:320px;margin:0 auto 20px">Le téléphone lit les cartons et envoie les réponses à l'ordinateur. Garde cette page ouverte pendant toute la partie.</p><button class="btn fill" id="sc-go">Démarrer la caméra</button></div></div>
+  <div class="sc-start" id="sc-start"><div><svg class="masc" aria-hidden="true" viewBox="-20 -24 170 140"><path d="M60 6C90 4 116 24 113 56c-3 31-25 50-55 50C28 106 5 86 8 56 11 26 31 8 60 6Z" fill="#EEF773"/><ellipse cx="46" cy="50" rx="5" ry="7.5" fill="#1B1A18"/><ellipse cx="73" cy="50" rx="5" ry="7.5" fill="#1B1A18"/><path d="M52 67q8 8 16 0" stroke="#1B1A18" stroke-width="3.5" fill="none" stroke-linecap="round"/><circle cx="35" cy="65" r="6" fill="#FF70D2" opacity=".45"/><circle cx="85" cy="65" r="6" fill="#FF70D2" opacity=".45"/></svg><div class="eyebrow">MaBémat · scanner</div><h1>Cartons <em>réponses</em></h1><p class="small" style="max-width:320px;margin:0 auto 20px">Le téléphone lit les cartons et envoie les réponses à l'ordinateur. Garde cette page ouverte pendant toute la partie.</p><button class="btn fill" id="sc-go">Démarrer la caméra</button></div></div>
   <canvas id="sc-c" width="720" height="1280" hidden></canvas>
   <div class="sc-bot"><div class="eyebrow" id="sc-step">En attente</div><div class="big" id="sc-big">Vise la classe</div><div class="small" id="sc-tip" style="margin-top:4px">Tiens le téléphone en hauteur, balaie lentement les rangs.</div><div class="sc-act"><button class="btn" id="sc-skip" hidden>Passer</button><button class="btn fill" id="sc-next" hidden></button></div></div>
 </section>
@@ -1766,6 +1836,10 @@ const DEF={
   classes:[{id:'test',name:'Classe test',level:'2nde',students:['Alice','Bilal','Chloé','Dylan','Emma','Farah','Gabin','Hugo','Inès','Jade','Kenzo','Léa','Malik','Nina','Oscar','Paul','Rose','Sacha','Tom','Yanis'],teams:{}}],
   quizzes:[{id:'ex',title:'Automatismes (exemple)',src:SAMPLE}],history:[],
   settings:{duration:20,team:1,src:'phone',step:1,stepV:2,res:1080,orient:0,camId:'',shuffle:false,auto:true,sim:false,lastClass:'test',lastQuiz:'ex',cardsN:30,cardsSize:2}};
+/* mascotte citron, selon le moment (maquette, planches 11 et 13) */
+const MASC={attend:`<svg class="masc" aria-hidden="true" viewBox="-20 -24 170 140"><path d="M60 6C90 4 116 24 113 56c-3 31-25 50-55 50C28 106 5 86 8 56 11 26 31 8 60 6Z" fill="#EEF773"/><circle cx="45" cy="48" r="8" fill="#1B1A18"/><circle cx="73" cy="48" r="8" fill="#1B1A18"/><circle cx="47" cy="45" r="2.5" fill="#FEFDFB"/><circle cx="75" cy="45" r="2.5" fill="#FEFDFB"/><ellipse cx="60" cy="72" rx="6" ry="8" fill="#1B1A18"/><circle cx="35" cy="65" r="6" fill="#FF70D2" opacity=".45"/><circle cx="85" cy="65" r="6" fill="#FF70D2" opacity=".45"/></svg>`,ravie:`<svg class="masc" aria-hidden="true" viewBox="-20 -24 170 140"><path d="M60 6C90 4 116 24 113 56c-3 31-25 50-55 50C28 106 5 86 8 56 11 26 31 8 60 6Z" fill="#EEF773"/><path d="M40 52q6-7 12 0M67 52q6-7 12 0" stroke="#1B1A18" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M48 64q12 18 24 0Z" fill="#1B1A18"/><path d="M54 72q6 4 12 0" fill="#FF8FA3"/><path d="M14 18l-8-8M60 -4v-10M106 18l8-8" stroke="#EEF773" stroke-width="3.5" stroke-linecap="round"/><circle cx="35" cy="65" r="6" fill="#FF70D2" opacity=".45"/><circle cx="85" cy="65" r="6" fill="#FF70D2" opacity=".45"/></svg>`,fete:`<svg class="masc" aria-hidden="true" viewBox="-20 -24 170 140"><path d="M60 6C90 4 116 24 113 56c-3 31-25 50-55 50C28 106 5 86 8 56 11 26 31 8 60 6Z" fill="#EEF773"/><path d="M40 52q6-7 12 0M67 52q6-7 12 0" stroke="#1B1A18" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M48 64q12 18 24 0Z" fill="#1B1A18"/><path d="M54 72q6 4 12 0" fill="#FF8FA3"/><rect x="-6" y="10" width="8" height="4" rx="2" fill="#FF70D2" transform="rotate(-30 -2 12)"/><rect x="120" y="14" width="8" height="4" rx="2" fill="#BEDFFE" transform="rotate(25 124 16)"/><rect x="10" y="-10" width="7" height="4" rx="2" fill="#FF7714"/><rect x="98" y="-12" width="7" height="4" rx="2" fill="#C8BBFB" transform="rotate(40 101 -10)"/><circle cx="128" cy="44" r="3" fill="#FF70D2"/><circle cx="-8" cy="46" r="3" fill="#BEDFFE"/><circle cx="35" cy="65" r="6" fill="#FF70D2" opacity=".45"/><circle cx="85" cy="65" r="6" fill="#FF70D2" opacity=".45"/></svg>`,sourit:`<svg class="masc" aria-hidden="true" viewBox="-20 -24 170 140"><path d="M60 6C90 4 116 24 113 56c-3 31-25 50-55 50C28 106 5 86 8 56 11 26 31 8 60 6Z" fill="#EEF773"/><ellipse cx="46" cy="50" rx="5" ry="7.5" fill="#1B1A18"/><ellipse cx="73" cy="50" rx="5" ry="7.5" fill="#1B1A18"/><path d="M52 67q8 8 16 0" stroke="#1B1A18" stroke-width="3.5" fill="none" stroke-linecap="round"/><circle cx="35" cy="65" r="6" fill="#FF70D2" opacity=".45"/><circle cx="85" cy="65" r="6" fill="#FF70D2" opacity=".45"/></svg>`};
+const live=h=>{$('#g-live').innerHTML=h||''};
+const dots=()=>G&&G.qs.length?`<span class="dots" aria-hidden="true">${G.qs.map((_,i)=>`<i${i<=G.idx?' class="on"':''}></i>`).join('')}</span>`:'';
 let S=null;
 try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
 if(!S||!Array.isArray(S.classes))S=JSON.parse(JSON.stringify(DEF));
@@ -1868,7 +1942,13 @@ window.addEventListener('load',()=>math(document.body));
 
 /* ---------- navigation ---------- */
 const VIEWS=['home','quiz','class','teams','cards','hist','game','scan','prev'];
-function show(v){for(const x of VIEWS)$('#v-'+x).hidden=x!==v;window.scrollTo(0,0)}
+function show(v){
+  /* on ne remonte en haut de page que si l'on change d'écran : choisir un réglage ne fait plus sauter la page */
+  const same=!$('#v-'+v).hidden;for(const x of VIEWS)$('#v-'+x).hidden=x!==v;if(!same)window.scrollTo(0,0);
+  $('#top').hidden=v==='game'||v==='scan';
+  const cur={home:'n-new',hist:'b-hist',cards:'b-cards',quiz:'n-quiz',prev:'n-quiz',class:'n-class'}[v];
+  for(const b of document.querySelectorAll('#top nav button'))b.id===cur?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current');
+}
 document.addEventListener('click',e=>{if(e.target.closest('[data-home]'))home()});
 function ask(msg,yes){
   return new Promise(res=>{
@@ -1894,7 +1974,7 @@ function home(){
   $('#s-quiz').previousElementSibling.textContent=cl0&&cl0.level&&qlist!==S.quizzes?'Quiz · niveau '+cl0.level:'Quiz';
   {const sq=S.quizzes.find(q=>q.id===st.lastQuiz),ex=sq&&EXCL[sq.id]||[],m=sq&&qinfo(sq);
    $('#s-qinfo').innerHTML=sq?`${m.kept} question${m.kept>1?'s':''}${ex.length?` (${ex.length} exclue${ex.length>1?'s':''} pour cette séance)`:''}${m.last?' · joué le '+dmy(m.last)+' avec '+esc(m.cl.name):''} · <button class="lnk" id="s-prev">Aperçu</button>`:'';
-   const b=$('#s-prev');if(b)b.onclick=()=>previewView(sq.id)}
+   $('#s-qinfo').hidden=!ex.length;const b=$('#s-prev');if(b)b.onclick=()=>previewView(sq.id)}
   radio('team',st.team);radio('dur',st.duration);radio('mode',st.mode==='fixed'?'fixed':'speed');
   $('#s-modeh').textContent=st.mode==='fixed'?'Une bonne réponse rapporte 500 points, quel que soit le temps mis : tu peux scanner la classe tranquillement. Les ex æquo restent ex æquo.':'De 1000 points pour une réponse immédiate à 500 points à la fin du temps. Les ex æquo sont départagés par le temps.';radio('src',st.src);radio('step',st.step);
   $('#s-shuffle').checked=st.shuffle;$('#s-auto').checked=st.auto;$('#s-sim').checked=st.sim;
@@ -1910,8 +1990,21 @@ function home(){
    if(gs.length)el.innerHTML=`<span class="eyebrow">Séance en cours</span> <span>${gs.length} quiz joué${gs.length>1?'s':''} aujourd'hui avec ${esc(cn)}. Les points s'additionnent.</span> <button class="lnk" id="s-sv">Voir le total</button> · <button class="lnk" id="s-sr">Recommencer à zéro</button>`;
    const v=$('#s-sv');if(v){v.onclick=()=>sessionView(cn,false);
      $('#s-sr').onclick=async()=>{if(await ask('Recommencer le total de la séance à zéro ? Les parties restent dans l\'historique.','Recommencer')){S.sessReset=S.sessReset||{};S.sessReset[cn]=Date.now();save();home()}}}}
+  $('#s-classp').innerHTML=[...$('#s-class').options].map(o=>{const c=S.classes.find(x=>x.id===o.value);
+    return `<label><input type="radio" name="clsp" value="${esc(o.value)}"${o.selected?' checked':''}><span>${c?`${esc(c.name)}<small title="${activeIdx(c).length} élèves">${activeIdx(c).length}</small>`:'Sans liste'}</span></label>`}).join('');
+  lastGame();
   renderQuizList();
 }
+/* rappel de la dernière partie de l'historique */
+function lastGame(){
+  const h=S.history[S.history.length-1];$('#last-g').hidden=!h;if(!h)return;
+  let best=null;h.questions.forEach((_,i)=>{const a=h.players.filter(p=>p.hist[i]&&p.hist[i].L&&!p.hist[i].neut),o=a.filter(p=>p.hist[i].ok).length;if(a.length&&(!best||o/a.length>best.r))best={i,r:o/a.length}});
+  $('#last-t').innerHTML=`Dernière partie : <strong>${esc(h.className)} · ${esc(h.quizTitle)}</strong>, le ${dmy(h.date)}.${best&&best.r?`<br>Question la mieux réussie : la ${best.i+1}, ${Math.round(best.r*100)} % de bonnes réponses.`:''}`;
+}
+$('#s-classp').addEventListener('change',e=>{$('#s-class').value=e.target.value;setTimeout(()=>{const c=document.querySelector('#s-classp input:checked');if(c)c.focus({preventScroll:true})})});
+/* la bibliothèque est maintenant dans le panneau : ses filtres ne sont pas des réglages de partie */
+$('#lib').addEventListener('change',e=>e.stopPropagation());
+const goTo=s=>{home();const el=$(s);el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')};
 let QF={lvl:'*',txt:'',cat:'*',auto:null};
 const EXCL={};
 const CATS={auto:'Automatismes',can:'Course aux nombres',ch:'Chapitres',autre:'Autres'};
@@ -1931,7 +2024,7 @@ function qinfo(q){
 }
 const dmy=d=>d?d.slice(8,10)+'/'+d.slice(5,7):'';
 function playQuiz(id){
-  S.settings.lastQuiz=id;save();home();
+  const here=!$('#v-home').hidden;S.settings.lastQuiz=id;save();home();if(here)return;
   const l=$('#launch');l.scrollIntoView({behavior:'smooth',block:'start'});
   l.classList.remove('flash');void l.offsetWidth;l.classList.add('flash');
 }
@@ -1945,10 +2038,12 @@ function renderQuizList(){
   $('#q-cflt').innerHTML=cats.length>2?cats.map(c=>`<label><input type="radio" name="qcflt" value="${c}"${QF.cat===c?' checked':''}><span>${c==='*'?'Toutes':CATS[c]} · ${c==='*'?inLvl.length:inLvl.filter(q=>qcat(q)===c).length}</span></label>`).join(''):'';
   const words=norm(QF.txt).split(/\s+/).filter(Boolean);
   const list=inLvl.filter(q=>(QF.cat==='*'||qcat(q)===QF.cat)&&words.every(w=>norm(q.title+' '+q.src).includes(w)));
-  $('#l-quiz').innerHTML=list.map(q=>{const m=qinfo(q),sel=q.id===S.settings.lastQuiz;
-    return `<li class="qrow${sel?' sel':''}" style="--lc:${LVL[q.level]||'var(--ink-4)'}"><span class="num">${esc(q.level||'·')}</span><span><span class="nm">${esc(q.title)}</span>
-    <span class="meta">${CATS[qcat(q)]} · ${m.kept<m.n?m.kept+'/'+m.n:m.n} questions${m.fig?' · <span class="figtag">figures</span>':''}${m.cl&&m.last?` · <span class="last">joué le ${dmy(m.last)}</span>`:''}</span><span class="acts"><button class="lnk" data-vq="${esc(q.id)}">Aperçu</button><button class="lnk" data-eq="${esc(q.id)}">Modifier</button></span></span>
-    <span class="b"><button class="btn sm${sel?'':' fill'}" data-pq="${esc(q.id)}">${sel?'Sélectionné':'Jouer'}</button></span></li>`}).join('')||`<li class="small">${S.quizzes.length?'Aucun quiz ne correspond.':'Aucun quiz'}</li>`;
+  /* le quiz choisi passe en tête et reste visible, même hors des filtres */
+  const chosen=S.quizzes.find(q=>q.id===S.settings.lastQuiz),rows=chosen?[chosen,...list.filter(q=>q!==chosen)]:list;
+  $('#l-quiz').innerHTML=rows.map(q=>{const m=qinfo(q),sel=q.id===S.settings.lastQuiz;
+    return `<li class="qrow${sel?' sel':''}" style="--lc:${LVL[q.level]||'var(--framboise)'}"><span class="num">${esc(q.level||'·')}</span><span><span class="nm">${esc(q.title)}</span>
+    <span class="meta">${CATS[qcat(q)]} · ${m.kept<m.n?m.kept+'/'+m.n:m.n} questions${m.fig?' · figures':''}${m.cl&&m.last?` · <span class="last">joué le ${dmy(m.last)}</span>`:''}</span><span class="acts"><button class="lnk" data-vq="${esc(q.id)}">Aperçu</button><button class="lnk" data-eq="${esc(q.id)}">Modifier</button></span></span>
+    <span class="b">${sel?'<span class="tagc">Choisi</span>':`<button class="btn sm" data-pq="${esc(q.id)}">Choisir</button>`}</span></li>`}).join('')+(list.length?'':`<li class="small">${S.quizzes.length?'Aucun quiz ne correspond.':'Aucun quiz'}</li>`);
   $('#l-quiz').scrollTop=0;$('#q-count').textContent=list.length>6?list.length+' quiz · fais défiler la liste pour voir la suite':list.length+' quiz';
 }
 $('#q-flt').addEventListener('change',e=>{QF.lvl=e.target.value;renderQuizList()});
@@ -1972,7 +2067,8 @@ $('#l-quiz').addEventListener('click',e=>{
 });
 $('#s-cinfo').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.ec)editClass(b.dataset.ec);else if(b.id==='b-newclass')editClass(null)});
 $('#b-newquiz').onclick=()=>editQuiz(null);
-$('#b-cards').onclick=cardsView;
+$('#b-cards').onclick=$('#b-cards2').onclick=cardsView;
+$('#n-new').onclick=home;$('#n-quiz').onclick=()=>goTo('#f-quiz');$('#n-class').onclick=()=>goTo('#f-class');
 $('#b-hist').onclick=histView;
 $('#b-play').onclick=()=>{
   readSettings();if(!S.quizzes.length)return;
@@ -2019,7 +2115,7 @@ function previewView(id){
     <label class="chk" style="margin:0 0 6px"><input type="checkbox" data-i="${i}"${ex.includes(i)||x.err?'':' checked'}${x.err?' disabled':''}> Question ${i+1}${x.time?' · '+x.time+' s':''}</label>
     <div class="qt">${tx(x.q)}</div>${figHTML(x,'pv')}
     <ol>${x.choices.map((c,j)=>`<li class="${x.correct.includes(j)?'ok':''}"><span class="lt l${LET[j]}">${LET[j]}</span><span>${tx(c)}</span></li>`).join('')}</ol>
-    ${x.err?`<div class="small" style="color:var(--C)">${esc(x.err)}</div>`:''}</div>`).join('');
+    ${x.err?`<div class="small" style="color:var(--err)">${esc(x.err)}</div>`:''}</div>`).join('');
   math($('#p-list'));pvInfo();
 }
 function pvInfo(){
@@ -2049,7 +2145,7 @@ function previewQuiz(){
   $('#q-pv').innerHTML=qs.map((q,i)=>`<div class="pq${q.err?' err':''}"><div class="qt">${i+1}. ${tx(q.q)}${q.time?` <span class="small">· ${q.time} s</span>`:''}</div>${figHTML(q,'pv')}
    <ol>${q.choices.map((c,j)=>`<li class="${q.correct.includes(j)?'ok':''}"><span class="lt l${LET[j]}">${LET[j]}</span><span>${tx(c)}</span></li>`).join('')}</ol>
    ${q.corr?`<div class="corr pcorr">${corrHTML(q.corr)}</div>`:''}
-   ${q.err?`<div class="small" style="color:var(--C)">${esc(q.err)}</div>`:''}</div>`).join('')||'<p class="small">Aucune question pour l\'instant.</p>';
+   ${q.err?`<div class="small" style="color:var(--err)">${esc(q.err)}</div>`:''}</div>`).join('')||'<p class="small">Aucune question pour l\'instant.</p>';
   math($('#q-pv'));
 }
 $('#q-src').addEventListener('input',()=>{clearTimeout(pvT);pvT=setTimeout(previewQuiz,300)});
@@ -2335,7 +2431,7 @@ function drawPreview(){
   if(box.id==='pv-c')$('#pv-st').textContent=Math.round(Cam.frames.length/2)+' images/s';
   if(performance.now()-(Cam.last.ts||0)>800)return;
   const k=W/Cam.last.w,hideL=SCAN?SC.phase==='open':G&&G.phase==='open';
-  ctx.lineWidth=3;ctx.font='500 '+Math.max(13,W/30)+'px "JetBrains Mono",monospace';ctx.textAlign='center';ctx.textBaseline='middle';
+  ctx.lineWidth=3;ctx.font='500 '+Math.max(13,W/30)+'px "DM Mono",monospace';ctx.textAlign='center';ctx.textBaseline='middle';
   for(const m of Cam.last.list){
     const c=m.c;if(!c)continue;ctx.strokeStyle=SCAN&&!SC.ans.has(m.card)?'#FBF8F3':'#758467';ctx.beginPath();c.forEach((p,i)=>i?ctx.lineTo(p.x*k,p.y*k):ctx.moveTo(p.x*k,p.y*k));ctx.closePath();ctx.stroke();
     const cx=(c[0].x+c[2].x)/2*k,cy=(c[0].y+c[2].y)/2*k,t=m.card+(hideL?'':' '+letterOf(m.raw));
@@ -2473,7 +2569,7 @@ function scanState(d){
   const M={idle:['En attente','Aucune partie ouverte'],lobby:['Avant de commencer','Levez vos <em>cartons</em>'],count:[q,'Cartons <em>baissés</em>'],
     open:[q+' · chrono en cours',`<em>${SC.ans.size}</em> / ${d.tot} réponses`],closed:[q+' · terminée','Correction'],board:[q+' · terminée','Classement'],final:['Partie terminée','Bravo à <em>tous</em>'],corr:['Corrections détaillées','Question <em>'+(d.ci+1)+'</em> / '+d.cn]}[d.phase]||['',''];
   $('#sc-step').textContent=M[0];$('#sc-big').innerHTML=M[1];
-  const lab={lobby:d.test?'':'Commencer',count:'Ouvrir tout de suite',open:'Fermer la question',closed:'Classement',board:d.idx>=d.n-1?'Résultats finaux':'Question suivante',final:d.hc?'Corrections détaillées':'',corr:d.ci<d.cn-1?'Correction suivante':'Terminer les corrections'}[d.phase]||'';
+  const lab={lobby:d.test?'':'Commencer',count:'Ouvrir tout de suite',open:'Révéler la réponse',closed:'Voir le classement',board:d.idx>=d.n-1?'Résultats finaux':'Question suivante',final:d.hc?'Corrections détaillées':'',corr:d.ci<d.cn-1?'Correction suivante':'Terminer les corrections'}[d.phase]||'';
   $('#sc-next').hidden=!lab;$('#sc-next').textContent=lab;$('#sc-skip').hidden=!(d.phase==='open'||d.phase==='count');
   $('#sc-tip').textContent=d.phase==='open'?'Balaie lentement les rangs. Un carton déjà lu est entouré de vert.':d.phase==='lobby'?'Vérifie que chaque carton s\'allume sur l\'écran projeté.':'';
 }
@@ -2555,7 +2651,7 @@ function tick(){
   if(G.phase==='lobby'){
     if(now-(G.lobT||0)>250){G.lobT=now;updateLobbyTiles()}
   }
-  if(now-(G.fpsT||0)>1000){G.fpsT=now;const f=$('#g-fps');f.textContent=G.sim?'Simulation':G.phone?(Link.state==='on'?'Téléphone relié':'Téléphone non relié'):(Cam.stream?Math.round(Cam.frames.length/2)+' images/s':'');f.style.color=G.phone&&Link.state!=='on'?'var(--A)':''}
+  if(now-(G.fpsT||0)>1000){G.fpsT=now;const f=$('#g-fps');f.textContent=G.sim?'Simulation':G.phone?(Link.state==='on'?'Téléphone relié':'Téléphone non relié'):(Cam.stream?Math.round(Cam.frames.length/2)+' images/s':'');f.classList.toggle('off',!!G.phone&&Link.state!=='on')}
   if(G.phase==='count'){
     const left=Math.ceil((G.openAt-now)/1000);
     if(left!==G.lastLeft){G.lastLeft=left;if(left>0){const c=$('#cd');if(c){c.textContent=left;c.style.animation='none';void c.offsetWidth;c.style.animation=''}beep(440,.1,.06)}}
@@ -2575,8 +2671,9 @@ function tick(){
 function renderLobby(){
   G.phase='lobby';
   const warn=!G.sim&&!G.phone&&!Cam.stream?`<div class="note warn">${esc(Cam.err||'Caméra non démarrée.')}</div>`:'';
+  live('');
   $('#g-stage').innerHTML=`<div class="eyebrow">${G.test?'Vérification':'Avant de commencer'}</div>
-  <h2 class="btitle" style="text-align:left;margin-top:4px">${G.test?'Test de la <em>caméra</em>':'Levez vos <em>cartons</em>'}</h2>
+  <h2 class="btitle" style="margin-top:10px">${G.test?'Test de la <em>caméra</em>':'Levez vos <em>cartons</em>'}</h2>
   <div class="lobby">
     <div><div class="tiles" id="tiles"></div>
       <p class="small" style="margin-top:12px">${G.sim?'Simulation : les réponses seront tirées au hasard.':'Chaque carton lu allume sa ligne et la garde allumée, avec la dernière lettre lue (cerclée tant que le carton est devant la caméra). Une ligne reste éteinte : rapprocher le carton ou le tenir plus droit.'}${G.cls&&!G.test?' Clique sur un nom pour le marquer absent.':''}</p></div>
@@ -2621,7 +2718,7 @@ function choicesHTML(q,res){
   const tot=res?Math.max(1,res.total):1;
   return `<div class="choices">${q.choices.map((c,j)=>{
     const L=LET[j],good=q.correct.includes(j);
-    return `<div class="ch ${L}${res?(good?' good':' dim'):''}"><span class="L">${L}</span><span class="tx">${tx(c)}</span>${res?`${good?'<span class="tag">Bonne réponse</span>':''}<span class="num">${res.count[j]}</span><i class="bar" data-w="${res.count[j]/tot*100}"></i>`:''}</div>`;
+    return `<div class="ch ${L}${res?(good?' good':' dim'):''}"><span class="L">${L}</span><span class="tx">${tx(c)}</span>${res?`${good?'<span class="sr">Bonne réponse</span>':''}<span class="rs"><span class="rt"><i class="bar" data-w="${res.count[j]/tot*100}"></i></span><span class="num">${res.count[j]}</span></span>`:''}</div>`;
   }).join('')}</div>`;
 }
 function nextQuestion(){
@@ -2630,13 +2727,12 @@ function nextQuestion(){
   const q=G.qs[G.idx];
   G.T=q.time||S.settings.duration||0;G.ans=new Map();G.autoAt=0;G.lastLeft=null;
   $('#g-step').textContent=G.className+(G.size>1?' · par '+G.size:'')+' · question '+(G.idx+1)+' / '+G.qs.length;
-  $('#g-stage').innerHTML=`<div class="stageWrap">
-    <div class="qtext">${tx(q.q)}</div>
-    ${figHTML(q)}
-    <div class="clock"><span class="sec" id="sec">${G.T||0}</span><div class="timer"${G.T?'':' style="visibility:hidden"'}><i id="tb"></i></div><span class="cnt" id="cnt">0 / ${present().length} réponses</span></div>
-    ${choicesHTML(q)}
-    <div class="answered" id="ans"></div>
-  </div><div class="next"><button class="btn sm" id="g-skip">Passer la question</button><button class="btn fill" id="g-stop">Fermer la question</button></div>`;
+  live(`<span class="gp chr"><span id="sec">${G.T||0}</span> s</span><span class="gp" id="cnt">0 / ${present().length} réponses</span>`);
+  $('#g-stage').innerHTML=`<div class="timer"${G.T?'':' style="visibility:hidden"'}><i id="tb"></i></div>
+  <div class="stageWrap">
+    <div class="qmain"><div class="qtext">${tx(q.q)}</div>${figHTML(q)}${choicesHTML(q)}</div>
+    <div class="qaside"><span class="eyebrow">Cartons lus</span><div class="answered" id="ans"></div>${MASC.attend}</div>
+  </div><div class="next">${dots()}<button class="btn" id="g-skip">Passer la question</button><button class="btn fill" id="g-stop">Révéler la réponse</button></div>`;
   math($('#g-stage'));fitSoon();renderAnswered();
   $('#g-stop').onclick=()=>{if(G.phase==='open')closeQuestion();else if(G.phase==='count')G.openAt=performance.now()};
   $('#g-skip').onclick=skipQuestion;
@@ -2661,6 +2757,7 @@ function openQuestion(){
 }
 function closeQuestion(){
   if(G.phase!=='open')return;
+  const fin=G.T&&(performance.now()-G.openAt)/1000>=G.T;
   G.phase='closed';chime();
   const q=G.qs[G.idx];{const rr=ranked(),tr=tieRanks(rr,pkey);rr.forEach((p,i)=>p.prevRank=tr[i])}
   const count=q.choices.map(()=>0);let total=0;
@@ -2675,7 +2772,7 @@ function closeQuestion(){
     }
     p.hist[G.idx]=rec;
   }
-  renderResults(q,{count,total});linkSend();
+  renderResults(q,{count,total,fin});linkSend();
 }
 function skipQuestion(){
   if(!G||(G.phase!=='open'&&G.phase!=='count'))return;
@@ -2695,13 +2792,15 @@ function primaryAction(){
 function renderResults(q,res){
   const good=present().filter(p=>p.hist[G.idx]&&p.hist[G.idx].ok).sort((a,b)=>a.hist[G.idx].t-b.hist[G.idx].t);
   const avg=good.length?good.reduce((s,p)=>s+p.hist[G.idx].t,0)/good.length:0,miss=present().length-res.total;
-  $('#g-stage').innerHTML=`<div class="qtext" style="font-size:clamp(24px,2.9vw,44px)">${tx(q.q)}</div>${figHTML(q,'sm')}
-  <div class="res">${choicesHTML(q,res)}
-    <div class="fast"><div class="eyebrow">Question ${G.idx+1}</div><h3>${G.mode==='fixed'?'Bonnes <em>réponses</em>':'Les plus <em>rapides</em>'}</h3>
-      <div class="stat">${good.length} juste${good.length>1?'s':''} sur ${res.total} réponse${res.total>1?'s':''}${miss?' · '+miss+' sans réponse':''}${G.mode==='fixed'?' · 500 points chacun':(good.length?' · moyenne '+fmtS(avg):'')+(G.step>=1?' · temps par tranches de '+G.step+' s':'')}</div>
-      ${G.mode==='fixed'?(good.length?'<p class="small" style="margin-top:8px">'+good.length+' élève'+(good.length>1?'s gagnent':' gagne')+' 500 points.</p>':'<p class="small">Personne n\'a trouvé cette fois.</p>'):((gr=>good.slice(0,Math.max(5,gr.filter(x=>x<=5).length)).map((p,i)=>`<div class="fr"><span class="r">${gr[i]}</span><span class="n">${esc(p.name)}</span><span class="t">${fmtT(p.hist[G.idx].t,G.step)}</span><span class="p">+${p.hist[G.idx].pts}</span></div>`).join(''))(tieRanks(good,p=>p.hist[G.idx].t))||'<p class="small">Personne n\'a trouvé cette fois.</p>')}
+  live(`<span class="gp chr">${res.fin?'Temps écoulé':'Terminé'}</span><span class="gp">${res.total} / ${present().length} réponses</span>`);
+  $('#g-stage').innerHTML=`<div class="rgrid">
+    <div class="qmain"><div class="qtext">${tx(q.q)}</div>${figHTML(q,'sm')}${choicesHTML(q,res)}</div>
+    <div class="fast"><div class="say"><div class="bulle">${good.length?`${good.length} bonne${good.length>1?'s':''} réponse${good.length>1?'s':''}<br>sur ${res.total} !`:'Personne n\'a trouvé cette fois.'}</div>${good.length*2>=res.total&&good.length?MASC.ravie:MASC.sourit}</div>
+      ${good.length?`<h3>${G.mode==='fixed'?'Bonnes <em>réponses</em>':'Les plus <em>rapides</em>'}</h3>`:''}
+      <div class="stat">${[miss?miss+' sans réponse':'',G.mode==='fixed'?'500 points chacun':good.length?'moyenne '+fmtS(avg):'',G.mode!=='fixed'&&G.step>=1?'temps par tranches de '+G.step+' s':''].filter(Boolean).join(' · ')}</div>
+      <div class="frs${good[5]&&good[5].hist[G.idx].t===good[4].hist[G.idx].t?' many':''}">${G.mode==='fixed'?(good.length?'<p class="small" style="margin-top:8px">'+good.length+' élève'+(good.length>1?'s gagnent':' gagne')+' 500 points.</p>':''):((gr=>good.slice(0,Math.max(5,gr.filter(x=>x<=5).length)).map((p,i)=>`<div class="fr"><span class="r">${gr[i]}</span><span class="n">${esc(p.name)}</span><span class="t">${fmtT(p.hist[G.idx].t,G.step)}</span><span class="p">+${p.hist[G.idx].pts}</span></div>`).join(''))(tieRanks(good,p=>p.hist[G.idx].t))||'')}</div>
     </div></div>
-  <div class="next"><button class="btn sm" id="g-neut">Neutraliser la question</button><button class="btn fill" id="g-board">Classement</button></div>`;
+  <div class="next">${dots()}<button class="btn" id="g-neut">Neutraliser la question</button><button class="btn fill" id="g-board">Voir le classement</button></div>`;
   math($('#g-stage'));fitSoon();
   requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('.ch .bar').forEach(b=>b.style.width=b.dataset.w+'%')));
   $('#g-board').onclick=renderBoard;
@@ -2711,17 +2810,19 @@ function renderResults(q,res){
     $('#g-neut').disabled=true;$('#g-neut').textContent='Question neutralisée';
   };
 }
+/* marches du podium : la hauteur et la couleur suivent le rang, donc deux ex æquo sont à la même hauteur */
+const podHTML=l=>`<div class="podium">${l.map((x,i)=>x?`<div class="pd p${i+1} r${Math.min(3,x.rk)}"><div class="nm">${esc(x.nm)}</div>${x.who?`<div class="who">${esc(x.who)}</div>`:''}<div class="pt">${x.pt}</div>${x.ev||''}<div class="rk">${x.rk}</div></div>`:'').join('')}</div>`;
 function renderBoard(){
   G.phase='board';
   const r=ranked(),tr=tieRanks(r,pkey),last=G.idx>=G.qs.length-1;
-  $('#g-stage').innerHTML=`<div class="eyebrow" style="text-align:center">Après ${G.idx+1} question${G.idx?'s':''} sur ${G.qs.length}</div><h2 class="btitle">Le <em>classement</em></h2>
-  <div class="board">${top4(r,tr).rows.map((p,i)=>{
-    const d=p.prevRank?p.prevRank-tr[i]:0,h=p.hist[G.idx]||{};
-    return `<div class="br" style="animation-delay:${(3-Math.min(i,3))*.12}s"><span class="rk">${tr[i]}</span><span class="n">${esc(p.members.length>1?'Carton '+p.card:p.name)}${p.members.length>1?`<small>${esc(pname(p))}</small>`:''}</span>
-      <span class="mv ${d>0?'up':d<0?'dn':'eq'}">${d>0?'▲ '+d:d<0?'▼ '+(-d):'='}</span><span class="add">${h.pts?'+'+h.pts:''}</span><span class="sc">${fmtN(p.score)}</span></div>`;
-  }).join('')}</div>
-  ${top4(r,tr).extra?`<p class="small" style="text-align:center;margin-top:10px">+ ${top4(r,tr).extra} ex æquo à la ${tr[top4(r,tr).rows.length-1]}${tr[top4(r,tr).rows.length-1]===1?'re':'e'} place</p>`:''}
-  <div class="next"><button class="btn fill" id="g-next">${last?'Résultats finaux':'Question suivante'}</button></div>`;
+  live('');
+  const t4=top4(r,tr),ev=(p,i)=>{const d=p.prevRank?p.prevRank-tr[i]:0,h=p.hist[G.idx]||{};
+    return `<span class="ev">${h.pts?`<span class="add">+${h.pts}</span> `:''}<span class="${d>0?'up':d<0?'dn':'eq'}">${d>0?'▲ '+d:d<0?'▼ '+(-d):'='}</span></span>`};
+  $('#g-stage').innerHTML=`<div class="bgrid"><div><h2 class="btitle">Classement <em>après ${G.idx+1} question${G.idx?'s':''}</em></h2>
+    ${t4.rows.length?podHTML(t4.rows.slice(0,3).map((p,i)=>({rk:tr[i],nm:p.members.length>1?'Carton '+p.card:p.name,who:p.members.length>1?pname(p):'',pt:fmtN(p.score)+' pts',ev:ev(p,i)}))):'<p style="font-size:24px">Personne n\'a encore marqué de points.</p>'}</div>
+    <div class="bsuite">${MASC.fete}${t4.rows.slice(3).map(p=>{const i=r.indexOf(p);return `<div class="br"><span class="rk">${tr[i]}</span><span class="n">${esc(p.members.length>1?'Carton '+p.card:p.name)}${p.members.length>1?`<small>${esc(pname(p))}</small>`:''}</span><span class="sc">${fmtN(p.score)} pts</span>${ev(p,i)}</div>`}).join('')}
+    ${t4.extra?`<p class="small" style="margin:0">+ ${t4.extra} ex æquo à la ${tr[3]}${tr[3]===1?'re':'e'} place</p>`:''}</div></div>
+  <div class="next">${dots()}<button class="btn fill" id="g-next">${last?'Résultats finaux':'Question suivante'}</button></div>`;
   $('#g-next').onclick=nextQuestion;linkSend();
 }
 function finishGame(){
@@ -2735,8 +2836,9 @@ function finishGame(){
 function renderFinal(h,fromHist){
   const r=h.players.slice().sort(rankCmp),tr=tieRanks(r,pkey),n=h.questions.length,team=(h.size||1)>1;
   const lbl=p=>team?'Carton '+p.card:p.name;
-  $('#g-stage').innerHTML=`<div class="eyebrow" style="text-align:center">${esc(h.className)} · ${esc(h.date)}</div><h2 class="btitle">${fromHist?esc(h.quizTitle):'Bravo à <em>tous</em>'}</h2>
-  <div class="podium">${r.slice(0,3).map((p,i)=>`<div class="pd p${i+1}"><div class="rk">${tr[i]}</div><div class="nm">${esc(lbl(p))}</div>${team?`<div class="who">${esc((p.members||[]).join(', '))}</div>`:''}<div class="pt">${fmtN(p.score)} pts · ${p.ok}/${n}</div></div>`).join('')}</div>
+  live('');
+  $('#g-stage').innerHTML=`<div class="fhead"><div class="eyebrow">${esc(h.className)} · ${esc(h.date)}</div><h2 class="btitle">${fromHist?esc(h.quizTitle):'Bravo à <em>tous</em>'}</h2></div>
+  <div class="fin">${podHTML(r.slice(0,3).map((p,i)=>({rk:tr[i],nm:lbl(p),who:team?(p.members||[]).join(', '):'',pt:`${fmtN(p.score)} pts · ${p.ok}/${n}`})))}${MASC.fete}</div>
   <table class="full"><thead><tr><th>Rang</th><th>${team?'Équipe':'Élève'}</th><th class="num">Points</th><th class="num">Justes</th>${h.mode==='fixed'?'':'<th class="num">Temps moyen</th>'}</tr></thead>
   <tbody>${r.map((p,i)=>fromHist||(tr[i]<=4&&p.score>0&&r.slice(0,i).filter(x=>x.score>0).length<4)?`<tr><td>${tr[i]}${tr[i]===tr[i-1]||tr[i]===tr[i+1]?' <span class="small">ex æquo</span>':''}</td><td>${esc(team?(p.members||[]).join(', '):p.name)} <span class="small">· carton ${p.card}</span></td><td class="num">${fmtN(p.score)}</td><td class="num">${p.ok} / ${n}</td>${h.mode==='fixed'?'':`<td class="num">${p.ok?fmtS(p.tOk/p.ok):'-'}</td>`}</tr>`:'').join('')}</tbody></table>
   ${fromHist?'':`<p class="small" style="text-align:center;margin-top:10px">Seuls les 4 premiers sont affichés. Le classement complet est dans l'historique et dans l'export CSV.</p>`}
@@ -2769,8 +2871,9 @@ function sessionView(cn,fromFinal){
   if(!fromFinal){G=null;show('game')}
   $('#g-title').textContent='Séance';$('#g-step').textContent=(cn||'Sans liste')+' · '+dmy(today());
   const r=sessTotals(gs),tr=tieRanks(r,pkey),lbl=p=>p.team?'Carton '+p.card:p.name,t4=top4(r,tr);
-  $('#g-stage').innerHTML=`<div class="eyebrow" style="text-align:center">${esc(cn||'Sans liste')} · séance du ${dmy(today())} · ${gs.length} quiz</div><h2 class="btitle">Le classement de la <em>séance</em></h2>
-  <div class="podium">${r.slice(0,3).map((p,i)=>p.score>0?`<div class="pd p${i+1}"><div class="rk">${tr[i]}</div><div class="nm">${esc(lbl(p))}</div>${p.team?`<div class="who">${esc(p.members.join(', '))}</div>`:''}<div class="pt">${fmtN(p.score)} pts · ${p.ok}/${p.n}</div></div>`:'<div></div>').join('')}</div>
+  live('');
+  $('#g-stage').innerHTML=`<div class="fhead"><div class="eyebrow">${esc(cn||'Sans liste')} · séance du ${dmy(today())} · ${gs.length} quiz</div><h2 class="btitle">Le classement de la <em>séance</em></h2></div>
+  <div class="fin">${podHTML(r.slice(0,3).map((p,i)=>p.score>0?{rk:tr[i],nm:lbl(p),who:p.team?p.members.join(', '):'',pt:`${fmtN(p.score)} pts · ${p.ok}/${p.n}`}:null))}${MASC.fete}</div>
   <table class="full"><thead><tr><th>Rang</th><th>${r.some(p=>p.team)?'Équipe':'Élève'}</th><th class="num">Points</th><th class="num">Justes</th><th class="num">Quiz joués</th></tr></thead>
   <tbody>${t4.rows.map(p=>{const i=r.indexOf(p);return `<tr><td>${tr[i]}${tr[i]===tr[i-1]||tr[i]===tr[i+1]?' <span class="small">ex æquo</span>':''}</td><td>${esc(p.team?p.members.join(', '):p.name)} <span class="small">· carton ${p.card}</span></td><td class="num">${fmtN(p.score)}</td><td class="num">${p.ok} / ${p.n}</td><td class="num">${p.games} / ${gs.length}</td></tr>`}).join('')}</tbody></table>
   <p class="small" style="text-align:center;margin-top:10px">Total des quiz : ${gs.map(h=>esc(h.quizTitle)).join(' · ')}.<br>Seuls les 4 premiers sont affichés. Le classement complet est dans l'export CSV.</p>
@@ -2793,11 +2896,11 @@ function renderCorr(h,i,fromHist){
   if(G){G.phase='corr';G.corrI=i;G.corrN=n}
   const rate=k=>{const a=h.players.filter(p=>p.hist[k]&&p.hist[k].L).length,o=h.players.filter(p=>p.hist[k]&&p.hist[k].ok).length;return a?o/a:null};
   const nav=h.qs.map((_,k)=>{const r=rate(k),c=r===null?'':r>=.75?'hi':r>=.4?'mid':'lo';return `<button class="qn ${c}${k===i?' cur':''}" data-k="${k}" title="Question ${k+1}${r===null?'':' · '+Math.round(r*100)+' % de réussite'}">${k+1}</button>`}).join('');
-  $('#g-stage').innerHTML=`<div class="qnav" id="c-nav">${nav}</div>
-  <div class="qleg"><span><i style="background:var(--D)"></i>75 % et plus de réussite</span><span><i style="background:var(--C)"></i>de 40 à 75 %</span><span><i style="background:var(--A)"></i>moins de 40 %</span></div>
-  <div class="eyebrow" style="text-align:center">Correction · question ${i+1} / ${n} · ${good} juste${good>1?'s':''} sur ${total}</div>
-  <div class="qtext" style="font-size:clamp(24px,2.7vw,42px)">${tx(q.q)}</div>${figHTML(q,'sm')}
-  <div class="res corrv">${choicesHTML(q,{count,total})}
+  live('');
+  $('#g-stage').innerHTML=`<div class="chead"><div class="qnav" id="c-nav">${nav}</div>
+  <div class="qleg"><span><i style="background:var(--A)"></i>75 % et plus de réussite</span><span><i style="background:var(--B)"></i>de 40 à 75 %</span><span><i style="background:var(--C)"></i>moins de 40 %</span></div></div>
+  <div class="rgrid corrv"><div class="qmain"><div class="eyebrow" style="margin-bottom:10px">Correction · question ${i+1} / ${n} · ${good} juste${good>1?'s':''} sur ${total}</div>
+    <div class="qtext">${tx(q.q)}</div>${figHTML(q,'sm')}${choicesHTML(q,{count,total})}</div>
     <div class="corr">${q.corr?corrHTML(q.corr):'<p class="small">Pas de correction détaillée pour cette question.</p>'}${q.correct.some(j=>/^aucune r[ée]ponse$/i.test(q.choices[j].trim()))?'<p><strong>Aucune des propositions ne donne ce résultat : la bonne réponse est « Aucune réponse ».</strong></p>':''}<p class="rep">Réponse : ${q.correct.map(j=>LET[j]).join(' et ')}</p></div></div>
   <div class="next"><button class="btn" id="c-prev"${i?'':' disabled'}>Précédente</button><button class="btn" id="c-back">Classement final</button><button class="btn fill" id="c-next">${i<n-1?'Suivante':'Terminer'}</button></div>`;
   math($('#g-stage'));fitSoon();$('#g-stage').scrollTop=0;
