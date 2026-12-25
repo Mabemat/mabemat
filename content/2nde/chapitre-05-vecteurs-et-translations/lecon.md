@@ -197,7 +197,7 @@ Les droites portées par les vecteurs $\overrightarrow{u}$ et $k\overrightarrow{
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Soit $\overrightarrow{u}$, $\overrightarrow{v}$ deux vecteurs, et $k$, $k'$ deux réels.
-<div style="display:grid;grid-template-columns:1fr 1fr 1fr;column-gap:2rem;">
+<div class="multicols-3">
 <ul>
 <li>$k(\overrightarrow{u}+\overrightarrow{v})=k\overrightarrow{u}+k\overrightarrow{v}$</li>
 </ul>
@@ -215,7 +215,7 @@ Soit $\overrightarrow{u}$, $\overrightarrow{v}$ deux vecteurs, et $k$, $k'$ deux
 <div class="environment-title">Exemple</div>
 <div class="environment-content">
 Soit $\overrightarrow{u}$, $\overrightarrow{v}$ deux vecteurs.
-<div style="display:grid;grid-template-columns:1fr 1fr 1fr;column-gap:2rem;">
+<div class="multicols-3">
 <ul>
 <li>$2(\overrightarrow{u}+\overrightarrow{v})=2\overrightarrow{u}+2\overrightarrow{v}$</li>
 </ul>

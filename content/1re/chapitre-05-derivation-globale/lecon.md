@@ -73,7 +73,7 @@ Alors la fonction qui à chaque réel $x$ de $I$ associe le nombre dérivé $f'(
 <div class="remarque">
 <ul>
 <li>$\sqrt{x}$ est la seule fonction usuelle dont le domaine de définition diffère du domaine de dérivabilité.</li>
-<li>Les démonstrations de ce tableau sont en dernière page du chapitre.</li>
+<li>Les démonstrations pour $x^2$, $\sqrt{x}$ et $\dfrac{1}{x}$ sont juste après ce tableau.</li>
 </ul>
 </div>
 </div>
@@ -82,15 +82,49 @@ Alors la fonction qui à chaque réel $x$ de $I$ associe le nombre dérivé $f'(
 
 Démonstration. <br>
 <ol>
-<li>Soit $f$ la fonction définie sur $\R$ par $f(x) = x^2$. Pour tout réel $a$ et $h\neq 0$, on a :<br>
-$\dfrac{f(a+h)-f(a)}{h}=\dfrac{(a+h)^2-a^2}{h}=\dfrac{a^2+2ah+h^2-a^2}{h}=\dfrac{2ah+h^2}{h}=2a+h$.<br>
+<li>Soit $f$ la fonction définie sur $\R$ par $f(x) = x^2$. Pour tout réel $a$ et $h\neq 0$, on a :
+
+<div class="math-display">
+$$
+\begin{aligned}
+\dfrac{f(a+h)-f(a)}{h}&=\dfrac{(a+h)^2-a^2}{h}\\[1.4em]
+&=\dfrac{a^2+2ah+h^2-a^2}{h}\\[1.4em]
+&=\dfrac{2ah+h^2}{h}\\[1.4em]
+&=2a+h
+\end{aligned}
+$$
+</div>
+
 Or lorsque $h$ tend vers $0$, $2a+h$ tend vers $2a$. Donc $f'(x) = 2x$ sur $\R$.</li>
-<li>Soit $f$ la fonction définie sur $[0;{+\infty}[$ par $f(x) = \sqrt{x}$. Pour tout réel $a>0$ et $h\neq 0$, on a :<br>
-$\dfrac{f(a+h)-f(a)}{h}=\dfrac{\sqrt{a+h}-\sqrt{a}}{h}=\dfrac{\left(\sqrt{a+h}-\sqrt{a}\right)\left(\sqrt{a+h}+\sqrt{a}\right)}{h\left(\sqrt{a+h}+\sqrt{a}\right)}=\dfrac{\left(\sqrt{a+h}\right)^2-\left(\sqrt{a}\right)^2}{h\left(\sqrt{a+h}+\sqrt{a}\right)}=\dfrac{a+h-a}{h\left(\sqrt{a+h}+\sqrt{a}\right)}=\dfrac{1}{\sqrt{a+h}+\sqrt{a}}$.<br>
+<li>Soit $f$ la fonction définie sur $[0;{+\infty}[$ par $f(x) = \sqrt{x}$. Pour tout réel $a>0$ et $h\neq 0$, on a :
+
+<div class="math-display">
+$$
+\begin{aligned}
+\dfrac{f(a+h)-f(a)}{h}&=\dfrac{\sqrt{a+h}-\sqrt{a}}{h}\\[1.4em]
+&=\dfrac{\left(\sqrt{a+h}-\sqrt{a}\right)\left(\sqrt{a+h}+\sqrt{a}\right)}{h\left(\sqrt{a+h}+\sqrt{a}\right)}\\[1.4em]
+&=\dfrac{\left(\sqrt{a+h}\right)^2-\left(\sqrt{a}\right)^2}{h\left(\sqrt{a+h}+\sqrt{a}\right)}\\[1.4em]
+&=\dfrac{a+h-a}{h\left(\sqrt{a+h}+\sqrt{a}\right)}\\[1.4em]
+&=\dfrac{1}{\sqrt{a+h}+\sqrt{a}}
+\end{aligned}
+$$
+</div>
+
 Or lorsque $h$ tend vers $0$, $\sqrt{a+h}+\sqrt{a}$ tend vers $2\sqrt{a}$. <br>
 En $0$, on a $\dfrac{f(0+h)-f(0)}{h}=\dfrac{\sqrt{h}}{h}=\dfrac{1}{\sqrt{h}}\underset{h\longrightarrow 0}{\longrightarrow} +\infty$ : ce taux d'accroissement ne tend vers aucun réel, donc $f$ n'est <strong>pas</strong> dérivable en $0$. Finalement $f'(x) = \dfrac{1}{2\sqrt{x}}$ sur $]0;+\infty[$.</li>
-<li>Soit $f$ la fonction définie sur $\R^\ast$ par $f(x) = \dfrac{1}{x}$. Pour tout réel $a\neq 0$ et $h\neq 0$, on a :<br>
-$\dfrac{f(a+h)-f(a)}{h}=\dfrac{\dfrac{1}{a+h}-\dfrac{1}{a}}{h}=\dfrac{\dfrac{-h}{a(a+h)}}{h}=\dfrac{-h}{a(a+h)}\times \dfrac{1}{h}=\dfrac{-1}{a(a+h)}$.<br>
+<li>Soit $f$ la fonction définie sur $\R^\ast$ par $f(x) = \dfrac{1}{x}$. Pour tout réel $a\neq 0$ et $h\neq 0$, on a :
+
+<div class="math-display">
+$$
+\begin{aligned}
+\dfrac{f(a+h)-f(a)}{h}&=\dfrac{\dfrac{1}{a+h}-\dfrac{1}{a}}{h}\\[1.4em]
+&=\dfrac{\dfrac{-h}{a(a+h)}}{h}\\[1.4em]
+&=\dfrac{-h}{a(a+h)}\times \dfrac{1}{h}\\[1.4em]
+&=\dfrac{-1}{a(a+h)}
+\end{aligned}
+$$
+</div>
+
 Or lorsque $h$ tend vers $0$, $\dfrac{-1}{a(a+h)}$ tend vers $-\dfrac{1}{a^2}$. Donc $f'(x) = -\dfrac{1}{x^2}$ sur $\R^\ast$.</li>
 </ol>
 
@@ -139,8 +173,19 @@ Démonstration.
 
 Pour tout $a$ de $D$ : $\tau(h)=\dfrac{f(a+h)-f(a)}{h}=\dfrac{u(a+h)v(a+h)-u(a)v(a)}{h}$.<br>
 Pour faire apparaître des quotients dont on connaît la limite $\left(\dfrac{u(a+h)-u(a)}{h} \text{ et } \dfrac{v(a+h)-v(a)}{h}\right)$, on ajoute et on soustrait $u(a) v(a+ h)$ au numérateur.<br>
-Ainsi, $\tau(h)=\dfrac{u(a+h)v(a+h)-u(a) v(a+ h)+u(a) v(a+ h)-u(a)v(a)}{h}=\\ \dfrac{[u(a+h)-u(a)]v(a+h)+u(a)[v(a+h)-v(a)]}{h}=\left(\dfrac{u(a+h)-u(a)}{h}\right)\times v(a+h) +u(a)\times \left(\dfrac{v(a+h)-v(a)}{h}\right)$.
-<br>Or, $\underset{h\rightarrow 0}{\lim}\left( \dfrac{u(a+h)-u(a)}{h}\right)=u'(a)$ et $\underset{h\rightarrow 0}{\lim}\left( \dfrac{v(a+h)-v(a)}{h}\right)=v'(a)$. De plus, on admet que $\underset{h\rightarrow 0}{\lim} v(a+h)=v(a)$.<br>
+Ainsi :
+
+<div class="math-display">
+$$
+\begin{aligned}
+\tau(h)&=\dfrac{u(a+h)v(a+h)-u(a) v(a+ h)+u(a) v(a+ h)-u(a)v(a)}{h}\\[1.4em]
+&=\dfrac{[u(a+h)-u(a)]v(a+h)+u(a)[v(a+h)-v(a)]}{h}\\[1.4em]
+&=\left(\dfrac{u(a+h)-u(a)}{h}\right)\times v(a+h) +u(a)\times \left(\dfrac{v(a+h)-v(a)}{h}\right)
+\end{aligned}
+$$
+</div>
+
+Or, $\underset{h\rightarrow 0}{\lim}\left( \dfrac{u(a+h)-u(a)}{h}\right)=u'(a)$ et $\underset{h\rightarrow 0}{\lim}\left( \dfrac{v(a+h)-v(a)}{h}\right)=v'(a)$. De plus, on admet que $\underset{h\rightarrow 0}{\lim} v(a+h)=v(a)$.<br>
 On obtient alors $\tau(h)=u'(a)v(a)+u(a)v'(a)$, d'où pour tout $x$ de $D$ : $f'(x)=u'(x)v(x)+u(x)v'(x)$.
 
  
@@ -151,7 +196,17 @@ On obtient alors $\tau(h)=u'(a)v(a)+u(a)v'(a)$, d'où pour tout $x$ de $D$ : $f'
 Soit $f(x)=(2x-3)(x^2+ 5x-4)$.
 <br> On a alors $f(x)=u(x)v(x)$ avec $u(x)=2x-3$ et $v(x)=x^2+5x-4$. <br>
 Or $u'(x)=2$ et $v'(x)=2x+5$.<br>
-D'après la propriété : $f'(x)=u'(x)v(x)+u(x)v'(x)=2(x^2+5x-4)+(2x-3)(2x+5)=6x^2+14x-23$. <br>
+D'après la propriété :
+
+<div class="math-display">
+$$
+\begin{aligned}
+f'(x)&=u'(x)v(x)+u(x)v'(x)\\[0.6em]
+&=2(x^2+5x-4)+(2x-3)(2x+5)\\[0.6em]
+&=6x^2+14x-23
+\end{aligned}
+$$
+</div>
 </div>
 </div>
 

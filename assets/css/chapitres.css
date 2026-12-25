@@ -403,3 +403,16 @@ html[data-mp="on"] .xo-carte .xo-voir { font-size: 10px; padding: 6px 10px; min-
 .lecon h3 { font-size: clamp(21px, 2vw, 25px); margin: 36px 0 14px; }
 .lecon h4 { font-size: 19px; margin: 26px 0 12px; }
 .lecon .env-sous-titre { font-size: 19px; }
+
+/* Racines des carrés parfaits (2nde, ch. 9) : autant par ligne que la place le permet */
+.lecon .racines-grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(6.6em, 1fr)); gap: .5rem 1rem; }
+
+/* Écrans moyens (ordinateur portable, tablette) : moins de colonnes, pour qu'aucune formule ne soit coupée */
+@media (max-width: 1200px) {
+  .lecon .multicols-2, .lecon .multicols-3 { grid-template-columns: minmax(0, 1fr); }
+  .lecon .multicols-5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .lecon div[style*="inline-block"][style*="50%"]:has(.katex):not(:has(img, svg.fig)) { display: block !important; width: 100% !important; }
+}
+@media (max-width: 700px) {
+  .lecon .multicols-5 { grid-template-columns: minmax(0, 1fr); }
+}

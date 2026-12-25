@@ -43,7 +43,19 @@ Démonstration - Cas général</em><br>
 Soit $f(x)=ax^2+bx+c$ un trinôme du second degré avec $a\neq 0$. <br>On peut donc écrire : $f(x)=a\left(x^2+\dfrac{b}{a}x\right)+c$<br>
 On reconnaît, dans la parenthèse, le début d'un développement d'identité remarquable, en effet :
 $$\left( x+ \dfrac{b}{2a}\right)^2=x^2+\dfrac{b}{a}x + \dfrac{b^2}{4a^2} \text{ d'où } x^2+\dfrac{b}{a}x=\left( x+ \dfrac{b}{2a}\right)^2-\dfrac{b^2}{4a^2}$$
-On en déduit que : $f(x)=a\left[\left(x+ \dfrac{b}{2a}\right)^2-\dfrac{b^2}{4a^2}\right] +c=a\left(x+ \dfrac{b}{2a}\right)^2-\dfrac{b^2}{4a}+c=a\left(x+ \dfrac{b}{2a}\right)^2+\dfrac{-b^2+4ac}{4a}$
+On en déduit que : 
+
+<div class="math-display">
+$$
+\begin{aligned}
+f(x)&=a\left[\left(x+ \dfrac{b}{2a}\right)^2-\dfrac{b^2}{4a^2}\right] +c\\[1.4em]
+&=a\left(x+ \dfrac{b}{2a}\right)^2-\dfrac{b^2}{4a}+c\\[1.4em]
+&=a\left(x+ \dfrac{b}{2a}\right)^2+\dfrac{-b^2+4ac}{4a}
+\end{aligned}
+$$
+</div>
+
+
 
 
 

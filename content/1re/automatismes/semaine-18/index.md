@@ -186,28 +186,18 @@ x&=1-\left(0{,}3+0{,}35+0{,}1\right)\\
 $$
 {{< /auto1-exo >}}
 
-{{< qcm correct="3" type="auto" >}}
----Q---
-On a représenté une courbe $\mathscr{C}$ d'une fonction $f$.
+{{< auto1-exo numero="06" >}}
+On a représenté la courbe $\mathscr{C}$ d'une fonction $f$. Les points $D$, $G$, $S$ et $V$ appartiennent à $\mathscr{C}$ ; leurs abscisses sont notées $x_D$, $x_G$, $x_S$ et $x_V$.
 
-Les points $D, G, S \text{ et } V$ appartiennent à $\mathscr{C}$.
+<img src="graphe_f02_8_devoir.svg" alt="Graphique" style="display:block;margin:1rem auto;max-width:360px">
 
-Leurs abscisses sont notées respectivement $x_D, x_G, x_S \text{ et } x_V$.
-
- <img src="graphe_f02_8_devoir.svg" alt="Graphe" style="display:block;margin:1rem auto;max-width:360px">
-
-L'inéquation $x\times f(x) < 0$ est vérifiée par :
-
-- $x_G \text{ et } x_S$
-- $x_G \text{ et } x_V$
-- $x_D, x_G \text{ et } x_S$
-- $x_D \text{ et } x_S$
-
+Parmi $x_D$, $x_G$, $x_S$ et $x_V$, lesquelles vérifient l'inéquation $x\times f(x)<0$ ?
 ---CORR---
-L'inéquation est vérifiée lorsque $x$ et $f(x)$ sont de signes opposés, c'est-à-dire lorsque l'un est positif et l'autre négatif.<br>
-Ici, $x_D$ est négatif et $f(x_D)$ est positif. Aussi, $x_S$ est positif et $f(x_S)$ est négatif.<br>
-L'inéquation est donc vérifiée pour $\boldsymbol{x_D \textbf{ et } x_S}$.<br>
-La bonne réponse est la réponse <span class="rep">D</span>.
-{{< /qcm >}}
+L'inéquation est vérifiée lorsque $x$ et $f(x)$ sont de signes opposés, c'est-à-dire lorsque l'un est positif et l'autre négatif.
+
+Ici, $x_D$ est négatif et $f(x_D)$ est positif. Aussi, $x_S$ est positif et $f(x_S)$ est négatif.
+
+L'inéquation est donc vérifiée pour $\boldsymbol{x_D \text{ et } x_S}$.
+{{< /auto1-exo >}}
 
 </div>

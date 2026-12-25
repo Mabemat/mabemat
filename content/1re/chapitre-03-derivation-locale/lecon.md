@@ -52,7 +52,20 @@ En cinématique, la variable étant le temps, le nombre $f'(t)$ est la vitesse i
 <div class="environment-content">
 Soit la fonction $f$ définie sur $\R$ par $f(x) = x^2 + 2x - 1$.<br> Calculer, s'il existe le nombre dérivé de la fonction $f$ en $4$.<br>
 On calcule le taux d'accroissement de $f$ entre $4$ et $4 + h$ avec $h \neq 0$.<br>
-$\dfrac{f(4+h)-f(4)}{h}=\dfrac{(4+h)^2+2(4+h)-1-23}{h}=\dfrac{h^2+10h}{h}=\dfrac{h(h+10)}{h}=h+10$.<br>
+
+
+<div class="math-display">
+$$
+\begin{aligned}
+\dfrac{f(4+h)-f(4)}{h}&=\dfrac{(4+h)^2+2(4+h)-1-23}{h}\\[1.4em]
+&=\dfrac{h^2+10h}{h}\\[1.4em]
+&=\dfrac{h(h+10)}{h}\\[1.4em]
+&=h+10
+\end{aligned}
+$$
+</div>
+
+
 Lorsque $h\rightarrow 0$ alors $h+10\rightarrow 10$.<br>
 Donc $\underset{h\rightarrow 0}{\lim} \dfrac{f(4+h)-f(4)}{h}=10$ donc le nombre dérivé de $f$ en $4$ existe et $f'(4)=10$.
 </div>

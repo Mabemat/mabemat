@@ -278,13 +278,29 @@
     m.style.setProperty('--masc-x', Math.round((g + d) / 2) + 'px');
     m.classList.toggle('etroit', d - g < 220);
   }
+  /* Question seule avec une figure : la figure passe à droite, en grand, si elle y gagne
+     sans que le texte devienne nettement plus petit */
+  function figureACote() {
+    if (window.innerWidth <= 1100) return;
+    var enfants = [].slice.call(zq.children), figs = enfants.filter(function (e) { return e.tagName === 'IMG' || (e.tagName === 'P' && e.children.length === 1 && e.firstElementChild.tagName === 'IMG' && !e.textContent.trim()); });
+    var libre = [].some.call(zq.childNodes, function (n) { return n.nodeType === 3 && n.nodeValue.trim(); });
+    if (figs.length !== 1 || enfants.length < 2 || libre || tous('img', zq).length !== 1 ||
+      enfants.some(function (e) { return /^inline/.test(getComputedStyle(e).display); })) return;
+    var im = zq.querySelector('img'), f0 = tenir(.6), h0 = haut(im), h1, f1;
+    zq.style.setProperty('--lignes', enfants.length > 2 ? 'repeat(' + (enfants.length - 2) + ', auto) 1fr' : '1fr');
+    figs[0].classList.add('pj-fig'); pj.classList.add('fig-cote');
+    f1 = tenir(.6); h1 = haut(im);
+    if (h1 < h0 * 1.1 || (f1 || .6) < (f0 || .6) * .8 || (f0 && !f1)) { pj.classList.remove('fig-cote'); tenir(.6); }
+  }
+  /* Hauteur réelle du dessin (l'image garde ses proportions dans sa boîte) */
+  function haut(i) { var n = i.naturalWidth / i.naturalHeight || 1; return Math.min(i.clientHeight, i.clientWidth / n); }
   function ajuster() {
     var garde = pg;
     carte.classList.remove('pop'); zc.classList.remove('pop');   /* on mesure sans animation */
     tous('.katex[data-reduite]', carte).forEach(function (k) { k.style.fontSize = ''; k.removeAttribute('data-reduite'); });
-    var_('taille', 1); pj.classList.remove('cote', 'large', 'moitie');
+    var_('taille', 1); pj.classList.remove('cote', 'large', 'moitie', 'fig-cote');
     vue.style.height = ''; tout.style.transform = ''; barre.hidden = true;
-    if (!corr) { tenir(.6); var_('taille', taille); }
+    if (!corr) { tenir(.6); figureACote(); var_('taille', taille); }
     else {
       var grand = window.innerWidth > 1100;
       if (!tenir(grand ? 1 : .7) && grand) {

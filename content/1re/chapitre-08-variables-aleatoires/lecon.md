@@ -312,14 +312,32 @@ La loi de probabilité est donc donnée par le tableau ci-dessous :<br>
 </div>
 <br></li>
 <li>Calculer l'espérance et l'écart-type de la loi déterminée ci-dessus.
-<br> On a $E(X)=4\times \dfrac{1}{16}+ (-3)\times \dfrac{2}{16} +8\times \dfrac{3}{16}+ (-5)\times \dfrac{4}{16} +
-12\times \dfrac{3}{16}+ (-7)\times \dfrac{2}{16} +16\times \dfrac{1}{16}=2,5$<br>
-<br>
+<br> On a :
+
+<div class="math-display">
+$$
+\begin{aligned}
+E(X)&=4\times \dfrac{1}{16}+ (-3)\times \dfrac{2}{16} +8\times \dfrac{3}{16}+ (-5)\times \dfrac{4}{16}\\[1.4em]
+&\quad +12\times \dfrac{3}{16}+ (-7)\times \dfrac{2}{16} +16\times \dfrac{1}{16}\\[1.4em]
+&=2{,}5
+\end{aligned}
+$$
+</div>
+
 Cela signifie qu'en moyenne le joueur gagne 2,5 €.<br>
 Par ailleurs, on a : <br>
-$V(X)=4^2\times \dfrac{1}{16}+ (-3)^2\times \dfrac{2}{16} +8^2\times \dfrac{3}{16}+ (-5)^2\times \dfrac{4}{16} +
-12^2\times \dfrac{3}{16}+ (-7)^2\times \dfrac{2}{16} +16^2\times \dfrac{1}{16}-2,5^2=63,25$.<br>
-<br>
+
+
+<div class="math-display">
+$$
+\begin{aligned}
+V(X)&=4^2\times \dfrac{1}{16}+ (-3)^2\times \dfrac{2}{16} +8^2\times \dfrac{3}{16}+ (-5)^2\times \dfrac{4}{16}\\[1.4em]
+&\quad +12^2\times \dfrac{3}{16}+ (-7)^2\times \dfrac{2}{16} +16^2\times \dfrac{1}{16}-2{,}5^2\\[1.4em]
+&=63{,}25
+\end{aligned}
+$$
+</div>
+
 La variance de cette loi est de $63,25$, donc l'écart-type est de $\sqrt{63,25}\approx 7,95$.</li>
 </ol>
 </div>

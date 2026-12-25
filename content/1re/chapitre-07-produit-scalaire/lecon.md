@@ -170,7 +170,20 @@ Les deux dernières propriétés, valables sur chacune des deux places, se résu
 On considère deux vecteurs $\overrightarrow{u}$ et $\overrightarrow{v}$ tels que $\vert \vert \overrightarrow{u} \vert \vert=2$, $\vert \vert \overrightarrow{v} \vert \vert=3$ et $\overrightarrow{u}.\overrightarrow{v}=4,5$. <br>
 Calculons $\left(\overrightarrow{u}+3\overrightarrow{v}\right).\left(-2\overrightarrow{u}+2\overrightarrow{v}\right)$.
 <br>
-$\left(\overrightarrow{u}+3\overrightarrow{v}\right).\left(-2\overrightarrow{u}+2\overrightarrow{v}\right)=-2\overrightarrow{u}.\overrightarrow{u}+2\overrightarrow{u}.\overrightarrow{v}-6\overrightarrow{v}.\overrightarrow{u}+6\overrightarrow{v}.\overrightarrow{v}=-2\vert \vert \overrightarrow{u} \vert \vert^2-4\overrightarrow{u}.\overrightarrow{v}+6\vert \vert \overrightarrow{v} \vert \vert^2=-2\times2^2-4\times 4,5 +6\times 3^2 =28$.
+
+
+<div class="math-display">
+$$
+\begin{aligned}
+\left(\overrightarrow{u}+3\overrightarrow{v}\right).\left(-2\overrightarrow{u}+2\overrightarrow{v}\right)&=-2\overrightarrow{u}.\overrightarrow{u}+2\overrightarrow{u}.\overrightarrow{v}-6\overrightarrow{v}.\overrightarrow{u}+6\overrightarrow{v}.\overrightarrow{v}\\[0.6em]
+&=-2\vert \vert \overrightarrow{u} \vert \vert^2-4\overrightarrow{u}.\overrightarrow{v}+6\vert \vert \overrightarrow{v} \vert \vert^2\\[0.6em]
+&=-2\times2^2-4\times 4{,}5 +6\times 3^2\\[0.6em]
+&=28
+\end{aligned}
+$$
+</div>
+
+
 </div>
 </div>
 

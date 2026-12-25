@@ -128,35 +128,20 @@ Le premier quartile est donc la valeur de rang $3$ de la série classée : $Q_1=
 
 <div class="auto1-open" data-mode="devoir">
 
-{{< qcm correct="3" type="auto" >}}
----Q---
+{{< auto1-exo numero="01" >}}
 Voici la représentation graphique d'une fonction $f$ définie sur $[-3\ ;\ 6]$.
 
-<img src="graphe_f04_3_devoir.svg" alt="Graphe" style="display:block;margin:1rem auto;max-width:360px">
+<img src="graphe_f04_3_devoir.svg" alt="Graphique" style="display:block;margin:1rem auto;max-width:360px">
 
-Une seule affirmation est correcte :
-
-- Le maximum de $f$ est $6$.
-- $f(-0{,}2) \times f(-1{,}3) < 0$
-- L'inéquation $f(x) \leqslant 0$ a pour ensemble de solutions $[-3\ ;\ -2[\cup]-2\ ;\ 2]$.
-- $f$ est positive sur $[3{,}3\ ;\ 5{,}9]$
-
+Quel est le maximum de $f$ sur $[-3\ ;\ 6]$ ?
 ---CORR---
-$\bullet$ $f$ est positive sur $[3{,}3\,;\,5{,}9]$<br>
-Cette affirmation est correcte : <br>
-$f$ est positive sur $[3{,}3\,;\,5{,}9]$ car la courbe se situe au-dessus de l'axe des abscisses sur cet intervalle.<br>
-$\bullet$ L'inéquation $f(x) \leqslant 0$ a pour ensemble de solutions $[-3\,;\,-2[\cup]-2\,;\,2]$.<br>
-Cette affirmation est fausse : <br>
-Les solutions de l'inéquation $f(x) \leqslant 0$ sont les abscisses des points de la courbe situés en dessous ou sur l'axe des abscissses.<br>
-$\bullet$ Le maximum de $f$ est $6$.<br>
-Cette affirmation est fausse : <br>
-Le point le plus haut de la courbe a pour ordonnée $3$. C'est le maximum de $f$.<br>
-$\bullet$ $f(-0{,}2) \times f(-1{,}3) < 0$<br>
-Cette affirmation est fausse : <br>
-$f(-0{,}2) <0$ et  $f(-1{,}3) < 0$, donc le produit est positif.
+Le maximum de $f$ est l'ordonnée du point le plus haut de la courbe.
+<img src="corrige-q01-devoir.svg" alt="Point le plus haut de la courbe" style="display:block;margin:1rem auto;width:100%;max-width:404px">
 
-La bonne réponse est la réponse <span class="rep">D</span>.
-{{< /qcm >}}
+Le point le plus haut de la courbe a pour ordonnée $3$.
+
+Le maximum de $f$ est donc $\boldsymbol{3}$.
+{{< /auto1-exo >}}
 
 {{< auto1-exo numero="02" >}}
 Ranger dans l'ordre croissant les trois nombres suivants :

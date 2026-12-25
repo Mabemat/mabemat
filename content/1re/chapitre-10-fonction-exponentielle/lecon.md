@@ -167,7 +167,20 @@ Pour tout réel $a$ et $b$, on a :
 Résoudre dans $\R$ l'équation et l'inéquation suivantes.
 <ul>
 <li>$e^{x^2-3}-e^{-2x}=0$.
-<br> $e^{x^2-3}-e^{-2x}=0\Leftrightarrow e^{x^2-3}=e^{-2x} \Leftrightarrow x^2-3=-2x \Leftrightarrow x^2+2x-3=0 \Leftrightarrow x=-3 \text{ ou } x=1$. <br> L'ensemble des solutions est $S=\{-3;1\}$.</li>
+
+
+<div class="math-display">
+$$
+\begin{aligned}
+e^{x^2-3}-e^{-2x}=0&\Leftrightarrow e^{x^2-3}=e^{-2x}\\[0.6em]
+&\Leftrightarrow x^2-3=-2x\\[0.6em]
+&\Leftrightarrow x^2+2x-3=0\\[0.6em]
+&\Leftrightarrow x=-3 \text{ ou } x=1
+\end{aligned}
+$$
+</div>
+
+L'ensemble des solutions est $S=\{-3;1\}$.</li>
 <li>$e^{-4x-1}\geq 1\Leftrightarrow e^{-4x-1}\geq e^0 \Leftrightarrow -4x-1 \geq 0  \Leftrightarrow x \leq \dfrac{-1}{4} \text { car } -4$ &lt; $0$. <br>L'ensemble des solutions est $S=]-\infty;\dfrac{-1}{4}]$.</li>
 </ul>
 </div>

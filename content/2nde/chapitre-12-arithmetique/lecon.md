@@ -128,7 +128,21 @@ Si $n$ est impair, alors le carré $n^2$ est impair.
 Démonstration :
 <div class="environment-content">
 Pour le carré d'un nombre impair :<br>
-$n$ est un nombre impair, donc il existe $k\in \mathbb{Z}$ tel que $n=2k+1$. <br>Alors $n^2=(2k+1)^2=(2k)^2+2\times 2k\times 1 +1^2=4k^2+4k+1=2\times (2k^2+2k)+1=2K+1$, avec $K=2k^2+2k \in \mathbb{Z}$. <br>Donc $n^2$ est impair.
+$n$ est un nombre impair, donc il existe $k\in \mathbb{Z}$ tel que $n=2k+1$. <br>Alors :
+
+<div class="math-display">
+$$
+\begin{aligned}
+n^2&=(2k+1)^2\\[0.6em]
+&=(2k)^2+2\times 2k\times 1 +1^2\\[0.6em]
+&=4k^2+4k+1\\[0.6em]
+&=2\times (2k^2+2k)+1\\[0.6em]
+&=2K+1
+\end{aligned}
+$$
+</div>
+
+avec $K=2k^2+2k \in \mathbb{Z}$. <br>Donc $n^2$ est impair.
 </div>
 
 <div class="environment exemple">

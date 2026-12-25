@@ -11,7 +11,7 @@ title: "Leçon complète"
 <div class="environment-content">
 On considère $a, b, c, d$ quatre nombres.
 
-<ul style="display:grid; grid-template-columns: repeat(3, 1fr); gap:2rem;">
+<ul class="multicols-3">
 <li>$(a + b)^2 = a^2 + 2ab + b^2$</li>
 <li>$(a - b)^2 = a^2 - 2ab + b^2$</li>
 <li>$(a - b)(a + b) = a^2 - b^2$</li>

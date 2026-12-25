@@ -179,7 +179,19 @@ Soit $x$ un nombre réel et $M$ le point associé à $x$ sur le cercle trigonom�
 <div class="environment-content">
 Simplifier l'expression :
 $A=\cos\left(x+\dfrac{\pi}{2}\right)-3\cos\left(-\dfrac{\pi}{2}-x\right)-4\sin(\pi-x)$
-<br>$A=-\sin(x)-3\cos\left(\dfrac{\pi}{2}+x\right)-4\sin(x)=-\sin(x)+3\sin(x)-4\sin(x)=-2\sin(x)$.
+
+
+<div class="math-display">
+$$
+\begin{aligned}
+A&=-\sin(x)-3\cos\left(\dfrac{\pi}{2}+x\right)-4\sin(x)\\[1.4em]
+&=-\sin(x)+3\sin(x)-4\sin(x)\\[1.4em]
+&=-2\sin(x)
+\end{aligned}
+$$
+</div>
+
+
 </div>
 </div>
 

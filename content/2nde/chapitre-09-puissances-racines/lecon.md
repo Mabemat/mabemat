@@ -223,7 +223,7 @@ La racine carrée d'un nombre réel positif $a$ est l'unique réel positif dont 
 <div class="environment exemple">
 <div class="environment-title">Exemple</div>
 <div class="environment-content">
-<div style="display:grid; grid-template-columns:repeat(7, 1fr); gap:1rem;">
+<div class="racines-grille">
 <ul style="list-style:disc inside; margin:0; padding:0;">
 <li>$\sqrt{0}=0$</li>
 </ul>
@@ -246,7 +246,7 @@ La racine carrée d'un nombre réel positif $a$ est l'unique réel positif dont 
 <li>$\sqrt{36}=6$</li>
 </ul>
 </div>
-<div style="display:grid; grid-template-columns:repeat(7, 1fr); gap:1rem; margin-top:1rem;">
+<div class="racines-grille">
 <ul style="list-style:disc inside; margin:0; padding:0;">
 <li>$\sqrt{49}=7$</li>
 </ul>
@@ -346,10 +346,20 @@ Pour tous réels positifs $a$ et $b$ avec $b\neq 0$, on a $\sqrt{\dfrac{a}{b}}=\
 <ol>
 <li>$A=4\sqrt{3}-2\sqrt{3}+6\sqrt{3}=(4-2+6)\sqrt{3}=8\sqrt{3}$.<br>
 $B=(3-2\sqrt{5})-(4-6\sqrt{5})=3-2\sqrt{5}-4+6\sqrt{5}=-1+4\sqrt{5}$.</li>
-<li>$C=\sqrt{12}+7\sqrt{3}-\sqrt{27}=\sqrt{4\times 3}+7\sqrt{3}-\sqrt{9\times 3}=2\sqrt{ 3}+7\sqrt{3}-3\sqrt{ 3}=6\sqrt{3}$.<br>
-$D=\sqrt{125}-2\sqrt{20}+6\sqrt{80}=\sqrt{25\times 5}-2\sqrt{4\times 5}+6\sqrt{16\times 5}=5\sqrt{5}-4\sqrt{5}+24\sqrt{5}=25\sqrt{5}$.</li>
+<li>$C=\sqrt{12}+7\sqrt{3}-\sqrt{27}$<br>
+$\phantom{C}=\sqrt{4\times 3}+7\sqrt{3}-\sqrt{9\times 3}$<br>
+$\phantom{C}=2\sqrt{3}+7\sqrt{3}-3\sqrt{3}$<br>
+$\phantom{C}=6\sqrt{3}$.<br>
+$D=\sqrt{125}-2\sqrt{20}+6\sqrt{80}$<br>
+$\phantom{D}=\sqrt{25\times 5}-2\sqrt{4\times 5}+6\sqrt{16\times 5}$<br>
+$\phantom{D}=5\sqrt{5}-4\sqrt{5}+24\sqrt{5}$<br>
+$\phantom{D}=25\sqrt{5}$.</li>
 <li>$E=\dfrac{-5}{\sqrt{2}}=\dfrac{-5\times \sqrt{2}}{\sqrt{2}\times \sqrt{2}}=\dfrac{-5\times \sqrt{2}}{2}$. <br>
-$F=\dfrac{1}{3+\sqrt{5}}=\dfrac{1\times (3-\sqrt{5})}{(3+\sqrt{5})\times (3-\sqrt{5})}=\dfrac{3-\sqrt{5}}{9+3\sqrt{5}-3\sqrt{5}+\sqrt{5}\times \sqrt{5}}=\dfrac{3-\sqrt{5}}{9+5}=\dfrac{3-\sqrt{5}}{14}$.</li>
+$F=\dfrac{1}{3+\sqrt{5}}$<br>
+$\phantom{F}=\dfrac{1\times (3-\sqrt{5})}{(3+\sqrt{5})\times (3-\sqrt{5})}$<br>
+$\phantom{F}=\dfrac{3-\sqrt{5}}{9-3\sqrt{5}+3\sqrt{5}-\sqrt{5}\times \sqrt{5}}$<br>
+$\phantom{F}=\dfrac{3-\sqrt{5}}{9-5}$<br>
+$\phantom{F}=\dfrac{3-\sqrt{5}}{4}$.</li>
 </ol>
 </div>
 </div>
