@@ -25,6 +25,11 @@
     {{- $r = $r | append (dict "cle" "revision" "etiquette" "Révision" "bouton" "Révision pour le QCM" "url" . "sorte" "pdf") -}}
   {{- end -}}
 {{- end -}}
+{{- range $i, $rev := .Params.revisions_qcm -}}
+  {{- with partial "pdf.html" (dict "page" $p "noms" (slice $rev.fichier)) -}}
+    {{- $r = $r | append (dict "cle" "revision" "etiquette" (cond (eq $i 0) "Révision" "") "bouton" (printf "Révision QCM : %s" $rev.titre) "url" . "sorte" "pdf") -}}
+  {{- end -}}
+{{- end -}}
 {{- if .Params.has_fiche_methode -}}
   {{- with partial "pdf.html" (dict "page" $p "noms" (slice "fiche-methode.pdf")) -}}
     {{- $r = $r | append (dict "cle" "methodo" "etiquette" "Méthodo" "bouton" "Méthodo" "url" . "sorte" "pdf") -}}
