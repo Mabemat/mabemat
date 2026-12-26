@@ -4,6 +4,7 @@ layout: "brevet"
 level: "3e"
 chapter: "chapitre-11-arithmetique"
 has_brevetcorr: true
+corrections_actives: [1, 2, 3, 4]
 ---
 {{< brevet-exo num="1" source="DNB Décembre 2023 Nouvelle Calédonie" >}}
 ---INTRO---

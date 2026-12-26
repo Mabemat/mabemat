@@ -4,6 +4,7 @@ layout: "brevet"
 level: "3e"
 chapter: "chapitre-12-solides-de-lespace"
 has_brevetcorr: true
+corrections_actives: [1, 2, 3]
 ---
 
 

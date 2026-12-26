@@ -4,6 +4,7 @@ layout: "brevet"
 level: "3e"
 chapter: "chapitre-01-calcul-litteral-1"
 has_brevetcorr: true
+corrections_actives: [1, 2, 3]
 ---
 {{< brevet-exo num="1" source="DNB Juin 2022 Amérique du Nord" >}}
 ---INTRO---

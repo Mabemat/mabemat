@@ -5,6 +5,7 @@ conseil_theoreme: true
 level: "3e"
 chapter: "chapitre-04-triangles-semblables"
 has_brevetcorr: true
+corrections_actives: [1, 2]
 ---
 {{< brevet-exo num="1" source="D'après DNB Novembre 2023 Amérique du Sud" >}}
 ---INTRO---

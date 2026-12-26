@@ -4,6 +4,7 @@ layout: "brevet"
 level: "3e"
 chapter: "chapitre-15-transformations-du-plan"
 has_brevetcorr: true
+corrections_actives: [1, 2, 3, 4]
 ---
 {{< brevet-exo num="1" source="DNB Septembre 2022 Métropole" >}}
 ---INTRO---

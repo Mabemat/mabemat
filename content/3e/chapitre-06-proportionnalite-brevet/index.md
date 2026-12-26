@@ -4,6 +4,7 @@ layout: "brevet"
 level: "3e"
 chapter: "chapitre-06-proportionnalite"
 has_brevetcorr: true
+corrections_actives: [1, 2]
 ---
 {{< brevet-exo num="1" source="DNB Juin 2025 Amérique du Nord" >}}
 ---INTRO---

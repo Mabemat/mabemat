@@ -4,6 +4,7 @@ layout: "brevet"
 level: "3e"
 chapter: "chapitre-13-fonctions-affines"
 has_brevetcorr: true
+corrections_actives: [1, 2, 3, 4]
 ---
 {{< brevet-exo num="1" source="DNBPRO Juin 2023 Polynésie" >}}
 ---INTRO---

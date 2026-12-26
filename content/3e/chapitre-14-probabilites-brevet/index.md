@@ -4,6 +4,7 @@ layout: "brevet"
 level: "3e"
 chapter: "chapitre-14-probabilites"
 has_brevetcorr: true
+corrections_actives: [1, 2, 3, 4, 5, 6]
 ---
 {{< brevet-exo num="1" source="DNB Décembre 2013 Nouvelle Calédonie" >}}
 ---INTRO---

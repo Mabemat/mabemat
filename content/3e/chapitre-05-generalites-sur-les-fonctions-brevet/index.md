@@ -4,6 +4,7 @@ layout: "brevet"
 level: "3e"
 chapter: "chapitre-05-generalites-sur-les-fonctions"
 has_brevetcorr: true
+corrections_actives: [1, 2]
 ---
 {{< brevet-exo num="1" source="DNB Septembre 2022 Polynésie" >}}
 ---INTRO---
