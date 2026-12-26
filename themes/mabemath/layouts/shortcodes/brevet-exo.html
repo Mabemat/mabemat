@@ -3,11 +3,11 @@
 
      Corrections : interrupteur général de la page, puis filtre exercice par exercice
        has_brevetcorr: false            -> aucune correction
-       has_brevetcorr: true             -> toutes les corrections
+       has_brevetcorr: true (ou absent) -> toutes les corrections (par défaut)
        has_brevetcorr: true
        corrections_actives: [1, 3, 7]   -> seulement ces exercices */}}
 {{- $num := .Get "num" -}}
-{{- $voir := .Page.Params.has_brevetCorr | default false -}}
+{{- $voir := true -}}{{- if isset .Page.Params "has_brevetcorr" }}{{ $voir = .Page.Params.has_brevetcorr }}{{ end -}}
 {{- with .Page.Params.corrections_actives -}}
   {{- $ouvert := false -}}
   {{- range . }}{{ if eq (printf "%v" .) (printf "%v" (int $num)) }}{{ $ouvert = true }}{{ end }}{{ end -}}

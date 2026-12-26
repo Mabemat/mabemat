@@ -2,7 +2,7 @@
 {{/* Exercices type brevet (maquette, planche 12.1) */}}
 {{- $chap := site.GetPage (printf "/%s/%s" .Section .Params.chapter) -}}
 {{- $nb := len (findRE `brevet-exo num=` .RawContent) -}}
-{{- $corr := .Params.has_brevetCorr | default false -}}
+{{- $corr := true -}}{{- if isset .Params "has_brevetcorr" }}{{ $corr = .Params.has_brevetcorr }}{{ end -}}
 {{- $plus := slice -}}
 {{- with partial "pdf.html" (dict "page" . "noms" (slice "brevet*.pdf")) }}{{ $plus = $plus | append (dict "bouton" "Exercices imprimables" "url" .) }}{{ end -}}
 {{- partial "chapitre-hero.html" (dict "chap" $chap "actif" "brevet" "fil" "Exercices type brevet" "toutes" $corr "plus" $plus

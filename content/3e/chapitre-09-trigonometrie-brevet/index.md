@@ -4,7 +4,7 @@ layout: "brevet"
 conseil_theoreme: true
 level: "3e"
 chapter: "chapitre-09-trigonometrie"
-has_brevetcorr: false
+has_brevetcorr: true
 ---
 {{< brevet-exo num="1" source="DNB Septembre 2025 Métropole" >}}
 ---INTRO---
