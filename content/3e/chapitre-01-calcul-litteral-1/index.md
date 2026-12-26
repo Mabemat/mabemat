@@ -7,6 +7,7 @@ show_lecon: true
 has_cours: true
 has_exercices: false
 has_qcm: false
+has_revision_qcm: true
 has_lycee: true
 has_brevet: true
 has_brevetImpr : true
