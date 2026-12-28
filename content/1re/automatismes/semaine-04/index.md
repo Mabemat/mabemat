@@ -11,7 +11,7 @@ weight: 4
 {{< auto1-exo numero="01" >}}
 Écrire $2^{-3}\times 2^{3}$ sous la forme d'une puissance de $2$.
 ---CORR---
-On utilise la formule $a^n\times a^m=a^{n+m}$ avec $a=2$, $n=-3$ et $p=3$.
+On utilise la formule $a^n\times a^m=a^{n+m}$ avec $a=2$, $n=-3$ et $m=3$.
 
 $$\begin{aligned}
 2^{-3}\times 2^{3} &= 2^{-3+3} \\
@@ -106,7 +106,7 @@ Le taux d'évolution est donc $- 80\  $%.
 {{< auto1-exo numero="01" >}}
 Écrire $6^{-9}\times 6^{9}$ sous la forme d'une puissance de $6$.
 ---CORR---
-On utilise la formule $a^n\times a^m=a^{n+m}$ avec $a=6$, $n=-9$ et $p=9$.<br>
+On utilise la formule $a^n\times a^m=a^{n+m}$ avec $a=6$, $n=-9$ et $m=9$.<br>
 
 $$\begin{aligned}
 6^{-9}\times 6^{9} &= 6^{-9+9} \\

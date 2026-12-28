@@ -13,7 +13,7 @@ title: "Leçon complète"
 <li>Une <strong>série statistique</strong> est un ensemble de données recueillies sur une <strong>population</strong> (ensemble d'individus ou d'objets étudiés).</li>
 <li>Le <strong>caractère</strong> est la propriété observée sur chaque individu.</li>
 <li>Les <strong>valeurs</strong> (ou <strong>modalités</strong>) sont les différentes données observées.</li>
-<li>Les <strong>effectifs</strong> $n_i$ le nombre de fois où chaque valeur apparaît, et l'<strong>effectif total</strong> $N$ est la somme des $n_i$.</li>
+<li>Les <strong>effectifs</strong> $n_i$ sont le nombre de fois où chaque valeur apparaît, et l'<strong>effectif total</strong> $N$ est la somme des $n_i$.</li>
 <li>La <strong>fréquence</strong> d'une valeur est le rapport $f_i = \dfrac{n_i}{N}$ (souvent exprimée en $\%$).</li>
 </ul>
 </div>

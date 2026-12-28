@@ -111,7 +111,7 @@ Calculer le volume d'une boule de diamètre 8 mm. Arrondir au dixième.
 ---Q---
 
 ---CORR---
-Le rayon vaut $8 \div 2 = 4\,\text{mm}$.<br>$$\begin{aligned}V &= \dfrac{4}{3}\pi r^3 \\ &= \dfrac{4}{3}\times \pi \times 4^3 \\ &\approx 268{,}083~\text{mm}^3\end{aligned}$$Arrondi au $\text{mm}^3$ près : $V \approx {\color{#EB7F73}\boldsymbol{268{,}1~\text{mm}^3}}$.
+Le rayon vaut $8 \div 2 = 4\,\text{mm}$.<br>$$\begin{aligned}V &= \dfrac{4}{3}\pi r^3 \\ &= \dfrac{4}{3}\times \pi \times 4^3 \\ &\approx 268{,}083~\text{mm}^3\end{aligned}$$Arrondi au dixième : $V \approx {\color{#EB7F73}\boldsymbol{268{,}1~\text{mm}^3}}$.
 {{< /livret-exo >}}
 
 {{< livret-exo num="4" >}}
@@ -120,7 +120,7 @@ Calculer le volume d'une boule d'aire 10 cm$^2$. Arrondir au dixième.
 ---Q---
 
 ---CORR---
-L'aire d'une boule est $\mathcal{A} = 4\pi r^2$, donc $r = \sqrt{\dfrac{\mathcal{A}}{4\pi}} = \sqrt{\dfrac{10}{4\pi}} \approx 0{,}892\,\text{cm}$.<br>$$\begin{aligned}V &= \dfrac{4}{3}\pi r^3 \\ &= \dfrac{4}{3}\times \pi \times \left(\sqrt{\dfrac{10}{4\pi}}\right)^3 \\ &\approx 2{,}974~\text{cm}^3\end{aligned}$$Arrondi au $\text{cm}^3$ près : $V \approx {\color{#EB7F73}\boldsymbol{3{,}0~\text{cm}^3}}$.
+L'aire d'une boule est $\mathcal{A} = 4\pi r^2$, donc $r = \sqrt{\dfrac{\mathcal{A}}{4\pi}} = \sqrt{\dfrac{10}{4\pi}} \approx 0{,}892\,\text{cm}$.<br>$$\begin{aligned}V &= \dfrac{4}{3}\pi r^3 \\ &= \dfrac{4}{3}\times \pi \times \left(\sqrt{\dfrac{10}{4\pi}}\right)^3 \\ &\approx 2{,}974~\text{cm}^3\end{aligned}$$Arrondi au dixième : $V \approx {\color{#EB7F73}\boldsymbol{3{,}0~\text{cm}^3}}$.
 {{< /livret-exo >}}
 
 {{< livret-exo num="5" >}}
@@ -129,6 +129,6 @@ Une boîte cylindrique de 52 m de diamètre et de 52 m de hauteur contient une b
 ---Q---
 
 ---CORR---
-Le rayon de la boîte et de la boule vaut $52 \div 2 = 26\,\text{m}$.<br>$$\begin{aligned}V_{\text{cylindre}} &= \pi \times 26^2 \times 52 = 110433{,}2649589884~\text{m}^3 \\ V_{\text{boule}} &= \dfrac{4}{3}\times \pi \times 26^3 = 73622{,}1766393256~\text{m}^3 \\ V_{\text{libre}} &= 110433{,}2649589884 - 73622{,}1766393256 \\ &= 36811{,}0883196628~\text{m}^3\end{aligned}$$Arrondi : $V \approx {\color{#EB7F73}\boldsymbol{36811{,}1~\text{m}^3}}$.
+Le rayon de la boîte et de la boule vaut $52 \div 2 = 26\,\text{m}$.<br>$$\begin{aligned}V_{\text{cylindre}} &= \pi \times 26^2 \times 52 \approx 110\,433{,}26~\text{m}^3 \\ V_{\text{boule}} &= \dfrac{4}{3}\times \pi \times 26^3 \approx 73\,622{,}18~\text{m}^3 \\ V_{\text{libre}} &\approx 110\,433{,}26 - 73\,622{,}18 \\ &\approx 36\,811{,}08~\text{m}^3\end{aligned}$$Arrondi : $V \approx {\color{#EB7F73}\boldsymbol{36811{,}1~\text{m}^3}}$.
 {{< /livret-exo >}}
 

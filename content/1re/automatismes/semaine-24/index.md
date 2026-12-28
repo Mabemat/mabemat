@@ -28,7 +28,7 @@ y &= 0{,}6\times 2-5 \\
 {{< auto1-exo numero="02" >}}
 Quelle fraction représente la moitié d'un cinquième ?
 ---CORR---
-La moitié d'un cinquième est égal à $\dfrac{1}{2}\times \dfrac{1}{5}$ soit $\dfrac{1}{10}$.
+La moitié d'un cinquième est égale à $\dfrac{1}{2}\times \dfrac{1}{5}$ soit $\dfrac{1}{10}$.
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="03" >}}
@@ -38,13 +38,19 @@ Quel candidat a recueilli le moins de votes ?
 ---CORR---
 Exprimons chaque proportion sous forme de fraction :<br>
 
-• Candidat A : deux cinquièmes
+<div class="corr-colonnes">
+<div>
+
+Candidat A :
 
 $$\begin{aligned}
 \dfrac{2}{5} &= \dfrac{24}{60}
 \end{aligned}$$
 
-• Candidat B :
+</div>
+<div>
+
+Candidat B :
 
 $$\begin{aligned}
 20\,\% &= \dfrac{20}{100} \\
@@ -52,13 +58,26 @@ $$\begin{aligned}
 &= \dfrac{12}{60}
 \end{aligned}$$
 
-• Candidat C : un tiers
+</div>
+<div>
+
+Candidat C :
 
 $$\begin{aligned}
 \dfrac{1}{3} &= \dfrac{20}{60}
 \end{aligned}$$
 
-• Candidat D : $1 - \dfrac{2}{5} - \dfrac{20}{100} - \dfrac{1}{3} = \dfrac{4}{60}$<br><br>
+</div>
+<div>
+
+Candidat D :
+
+$$\begin{aligned}
+1 - \dfrac{2}{5} - \dfrac{20}{100} - \dfrac{1}{3} &= \dfrac{4}{60}
+\end{aligned}$$
+
+</div>
+</div>
 
 En comparant les fractions : $\dfrac{4}{60} < \dfrac{12}{60} < \dfrac{20}{60} < \dfrac{24}{60}$<br><br>
 Le candidat ayant recueilli le moins de votes est donc le candidat D.
@@ -112,7 +131,7 @@ La droite $D$ a pour coefficient directeur $-0{,}5$ et passe par le point $A(0\,
 Donner l'ordonnée du point $B$ de la droite $D$ d'abscisse $1$.
 ---CORR---
 Le point $A$ est le point d'intersection entre la droite $D$ et l'axe des ordonnées, donc l'ordonnée à l'origine de la droite $D$ est $-2$.<br>
-Comme le coeffcient directeur de la droite $D$ est $-0{,}5$, l'équation réduite de la droite $D$ est $y=-0{,}5x-2$.<br>
+Comme le coefficient directeur de la droite $D$ est $-0{,}5$, l'équation réduite de la droite $D$ est $y=-0{,}5x-2$.<br>
 
 L'ordonnée du point $B$ est donnée par :
 
@@ -126,7 +145,7 @@ y &= -0{,}5\times 1-2 \\
 {{< auto1-exo numero="02" >}}
 Quelle fraction représentent les deux cinquièmes d'un quart ?
 ---CORR---
-Les deux cinquièmes d'un quart est égal à $\dfrac{2}{5}\times \dfrac{1}{4}$ soit $\boldsymbol{\dfrac{2}{20} = \dfrac{1}{10}}$.
+Les deux cinquièmes d'un quart sont égaux à $\dfrac{2}{5}\times \dfrac{1}{4}$ soit $\boldsymbol{\dfrac{2}{20} = \dfrac{1}{10}}$.
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="03" >}}
@@ -136,13 +155,19 @@ Quel candidat a recueilli le moins de votes ?
 ---CORR---
 Exprimons chaque proportion sous forme de fraction :<br>
 
-• Candidat A : un sixième
+<div class="corr-colonnes">
+<div>
+
+Candidat A :
 
 $$\begin{aligned}
 \dfrac{1}{6} &= \dfrac{10}{60}
 \end{aligned}$$
 
-• Candidat B :
+</div>
+<div>
+
+Candidat B :
 
 $$\begin{aligned}
 25\,\% &= \dfrac{25}{100} \\
@@ -150,13 +175,27 @@ $$\begin{aligned}
 &= \dfrac{15}{60}
 \end{aligned}$$
 
-• Candidat C : deux cinquièmes
+</div>
+<div>
+
+Candidat C :
 
 $$\begin{aligned}
 \dfrac{2}{5} &= \dfrac{24}{60}
 \end{aligned}$$
 
-• Candidat D : $1 - \dfrac{1}{6} - \dfrac{25}{100} - \dfrac{2}{5} = \dfrac{11}{60}$<br>
+</div>
+<div>
+
+Candidat D :
+
+$$\begin{aligned}
+1 - \dfrac{1}{6} - \dfrac{25}{100} - \dfrac{2}{5} &= \dfrac{11}{60}
+\end{aligned}$$
+
+</div>
+</div>
+
 En comparant les fractions : $\dfrac{10}{60} < \dfrac{11}{60} < \dfrac{15}{60} < \dfrac{24}{60}$<br>
 Le candidat ayant recueilli le moins de votes est donc le candidat A.
 {{< /auto1-exo >}}

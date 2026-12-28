@@ -10,7 +10,7 @@ weight: 17
 
 {{< auto3-exo num="Exercice 1" >}}1
 ---Q---
-Ce matin, Schona a ouvert une bouteille d'eau.<br>Elle a bu $\dfrac{1}{5}$ de la bouteille.<br>Puis à midi, elle a bu $\dfrac{1}{3}$ du reste.<br>Quelle fraction de la bouteille a-t-elle bu à midi ?
+Ce matin, Schona a ouvert une bouteille d'eau.<br>Elle a bu $\dfrac{1}{5}$ de la bouteille.<br>Puis à midi, elle a bu $\dfrac{1}{3}$ du reste.<br>Quelle fraction de la bouteille a-t-elle bue à midi ?
 ---CORR---
 Le matin, Schona a bu $\dfrac{1}{5}$ de la bouteille. Il reste alors $\dfrac{4}{5}$ de la bouteille.<br>À midi, elle a bu $\dfrac{1}{3}$ du reste.<br>Comme $\dfrac{1}{3}\times \dfrac{4}{5}=\dfrac{4}{15}$, elle a bu ${\color{#EB7F73}\boldsymbol{\dfrac{4}{15}}}$ de la bouteille à midi.
 {{< /auto3-exo >}}
@@ -32,7 +32,7 @@ Or $18$ sur un total de $60$, c'est :<br>$\dfrac{18}{60} = \dfrac{{\color{#C5607
 
 {{< auto3-exo num="Exercice 4" >}}4
 ---Q---
-Un carré de côté $8~\text{cm}$ a le même périmètre qu'un rectangle de largeur $14~\text{cm}$ et de longueur $2~\text{cm}$ ?<br><br>A. Vrai &emsp; B. Faux
+Un carré de côté $8~\text{cm}$ a le même périmètre qu'un rectangle de longueur $14~\text{cm}$ et de largeur $2~\text{cm}$ ?<br><br>A. Vrai &emsp; B. Faux
 ---CORR---
 <span class="rep">Vrai</span><br>Le périmètre du carré est : $4\times 8~\text{cm} = 32~\text{cm}$.<br>Le périmètre du rectangle est : $2\times 14~\text{cm} + 2\times 2~\text{cm} = 32~\text{cm}$.<br>Les deux périmètres sont égaux.
 {{< /auto3-exo >}}

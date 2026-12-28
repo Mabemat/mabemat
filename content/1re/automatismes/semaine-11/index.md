@@ -44,7 +44,17 @@ L'équation $2x^2+3x-5=-5$ s'écrit $2x^2+3x=0$.
 
 En factorisant le premier membre (facteur commun $x$), on obtient $x(2x+3)=0$.
 
-On reconnaît une équation produit nul dont les solutions sont : $0$ et $\dfrac{-3}{2}=-\dfrac{3}{2}$.
+On reconnaît une équation produit nul.
+
+Un produit de facteurs est nul, si et seulement si l'un au moins de ses facteurs est nul.
+
+$$x(2x+3)=0$$
+
+$$\begin{alignedat}{2}
+x &= 0 &\qquad\text{ou}\qquad 2x+3 &= 0 \\
+& & 2x &= -3 \\
+& & x &= -\dfrac{3}{2}
+\end{alignedat}$$
 
 $\mathscr{S}=\boldsymbol{\lbrace 0;-\dfrac{3}{2}\rbrace}$
 {{< /auto1-exo >}}
@@ -133,7 +143,18 @@ Résoudre dans $\mathbb{R}$ l'équation $-7x^2-3x-8=-8$.
 ---CORR---
 L'équation $-7x^2-3x-8=-8$ s'écrit $-7x^2-3x=0$.<br>
 En factorisant le premier membre (facteur commun $x$), on obtient $x(-7x-3)=0$.<br>
-On reconnaît une équation produit nul dont les solutions sont : $0$ et $\dfrac{3}{-7}=-\dfrac{3}{7}$.<br>
+On reconnaît une équation produit nul.
+
+Un produit de facteurs est nul, si et seulement si l'un au moins de ses facteurs est nul.
+
+$$x(-7x-3)=0$$
+
+$$\begin{alignedat}{2}
+x &= 0 &\qquad\text{ou}\qquad -7x-3 &= 0 \\
+& & -7x &= 3 \\
+& & x &= -\dfrac{3}{7}
+\end{alignedat}$$
+
 $\mathcal{S}=\boldsymbol{\{0;-\dfrac{3}{7}\}}$
 {{< /auto1-exo >}}
 
@@ -166,7 +187,7 @@ Combien de solutions l'équation $f(x)=2$ admet-elle ?
 ---CORR---
 Le nombre de solutions de  l'équation $f(x)=2$ est le nombre d'antécédents de  $2$ par la fonction $f$.<br>
 <img src="corrige-q05-devoir.svg" alt="Droite y = 2 et points d'intersection" style="display:block;margin:1rem auto;width:100%;max-width:404px">
-Puisque la droite d'équation $y = 2$ (droite horizontale) coupe $1$ fois la courbe, on en déduit que l'équation  $f(x)=2$ admet $\boldsymbol{1}$ solution..
+Puisque la droite d'équation $y = 2$ (droite horizontale) coupe $1$ fois la courbe, on en déduit que l'équation  $f(x)=2$ admet $\boldsymbol{1}$ solution.
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="06" >}}

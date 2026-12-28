@@ -85,6 +85,10 @@
 .xo.as-q .corr-box { font-size: 20px; line-height: 1.6; overflow-x: auto; }
 .as-q .katex-display { overflow-x: auto; overflow-y: hidden; padding: 2px 0; margin: .5em 0; text-align: left; }
 .as-q .katex-display > .katex { text-align: left; }
+/* Calculs en parallèle : une colonne par calcul, à la ligne si l'écran est trop étroit */
+.corr-colonnes { display: flex; flex-wrap: wrap; align-items: flex-start; gap: .3em 2.6em; margin: .5em 0; }
+.corr-colonnes > div { min-width: 0; max-width: 100%; }
+.corr-colonnes .katex-display { margin: 0; }
 .as-q .corr-box .rep, .pj .corr .rep { color: var(--citron); font-weight: 600; background: none; padding: 0; }
 .lvl-6e .as-q .corr-box .rep { color: var(--niv-clair); }
 .xo-choix.as-choix { flex-flow: column nowrap; align-items: stretch; }

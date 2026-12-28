@@ -17,7 +17,7 @@ $\dfrac{3}{5}=\dfrac{6}{10}={\color{#EB7F73}\boldsymbol{0{,}6}}$
 
 {{< auto3-exo num="Exercice 2" >}}2
 ---Q---
-Résoudre l'équation suivant : $t+3=12$
+Résoudre l'équation suivante : $t+3=12$
 ---CORR---
 $$\begin{aligned}
 t+3 &= 12 \\

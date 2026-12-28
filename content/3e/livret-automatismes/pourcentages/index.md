@@ -61,7 +61,7 @@ Compléter le tableau de correspondances.<br><table class="livret-tab"><tbody><t
 ---INTRO---
 Calculer le pourcentage demandé.
 ---Q---
-Dans un troupeau de $20$ moutons, il y a $10$ brebis. quel est le pourcentage de brebis ?
+Dans un troupeau de $20$ moutons, il y a $10$ brebis. Quel est le pourcentage de brebis ?
 ---CORR---
 La proportion est $\dfrac{10}{20}$.<br>$\dfrac{10}{20}=\dfrac{10{\color{#C5607A}\boldsymbol{\times 5}}}{20{\color{#C5607A}\boldsymbol{\times 5}}}=\dfrac{50}{100}$<br>C'est donc ${\color{#EB7F73}\boldsymbol{50~\%}}$.
 ---Q---
@@ -155,9 +155,9 @@ Calculer les quantités correspondantes.
 ---Q---
 Le cadeau commun que nous souhaitons faire à Nora coûte $50$ €. Je participe à hauteur de $28~\%$ du prix total. <br>Combien ai-je donné pour le cadeau de Nora ?
 ---CORR---
-$\dfrac{28}{100}\times 50=\dfrac{28\times 50}{100}=\dfrac{{\color{#C5607A}\boldsymbol{4}} \times 7 \times 50}{{\color{#C5607A}\boldsymbol{4}} \times 25}=\dfrac{7 \times 50}{25}=\dfrac{350}{25}={\color{#EB7F73}\boldsymbol{14}}$<br>Il y a donc ${\color{#EB7F73}\boldsymbol{14}}$ euros.
+$\dfrac{28}{100}\times 50=\dfrac{28\times 50}{100}=\dfrac{{\color{#C5607A}\boldsymbol{4}} \times 7 \times 50}{{\color{#C5607A}\boldsymbol{4}} \times 25}=\dfrac{7 \times 50}{25}=\dfrac{350}{25}={\color{#EB7F73}\boldsymbol{14}}$<br>J'ai donc donné ${\color{#EB7F73}\boldsymbol{14}}$ euros.
 ---Q---
-Une réserve de protection d'oiseaux contient $2\,180$ individus d'oiseaux. On dénombre $5~\%$ de bruants des roseaux.<br>Quel est le nombre de bruants des roseaux ?
+Une réserve de protection d'oiseaux contient $2\,180$ oiseaux. On dénombre $5~\%$ de bruants des roseaux.<br>Quel est le nombre de bruants des roseaux ?
 ---CORR---
 $\dfrac{5}{100}\times 2\,180=\dfrac{5\times 2\,180}{100}=\dfrac{{\color{#C5607A}\boldsymbol{5}} \times 2\,180}{{\color{#C5607A}\boldsymbol{5}} \times 20}=\dfrac{2\,180}{20}={\color{#EB7F73}\boldsymbol{109}}$<br>Il y a donc ${\color{#EB7F73}\boldsymbol{109}}$ bruants des roseaux.
 ---Q---

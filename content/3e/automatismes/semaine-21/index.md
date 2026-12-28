@@ -99,7 +99,7 @@ Le carré d'un nombre est ce nombre multiplié par lui-même : $8\times8={\color
 <br>
 <img src="3auto_s62_q3.svg" alt="figure" style="display:block;margin:0.8rem auto;max-width:100%">
 ---CORR---
-$\widehat{YOL}$ est <span class="rep">rien de cela</span> — réponse <span class="rep">D</span>.<br>C'est l'angle de sommet $Y$, formé par les demi-droites $[YL)$ et $[YO)$, c'est donc l'angle $\widehat{LYO}$.
+$\widehat{YOL}$ n'est <span class="rep">rien de cela</span> : réponse <span class="rep">D</span>.<br>C'est l'angle de sommet $Y$, formé par les demi-droites $[YL)$ et $[YO)$, c'est donc l'angle $\widehat{LYO}$.
 {{< /auto3-exo >}}
 
 {{< /auto3-seance >}}
@@ -108,7 +108,7 @@ $\widehat{YOL}$ est <span class="rep">rien de cela</span> — réponse <span cla
 
 {{< auto3-exo num="Exercice 1" >}}1
 ---Q---
-Sur le plan du quartier de sa cousine, Yvette constate que $3~\text{mm}$ sur le plan correspond à $3~\text{m}$ dans la réalité.<br>Quelle est l'échelle du plan ?
+Sur le plan du quartier de sa cousine, Yvette constate que $3~\text{mm}$ sur le plan correspondent à $3~\text{m}$ dans la réalité.<br>Quelle est l'échelle du plan ?
 ---CORR---
 $3~\text{m} = 3\,000~\text{mm}$. Donc $3~\text{mm}$ sur le plan représente $3\,000~\text{mm}$ dans la réalité.<br>L'échelle est $\dfrac{3}{3\,000}=\dfrac{1}{1\,000}$, donc ${\color{#EB7F73}\boldsymbol{\dfrac{1}{1\,000}}}$.
 {{< /auto3-exo >}}

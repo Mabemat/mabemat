@@ -124,7 +124,7 @@ $$\begin{aligned}
 &= {\color{#4A5D7A}8}
 \end{aligned}$$
 
-La réponse A est la somme, pas la moyenne. Un contrôle rapide : la moyenne est toujours comprise entre la plus petite et la plus grande valeur, donc entre $4$ et $12$ ici, ce qui élimine déjà B.
+La réponse A est la somme, pas la moyenne. Un contrôle rapide : la moyenne est toujours comprise entre la plus petite et la plus grande valeur, donc entre $4$ et $12$ ici, ce qui élimine déjà A.
 
 <span class="rep">Réponse : B</span>
 {{< /auto2-exo >}}

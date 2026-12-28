@@ -43,22 +43,22 @@ On sait que $FO = OH$ et $GO = OI$.<br>Or, « si un quadrilatère a ses diagonal
 On choisit au hasard un appareil sur le présentoir d'un magasin.<br><br>1. Compléter le tableau des effectifs suivants :
 <table style="border-collapse:collapse;margin:0.8rem auto;font-size:0.9rem">
 <tr><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">&nbsp;</th><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">Smartphones</th><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">Tablettes</th><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">Total</th></tr>
-<tr><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">Androïds</th><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$7$</td><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$4$</td><td style="border:1px solid #ddb8c0;padding:6px 12px;color:#2D2226"></td></tr>
-<tr><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">IOSs</th><td style="border:1px solid #ddb8c0;padding:6px 12px;color:#2D2226"></td><td style="border:1px solid #ddb8c0;padding:6px 12px;color:#2D2226"></td><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$14$</td></tr>
+<tr><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">Androids</th><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$7$</td><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$4$</td><td style="border:1px solid #ddb8c0;padding:6px 12px;color:#2D2226"></td></tr>
+<tr><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">iOS</th><td style="border:1px solid #ddb8c0;padding:6px 12px;color:#2D2226"></td><td style="border:1px solid #ddb8c0;padding:6px 12px;color:#2D2226"></td><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$14$</td></tr>
 <tr><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">Total</th><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$13$</td><td style="border:1px solid #ddb8c0;padding:6px 12px;color:#2D2226"></td><td style="border:1px solid #ddb8c0;padding:6px 12px;color:#2D2226"></td></tr>
 </table>
-2. Quelle est la probabilité que l'appareil choisi soit une tablette ?<br>3. On sait que l'appareil choisi est un smartphone. Quelle est la probabilité que ce soit un smartphone Androïd ?
+2. Quelle est la probabilité que l'appareil choisi soit une tablette ?<br>3. On sait que l'appareil choisi est un smartphone. Quelle est la probabilité que ce soit un smartphone Android ?
 
 
 ---CORR---
-1. Il y a $7+4={\color{#EB7F73}\boldsymbol{11}}$ appareils Androïd. Il y a $13-7={\color{#EB7F73}\boldsymbol{6}}$ smartphones iOS. Il y a $14-6={\color{#EB7F73}\boldsymbol{8}}$ tablettes iOS. Il y a $4+8={\color{#EB7F73}\boldsymbol{12}}$ tablettes. Il y a $13+12={\color{#EB7F73}\boldsymbol{25}}$ appareils au total.
+1. Il y a $7+4={\color{#EB7F73}\boldsymbol{11}}$ appareils Android. Il y a $13-7={\color{#EB7F73}\boldsymbol{6}}$ smartphones iOS. Il y a $14-6={\color{#EB7F73}\boldsymbol{8}}$ tablettes iOS. Il y a $4+8={\color{#EB7F73}\boldsymbol{12}}$ tablettes. Il y a $13+12={\color{#EB7F73}\boldsymbol{25}}$ appareils au total.
 <table style="border-collapse:collapse;margin:0.8rem auto;font-size:0.9rem">
 <tr><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">&nbsp;</th><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">Smartphones</th><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">Tablettes</th><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">Total</th></tr>
-<tr><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">Androïd</th><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$7$</td><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$4$</td><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">${\color{#EB7F73}\boldsymbol{11}}$</td></tr>
+<tr><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">Android</th><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$7$</td><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$4$</td><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">${\color{#EB7F73}\boldsymbol{11}}$</td></tr>
 <tr><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">iOS</th><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">${\color{#EB7F73}\boldsymbol{6}}$</td><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">${\color{#EB7F73}\boldsymbol{8}}$</td><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$14$</td></tr>
 <tr><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">Total</th><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$13$</td><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">${\color{#EB7F73}\boldsymbol{12}}$</td><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">${\color{#EB7F73}\boldsymbol{25}}$</td></tr>
 </table>
-2. Il y a $12$ tablettes et $25$ appareils donc la probabilité que l'appareil choisi soit une tablette est de : ${\color{#EB7F73}\boldsymbol{\dfrac{12}{25}}}$.<br>3. Il y a $7$ smartphones Androïd et $13$ smartphones donc la probabilité que ce soit un smartphone Androïd est de : ${\color{#EB7F73}\boldsymbol{\dfrac{7}{13}}}$.
+2. Il y a $12$ tablettes et $25$ appareils donc la probabilité que l'appareil choisi soit une tablette est de : ${\color{#EB7F73}\boldsymbol{\dfrac{12}{25}}}$.<br>3. Il y a $7$ smartphones Android et $13$ smartphones donc la probabilité que ce soit un smartphone Android est de : ${\color{#EB7F73}\boldsymbol{\dfrac{7}{13}}}$.
 {{< /auto3-exo >}}
 
 {{< /auto3-seance >}}
@@ -110,7 +110,7 @@ Les segments $[ZI]$ et $[UM]$ sont symétriques par rapport à $(d)$.<br>Or, le 
 
 {{< auto3-exo num="Exercice 1" >}}1
 ---Q---
-Une élève souhaite réaliser un programme avec un logiciel de programmation pour dessiner un carré.<br>Par quelles valeurs doit-il compléter les lignes 3 et 5 du bloc personnalisé ci-contre pour obtenir un carré ?<br>$\text{Ligne 3 : }\ldots\quad \text{Ligne 5 : }\ldots$
+Une élève souhaite réaliser un programme avec un logiciel de programmation pour dessiner un carré.<br>Par quelles valeurs doit-elle compléter les lignes 3 et 5 du bloc personnalisé ci-contre pour obtenir un carré ?<br>$\text{Ligne 3 : }\ldots\quad \text{Ligne 5 : }\ldots$
 <br>
 <img src="3auto_s33_scratch1.svg" alt="scratch" style="display:block;margin:0.8rem auto;max-width:100%">
 ---CORR---

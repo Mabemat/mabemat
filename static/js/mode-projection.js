@@ -115,8 +115,8 @@
   /* Au-dela d'un certain grossissement, les listes en colonnes du
      livret ne tiennent plus : on retombe sur 2 colonnes, puis sur 1. */
   function colsForZoom(z) {
-    if (z >= 1.9) return '1';
-    if (z >= 1.5) return '2';
+    if (z >= 1.7) return '1';
+    if (z >= 1.3) return '2';
     return '0';
   }
 
@@ -126,7 +126,40 @@
     if (valEl) valEl.textContent = Math.round(zoom * 100) + ' %';
     if (btnMinus) btnMinus.disabled = zoom <= MIN + 0.001;
     if (btnPlus) btnPlus.disabled = zoom >= MAX - 0.001;
+    ajusterFormules();
   }
+
+  /* ── Formules et tableaux plus larges que leur bloc ──
+     Sur ordinateur et en projection, chacun est réduit, lui seul, pour tenir en entier.
+     Sur téléphone on ne touche à rien : la formule défile au doigt. */
+  function largeurUtile(e) {
+    var s = getComputedStyle(e), z = e.offsetWidth ? e.getBoundingClientRect().width / e.offsetWidth : 1;   /* z : grossissement de la projection */
+    return (e.clientWidth - parseFloat(s.paddingLeft) - parseFloat(s.paddingRight)) * z;
+  }
+  function ajusterFormules() {
+    var zone = zoneEl || document.querySelector('main') || document.body;
+    var L = [].slice.call(zone.querySelectorAll('.katex')).filter(function (k) { return !k.closest('.pj'); });
+    L.forEach(function (k) { if (k.hasAttribute('data-reduite')) { k.style.fontSize = ''; k.removeAttribute('data-reduite'); } });
+    if (window.innerWidth < 900) return;
+    var A = [];
+    L.forEach(function (k) {
+      var h = k.querySelector('.katex-html'), b = k.closest('.katex-display') || k.parentElement;
+      if (!h || !k.offsetWidth) return;
+      while (b && /^(inline|contents)/.test(getComputedStyle(b).display) && b.parentElement) b = b.parentElement;
+      var g = Infinity, d = -Infinity;
+      [].forEach.call(h.children, function (x) {
+        var r = x.getBoundingClientRect(); if (r.width) { g = Math.min(g, r.left); d = Math.max(d, r.right); }
+      });
+      var dispo = largeurUtile(b);
+      if (dispo > 40 && d - g > dispo + 1) A.push([k, dispo / (d - g)]);
+    });
+    A.forEach(function (a) {
+      a[0].setAttribute('data-reduite', '');
+      a[0].style.fontSize = (parseFloat(getComputedStyle(a[0]).fontSize) * Math.max(0.55, a[1] * 0.985)).toFixed(2) + 'px';
+    });
+  }
+  var attente = null;
+  function plusTard() { clearTimeout(attente); attente = setTimeout(ajusterFormules, 80); }
 
   /* ── Contraste ── */
   function isContrast() { return html.getAttribute('data-mp-contrast') === 'on'; }
@@ -171,6 +204,7 @@
     html.removeAttribute('data-mp-contrast');
     html.removeAttribute('data-mp-cols');
     if (zoneEl) { zoneEl.classList.remove('mp-zone'); zoneEl = null; }
+    ajusterFormules();
     if (document.fullscreenElement && document.exitFullscreen) document.exitFullscreen();
   }
 
@@ -212,6 +246,10 @@
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
+  window.addEventListener('load', plusTard);
+  window.addEventListener('resize', plusTard);
+  document.addEventListener('click', plusTard);   /* correction ou exercice qu'on vient d'ouvrir */
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(plusTard);
 
   window.MaBematProjection = { open: open, close: close };
 })();

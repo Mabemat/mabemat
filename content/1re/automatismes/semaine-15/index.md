@@ -30,7 +30,7 @@ $$A=0{,}375\qquad B=\dfrac{38}{100}\qquad C=\dfrac{7}{20}$$
 ---CORR---
 Pour comparer ces trois nombres, on les écrit sous forme décimale :
 
-<div style="display:flex;flex-wrap:wrap;align-items:flex-start;gap:4px 56px">
+<div class="corr-colonnes">
 <div>
 
 $$A = 0{,}375$$
@@ -76,13 +76,20 @@ $$\begin{aligned}
 {{< auto1-exo numero="04" >}}
 Résoudre dans $\mathbb{R}$ l'inéquation $-3(x+7)(x-2)>0$.
 ---CORR---
-$(x+7)(x-2)$ est un produit de deux fonctions affines.
+On cherche d'abord les valeurs de $x$ qui annulent le produit. On reconnaît une équation produit nul :
 
-L'équation $x+7=0$ a pour solution $x=-7$.
+$$-3(x+7)(x-2)=0$$
 
-L'équation $x-2=0$ a pour solution $x=2$.
+Un produit de facteurs est nul, si et seulement si l'un au moins de ses facteurs est nul.
 
-Le tableau de signe du produit $-3(x+7)(x-2)$ est :
+Comme $-3\neq 0$, on a :
+
+$$\begin{alignedat}{2}
+x+7 &= 0 &\qquad\text{ou}\qquad x-2 &= 0 \\
+x &= -7 & x &= 2
+\end{alignedat}$$
+
+Le tableau de signes du produit $-3(x+7)(x-2)$ est :
 
 {{< tableau >}}
 x : -\infty -7 2 +\infty
@@ -148,23 +155,35 @@ Ranger dans l'ordre croissant les trois nombres suivants :
 
 $$A=\dfrac{6}{10}\qquad B=\dfrac{31}{50}\qquad C=0{,}59$$
 ---CORR---
-Pour comparer ces trois nombres, on les écrit sous forme décimale :<br>
+Pour comparer ces trois nombres, on les écrit sous forme décimale :
+
+<div class="corr-colonnes">
+<div>
 
 $$\begin{aligned}
 A &= \dfrac{6}{10} \\
-&= 0,6
+&= 0{,}6
 \end{aligned}$$
+
+</div>
+<div>
 
 $$\begin{aligned}
 B &= \dfrac{31}{50} \\
 &= \dfrac{31 \times 2}{50\times 2} \\
 &= \dfrac{62}{100} \\
-&= 0,62
+&= 0{,}62
 \end{aligned}$$
 
-$C = 0,59$
+</div>
+<div>
 
-On a donc : $0,59 < 0,6 < 0,62$.<br>
+$$C = 0{,}59$$
+
+</div>
+</div>
+
+On a donc : $0{,}59 < 0{,}6 < 0{,}62$.<br>
 Finalement : $\boldsymbol{C < A < B}$.
 {{< /auto1-exo >}}
 
@@ -178,10 +197,20 @@ $0 \times a = \boldsymbol{0}$
 {{< auto1-exo numero="04" >}}
 Résoudre dans $\mathbb{R}$ l'inéquation $9(x-6)(x+9)<0$.
 ---CORR---
-$(x-6)(x+9)$ est un produit de deux fonctions affines.<br>
-L'équation $x-6=0$ a pour solution $x=6$.<br>
-L'équation $x+9=0$ a pour solution $x=-9$.<br>
-Le tableau de signe du produit  $9(x-6)(x+9)$ est : <br>
+On cherche d'abord les valeurs de $x$ qui annulent le produit. On reconnaît une équation produit nul :
+
+$$9(x-6)(x+9)=0$$
+
+Un produit de facteurs est nul, si et seulement si l'un au moins de ses facteurs est nul.
+
+Comme $9\neq 0$, on a :
+
+$$\begin{alignedat}{2}
+x-6 &= 0 &\qquad\text{ou}\qquad x+9 &= 0 \\
+x &= 6 & x &= -9
+\end{alignedat}$$
+
+Le tableau de signes du produit  $9(x-6)(x+9)$ est : <br>
 
 {{< tableau >}}
 x : -\infty -9 6 +\infty

@@ -72,7 +72,7 @@ Compléter le tableau suivant.<br><table class="livret-tab"><tbody><tr><td>Nombr
 ---Q---
 
 ---CORR---
-L'opposé d'un nombre s'obtient en changeant son signe.<br><table class="livret-tab"><tbody><tr><th>Nombre</th><td>${\color{#EB7F73}\boldsymbol{2{,}6}}$</td><td>${\color{#EB7F73}\boldsymbol{-8{,}3}}$</td><td>$6{,}4$</td><td>$-9{,}4$</td><td>${\color{#EB7F73}\boldsymbol{0{,}9}}$</td><td>$9{,}8$</td></tr><tr><th>Opposé du nombre</th><td>$-2{,}6$</td><td>$8{,}3$</td><td>${\color{#EB7F73}\boldsymbol{-6{,}4}}$</td><td>${\color{#EB7F73}\boldsymbol{9{,}4}}$</td><td>$-0{,}9$</td><td>${\color{#EB7F73}\boldsymbol{-9{,}8}}$</td></tr></tbody></table>
+L'opposé d'un nombre s'obtient en changeant son signe.<br><table class="livret-tab"><tbody><tr><th>Nombre</th><td>${\color{#EB7F73}\boldsymbol{2{,}6}}$</td><td>${\color{#EB7F73}\boldsymbol{-8{,}3}}$</td><td>$6{,}4$</td><td>$-9{,}4$</td><td>${\color{#EB7F73}\boldsymbol{-0{,}9}}$</td><td>$9{,}8$</td></tr><tr><th>Opposé du nombre</th><td>$-2{,}6$</td><td>$8{,}3$</td><td>${\color{#EB7F73}\boldsymbol{-6{,}4}}$</td><td>${\color{#EB7F73}\boldsymbol{9{,}4}}$</td><td>$0{,}9$</td><td>${\color{#EB7F73}\boldsymbol{-9{,}8}}$</td></tr></tbody></table>
 {{< /livret-exo >}}
 
 {{< livret-rappel titre="Addition de nombres relatifs" >}}
@@ -124,7 +124,7 @@ $18{,}3 + (-6{,}16) = {\color{#EB7F73}\boldsymbol{12{,}14}}$<br><span class="cor
 ---Q---
 $ -8{,}6 + 7{,}7$
 ---CORR---
-$(-8{,}6) + 7{,}7 = {\color{#EB7F73}\boldsymbol{-0{,}8999999999999995}}$<br><span class="corr-mental">Mentalement : les signes sont contraires : on soustrait $8{,}6 - 7{,}7 = 0{,}8999999999999995$ et on garde le signe de $-8{,}6$, le plus éloigné de zéro.</span>
+$(-8{,}6) + 7{,}7 = {\color{#EB7F73}\boldsymbol{-0{,}9}}$<br><span class="corr-mental">Mentalement : les signes sont contraires : on soustrait $8{,}6 - 7{,}7 = 0{,}9$ et on garde le signe de $-8{,}6$, le plus éloigné de zéro.</span>
 ---Q---
 $ 4{,}3 + (-4{,}3)$
 ---CORR---
@@ -232,7 +232,7 @@ ${\color{#EB7F73}\boldsymbol{4}} +4 = 8$<br><span class="corr-mental">Mentalemen
 ---Q---
 $-3+$<span class="pointilles"></span>$= -5$
 ---CORR---
-$-3 + {\color{#EB7F73}\boldsymbol{-2}} = -5$<br><span class="corr-mental">Mentalement : on cherche l'écart entre $-3$ et $-5$ : $-5 - -3 = -2$</span>
+$-3 + ({\color{#EB7F73}\boldsymbol{-2}}) = -5$<br><span class="corr-mental">Mentalement : on cherche l'écart entre $-3$ et $-5$ : $-5 - (-3) = -2$</span>
 ---Q---
 <span class="pointilles"></span>$-6 = 3$
 ---CORR---
@@ -249,7 +249,7 @@ ${\color{#EB7F73}\boldsymbol{-10}} -0{,}6 = -10{,}6$<br><span class="corr-mental
 ---Q---
 <span class="pointilles"></span>$-7{,}2 = -12{,}1$
 ---CORR---
-${\color{#EB7F73}\boldsymbol{-4{,}8999999999999995}} -7{,}2 = -12{,}1$<br><span class="corr-mental">Mentalement : on cherche le nombre qui, diminué de $7{,}2$, donne $-12{,}1$ : c'est $-12{,}1 + 7{,}2$.</span>
+${\color{#EB7F73}\boldsymbol{-4{,}9}} -7{,}2 = -12{,}1$<br><span class="corr-mental">Mentalement : on cherche le nombre qui, diminué de $7{,}2$, donne $-12{,}1$ : c'est $-12{,}1 + 7{,}2$.</span>
 ---Q---
 <span class="pointilles"></span>$+4{,}4 = -5{,}3$
 ---CORR---
@@ -257,11 +257,11 @@ ${\color{#EB7F73}\boldsymbol{-9{,}7}} +4{,}4 = -5{,}3$<br><span class="corr-ment
 ---Q---
 $8{,}6+$<span class="pointilles"></span>$= 7{,}8$
 ---CORR---
-$8{,}6 + {\color{#EB7F73}\boldsymbol{-0{,}7999999999999998}} = 7{,}8$<br><span class="corr-mental">Mentalement : on cherche l'écart entre $8{,}6$ et $7{,}8$ : $7{,}8 - 8{,}6 = -0{,}7999999999999998$</span>
+$8{,}6 + ({\color{#EB7F73}\boldsymbol{-0{,}8}}) = 7{,}8$<br><span class="corr-mental">Mentalement : on cherche l'écart entre $8{,}6$ et $7{,}8$ : $7{,}8 - 8{,}6 = -0{,}8$</span>
 ---Q---
 $-3{,}9+$<span class="pointilles"></span>$= -13{,}2$
 ---CORR---
-$-3{,}9 + {\color{#EB7F73}\boldsymbol{-9{,}299999999999999}} = -13{,}2$<br><span class="corr-mental">Mentalement : on cherche l'écart entre $-3{,}9$ et $-13{,}2$ : $-13{,}2 - -3{,}9 = -9{,}299999999999999$</span>
+$-3{,}9 + ({\color{#EB7F73}\boldsymbol{-9{,}3}}) = -13{,}2$<br><span class="corr-mental">Mentalement : on cherche l'écart entre $-3{,}9$ et $-13{,}2$ : $-13{,}2 - (-3{,}9) = -9{,}3$</span>
 ---Q---
 <span class="pointilles"></span>$-3{,}6 = -12{,}1$
 ---CORR---
@@ -309,7 +309,7 @@ Il y a 2 facteurs négatifs, un nombre pair.<br>L'expression est ${\color{#EB7F7
 ---Q---
 $ (+10) \times (-16) \times (+10) $<br> <br>$\square\;$ négatif $\square\;$ nul $\square\;$ positif
 ---CORR---
-Il y a 1 facteurs négatif, un nombre impair.<br>L'expression est ${\color{#EB7F73}\boldsymbol{négative}}$.
+Il y a 1 facteur négatif, un nombre impair.<br>L'expression est ${\color{#EB7F73}\boldsymbol{négative}}$.
 ---Q---
 $ (-5) \times (+7) \times (-6) \times (-13) $<br> <br>$\square\;$ négatif $\square\;$ nul $\square\;$ positif
 ---CORR---
@@ -347,11 +347,11 @@ $$\begin{aligned}\dfrac{4}{5}\times \left(-\dfrac{6}{9}\right) &= -\dfrac{4\time
 ---Q---
 $-\dfrac{13}{3}\times \dfrac{7}{2} = $
 ---CORR---
-$$\begin{aligned}-\dfrac{13}{3}\times \dfrac{7}{2} &= -\dfrac{13\times 7}{3\times 2} \\ &= -\dfrac{91}{6} \\ &= {\color{#EB7F73}\boldsymbol{-\dfrac{91}{6}}}\end{aligned}$$
+$$\begin{aligned}-\dfrac{13}{3}\times \dfrac{7}{2} &= -\dfrac{13\times 7}{3\times 2} \\ &= {\color{#EB7F73}\boldsymbol{-\dfrac{91}{6}}}\end{aligned}$$
 ---Q---
 $\dfrac{3}{2}\times \dfrac{13}{7} = $
 ---CORR---
-$$\begin{aligned}\dfrac{3}{2}\times \dfrac{13}{7} &= \dfrac{3\times 13}{2\times 7} \\ &= \dfrac{39}{14} \\ &= {\color{#EB7F73}\boldsymbol{\dfrac{39}{14}}}\end{aligned}$$
+$$\begin{aligned}\dfrac{3}{2}\times \dfrac{13}{7} &= \dfrac{3\times 13}{2\times 7} \\ &= {\color{#EB7F73}\boldsymbol{\dfrac{39}{14}}}\end{aligned}$$
 ---Q---
 $-\dfrac{5}{6}\times \left(-\dfrac{2}{9}\right) = $
 ---CORR---
@@ -378,11 +378,11 @@ Aucun facteur négatif.<br>L'expression est ${\color{#EB7F73}\boldsymbol{positiv
 ---Q---
 $ \dfrac{(-19)}{(+15)} $ est $\square\;$ négatif &emsp;&emsp; $\square\;$ nul &emsp;&emsp; $\square\;$ positif
 ---CORR---
-Il y a 1 facteurs négatif, un nombre impair.<br>L'expression est ${\color{#EB7F73}\boldsymbol{négative}}$.
+Il y a 1 facteur négatif, un nombre impair.<br>L'expression est ${\color{#EB7F73}\boldsymbol{négative}}$.
 ---Q---
 $ \dfrac{(-16)}{(+4)} $ est $\square\;$ négatif &emsp;&emsp; $\square\;$ nul &emsp;&emsp; $\square\;$ positif
 ---CORR---
-Il y a 1 facteurs négatif, un nombre impair.<br>L'expression est ${\color{#EB7F73}\boldsymbol{négative}}$.
+Il y a 1 facteur négatif, un nombre impair.<br>L'expression est ${\color{#EB7F73}\boldsymbol{négative}}$.
 {{< /livret-exo >}}
 
 {{< livret-exo num="14" cols="2" >}}
@@ -412,19 +412,19 @@ Calculer.
 ---Q---
 $\dfrac{\dfrac{-40}{49}}{\dfrac{-4}{7}} = $
 ---CORR---
-$$\begin{aligned}\dfrac{\dfrac{-40}{49}}{\dfrac{-4}{7}} &= \dfrac{-40}{49}\times \dfrac{7}{-4} \\ &= \dfrac{-40\times 7}{49\times -4} \\ &= {\color{#EB7F73}\boldsymbol{\dfrac{10}{7}}}\end{aligned}$$
+$$\begin{aligned}\dfrac{\dfrac{-40}{49}}{\dfrac{-4}{7}} &= \dfrac{-40}{49}\times \dfrac{7}{-4} \\ &= \dfrac{-40\times 7}{49\times (-4)} \\ &= {\color{#EB7F73}\boldsymbol{\dfrac{10}{7}}}\end{aligned}$$
 ---Q---
 $\dfrac{\dfrac{28}{36}}{\dfrac{-2}{6}} = $
 ---CORR---
-$$\begin{aligned}\dfrac{\dfrac{28}{36}}{\dfrac{-2}{6}} &= \dfrac{28}{36}\times \dfrac{6}{-2} \\ &= \dfrac{28\times 6}{36\times -2} \\ &= {\color{#EB7F73}\boldsymbol{-\dfrac{7}{3}}}\end{aligned}$$
+$$\begin{aligned}\dfrac{\dfrac{28}{36}}{\dfrac{-2}{6}} &= \dfrac{28}{36}\times \dfrac{6}{-2} \\ &= \dfrac{28\times 6}{36\times (-2)} \\ &= {\color{#EB7F73}\boldsymbol{-\dfrac{7}{3}}}\end{aligned}$$
 ---Q---
 $\dfrac{\dfrac{165}{54}}{\dfrac{-15}{9}} = $
 ---CORR---
-$$\begin{aligned}\dfrac{\dfrac{165}{54}}{\dfrac{-15}{9}} &= \dfrac{165}{54}\times \dfrac{9}{-15} \\ &= \dfrac{165\times 9}{54\times -15} \\ &= {\color{#EB7F73}\boldsymbol{-\dfrac{11}{6}}}\end{aligned}$$
+$$\begin{aligned}\dfrac{\dfrac{165}{54}}{\dfrac{-15}{9}} &= \dfrac{165}{54}\times \dfrac{9}{-15} \\ &= \dfrac{165\times 9}{54\times (-15)} \\ &= {\color{#EB7F73}\boldsymbol{-\dfrac{11}{6}}}\end{aligned}$$
 ---Q---
 $\dfrac{\dfrac{49}{6}}{\dfrac{-7}{3}} = $
 ---CORR---
-$$\begin{aligned}\dfrac{\dfrac{49}{6}}{\dfrac{-7}{3}} &= \dfrac{49}{6}\times \dfrac{3}{-7} \\ &= \dfrac{49\times 3}{6\times -7} \\ &= {\color{#EB7F73}\boldsymbol{-\dfrac{7}{2}}}\end{aligned}$$
+$$\begin{aligned}\dfrac{\dfrac{49}{6}}{\dfrac{-7}{3}} &= \dfrac{49}{6}\times \dfrac{3}{-7} \\ &= \dfrac{49\times 3}{6\times (-7)} \\ &= {\color{#EB7F73}\boldsymbol{-\dfrac{7}{2}}}\end{aligned}$$
 {{< /livret-exo >}}
 
 {{< livret-exo num="16" >}}
@@ -433,7 +433,7 @@ Donner le signe de l'expression numérique.
 ---Q---
 $ \dfrac{(+19) \times (-12)}{(+12) \times (+9)} $ est $\square\;$ négatif $\square\;$ nul $\square\;$ positif
 ---CORR---
-Il y a 1 facteurs négatif, un nombre impair.<br>L'expression est ${\color{#EB7F73}\boldsymbol{négative}}$.
+Il y a 1 facteur négatif, un nombre impair.<br>L'expression est ${\color{#EB7F73}\boldsymbol{négative}}$.
 ---Q---
 $ \dfrac{(-9) \times (+16)}{(+16) \times (-12)} $ est $\square\;$ négatif $\square\;$ nul $\square\;$ positif
 ---CORR---
@@ -512,7 +512,7 @@ $$\begin{aligned}C &= 4 - \Bigl(-5{,}5 + \bigl(3 - 5 \times (-4)\bigr)\Bigr) \\ 
 ---Q---
 $D = \dfrac{-6 - 5 \times \left(-5\right)}{-5 \times \left(-5\right) + \left(-2\right)}$
 ---CORR---
-$$\begin{aligned}D &= \dfrac{-6 - 5 \times (-5)}{-5 \times (-5) + (-2)} \\  &= \dfrac{-6 + 25}{25 - 2} \\  &= \dfrac{19}{23} \\  &= {\color{#EB7F73}\boldsymbol{\dfrac{19}{23}}}\end{aligned}$$
+$$\begin{aligned}D &= \dfrac{-6 - 5 \times (-5)}{-5 \times (-5) + (-2)} \\  &= \dfrac{-6 + 25}{25 - 2} \\  &= {\color{#EB7F73}\boldsymbol{\dfrac{19}{23}}}\end{aligned}$$
 ---Q---
 $E = 5 \times \Bigl(3 + \left(-3\right) \times 4\Bigr)$
 ---CORR---

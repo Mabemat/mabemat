@@ -30,7 +30,7 @@ Calculer le volume de la pyramide de sommet B et de base le triangle FNM. <br>
 
 On rappelle que le volume d'une pyramide: $V = \dfrac{(B \times h)}{3}$ où $B$ est l'aire de la base et $h$ la hauteur de la pyramide.
 ---CORR---
-Le volume  du prisme de base FMN et de hauteur [BF] est égale à 
+Le volume de la pyramide de base FMN et de hauteur [BF] est égal à 
 
 $$\dfrac{1}{3} \times \mathcal{A}(\text{FMN}) \times \text{BF} = \dfrac{6 \times 5}{3} = 10\text{ cm}^3$$
 ---Q---
@@ -215,7 +215,7 @@ D'après la figure: $\text{EF}=4,6$ et $\text{ED}=2,5$.<br>
 
 Donc $4,6^2 = 2,5^2 + \text{DF}^2$ donc $\text{DF}^2 =4,6^2-2,5^2=14,91$.<br>
 
-$\text{DF}^2 = \sqrt{14,91}\approx 3,9$<br>
+$\text{DF} = \sqrt{14,91}\approx 3,9$<br>
 
 Donc la longueur DF arrondie au dixième est $3,9$&nbsp;m.
 ---Q---
@@ -223,7 +223,7 @@ Calculer, en mètre, la longueur AD.
 ---CORR---
 Les points D, A et F sont alignés dans cet ordre donc $\text{DA} + \text{AF}  = \text{DF}$.<br>
 
-Donc: $\text{AD} =\text{DF} -\text{AF} =3,9 - 1,5=2,4$; la longueur AD mesure $2,4$&nbsp;m.
+Donc: $\text{AD} =\text{DF} -\text{AF} =3,9 - 1,6=2,3$ ; la longueur AD mesure $2,3$&nbsp;m.
 ---Q---
 Les droites (AB) et (DC) sont parallèles.<br>
 
@@ -245,13 +245,13 @@ Calculer, en mètre cube $\left(\text{m}^3\right)$, le volume du solide ABCDIJGH
 
 
 ---CORR---
-Le  solide ABCDIJGH a pour dimensions $\text{AB}=1$, $\text{AC}= 2,4$ et  $\text{DI}= \text{EL} =4,0$. <br>
+Le  solide ABCDIJGH a pour dimensions $\text{AB}=1$, $\text{AD}= 2,3$ et  $\text{DI}= \text{EL} =4,0$. <br>
  
-Son volume est donc, en m$^3$, de: $1\times 2,4\times 4,0=9,6$.
+Son volume est donc, en m$^3$, de: $1\times 2,3\times 4,0=9,2$.
 ---Q---
 En déduire le volume, en litre, du récupérateur d'eau.
 
 
 ---CORR---
-1 m$^3 = 1\,000$&nbsp;L, donc le récupérateur d'eau contient 9&thinsp;600 litres.
+1 m$^3 = 1\,000$&nbsp;L, donc le récupérateur d'eau contient 9&thinsp;200 litres.
 {{< /brevet-exo >}}

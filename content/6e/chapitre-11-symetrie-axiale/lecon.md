@@ -103,7 +103,7 @@ On dit que la symétrie axiale <strong>conserve l'alignement, les mesures de lon
 <div style="display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap;">
 <div style="flex:2; min-width:220px;">
 Les points $J'$, $V'$, $N'$ sont les images respectives de $J$, $V$, $N$ par la symétrie d'axe $(d)$. Compléter l'image du triangle $JVN$ en utilisant les propriétés de conservation et en justifiant ses démarches.<br><br>
-Or, la symétrie axiale conserve les angles.<br>
+L'angle $\widehat{JVN}$ mesure $50°$. Or, la symétrie axiale conserve les angles.<br>
 Donc l'angle $\widehat{J'V'N'}$ mesure lui aussi $50°$.<br>
 Le segment $[VN]$ mesure $4{,}4$ cm. Or, la symétrie axiale conserve les longueurs.<br>
 Donc le segment $[V'N']$ mesure lui aussi $4{,}4$ cm.

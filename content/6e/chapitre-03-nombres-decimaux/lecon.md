@@ -173,7 +173,7 @@ A$(0{,}25)$, B$(0{,}5)$, C$(2)$ et D$(2{,}75)$.</li>
 </div>
 
 <div class="remarque">
-Sur une demi-droite graduée, l'ordre des points dans le sens de la flèche correspond à l'ordre croissant de leur abscisse. Ici, comme E est à gauche de F, on a $1 < 3$.
+Sur une demi-droite graduée, l'ordre des points dans le sens de la flèche correspond à l'ordre croissant de leur abscisse. Ici, comme E est à gauche de F, on a $1{,}5 < 3$.
 </div>
 
 <h3 class="subsubsection-title">b. Comparer et ordonner</h3>
@@ -228,7 +228,7 @@ Pour comparer deux nombres décimaux, on compare d'abord leur <strong>partie ent
 <li>Comparer 13,79 et 11,21.<br>
 Puisque $13 > 11$, alors $13{,}79 > 11{,}21$.</li>
 <li>Comparer 11,2 et 11,201.<br>
-Les parties entières sont égales. On remarque que $11{,}2 = 11{,}200$ et $11{,}201$. Le chiffre des dixièmes est 2 pour les deux. Le chiffre des centièmes est différent et $0 < 1$. <br>
+Les parties entières sont égales. On remarque que $11{,}2 = 11{,}200$ et $11{,}201$. Le chiffre des dixièmes est 2 pour les deux. Le chiffre des centièmes est 0 pour les deux. Le chiffre des millièmes est différent et $0 < 1$. <br>
 Donc $11{,}2 < 11{,}201$.</li>
 </ul>
 </div>

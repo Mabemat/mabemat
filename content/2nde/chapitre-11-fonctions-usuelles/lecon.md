@@ -2,14 +2,14 @@
 title: "Leçon complète"
 ---
 
-<h2 class="subsection-title">11.1 La fonction carrée</h2>
+<h2 class="subsection-title">11.1 La fonction carré</h2>
 
 <h3 class="subsubsection-title">11.1.1 Définition</h3>
 
 <div class="environment definition coeur" style="display:inline-block;vertical-align:middle;width:calc(64% - 12px);margin-right:12px;">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
-La fonction carrée est la fonction définie sur $\R$ par $f:x\mapsto x^2$.
+La fonction carré est la fonction définie sur $\R$ par $f:x\mapsto x^2$.
 </div>
 </div><div class="environment exemple" style="display:inline-block;vertical-align:middle;width:calc(34% - 12px);">
 <div class="environment-title">Exemple</div>
@@ -55,30 +55,30 @@ La fonction carrée est la fonction définie sur $\R$ par $f:x\mapsto x^2$.
 <div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
-La représentation graphique de la fonction carrée s'appelle une <b>parabole</b>. Le point $O(0;0)$, origine du repère, est appelé le sommet de la parabole.
+La représentation graphique de la fonction carré s'appelle une <b>parabole</b>. Le point $O(0;0)$, origine du repère, est appelé le sommet de la parabole.
 </div>
 </div>
 <div class="environment propriete coeur" style="margin-top:12px;">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
-La courbe représentative de la fonction carrée admet l'axe des ordonnées pour axe de symétrie.
+La courbe représentative de la fonction carré admet l'axe des ordonnées pour axe de symétrie.
 </div>
 </div>
 </div>
 </div>
 
-<h3 class="subsubsection-title">11.1.3 Variations de la fonction carrée</h3>
+<h3 class="subsubsection-title">11.1.3 Variations de la fonction carré</h3>
 
 <div style="display:flex;align-items:center;gap:12px;">
 <div style="width:46%;">
 <div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
-La fonction carrée est décroissante sur $]-\infty;0]$ et croissante sur $[0;+\infty[$.
+La fonction carré est décroissante sur $]-\infty;0]$ et croissante sur $[0;+\infty[$.
 </div>
 </div>
 <div style="margin-top:12px;">On peut dresser le tableau de variations.</div>
-<img src="/mabemat/figures/2nde/chapitre-11/tabvar-carre.svg" alt="tableau de variation de la fonction carrée" style="display:block;margin-left:auto;margin-right:auto;max-height:150px;max-width:100%;margin-top:12px;">
+<img src="/mabemat/figures/2nde/chapitre-11/tabvar-carre.svg" alt="tableau de variation de la fonction carré" style="display:block;margin-left:auto;margin-right:auto;max-height:150px;max-width:100%;margin-top:12px;">
 </div>
 <div style="width:52%;">
 Démonstration <br>
@@ -96,15 +96,15 @@ On conclut par symétrie de la courbe de $f$ par rapport à l'axe des ordonnées
 <div class="environment exemple">
 <div class="environment-title">Exemples</div>
 <div class="environment-content">
-En utilisant les variations de la fonction carrée, donner un encadrement de $x^2$ dans chaque cas suivant.
+En utilisant les variations de la fonction carré, donner un encadrement de $x^2$ dans chaque cas suivant.
 <ol>
 <li>$x\in[2;4]$<br>
 Comme $x\in[2;4]$ correspond à $2\leq x\leq 4$.<br>
-Et que la fonction carrée est croissante sur $[0;+\infty[$, lorsque les valeurs de $x$ augmentent, les valeurs $f(x)$ augmentent aussi.<br>
+Et que la fonction carré est croissante sur $[0;+\infty[$, lorsque les valeurs de $x$ augmentent, les valeurs $f(x)$ augmentent aussi.<br>
 On en déduit que $2^2\leq x^2\leq 4^2$, donc $4\leq x^2\leq 16$.</li>
 <li>$x\in[-7;-3]$<br>
 Comme $x\in[-7;-3]$ correspond à $-7\leq x\leq -3$.<br>
-Et que la fonction carrée est décroissante sur $]-\infty;0]$, lorsque les valeurs de $x$ augmentent, les valeurs $f(x)$ diminuent.<br>
+Et que la fonction carré est décroissante sur $]-\infty;0]$, lorsque les valeurs de $x$ augmentent, les valeurs $f(x)$ diminuent.<br>
 On en déduit que $(-3)^2\leq x^2\leq (-7)^2$, donc $9\leq x^2\leq 49$.</li>
 </ol>
 </div>
@@ -300,11 +300,11 @@ En utilisant les variations de la fonction inverse, donner un encadrement de $\d
 <ol>
 <li>$x\in[2;5]$<br>
 Comme $x\in[2;5]$ correspond à $2\leq x\leq 5$, avec $x>0$.<br>
-Et que la fonction inverse est décroissante sur $[0;+\infty[$, lorsque les valeurs de $x$ augmentent, les valeurs de $\dfrac{1}{x}$ diminuent.<br>
+Et que la fonction inverse est décroissante sur $]0;+\infty[$, lorsque les valeurs de $x$ augmentent, les valeurs de $\dfrac{1}{x}$ diminuent.<br>
 On en déduit que $\dfrac{1}{5}\leq \dfrac{1}{x}\leq \dfrac{1}{2}$.</li>
 <li>$x\in[-6;-2]$<br>
 Comme $x\in[-6;-2]$ correspond à $-6\leq x\leq -2$, avec $x<0$.<br>
-Et que la fonction inverse est décroissante sur $]-\infty;0]$, lorsque les valeurs de $x$ augmentent, les valeurs de $\dfrac{1}{x}$ diminuent.<br>
+Et que la fonction inverse est décroissante sur $]-\infty;0[$, lorsque les valeurs de $x$ augmentent, les valeurs de $\dfrac{1}{x}$ diminuent.<br>
 On en déduit que $-\dfrac{1}{2}\leq \dfrac{1}{x}\leq -\dfrac{1}{6}$.</li>
 </ol>
 </div>
@@ -377,13 +377,13 @@ Pour tout réel $a$, l'inéquation $\dfrac{1}{x}\geq a$ admet pour ensemble de s
 
 <div style="display:flex; gap:12px; align-items:center;">
 <div style="flex:1 1 0; min-width:0;">
-Pour tout réel $a$, l'inéquation $\dfrac{1}{x}\leq a$ a pour solution <br> $$S=\left]-\infty\,;\,0\right[\cup \left[\dfrac{1}{a}\,;\,+\infty\right[$$
+Pour tout réel $a>0$, l'inéquation $\dfrac{1}{x}\leq a$ a pour solution <br> $$S=\left]-\infty\,;\,0\right[\cup \left[\dfrac{1}{a}\,;\,+\infty\right[$$
 <div style="text-align:center;">
 <img src="/mabemat/figures/2nde/chapitre-11/ineq-inverse-inf.svg" alt="figure 3" style="max-height:300px; max-width:100%;">
 </div>
 </div>
 <div style="flex:1 1 0; min-width:0;">
-Pour tout réel $a$, l'inéquation $\dfrac{1}{x}\geq a$ a pour solution $$S=\left]0\,;\,\dfrac{1}{a}\right]$$
+Pour tout réel $a>0$, l'inéquation $\dfrac{1}{x}\geq a$ a pour solution $$S=\left]0\,;\,\dfrac{1}{a}\right]$$
 <div style="text-align:center;">
 <img src="/mabemat/figures/2nde/chapitre-11/ineq-inverse-sup.svg" alt="figure 4" style="max-height:300px; max-width:100%;">
 </div>

@@ -105,7 +105,7 @@ proportionnalité)</strong></th>
 <div class="environment exemple">
 <div class="environment-title">Exemple</div>
 <div class="environment-content">
-Dans un gâteau, la quantité de farine est proportionnelle à la quantité de beurre. Pour 250 g de farine, on met 150 g de beurre. Quelle quantité de beurre a-t-on besoin pour 400 g de farine ?
+Dans un gâteau, la quantité de farine est proportionnelle à la quantité de beurre. Pour 250 g de farine, on met 150 g de beurre. De quelle quantité de beurre a-t-on besoin pour 400 g de farine ?
 <table>
 <tr>
 <th>
@@ -198,7 +198,7 @@ Combien de bonbons auront Maroi et Esteban s'ils devaient partager 21 bonbons en
 
 <img src="/mabemat/figures/3e/chapitre-05/3.png" alt="3" style="max-height:200px; max-width:100%; display:block; margin:auto;">
 
-Maroi reçoit alors 9 bonbons alors que Esteban en reçoit 12.
+Maroi reçoit alors 9 bonbons alors qu'Esteban en reçoit 12.
 
 <div class="environment definition">
 <div class="environment-title">Définition : $ $</div>

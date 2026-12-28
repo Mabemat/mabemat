@@ -250,3 +250,14 @@
   .mb-header.menu-ouvert .mb-nav { animation: none; }
   .ch-ouvrir svg, .tel-indice, .tel-tableau::after { transition: none; }
 }
+/* Livret et exercices : rien ne dépasse de l'écran. Fil d'Ariane sur deux lignes si besoin,
+   tableaux et longues formules défilent au doigt dans leur propre bloc. */
+@media screen and (max-width: 700px) {
+  .crumbs { flex-wrap: wrap; white-space: normal; }
+  .q-item, .q-enonce { min-width: 0; max-width: 100%; }
+  .q-enonce { overflow-x: auto; overflow-y: hidden; }
+  .q-enonce .katex { font-size: 1.12em; }
+  .livret-tab { display: block; max-width: 100%; overflow-x: auto; }
+  .xo-rep { max-width: 100%; min-width: 0; overflow-x: auto; }
+  .xo-rep > span:last-child { min-width: 0; }
+}

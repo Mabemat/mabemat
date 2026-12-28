@@ -90,7 +90,7 @@ Combien de solutions l'équation $f(x)=0$ admet-elle ?
 Il y a un point d'intersection entre la courbe et l'axe des abscisses.
 <img src="corrige-q05.svg" alt="Point d'intersection avec l'axe des abscisses" style="display:block;margin:1rem auto;width:100%;max-width:276px">
 
-Par conséquent, **l'équation $f(x)=0$ admet exactement une solution.**.
+Par conséquent, **l'équation $f(x)=0$ admet exactement une solution.**
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="06" >}}

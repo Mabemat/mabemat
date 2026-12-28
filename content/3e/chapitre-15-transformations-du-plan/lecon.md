@@ -73,7 +73,7 @@ On fait bien attention au sens de la rotation.</li>
 <div class="environment definition">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
-L'image a une figure par l'homothétie de centre O et de rapport k non nul est obtenue par un rapprochement ou un éloignement centré sur O et de facteur k.<br>
+L'image d'une figure par l'homothétie de centre O et de rapport k non nul est obtenue par un rapprochement ou un éloignement centré sur O et de facteur k.<br>
 Le point O et le rapport k sont les éléments caractéristiques de l'homothétie.
 </div>
 </div>

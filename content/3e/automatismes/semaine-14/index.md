@@ -56,7 +56,7 @@ Dans le triangle $RST$ : $U\in[TR]$, $V\in[TS]$, $(RS)//(UV)$, donc d'après le 
 ---Q---
 Combien valent les quatre cinquièmes de $35$ ?
 ---CORR---
-Les quatre cinquièmes de $35$ valent $\dfrac{4}{5} \times 35 = \dfrac{4\times 35}{5}= \dfrac{4\times \times 7 \times 5}{5} = 4\times 7= {\color{#EB7F73}\boldsymbol{28}}$.
+Les quatre cinquièmes de $35$ valent $\dfrac{4}{5} \times 35 = \dfrac{4\times 35}{5}= \dfrac{4\times 7 \times 5}{5} = 4\times 7= {\color{#EB7F73}\boldsymbol{28}}$.
 {{< /auto3-exo >}}
 
 {{< auto3-exo num="Exercice 2" >}}2
@@ -123,7 +123,7 @@ Le chiffre des unités de $42\,010$ est $0$ donc $42\,010$ <span class="rep">est
 
 {{< auto3-exo num="Exercice 4" >}}4
 ---Q---
-Calculer le périmètre du octogone régulier $ABCDEFGH$ représenté ci-dessous.
+Calculer le périmètre de l'octogone régulier $ABCDEFGH$ représenté ci-dessous.
 <br>
 <img src="3auto_s42_q1.svg" alt="figure" style="display:block;margin:0.8rem auto;max-width:100%">
 ---CORR---

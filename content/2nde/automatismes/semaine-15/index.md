@@ -10,7 +10,7 @@ weight: 15
 {{< auto2-exo numero="01" >}}
 On considère la série suivante, rangée dans l'ordre croissant :
 
-$$\begin{aligned}& 2\ ;\ 4\ ;\ 5\ ;\ 5\ ;\ 7 \\ & 8\ ;\ 10\ ;\ 11\ ;\ 13\ ;\ 15\end{aligned}$$
+$$2\ ;\ 4\ ;\ 5\ ;\ 5\ ;\ 7\ ;\ 8\ ;\ 10\ ;\ 11\ ;\ 13\ ;\ 15$$
 
 Déterminer le premier quartile $Q_1$, le troisième quartile $Q_3$, puis l'écart interquartile.
 ---CORR---
@@ -173,7 +173,7 @@ Le point de coordonnées $(1\,;\,1)$ est donc sur la droite. Pour les autres : $
 {{< auto2-exo numero="01" >}}
 On considère la série suivante, rangée dans l'ordre croissant :
 
-$$\begin{aligned}& 3\ ;\ 6\ ;\ 6\ ;\ 8\ ;\ 9 \\ & 12\ ;\ 14\ ;\ 14\ ;\ 17\ ;\ 20\end{aligned}$$
+$$3\ ;\ 6\ ;\ 6\ ;\ 8\ ;\ 9\ ;\ 12\ ;\ 14\ ;\ 14\ ;\ 17\ ;\ 20$$
 
 Déterminer le premier quartile $Q_1$, le troisième quartile $Q_3$, puis l'écart interquartile.
 ---CORR---

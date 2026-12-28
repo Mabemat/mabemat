@@ -18,7 +18,7 @@ Placer la lettre correspondant à chaque évènement sur l'axe des probabilités
 ---Q---
 
 ---CORR---
-**A** : sur $52$ cartes, $26$ sont rouges, donc $P(A) = \dfrac{26}{52} = {\color{#EB7F73}\boldsymbol{0{,}5}}$. On place **A** au milieu de l'axe.<br><br>**B** : un dé à $100$ faces ne porte pas le nombre $54$... si, il le porte : $P(B) = \dfrac{1}{100} = {\color{#EB7F73}\boldsymbol{0{,}01}}$, **B** se place tout près de $0$.<br><br>**C** : « pierre qui roule n'amasse pas mousse », l'événement est impossible, $P(C) = {\color{#EB7F73}\boldsymbol{0}}$, **C** se place sur $0$.<br><br>**D** : la Constitution impose $18$ ans au minimum, mais aucun président n'a jamais eu moins de $40$ ans ; l'événement est très probable sans être certain, **D** se place près de $1$.
+**A** : sur $52$ cartes, $26$ sont rouges, donc $P(A) = \dfrac{26}{52} = {\color{#EB7F73}\boldsymbol{0{,}5}}$. On place **A** au milieu de l'axe.<br><br>**B** : un dé à $100$ faces porte une seule fois le nombre $54$ : $P(B) = \dfrac{1}{100} = {\color{#EB7F73}\boldsymbol{0{,}01}}$, **B** se place tout près de $0$.<br><br>**C** : « pierre qui roule n'amasse pas mousse », l'événement est impossible, $P(C) = {\color{#EB7F73}\boldsymbol{0}}$, **C** se place sur $0$.<br><br>**D** : la Constitution impose $18$ ans au minimum, mais aucun président n'a jamais eu moins de $40$ ans ; l'événement est très probable sans être certain, **D** se place près de $1$.
 {{< /livret-exo >}}
 
 {{< livret-exo num="2" >}}
@@ -52,7 +52,7 @@ Dans un paquet de bonbons, il y a 13 nounours. 4 sont rouges, 2 sont verts, 2 so
 ---Q---
 
 ---CORR---
-Il y a $13$ nounours en tout.<br><br>**a.** $2$ sont bleus : $\dfrac{2}{13} = {\color{#EB7F73}\boldsymbol{\dfrac{2}{13}}}$<br><br>**b.** $4$ sont rouges : $\dfrac{4}{13} = {\color{#EB7F73}\boldsymbol{\dfrac{4}{13}}}$<br><br>**c.** $2$ sont jaunes, donc $13 - 2 = 11$ ne le sont pas : $\dfrac{11}{13} = {\color{#EB7F73}\boldsymbol{\dfrac{11}{13}}}$<br><br>**d.** $2 + 4 = 6$ sont bleus ou rouges : $\dfrac{6}{13} = {\color{#EB7F73}\boldsymbol{\dfrac{6}{13}}}$
+Il y a $13$ nounours en tout.<br><br>**a.** $2$ sont bleus : ${\color{#EB7F73}\boldsymbol{\dfrac{2}{13}}}$<br><br>**b.** $4$ sont rouges : ${\color{#EB7F73}\boldsymbol{\dfrac{4}{13}}}$<br><br>**c.** $2$ sont jaunes, donc $13 - 2 = 11$ ne le sont pas : ${\color{#EB7F73}\boldsymbol{\dfrac{11}{13}}}$<br><br>**d.** $2 + 4 = 6$ sont bleus ou rouges : ${\color{#EB7F73}\boldsymbol{\dfrac{6}{13}}}$
 {{< /livret-exo >}}
 
 {{< livret-exo num="4" >}}
@@ -70,23 +70,23 @@ On tire une carte dans un jeu de 32 cartes.<br>Calculer la probabilité d'obteni
 ---Q---
 Tirer une carte autre qu'un Valet de couleur Noire.
 ---CORR---
-Dans un jeu de $32$ cartes il y a $2$ Valets noirs (trèfle et pique), donc $32 - 2 = 30$ autres cartes.<br>$\dfrac{30}{32} = \dfrac{15}{16} = {\color{#EB7F73}\boldsymbol{\dfrac{15}{16}}}$
+Dans un jeu de $32$ cartes il y a $2$ Valets noirs (trèfle et pique), donc $32 - 2 = 30$ autres cartes.<br>$\dfrac{30}{32} = {\color{#EB7F73}\boldsymbol{\dfrac{15}{16}}}$
 ---Q---
 Tirer un Roi de couleur Rouge.
 ---CORR---
-Il y a $2$ Rois rouges (cœur et carreau).<br>$\dfrac{2}{32} = \dfrac{1}{16} = {\color{#EB7F73}\boldsymbol{\dfrac{1}{16}}}$
+Il y a $2$ Rois rouges (cœur et carreau).<br>$\dfrac{2}{32} = {\color{#EB7F73}\boldsymbol{\dfrac{1}{16}}}$
 ---Q---
 Tirer une carte qui ne soit pas une figure.
 ---CORR---
-Les figures sont les Valets, Dames et Rois, soit $3 \times 4 = 12$ cartes. Il reste $32 - 12 = 20$ cartes.<br>$\dfrac{20}{32} = \dfrac{5}{8} = {\color{#EB7F73}\boldsymbol{\dfrac{5}{8}}}$
+Les figures sont les Valets, Dames et Rois, soit $3 \times 4 = 12$ cartes. Il reste $32 - 12 = 20$ cartes.<br>$\dfrac{20}{32} = {\color{#EB7F73}\boldsymbol{\dfrac{5}{8}}}$
 ---Q---
 Tirer une autre carte qu'un Sept.
 ---CORR---
-Il y a $4$ Sept, donc $32 - 4 = 28$ autres cartes.<br>$\dfrac{28}{32} = \dfrac{7}{8} = {\color{#EB7F73}\boldsymbol{\dfrac{7}{8}}}$
+Il y a $4$ Sept, donc $32 - 4 = 28$ autres cartes.<br>$\dfrac{28}{32} = {\color{#EB7F73}\boldsymbol{\dfrac{7}{8}}}$
 ---Q---
 Tirer un Trèfle.
 ---CORR---
-Il y a $8$ trèfles.<br>$\dfrac{8}{32} = \dfrac{1}{4} = {\color{#EB7F73}\boldsymbol{\dfrac{1}{4}}}$
+Il y a $8$ trèfles.<br>$\dfrac{8}{32} = {\color{#EB7F73}\boldsymbol{\dfrac{1}{4}}}$
 {{< /livret-exo >}}
 
 {{< livret-exo num="6" >}}
@@ -108,14 +108,14 @@ On complète par lignes et par colonnes :<br>$9 + 7 = 16$ rouges ; $15 - 9 = 6$ 
 ---Q---
 Quelle est la probabilité que la fleur choisie soit une tulipe rouge ou une rose rouge ?
 ---CORR---
-Il y a $16$ fleurs rouges sur $32$.<br>$\dfrac{16}{32} = \dfrac{1}{2} = {\color{#EB7F73}\boldsymbol{\dfrac{1}{2}}}$
+Il y a $16$ fleurs rouges sur $32$.<br>$\dfrac{16}{32} = {\color{#EB7F73}\boldsymbol{\dfrac{1}{2}}}$
 ---Q---
 Quelle est la probabilité que la fleur choisie soit une rose ?
 ---CORR---
-Il y a $17$ roses sur $32$.<br>$\dfrac{17}{32} = {\color{#EB7F73}\boldsymbol{\dfrac{17}{32}}}$
+Il y a $17$ roses sur $32$.<br>${\color{#EB7F73}\boldsymbol{\dfrac{17}{32}}}$
 ---Q---
 On sait que la fleur choisie est une tulipe. Quelle est la probabilité que ce soit une tulipe rouge ?
 ---CORR---
-On sait que c'est une tulipe : il n'y a plus que $15$ fleurs possibles, dont $9$ rouges.<br>$\dfrac{9}{15} = \dfrac{3}{5} = {\color{#EB7F73}\boldsymbol{\dfrac{3}{5}}}$
+On sait que c'est une tulipe : il n'y a plus que $15$ fleurs possibles, dont $9$ rouges.<br>$\dfrac{9}{15} = {\color{#EB7F73}\boldsymbol{\dfrac{3}{5}}}$
 {{< /livret-exo >}}
 

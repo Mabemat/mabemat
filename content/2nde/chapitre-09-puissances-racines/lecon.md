@@ -50,7 +50,7 @@ $ $
 <div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
-Soient $ a $ et $ b $ deux nombres réels et $m$ et $n$ deux nombres entiers positifs. <br>
+Soient $ a $ et $ b $ deux nombres réels non nuls et $m$ et $n$ deux nombres entiers relatifs. <br>
 Produit de puissances : $ a^n \times a^m = a^{n+m} $
 </div>
 </div>
@@ -71,7 +71,7 @@ Produit de puissances : $ a^n \times a^m = a^{n+m} $
 <div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
-Soient $ a $ et $ b $ deux nombres réels et $m$ et $n$ deux nombres entiers positifs. <br>
+Soient $ a $ et $ b $ deux nombres réels non nuls et $m$ et $n$ deux nombres entiers relatifs. <br>
 Quotient de puissances : $ \dfrac{a^n}{a^m} = a^{n-m} $
 </div>
 </div>
@@ -92,7 +92,7 @@ Quotient de puissances : $ \dfrac{a^n}{a^m} = a^{n-m} $
 <div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
-Soient $ a $ et $ b $ deux nombres réels et $m$ et $n$ deux nombres entiers positifs. <br>
+Soient $ a $ et $ b $ deux nombres réels non nuls et $m$ et $n$ deux nombres entiers relatifs. <br>
 Puissance de puissance : $ (a^n)^m = a^{n \times m} $
 </div>
 </div>
@@ -113,7 +113,7 @@ Puissance de puissance : $ (a^n)^m = a^{n \times m} $
 <div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
-Soient $ a $ et $ b $ deux nombres réels et $m$ et $n$ deux nombres entiers positifs.<br>
+Soient $ a $ et $ b $ deux nombres réels non nuls et $m$ et $n$ deux nombres entiers relatifs.<br>
 Puissance d'un produit : $ (a \times b)^n = a^n \times b^n $
 </div>
 </div>
@@ -134,7 +134,7 @@ Puissance d'un produit : $ (a \times b)^n = a^n \times b^n $
 <div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
-Soient $ a $ et $ b $ deux nombres réels et $m$ et $n$ deux nombres entiers positifs.<br>Puissance d'un quotient : $ \left( \dfrac{a}{b} \right)^n = \dfrac{a^n}{b^n} $
+Soient $ a $ et $ b $ deux nombres réels non nuls et $m$ et $n$ deux nombres entiers relatifs.<br>Puissance d'un quotient : $ \left( \dfrac{a}{b} \right)^n = \dfrac{a^n}{b^n} $
 </div>
 </div>
 
@@ -145,7 +145,7 @@ Soient $ a $ et $ b $ deux nombres réels et $m$ et $n$ deux nombres entiers pos
 <ul style="display:grid; grid-template-columns: repeat(3, 1fr); gap:2rem;">
 <li>$\left(  \dfrac{2}{3 }\right)  ^4 = \dfrac{2^4}{3^4}$</li>
 <li>$\left(  \dfrac{5}{7 }\right)  ^2 = \dfrac{25}{49}$</li>
-<li>$\left(  \dfrac{4x}{7y }\right)  ^3 = \dfrac{4x^3}{7y^3}$</li>
+<li>$\left(  \dfrac{4x}{7y }\right)  ^3 = \dfrac{(4x)^3}{(7y)^3} = \dfrac{64x^3}{343y^3}$</li>
 </ul>
 
 </div>
@@ -444,7 +444,7 @@ Pour tout réel $a$, l'inéquation $\sqrt{x}\geq a$ admet pour ensemble de solut
 <ul>
 <li>L'inéquation $\sqrt{x}\leq 4$ a pour ensemble de solutions $S=[0;16]$.</li>
 <li>L'inéquation $\sqrt{x}>5$ a pour ensemble de solutions $S=]25;+\infty[$.</li>
-<li>L'inéquation $-4\sqrt{x}-5<7$ qui s'écrit aussi $\sqrt{x}>-3$ a pour ensemble de solutions $S=]0;+\infty[$.</li>
+<li>L'inéquation $-4\sqrt{x}-5<7$ qui s'écrit aussi $\sqrt{x}>-3$ a pour ensemble de solutions $S=[0;+\infty[$.</li>
 </ul>
 </div>
 </div>

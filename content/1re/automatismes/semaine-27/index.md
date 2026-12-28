@@ -75,23 +75,47 @@ Lequel de ces nombres est le plus grand ?
 
 $$10\ \%\text{ de }190\ ;\quad 25\ \%\text{ de }72\ ;\quad 5\ \%\text{ de }390\ ;\quad 20\ \%\text{ de }115$$
 ---CORR---
-Prendre $10\,$ % d'une valeur revient à la diviser par $10$, donc $10\,$ % de $190 = 19$.<br>
+• Prendre $10\,\%$ d'une valeur revient à la diviser par $10$.<br>
+• Prendre $25\,\%$ d'une valeur revient à la diviser par $4$.<br>
+• Prendre $5\,\%$ d'une valeur revient à en prendre la moitié de $10\,\%$.<br>
+• Prendre $20\,\%$ d'une valeur revient à en prendre deux fois $10\,\%$.
 
-Prendre $25\,$ % d'une valeur revient à la diviser par $4$, donc $25\,$ % de $72 = 18$.<br>
-
-Prendre $5\,\%$ d'une valeur revient à en prendre la moitié de $10\,\%$, donc :
+<div class="corr-colonnes">
+<div>
 
 $$\begin{aligned}
-5\,\%\text{ de }390 &= \dfrac{39}{2} \\
+10\,\%\text{ de }190 &= \dfrac{190}{10} \\
+&= 19
+\end{aligned}$$
+
+</div>
+<div>
+
+$$\begin{aligned}
+25\,\%\text{ de }72 &= \dfrac{72}{4} \\
+&= 18
+\end{aligned}$$
+
+</div>
+<div>
+
+$$\begin{aligned}
+5\,\%\text{ de }390 &= \dfrac{1}{2}\times \dfrac{390}{10} \\
+&= \dfrac{39}{2} \\
 &= 19{,}5
 \end{aligned}$$
 
-Prendre $20\,\%$ d'une valeur revient à en prendre deux fois $10\,\%$, donc :
+</div>
+<div>
 
 $$\begin{aligned}
-20\,\%\text{ de }115 &= 2\times 11{,}5 \\
+20\,\%\text{ de }115 &= 2\times \dfrac{115}{10} \\
+&= 2\times 11{,}5 \\
 &= 23
 \end{aligned}$$
+
+</div>
+</div>
 
 Le plus grand résultat est donc donné par **20 % de 115** $= 23$.
 {{< /auto1-exo >}}
@@ -195,35 +219,42 @@ $$20\ \%\text{ de }82\ ;\quad 5\ \%\text{ de }330\ ;\quad 25\ \%\text{ de }72\ ;
 • Prendre $20\,\%$ d'une valeur revient à en prendre deux fois $10\,\%$.<br>
 • Prendre $5\,\%$ d'une valeur revient à en prendre la moitié de $10\,\%$.<br>
 
-$25\,\%$ de :
+<div class="corr-colonnes">
+<div>
 
 $$\begin{aligned}
-72 &= \dfrac{72}{4} \\
-&= 18
+20\,\%\text{ de }82 &= 2\times \dfrac{82}{10} \\
+&= 2\times 8{,}2 \\
+&= 16{,}4
 \end{aligned}$$
 
-$10\,\%$ de :
+</div>
+<div>
 
 $$\begin{aligned}
-160 &= \dfrac{160}{10} \\
-&= 16
-\end{aligned}$$
-
-$5\,\%$ de :
-
-$$\begin{aligned}
-330 &= \dfrac{1}{2}\times \dfrac{330}{10} \\
+5\,\%\text{ de }330 &= \dfrac{1}{2}\times \dfrac{330}{10} \\
 &= \dfrac{33}{2} \\
 &= 16{,}5
 \end{aligned}$$
 
-$20\,\%$ de :
+</div>
+<div>
 
 $$\begin{aligned}
-82 &= 2\times \dfrac{82}{10} \\
-&= 2\times 8{,}2 \\
-&= 16{,}4
+25\,\%\text{ de }72 &= \dfrac{72}{4} \\
+&= 18
 \end{aligned}$$
+
+</div>
+<div>
+
+$$\begin{aligned}
+10\,\%\text{ de }160 &= \dfrac{160}{10} \\
+&= 16
+\end{aligned}$$
+
+</div>
+</div>
 
 Le plus grand résultat est donc donné par le calcul $\boldsymbol{25\,\% \textbf{ de } 72}$ $ =18$.
 {{< /auto1-exo >}}

@@ -52,7 +52,7 @@ $\left\{\begin{array}{l c l}
 51&=&13 \times 3 + {12}
 \end{array}\right.$
 <br>
-Chacun des 13 paniers aura 3 salades, 6 carottes et 3 aubergines. Resterons 12 aubergines.
+Chacun des 13 paniers aura 3 salades, 6 carottes et 3 aubergines. Il restera 12 aubergines.
 ---SUB-Q---
 Combien doit-il cueillir au minimum d'aubergines supplémentaires pour pouvoir toutes les utiliser ?
 ---SUB-CORR---
@@ -135,7 +135,8 @@ Cela signifie que Camille a effectué 10 fois le circuit 1 complètement, et n'a
 
 On a :&emsp; $\dfrac{2\,800}{350 } = 8$.
 
-<em>Rem. </em> Ou encore $2\,800 = 7 \times 4 \times 100 = 7 \times 4 \times 10 \times 10 =  7 \times 2^2 \times 2^2 \times 5^2 = 2^4 \times 5^2 \times 7 = 2^3 \times {(2 \times 5^2 \times 7)} = 8 \times 350$.<br>
+<em>Rem. </em> Ou encore $2\,800 = 7 \times 4 \times 100 = 7 \times 4 \times 10 \times 10 =  7 \times 2^2 \times 2^2 \times 5^2$,<br>
+soit $2\,800 = 2^4 \times 5^2 \times 7 = 2^3 \times {(2 \times 5^2 \times 7)} = 8 \times 350$.<br>
 
 Au bout de ces 2&thinsp;800, Dominique a donc parcouru exactement 8 parcours 2  : elle est donc au départ.
 ---SUB-Q---
@@ -152,7 +153,7 @@ Pour qu'un nombre soit divisible par 350, il faut au moins un facteur 2, au moin
 
 En réunissant ces critères, il faut donc $2^3 \times 5^2 \times 7 = 1\,400$ secondes pour que Camille et Dominique se retrouvent pour la première en même temps au départ de leur circuit.<br>
 
-Comme $1\,400 = 1\,200 + 200 = 20 \times 60 + 180 = 20 \times 60 + 3 \times 60 + 20 = 23 \times ,60 + 20$, on a 1&thinsp;400(s) = 23 (min 20&nbsp;(s).<br>
+Comme $1\,400 = 1\,200 + 200 = 20 \times 60 + 200 = 20 \times 60 + 3 \times 60 + 20 = 23 \times 60 + 20$, on a 1&thinsp;400&nbsp;s = 23&nbsp;min 20&nbsp;s.<br>
 
 (C'est logique : après 2800 s les deux avaient fait un nombre pair de tours complets, donc en divisant le temps par 2, ils ont encore fait un nombre entier de tours complets chacun, et donc se retrouvent au début du circuit).
 {{< /brevet-exo >}}
@@ -209,7 +210,7 @@ Une boîte de biscuits coûte 3&thinsp;650 francs.<br>
 À partir de 10 boîtes achetées, la pâtisserie Délices offre une réduction de 5&thinsp;% sur le montant total.<br>
 Combien va-t-on payer pour l'achat de 12 boîtes ?<br>
 
-Faire apparaÎtre les calculs effectués.
+Faire apparaître les calculs effectués.
 
 ---CORR---
 Retrancher 5&thinsp;% c'est multiplier par $1 - \dfrac{5}{100} = 1 - 0,05 = 0,95$.<br>
@@ -218,7 +219,7 @@ Retrancher 5&thinsp;% c'est multiplier par $1 - \dfrac{5}{100} = 1 - 0,05 = 0,95
 
 Pour 12 boîtes achetées le prix effectivement payé sera :<br>
 
-$12 \times 3\,650 \times 0,95 = 42\,610$&nbsp;francs.
+$12 \times 3\,650 \times 0,95 = 41\,610$&nbsp;francs.
 
 
 {{< /brevet-exo >}}
@@ -271,7 +272,7 @@ Voici la décomposition en produit de facteurs premiers de $156$&nbsp;:
       156 &= 2^2 \times 3 \times 13
     \end{align*}$$
 ---Q---
-Elle veut réaliser des paquets identiques, c'est-à-dire contenant chacun le même nombre de cartes « <em>terre</em> »  et le même nombre de cartes « <em>feu</em> »  en utlisant toutes les cartes.
+Elle veut réaliser des paquets identiques, c'est-à-dire contenant chacun le même nombre de cartes « <em>terre</em> »  et le même nombre de cartes « <em>feu</em> »  en utilisant toutes les cartes.
 ---SUB-Q---
 Peut-elle faire $36$ paquets&nbsp;?
 ---SUB-CORR---
@@ -303,12 +304,12 @@ Elle choisit une carte au hasard parmi toutes ses cartes. On suppose les cartes 
 ---CORR---
 Soit $E$ l'événement « <em>La carte tirée est de type Terre</em>  ».
 
-  Il y a équiprobabilité donc la probabilité $p(E)$ de l'événement $E$ correspond à la proportion de cartes <em>feu</em> parmi toutes les cartes. Donc&nbsp;:
+  Il y a équiprobabilité donc la probabilité $p(E)$ de l'événement $E$ correspond à la proportion de cartes <em>terre</em> parmi toutes les cartes. Donc&nbsp;:
   $$\begin{align*}
     p(E) &= \frac{156}{252+156}\\
-    p(E) &= 156408\\
+    p(E) &= \frac{156}{408}\\
     p(E) &= \frac{13}{34}\\
-    p(E) &= 0,4
+    p(E) &\approx 0,38
   \end{align*}$$
 
 {{< /brevet-exo >}}

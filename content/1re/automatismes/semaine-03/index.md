@@ -64,7 +64,7 @@ Le plan est muni d'un repère orthogonal. On considère les points $A(-3\ ;\ 2)$
 
 Calculer le coefficient directeur $m$ de la droite $(AE)$.
 ---CORR---
-Le coefficient directeur $m$ de la droite $(AE)$ est donnée par la formule : $\dfrac{y_{E}-y_{A}}{x_{E}-x_{A}}$.
+Le coefficient directeur $m$ de la droite $(AE)$ est donné par la formule : $\dfrac{y_{E}-y_{A}}{x_{E}-x_{A}}$.
 
 $$\begin{aligned}
 m&=\dfrac{-8-2}{-10-(-3)}\\
@@ -153,7 +153,7 @@ Le plan est muni d'un repère orthogonal. On considère les points $C(-7\ ;\ 5)$
 
 Calculer le coefficient directeur $m$ de la droite $(CF)$.
 ---CORR---
-Le coefficient directeur $m$ de la droite  $(CF)$ est donnée par la formule : $\dfrac{y_{F}-y_{C}}{x_{F}-x_{C}}$.<br>
+Le coefficient directeur $m$ de la droite  $(CF)$ est donné par la formule : $\dfrac{y_{F}-y_{C}}{x_{F}-x_{C}}$.<br>
 
 $$
 \begin{aligned}

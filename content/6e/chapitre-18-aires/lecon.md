@@ -55,9 +55,9 @@ weight: 1
   <div class="environment-title">Propriété — Formulaire</div>
   <div class="environment-content">
     <ul>
-      <li>L'aire $A$ d'un <strong>rectangle</strong> de longueur $L$ et de largeur $l$ est donné par la formule :<br>
+      <li>L'aire $A$ d'un <strong>rectangle</strong> de longueur $L$ et de largeur $l$ est donnée par la formule :<br>
         $A_{\text{Rectangle}} = L \times l$</li>
-      <li>L'aire $A$ d'un <strong>carré</strong> de côté $c$ est donné par la formule :<br>
+      <li>L'aire $A$ d'un <strong>carré</strong> de côté $c$ est donnée par la formule :<br>
         $A_{\text{Carré}} = c \times c$</li>
     </ul>
   </div>

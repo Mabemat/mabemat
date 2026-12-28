@@ -77,7 +77,7 @@ Somme $= 15+12+14+10+3x = 51+3x$. Somme des coeff. $= 7$.<br>$\dfrac{51+3x}{7}=1
 ---Q---
 Calculer le volume, arrondi au $\text{m}^3$ près, d'une pyramide de hauteur $5~\text{m}$ et dont la base est un carré de $10~\text{m}$ de côté.
 ---CORR---
-$\mathcal{V}=\dfrac{1}{3} \times \mathcal{B} \times h=\dfrac{1}{3}\times(10~\text{m})^2\times5~\text{m}={\color{#EB7F73}\boldsymbol{\dfrac{500}{3}}}~\text{m}^3$
+$\mathcal{V}=\dfrac{1}{3} \times \mathcal{B} \times h=\dfrac{1}{3}\times(10~\text{m})^2\times5~\text{m}=\dfrac{500}{3}~\text{m}^3\approx{\color{#EB7F73}\boldsymbol{167}}~\text{m}^3$
 {{< /auto3-exo >}}
 
 {{< auto3-exo num="Exercice 4" >}}4
@@ -123,7 +123,7 @@ Quelle est la médiane de la série statistique étudiée sur ce diagramme en ba
 <br>
 <img src="3auto_s72_q2.svg" alt="figure" style="display:block;margin:0.8rem auto;max-width:100%">
 ---CORR---
-Il y a $19$ valeurs au total. La médiane est la valeur de rang $10$.<br>Les $7$ premières sont $2$, les $13$ suivantes commencent par $5$. La valeur de rang $10$ est ${\color{#EB7F73}\boldsymbol{5}}$.<br>La bonne réponse est la réponse <span class="rep">A</span>.
+Il y a $19$ valeurs au total. La médiane est la valeur de rang $10$.<br>Les $7$ premières valent $2$, les $6$ suivantes valent $5$. La valeur de rang $10$ est ${\color{#EB7F73}\boldsymbol{5}}$.<br>La bonne réponse est la réponse <span class="rep">A</span>.
 {{< /auto3-exo >}}
 
 {{< auto3-exo num="Exercice 3" >}}3

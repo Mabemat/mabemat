@@ -30,7 +30,7 @@ Dans le parc naturel de Kinecardine, il y a des animaux. Certains sont des quadr
 {{< /livret-exo >}}
 
 {{< livret-rappel titre="Moyenne" >}}
-<div class="rappel-cols rappel-cols-2"><div><p><strong>Moyenne d'une série :</strong> $$\text{Moyenne} = \frac{\text{Somme des valeurs}}{\text{Nombre de valeurs}}$$</p></div><div><p><strong>Moyenne pondérée :</strong> Si on a des valeurs $x_1, x_2, ..., x_n$ avec des effectifs $n_1, n_2, ..., n_k$ : $$\text{Moyenne} = \frac{x_1 \times n_1 + x_2 \times n_2 + ... + x_k \times n_k}{\text{Effectif total}}$$</p></div></div>
+<div class="rappel-cols rappel-cols-2"><div><p><strong>Moyenne d'une série :</strong> $$\text{Moyenne} = \frac{\text{Somme des valeurs}}{\text{Nombre de valeurs}}$$</p></div><div><p><strong>Moyenne pondérée :</strong> Si on a des valeurs $x_1, x_2, ..., x_k$ avec des effectifs $n_1, n_2, ..., n_k$ : $$\text{Moyenne} = \frac{x_1 \times n_1 + x_2 \times n_2 + ... + x_k \times n_k}{\text{Effectif total}}$$</p></div></div>
 {{< /livret-rappel >}}
 
 {{< livret-exo num="2" >}}
@@ -75,7 +75,7 @@ La somme des deux nombres vaut $2 \times (-1) = -2$.<br>Donc $a = -2 - (-7) = -2
 <ol><li>Ordonner la série par ordre croissant</li><li>Si l'effectif est impair : la médiane est la valeur du milieu</li><li>Si l'effectif est pair : la médiane est la moyenne des deux valeurs centrales</li></ol>
 <p><strong>Rang de la médiane :</strong></p>
 <ul><li>Si $n$ impair : rang = $\frac{n+1}{2}$</li><li>Si $n$ pair : entre les rangs $\frac{n}{2}$ et $\frac{n}{2}+1$</li></ul>
-<p><strong>Propriété :</strong> La médiane appartient toujours à la série (sauf cas particulier).</p>
+<p><strong>Propriété :</strong> Si l'effectif est impair, la médiane est une valeur de la série. Si l'effectif est pair, ce n'est pas toujours le cas.</p>
 {{< /livret-rappel >}}
 
 {{< livret-exo num="6" >}}
@@ -111,7 +111,7 @@ En septembre 2003, à Moscou, on a relevé les températures suivantes : <br><ta
 ---Q---
 
 ---CORR---
-**a.** La somme des 30 valeurs vaut $646$.<br>$\dfrac{646}{30} = 21{,}533\ldots$<br>La moyenne est $\approx {\color{#EB7F73}\boldsymbol{21{,}5~^\circ\text{C}}}$.<br><br>**b.** On range les 30 valeurs dans l'ordre croissant. La médiane est la moyenne des rangs $15$ et $16$.<br>La médiane est ${\color{#EB7F73}\boldsymbol{22~^\circ\text{C}}}$.
+**a.** La somme des 30 valeurs vaut $649$.<br>$\dfrac{649}{30} = 21{,}633\ldots$<br>La moyenne est $\approx {\color{#EB7F73}\boldsymbol{21{,}6~^\circ\text{C}}}$.<br><br>**b.** On range les 30 valeurs dans l'ordre croissant. La médiane est la moyenne des rangs $15$ et $16$.<br>La médiane est ${\color{#EB7F73}\boldsymbol{22~^\circ\text{C}}}$.
 {{< /livret-exo >}}
 
 {{< livret-exo num="10" >}}

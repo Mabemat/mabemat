@@ -13,7 +13,7 @@ La fonction définie sur $\R$ par $f : x\mapsto ax+b$ est appelée <strong><u>fo
 <li>Le réel $a$ est le <strong>coefficient directeur</strong> de cette droite,</li>
 <li>Le réel $b$ est <strong>l'ordonnée à l'origine</strong>.</li>
 </ul>
-Dans le cas où $b=0$, la fonction est appelée<strong> <u>fonction linéaire</u></strong>, représentée par un droite passant par l'origine.
+Dans le cas où $b=0$, la fonction est appelée<strong> <u>fonction linéaire</u></strong>, représentée par une droite passant par l'origine.
 </div>
 </div>
 
@@ -23,7 +23,7 @@ Comme pour n'importe quelle fonction, pour tracer une fonction affine, on choisi
 <div class="environment-title">Exemple</div>
 <div class="environment-content">
 <div style="display:inline-block; vertical-align:middle; width:calc(49% - 12px);">
-Pour chacune des fonctions affines suivantes, déterminer $a$ et $b$ puis représenter les graphiquement :
+Pour chacune des fonctions affines suivantes, déterminer $a$ et $b$ puis les représenter graphiquement :
 <ul>
 <li>$f(x)=x+1$ $\quad\quad$ $a=1$ et $b=1$</li>
 <li>$g(x)=2$ $\quad\quad\quad\quad$ $a=0$ et $b=2$</li>
@@ -118,11 +118,11 @@ Tableau de signes des fonctions définies sur $\R$ par $f(x)=2x+4$ et $g(x)=-x+3
 <div class="environment-content">
 Résoudre dans $\R$ l'inéquation suivante : $(3-6x)(x+2)>0$<br>
 Le signe de $(3 - 6x)(x + 2)$ dépend du signe de chaque facteur $3 - 6x$ et $x + 2$
-\begin{align*}
+$$\begin{align*}
 3-6x=0 &\text{  ou  } x+2=0 \\
 6x=3 &\text{  ou  } x=-2 \\
-x=\dfrac{3}{6}=\dfrac{1}{2}
-\end{align*}
+x=\dfrac{3}{6}=\dfrac{1}{2} &
+\end{align*}$$
 Résumons dans un même tableau de signes les résultats pour les deux facteurs. En appliquant la règle des signes, on en déduit le signe du produit $(3-6x)(x + 2)$.
 <div style="display:flex; gap:2rem; align-items:flex-start; flex-wrap:wrap; margin:1rem 0;">
 <div style="overflow-x:auto;">
@@ -145,7 +145,7 @@ L'ensemble des solutions de l'inéquation $(3-6x)(x + 2) > 0$ est $S= \left] -2 
 <div class="environment-title">Méthode : Résoudre une inéquation en étudiant le signe d'un quotient</div>
 <div class="environment-content">
 Résoudre dans $\R$ l'inéquation suivante : $\dfrac{2-6x}{3x-2}\leq 0$<br>
-L'équation n'est pas définie pour $3x-2=0$, soit $x=\dfrac{2}{3}$.<br>
+L'inéquation n'est pas définie pour $3x-2=0$, soit $x=\dfrac{2}{3}$.<br>
 Il faudra éventuellement exclure cette valeur de l'ensemble des solutions.<br>
 <br>
 Le signe de $\dfrac{2-6x}{3x-2}$ dépend du signe des expressions de $2-6x$ et $3x-2$. $2-6x=0$ équivaut à $x=\dfrac{1}{3}$.<br>

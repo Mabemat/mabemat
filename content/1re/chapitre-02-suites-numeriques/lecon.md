@@ -9,7 +9,7 @@ title: "Leçon complète"
 <div class="environment definition">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
-Une <strong>suite numérique $u$</strong> est une fonction de $\N$ dans $\R$, qui a tout entier naturel $n$, associe son image $u(n)$, souvent notée $u_n$.<br>
+Une <strong>suite numérique $u$</strong> est une fonction de $\N$ dans $\R$, qui à tout entier naturel $n$, associe son image $u(n)$, souvent notée $u_n$.<br>
 $u_n$ est le terme de rang $n$ ; on lit « $u$ indice $n$ ».<br>
 La suite est notée $(u_n)$ ou parfois $(u_n)_{n\in\N}$.
 </div>
@@ -168,7 +168,7 @@ $\left\{
 <div class="remarque">
 <ul>
 <li>Graphiquement, on peut émettre une conjecture sur le sens de variation de la suite.</li>
-<li>Certaines suites ne sont ni croissante, ni décroissante. Par exemple, la suite $u_n=(-1)^n$, a ses termes consécutifs de signes contraires. 
+<li>Certaines suites ne sont ni croissantes, ni décroissantes. Par exemple, la suite $u_n=(-1)^n$, a ses termes consécutifs de signes contraires. 
 <p style="text-align:center;">
 <img src="/mabemat/figures/1re/chapitre-02/fig3.svg" alt="suite (-1)^n" style="max-height:200px; max-width:100%;">
 </p>
@@ -191,7 +191,7 @@ Si la suite est à termes strictement positifs et si la formule définissant la 
 
 On considère la suite $(u_n)$ définie pour tout entier naturel non nul $n$ par $u_{n}=\dfrac{1}{n(n+1)}$.
 <br>
-<span style="color:#78985b;">Pour tout $n\in \N$, $\dfrac{u_{n+1}}{u_n}=\dfrac{\dfrac{1}{(n+1)(n+2)}}{\dfrac{1}{n(n+1)}}=\dfrac{n(n+1)}{(n+1)(n+2)}=\dfrac{n}{n+2}$.<br>
+<span style="color:#78985b;">Pour tout $n\in \N^*$, $\dfrac{u_{n+1}}{u_n}=\dfrac{\dfrac{1}{(n+1)(n+2)}}{\dfrac{1}{n(n+1)}}=\dfrac{n(n+1)}{(n+1)(n+2)}=\dfrac{n}{n+2}$.<br>
 Or, $0\leq n\leq n+2$, on a $\dfrac{u_{n+1}}{u_n}\leq 1$ et donc $u_{n+1}\leq u_n$, donc la suite $(u_n)$ est <strong>décroissante</strong>.</span>
 </div>
 </div>
@@ -263,7 +263,7 @@ $u_0=0^2+1=1$, $u_1=1^2+1=2$, $u_2=2^2+1=5$, $u_{10}=10^2+1=101$, $u_{100}=100^2
 Plus $n$ devient grand, plus les termes de la suite semblent devenir grand.<br>
 On dit que la suite $(u_n)$ diverge vers $+\infty$ et on note : $\underset{n\rightarrow +\infty}{\lim} u_n=+\infty$.</li>
 <li>Pour tout $n\in \N$, on considère la suite $(v_n)$ définie par $v_{n+1}=(-1)^nv_n$ et $v_0=2$. <br>
-$v_1=(-1)^0v_0=2$, $v_2=(-1)^1v_1=-2$, $v_3=(-1)^2v_2=2$, $v_4=(-1)^3v_3=-2$, $v_5=(-1)^4v_4=2$.<br>
+$v_1=(-1)^0v_0=2$, $v_2=(-1)^1v_1=-2$, $v_3=(-1)^2v_2=-2$, $v_4=(-1)^3v_3=2$, $v_5=(-1)^4v_4=2$.<br>
 Les termes de la suite semblent alterner entre $-2$ et $2$. <br>
 On dit que la suite $(v_n)$ diverge.</li>
 </ul>

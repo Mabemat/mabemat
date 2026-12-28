@@ -164,17 +164,17 @@ Ci-dessous, on a tracé la courbe représentative de la fonction $f$.
 
 <ol>
 <li>Sachant que $f(0)=-1$, donnez les coordonnées d'un point de la courbe $C_f$ ?</li>
-<li>Est ce que $f(-2)=1$ ?</li>
-<li>Est ce que $f(3)=-1$ ?</li>
+<li>Est-ce que $f(-2)=1$ ?</li>
+<li>Est-ce que $f(3)=-1$ ?</li>
 </ol>
 
 <img src="/mabemat/figures/3e/chapitre-03/fig1.svg" alt="figure 1" style="height:400px; max-width:100%; display:block; margin:auto;">
 
 <ol>
-<li>Comme $f(0)=-1$, on a $(0;-1) \in C_F$.</li>
-<li>Pour savoir si $f(-2)=1$, il suffit de regarder sur le graphique sir le point qui a pour coordonnées $(-2;1)$ appartient à la courbe de $f$. <br>
+<li>Comme $f(0)=-1$, on a $(0;-1) \in C_f$.</li>
+<li>Pour savoir si $f(-2)=1$, il suffit de regarder sur le graphique si le point qui a pour coordonnées $(-2;1)$ appartient à la courbe de $f$. <br>
 Ici, $(-2;1)\in C_f$ donc $f(-2)=1$.</li>
-<li>Pour savoir si $f(3)=-1$, il suffit de regarder sur le graphique sir le point qui a pour coordonnées $(3;-1)$ appartient à la courbe de $f$. <br>
+<li>Pour savoir si $f(3)=-1$, il suffit de regarder sur le graphique si le point qui a pour coordonnées $(3;-1)$ appartient à la courbe de $f$. <br>
 Ici, $(3;-1)\notin C_f$ donc $f(3)\neq -1$.</li>
 </ol>
 </div>

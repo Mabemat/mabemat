@@ -13,9 +13,28 @@ On dispose d'une urne A contenant $4$ boules numérotées $2$ ; $13$ ; $26$ ; $3
 
 Dans quelle urne la probabilité d'obtenir une boule portant un nombre premier est-elle la plus grande ?
 ---CORR---
-Dans l'urne A, les nombres premiers sont $2$ et $13$ : la probabilité est $\dfrac{2}{4}=\dfrac{1}{2}$.
+<div class="corr-colonnes">
+<div>
 
-Dans l'urne B, les nombres premiers sont $17$ et $19$ : la probabilité est $\dfrac{2}{6}=\dfrac{1}{3}$.
+Urne A : $2$ et $13$ sont premiers.
+
+$$\begin{aligned}
+P_A &= \dfrac{2}{4} \\
+&= \dfrac{1}{2}
+\end{aligned}$$
+
+</div>
+<div>
+
+Urne B : $17$ et $19$ sont premiers.
+
+$$\begin{aligned}
+P_B &= \dfrac{2}{6} \\
+&= \dfrac{1}{3}
+\end{aligned}$$
+
+</div>
+</div>
 
 Comme $\dfrac{1}{2}>\dfrac{1}{3}$, la probabilité d'obtenir un nombre premier est plus grande avec l'**urne A**.
 {{< /auto1-exo >}}
@@ -82,15 +101,26 @@ On dispose d'une urne A contenant $6$ boules numérotées $6$ ; $7$ ; $9$ ; $10$
 
 Dans quelle urne la probabilité d'obtenir une boule portant un multiple de $3$ est-elle la plus grande ?
 ---CORR---
-Dans l'urne A, les issues favorables sont : $6, 9, 15$.<br>
+<div class="corr-colonnes">
+<div>
+
+Urne A : $6$, $9$ et $15$ conviennent.
 
 $$\begin{aligned}
 P_A &= \dfrac{3}{6} \\
 &= \dfrac{1}{2}
 \end{aligned}$$
 
-Dans l'urne B, il n'y a qu'une seule issue favorable : $12$.<br>
-$P_B = \dfrac{1}{5}$<br>
+</div>
+<div>
+
+Urne B : seul $12$ convient.
+
+$$P_B = \dfrac{1}{5}$$
+
+</div>
+</div>
+
 On a $\dfrac{1}{2} = \dfrac{5}{10}$ et $\dfrac{1}{5} = \dfrac{2}{10}$ et comme $\dfrac{1}{2} > \dfrac{1}{5}$, donc :<br>
 La probabilité d'obtenir une boule portant un multiple de 3 est plus grande en choisissant l'urne A.
 {{< /auto1-exo >}}

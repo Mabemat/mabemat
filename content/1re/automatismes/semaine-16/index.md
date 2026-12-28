@@ -79,7 +79,7 @@ On considère l'arbre de probabilités ci-dessous.
 
 Calculer $p(B)$.
 ---CORR---
-Comme $A$ et $\overline A$ fonrment une partition de l'univers, on applique la formule de probabilité totale :
+Comme $A$ et $\overline A$ forment une partition de l'univers, on applique la formule de probabilité totale :
 
 $$\begin{aligned}
 p(B)&=p(A)\times p_A(B)+p(\overline A)\times p_{\overline A}(B)\\

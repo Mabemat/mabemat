@@ -92,7 +92,7 @@ Lorsque l'algorithme ne s'arrête pas, la division décimale permet de détermin
 <li>
 <div style="display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap;">
 <div style="flex:2; min-width:220px;">
-Il peut être nécessaire de rajouter des $0$ dans la partie décimale de l'écriture du dividende afin de pouvoir terminer la division. Ci-contre, l'algorithme de la division euclidienne de $194$ par $8$ s'arrête.<br>
+Il peut être nécessaire de rajouter des $0$ dans la partie décimale de l'écriture du dividende afin de pouvoir terminer la division. Ci-contre, l'algorithme de la division décimale de $194$ par $8$ s'arrête.<br>
 $194 = 8 \times 24{,}25$ donc la fraction $\dfrac{194}{8}$ est un nombre décimal : $\dfrac{194}{8} = 24{,}25$.
 </div>
 <div style="flex:1; min-width:140px; text-align:center;">

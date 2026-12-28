@@ -20,7 +20,7 @@ Partie A
 ---Q---
 Déterminer la mesure de l'angle $\widehat{\text{PSL}}$.
 ---CORR---
-Tous les angles d'un triangle équilatéral ont pour mesure $\dfrac{180}{3} = 60°$C.
+Tous les angles d'un triangle équilatéral ont pour mesure $\dfrac{180}{3} = 60°$.
 ---Q---
 Quelle est l'image du cerf-volant 2 par la symétrie d'axe $(PL)$? On ne demande pas de justification.
 ---CORR---
@@ -45,7 +45,7 @@ Ils écrivent tous un programme « Cerf-volant  » différent.
 <tr>
 <td style="text-align:left;padding:4px 10px;border-top:1px solid #8B3C52;border-bottom:1px solid #8B3C52;border-left:1px solid #8B3C52;border-right:1px solid #8B3C52">Programme de Essya</td>
 <td style="text-align:left;padding:4px 10px;border-top:1px solid #8B3C52;border-bottom:1px solid #8B3C52;border-left:1px solid #8B3C52;border-right:1px solid #8B3C52">Programme de Nicolas</td>
-<td style="text-align:left;padding:4px 10px;border-top:1px solid #8B3C52;border-bottom:1px solid #8B3C52;border-left:1px solid #8B3C52;border-right:1px solid #8B3C52">Programme de Tyago</td>
+<td style="text-align:left;padding:4px 10px;border-top:1px solid #8B3C52;border-bottom:1px solid #8B3C52;border-left:1px solid #8B3C52;border-right:1px solid #8B3C52">Programme de Tiago</td>
 </tr>
 <tr>
 <td style="text-align:left;padding:4px 10px;border-top:1px solid #8B3C52;border-bottom:1px solid #8B3C52;border-left:1px solid #8B3C52;border-right:1px solid #8B3C52"><img src="/mabemat/figures/3e/chapitre-14/scratch1.svg" alt="figure 1" style="display:block; margin:0 auto; max-height:200px; max-width:100%;"></td>
@@ -61,7 +61,7 @@ Le programme de Nicolas permet de dessiner un triangle équilatéral de côté 3
 Un élève a écrit le script correct. Donner le nom de cet élève en justifiant la réponse.
 
 ---CORR---
-Le programme de Tyago ne convient pas car après avoir dessiné un petit côté et tourner de $60°$ on avance de 300 pas au lieu de 173 pas à nouveau.<br>
+Le programme de Tiago ne convient pas car après avoir dessiné un petit côté et tourner de $60°$ on avance de 300 pas au lieu de 173 pas à nouveau.<br>
 
 Si on part du petit côté supérieur il faut ensuite tourner à gauche de $90°$ et non de $60°$.<br>
 
@@ -168,7 +168,7 @@ Chaque côté de carreau mesure 20 pixels. <br>
 ---CORR---
 Le dessin 1  n'est  pas correct car après avoir avancé deux fois de 20 on doit avancer de 40. <br>
 
-Le dessin 3  n'est  pas correct car on ne sedirige pas au départ vers le haut.
+Le dessin 3  n'est  pas correct car on ne se dirige pas au départ vers le haut.
  <br>
 Il reste donc le dessin 2 seul correct. <br>
 
@@ -177,8 +177,8 @@ On souhaite maintenant obtenir le motif représenté sur le dessin 4 :  <br>
 
 <div style="display:flex; align-items:center; gap:1rem;">
 
-<img src="/mabemat/figures/3e/chapitre-14/2-7.svg";alt="figure 1";style="max-height:200px;">
-<img src="/mabemat/figures/3e/chapitre-14/2-8.svg";alt="figure 2";style="max-height:300px;">
+<img src="/mabemat/figures/3e/chapitre-14/2-7.svg" alt="figure 1" style="max-height:200px; max-width:100%;">
+<img src="/mabemat/figures/3e/chapitre-14/2-8.svg" alt="figure 2" style="max-height:300px; max-width:100%;">
          
 </div>
 
@@ -188,7 +188,7 @@ Compléter sans justifier les trois cases du script 3 donné en document à rend
 ---CORR---
 Les compléments sont en rouge : <br>
 
-<img src="/mabemat/figures/3e/chapitre-14/2c-2.svg";alt="figure 2";style="max-height:300px;">
+<img src="/mabemat/figures/3e/chapitre-14/2c-2.svg" alt="figure 2" style="max-height:300px; max-width:100%;">
 ---Q---
 À partir du motif représenté sur le dessin 4, on peut obtenir le pavage ci-dessous : <br>
 <img src="/mabemat/figures/3e/chapitre-14/2-9.svg" alt="figure 1" style="display:block; margin:0 auto; max-height:200px; max-width:100%;">
@@ -237,7 +237,7 @@ Le motif 5.
 
     <img src="/mabemat/figures/3e/chapitre-14/3-1.svg"
          alt="figure 1"
-         style="max-height:250px; margin-left:1rem;">
+         style="max-height:250px; margin-left:1rem; max-width:100%;">
 </div>
  
 ---Q---
@@ -278,7 +278,7 @@ On attend des réponses justifiées pour la question 3.
 
     <img src="/mabemat/figures/3e/chapitre-14/4-1.svg"
          alt="figure 1"
-         style="max-height:250px; margin-left:1rem;">
+         style="max-height:250px; margin-left:1rem; max-width:100%;">
 </div>
 
 ---Q---

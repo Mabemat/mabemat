@@ -98,11 +98,11 @@ Pour tout réel $x$ et $y$, on a :
 <div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
-L'image de $1$ par la fonction exponentielle est notée $e$. On a ainsi $\exp(1)= e$ avec ($e \approx 2, 718281828$).
+L'image de $1$ par la fonction exponentielle est notée $e$. On a ainsi $\exp(1)= e$ avec ($e \approx 2,718281828$).
 </div>
 </div>
 
-On note pour tout réel $x$, $\exp(x)=e^x$, on lit \og exponentielle $x$ \fg{}.<br>
+On note pour tout réel $x$, $\exp(x)=e^x$, on lit « exponentielle $x$ ».<br>
 Avec cette nouvelle notation, on peut ainsi résumer l'ensemble des propriétés de la fonction exponentielle :
 
 <div class="environment propriete coeur">

@@ -123,7 +123,7 @@ y &= 10\times\textcolor{#D36740}{\dfrac{6}{4}} \\
 &= \textcolor{#4A5D7A}{15}
 \end{aligned}$$
 
-La réponse B est l'erreur classique : ajouter $6$ à $10$ comme on ajoute $2$ à $4$. La proportionnalité se lit avec une multiplication, pas avec un écart constant.
+La réponse B est l'erreur classique : ajouter $2$ à $10$ comme on ajoute $2$ à $4$. La proportionnalité se lit avec une multiplication, pas avec un écart constant.
 
 <span class="rep">Réponse : D</span>
 {{< /auto2-exo >}}

@@ -69,7 +69,7 @@ On déduit que, pour une distance inférieure à 42&nbsp;km c'est l'entreprise A
 {{< brevet-exo num="2" source="DNB Juillet 2019 Métropole" >}}
 ---INTRO---
 
-Void deux programmes de calcul :
+Voici deux programmes de calcul :
 
 <img src="/mabemat/figures/3e/chapitre-12/2-1.svg" alt="figure 1" style="display:block; margin:0 auto; max-height:400px; max-width:100%;">
 
@@ -168,7 +168,7 @@ La durée de la pause de la fille est de 30 minutes.
 ---SUB-Q---
 Quand a-t-elle couru le plus vite: avant ou après sa pause ?
 ---SUB-CORR---
-<ul style="margin:0.5rem 0 0.5rem 1.2rem;"><li>Les 15 premières minutes, elle parcourt 3&nbsp;km, ce qui fait une vitesse de 12&nbsp;km/h.</li><li>Les 30 minutes suivantes, elle fait une pause.</li><li>Elle parcourt 7&nbsp;km dans la 3 partie. Son trajet total se déroule de 16&nbsp;h à 17&nbsp;h&nbsp;50, donc dure 1&nbsp;h&nbsp;50. La 3 partie dure donc 1&nbsp;h&nbsp;05.
+<ul style="margin:0.5rem 0 0.5rem 1.2rem;"><li>Les 15 premières minutes, elle parcourt 3&nbsp;km, ce qui fait une vitesse de 12&nbsp;km/h.</li><li>Les 30 minutes suivantes, elle fait une pause.</li><li>Elle parcourt 7&nbsp;km dans la 3<sup>e</sup> partie. Son trajet total se déroule de 16&nbsp;h à 17&nbsp;h&nbsp;50, donc dure 1&nbsp;h&nbsp;50. La 3<sup>e</sup> partie dure donc 1&nbsp;h&nbsp;05.
 
 En parcourant 7&nbsp;km en 1&nbsp;h&nbsp;05, la vitesse est inférieure à 7&nbsp;km/h donc inférieure à 12&nbsp;km/h.</li></ul>		
 

@@ -68,7 +68,7 @@ $A = 3(2+7)-2(4+5)$<br>$A = 3 \times 9 - 2 \times 9$<br>$A = 27 - 18$<br>$A = {\
 $WRUS$ est un rectangle. <br>
 Ses diagonales se coupent en $T$. <br>
 $TRVU$ est un losange.<br>
-Fais une figure à main levée, puis la coder.
+Faire une figure à main levée, puis la coder.
 ---CORR---
 Voilà ci-dessous un schéma qui pourrait convenir à la situation.
 <br>
@@ -77,7 +77,7 @@ Voilà ci-dessous un schéma qui pourrait convenir à la situation.
 
 {{< auto3-exo num="Exercice 4" >}}
 ---Q---
-Soit $UVW$ un triangle rectangle en $W$ tel que $VW=3~\text{cm}$ et $VU=7~\text{cm}$.<br>Fais une figure à main levée, la coder puis placer le centre du cercle circonscrit.
+Soit $UVW$ un triangle rectangle en $W$ tel que $VW=3~\text{cm}$ et $VU=7~\text{cm}$.<br>Faire une figure à main levée, la coder puis placer le centre du cercle circonscrit.
 ---CORR---
 Le triangle $UVW$ est rectangle en $W$ : son cercle circonscrit a donc pour diamètre l'hypoténuse $[UV]$.<br>Le centre $O$ est le milieu de $[UV]$.
 <br>

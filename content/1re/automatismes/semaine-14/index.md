@@ -34,7 +34,7 @@ Pascale parcourt $500\text{ m}$ en $4$ minutes.
 
 Quelle est sa vitesse moyenne, en km/h ?
 ---CORR---
-Dans une $1$ heure, il y a $4\times 15$ minutes.
+Dans $1$ heure, il y a $4\times 15$ minutes.
 
 Ainsi, en $1$ heure, elle parcourt $15$ fois plus de distance, soit $0{,}5\times 15=7{,}5\text{ km}$.
 
@@ -66,7 +66,7 @@ Le prix d'un article a diminué de $38~$%.
 
 Par quel nombre faut-il multiplier son prix actuel pour retrouver son prix avant la réduction ?
 ---CORR---
-Diminuer de $38~$% revient à multiplier par de $1-\dfrac{38}{100}=0{,}62$.
+Diminuer de $38~$% revient à multiplier par $1-\dfrac{38}{100}=0{,}62$.
 
 Pour retrouver le prix initial, il faut diviser par ce coefficient, c'est-à-dire multiplier par le coefficient multiplicateur réciproque $\dfrac{1}{0{,}62}$.
 
@@ -117,7 +117,7 @@ Dalila parcourt $1\text{ km}$ en $12$ minutes.
 
 Quelle est sa vitesse moyenne, en km/h ?
 ---CORR---
-Dans une $1$ heure, il y a $12\times 5$ minutes.<br>
+Dans $1$ heure, il y a $12\times 5$ minutes.<br>
 Ainsi, en $1$ heure, elle parcourt $5$ fois plus de distance, soit $5\text{ km}$.<br>
 Sa vitesse moyenne est donc $\boldsymbol{5}\text{ km/h}$.
 {{< /auto1-exo >}}
@@ -144,7 +144,7 @@ Le prix d'un article a diminué de $38~$%.
 
 Par quel nombre faut-il multiplier son prix actuel pour retrouver son prix avant la réduction ?
 ---CORR---
-Diminuer de $38~\%$ revient à multiplier par de $1-\dfrac{38}{100}=0{,}62$.<br>
+Diminuer de $38~\%$ revient à multiplier par $1-\dfrac{38}{100}=0{,}62$.<br>
 Pour retrouver le prix initial, il faut diviser par ce coefficient, c'est-à-dire multiplier par le coefficient multiplicateur réciproque $\dfrac{1}{0{,}62}$.<br>
 Le coefficient multiplicateur pour retrouver le prix initial est donc $\boldsymbol{\dfrac{1}{0{,}62}}$.
 {{< /auto1-exo >}}

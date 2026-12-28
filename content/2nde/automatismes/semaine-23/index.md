@@ -132,7 +132,7 @@ x &= 112\times 8 \\
 &= {\color{#4A5D7A}896}
 \end{aligned}$$
 
-La réponse A divise au lieu de multiplier. Un réflexe de contrôle : $x$ vaut le huitième de quelque chose valant $112$, il doit donc être bien plus grand que $112$.
+La réponse A divise au lieu de multiplier. Un réflexe de contrôle : le huitième de $x$ vaut $112$, donc $x$ doit être bien plus grand que $112$.
 
 <span class="rep">Réponse : C</span>
 {{< /auto2-exo >}}
@@ -266,7 +266,7 @@ x &= 132\times 6 \\
 &= {\color{#4A5D7A}792}
 \end{aligned}$$
 
-La réponse B divise au lieu de multiplier. Un réflexe de contrôle : $x$ vaut le sixième de quelque chose valant $132$, il doit donc être bien plus grand que $132$.
+La réponse B divise au lieu de multiplier. Un réflexe de contrôle : le sixième de $x$ vaut $132$, donc $x$ doit être bien plus grand que $132$.
 
 <span class="rep">Réponse : A</span>
 {{< /auto2-exo >}}

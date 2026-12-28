@@ -94,7 +94,7 @@ Le triangle $MNO$ est rectangle en $M$ tel que $MN=4{,}9$ cm et $MO=6{,}1$ cm.<b
 <img src="/mabemat/figures/3e/chapitre-08/fig3.svg" alt="figure 3" style="display:inline-block; vertical-align:top; width:calc(40% - 12px); max-height:300px; max-width:100%;">
 
 <div class="environment-content" style="display:inline-block; vertical-align:top; width:calc(60% - 12px);"> 
-Dans le triangle $MNO$ rectangle en $M$, la tangente de l'angle $\widehat{MNO}$ est défini par :
+Dans le triangle $MNO$ rectangle en $M$, la tangente de l'angle $\widehat{MNO}$ est définie par :
 $$\tan \left(\widehat{MNO}\right)=\dfrac{MO}{MN}$$
 Avec les données numériques :
 $$\tan\left(\widehat{MNO}\right)=\dfrac{6{,}1}{4{,}9}$$

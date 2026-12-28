@@ -223,6 +223,14 @@
       var bloc = k.classList.contains('katex-display') ? k : k.closest('p, .corr-tout, .pj-q'), l = k.classList.contains('katex-display') ? k.scrollWidth : k.offsetWidth;
       if (l > bloc.clientWidth + 2) { var x = k.classList.contains('katex') ? k : k.querySelector('.katex'); x.setAttribute('data-reduite', ''); x.style.fontSize = Math.max(.5, bloc.clientWidth / l * 1.02).toFixed(2) + 'em'; }
     });
+    tous('table, .tabx', carte).forEach(function (t) {
+      var b = t.parentElement;
+      while (b !== carte && getComputedStyle(b).display === 'inline') b = b.parentElement;
+      var l = Math.max(t.offsetWidth, t.scrollWidth, b.scrollWidth);
+      if (t.closest('table table') || l <= b.clientWidth + 1) return;
+      t.setAttribute('data-reduite', '');
+      t.style.zoom = Math.max(.6, b.clientWidth / l * .98).toFixed(3);
+    });
   }
   /* Endroits où l'on peut couper la correction : entre deux lignes, jamais au milieu d'une fraction, d'un tableau ou d'une figure */
   function decouper() {
@@ -290,17 +298,17 @@
     zq.style.setProperty('--lignes', enfants.length > 2 ? 'repeat(' + (enfants.length - 2) + ', auto) 1fr' : '1fr');
     figs[0].classList.add('pj-fig'); pj.classList.add('fig-cote');
     f1 = tenir(.6); h1 = haut(im);
-    if (h1 < h0 * 1.1 || (f1 || .6) < (f0 || .6) * .8 || (f0 && !f1)) { pj.classList.remove('fig-cote'); tenir(.6); }
+    if (h1 < h0 * 1.1 || (f1 || .6) < (f0 || .6) * .8 || (f0 && !f1)) { pj.classList.remove('fig-cote'); if (!tenir(.6)) tenir(.5); }
   }
   /* Hauteur réelle du dessin (l'image garde ses proportions dans sa boîte) */
   function haut(i) { var n = i.naturalWidth / i.naturalHeight || 1; return Math.min(i.clientHeight, i.clientWidth / n); }
   function ajuster() {
     var garde = pg;
     carte.classList.remove('pop'); zc.classList.remove('pop');   /* on mesure sans animation */
-    tous('.katex[data-reduite]', carte).forEach(function (k) { k.style.fontSize = ''; k.removeAttribute('data-reduite'); });
+    tous('[data-reduite]', carte).forEach(function (k) { k.style.fontSize = ''; k.style.zoom = ''; k.removeAttribute('data-reduite'); });
     var_('taille', 1); pj.classList.remove('cote', 'large', 'moitie', 'fig-cote');
     vue.style.height = ''; tout.style.transform = ''; barre.hidden = true;
-    if (!corr) { tenir(.6); figureACote(); var_('taille', taille); }
+    if (!corr) { if (!tenir(.6)) tenir(.5); figureACote(); var_('taille', taille); }
     else {
       var grand = window.innerWidth > 1100;
       if (!tenir(grand ? 1 : .7) && grand) {
@@ -314,6 +322,13 @@
       if (grand && !pj.classList.contains('cote') && deborde()) { mettreACote(); tenir(MINI / COTE); var_('taille', taille); }
     }
     reduireFormules();
+    /* Figure encore un peu trop haute à la taille normale : elle diminue juste de ce qui manque */
+    if (taille <= 1) {
+      var acote = pj.classList.contains('cote'), bas = function () { return acote ? zq.getBoundingClientRect().bottom - carte.getBoundingClientRect().top : carte.offsetHeight; };
+      for (var t2 = 0; t2 < 8 && bas() > place(); t2++) {
+        tous('img', acote ? zq : carte).forEach(function (i) { i.setAttribute('data-reduite', ''); i.style.setProperty('zoom', ((+i.style.zoom || 1) * .92).toFixed(3)); });
+      }
+    }
     decouper();
     /* Dernière partie presque vide : on réduit un peu pour gagner une partie */
     var n = pages.length;

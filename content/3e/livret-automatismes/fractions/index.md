@@ -452,7 +452,7 @@ $$\begin{aligned}C &= {\color{#C5607A}\boldsymbol{\dfrac{45}{9}}} + 2\\C &= {\co
 
 {{< livret-exo num="14" cols="2" >}}
 ---INTRO---
-Effectuer les calculs suivant en respectant les priorités opératoires.
+Effectuer les calculs suivants en respectant les priorités opératoires.
 ---Q---
 $A=\dfrac{2}{7}+\dfrac{4}{7}\times \dfrac{3}{10}$
 ---CORR---

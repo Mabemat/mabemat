@@ -133,7 +133,7 @@ Le centimètre cube est une unité de volume. On la note cm$^3$.  <br>
 <div class="environment propriete">
 <div class="environment-title">Règle :</div>
 <div class="environment-content">
-Pour déterminer le volume d'un assemblage de cubes d'arête 1 cm.
+Pour déterminer le volume d'un assemblage de cubes d'arête 1 cm,
 il suffit de compter le nombre de cubes. L'unité est le cm$^3$.
 </div>
 </div>

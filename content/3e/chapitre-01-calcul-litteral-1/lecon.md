@@ -48,7 +48,7 @@ $$
 $$
 \begin{align*}
 \quad {\textcolor{#EB7F73}{\bullet}} \quad {\color{#EB7F73}\boldsymbol{8y}}(2y - 3) &= {\color{#EB7F73}\boldsymbol{8y}} \times 2y - {\color{#EB7F73}\boldsymbol{8y}} \times 3& \\
-&= 16y^2 - 24& \end{align*}
+&= 16y^2 - 24y& \end{align*}
 $$
 </div>
 

@@ -50,7 +50,7 @@ Une droite a une infinité d'équations cartésiennes. À partir d'une, on peut 
 <div class="environment exemple">
 <div class="environment-title">Exemple</div>
 <div class="environment-content">
-L'ensemble des points $M(x;y)$ tels que $2x-3y+1=0$ est une droite $d$ de vecteur directeur $\overrightarrow{u}\begin{pmatrix} 3 \\ 2 \end{pmatrix}$. <br>Une autre équation cartésienne de $d$ est, par exemple, $-2(2x-3y+1)=0$ c'est à dire $-4x+6y-2=0$.<br> On trouve donc que $\overrightarrow{v}\begin{pmatrix} -6 \\ -4 \end{pmatrix}=-2\overrightarrow{u}$ est aussi un vecteur directeur de la droite $d$.
+L'ensemble des points $M(x;y)$ tels que $2x-3y+1=0$ est une droite $d$ de vecteur directeur $\overrightarrow{u}\begin{pmatrix} 3 \\ 2 \end{pmatrix}$. <br>Une autre équation cartésienne de $d$ est, par exemple, $-2(2x-3y+1)=0$ c'est-à-dire $-4x+6y-2=0$.<br> On trouve donc que $\overrightarrow{v}\begin{pmatrix} -6 \\ -4 \end{pmatrix}=-2\overrightarrow{u}$ est aussi un vecteur directeur de la droite $d$.
 </div>
 </div>
 
@@ -121,7 +121,7 @@ Un système de deux équations linéaires du premier degré à deux inconnues $x
 </div>
 
 <div class="remarque">
-<strong>Résoudre</strong> ce système revient à <strong>déterminer tous les couples solutions</strong>, c'est à dire tous les couples vérifiant <strong>simultanément</strong> les deux équations du système.
+<strong>Résoudre</strong> ce système revient à <strong>déterminer tous les couples solutions</strong>, c'est-à-dire tous les couples vérifiant <strong>simultanément</strong> les deux équations du système.
 </div>
 
 <div class="environment exemple">
@@ -138,7 +138,7 @@ Résoudre le système
 $(S)\left\{ \begin{array}{ll} 3x-y=5 \\ 2x+3y=7 \end{array} \right.$<br>
 La première équation permet d'exprimer $y$ en fonction de $x$. <br>Le système $(S)$ est donc équivalent à $\left\{ \begin{array}{ll} {\color{#EA8556}{y=3x-5}} \\ 2x+3y=7 \end{array} \right.$.<br>
 On substitue l'expression de $y$ dans la deuxième équation, et le système $(S)$ équivaut à
-$\left\{ \begin{array}{ll} {\color{#EA8556}{y=3x-5}} \\ 2x+3( {\color{#EA8556}{3x-5}} )=7 \end{array} \right.$. On résout la deuxième équation où ne figure que l'inconnue $x$ : $2x+3( {\color{#EA8556}{3x-5}} )=7$ équivaut à $2x+9x-15=7$, soit à $11x=22$, c'est à dire à $x=2$.<br>
+$\left\{ \begin{array}{ll} {\color{#EA8556}{y=3x-5}} \\ 2x+3( {\color{#EA8556}{3x-5}} )=7 \end{array} \right.$. On résout la deuxième équation où ne figure que l'inconnue $x$ : $2x+3( {\color{#EA8556}{3x-5}} )=7$ équivaut à $2x+9x-15=7$, soit à $11x=22$, c'est-à-dire à $x=2$.<br>
 On remplace $x$ par sa valeur dans l'expression de $y$. On a donc $y=3\times 2-5=1$.<br>
 <u>Vérification</u> : $3\times 2-1=6-1=5$ et $2\times 2+3\times 1=4+3=7$ <br>
 Le système $(S)$ admet donc une unique solution le couple $(2;1)$.
@@ -152,8 +152,8 @@ Résoudre le système
 $(S)\left\{ \begin{array}{ll} 2x-5y=1 \\ 3x+2y=11 \end{array} \right.$ <br>
 On multiplie la première équation par ${\color{#EA8556}{2}}$ et la seconde par ${\color{#8A9CC1}{5}}$.<br>
 Le système $(S)$ équivaut à $(S)\left\{ \begin{array}{ll} 4x-10y=2 \\ 15x+10y=55 \end{array} \right.$. <br>On additionne les deux équations membre à membre pour éliminer $y$.<br>
-On obtient $4x-10y+(15x+10y)=2+55$, soit $19x=57$, c'est à dire $x=3$.<br>
-On remplace $x$ par sa valeur dans la première équation. On obtient $2\times 3-5y=1$, c'est à dire $6-1=5y$, soit $y=1$.<br>
+On obtient $4x-10y+(15x+10y)=2+55$, soit $19x=57$, c'est-à-dire $x=3$.<br>
+On remplace $x$ par sa valeur dans la première équation. On obtient $2\times 3-5y=1$, c'est-à-dire $6-1=5y$, soit $y=1$.<br>
 <u>Vérification</u> : $2\times 3 -5\times 1=6-5=1$ et $3\times 3 +2\times 1=9+2=11$<br>
 Le système $(S)$ admet donc une unique solution le couple $(3;1)$.<br>
 <div class="remarque">
@@ -201,7 +201,7 @@ Deux droites $d$ et $d'$ d'équations réduites $y=mx+p$ et $y=m'x+p'$ sont para
 
 Démonstration. <br>
 $\overrightarrow{u}\begin{pmatrix} 1 \\ m \end{pmatrix}$ est un vecteur directeur de $d$ et  $\overrightarrow{v}\begin{pmatrix} 1 \\ m' \end{pmatrix}$ est un vecteur directeur de $d'$.<br>
-Ainsi, les droites $d$ et $d'$ sont parallèles si, et seulement si, les vecteurs $\overrightarrow{u}$ et $\overrightarrow{v}$ sont colinéaires, ce qui équivaut à $\det(\overrightarrow{u},\overrightarrow{v})=\begin{vmatrix} 1 & 1 \\ m & m' \end{vmatrix}= m'-m=0$, c'est à dire $m'=m$.
+Ainsi, les droites $d$ et $d'$ sont parallèles si, et seulement si, les vecteurs $\overrightarrow{u}$ et $\overrightarrow{v}$ sont colinéaires, ce qui équivaut à $\det(\overrightarrow{u},\overrightarrow{v})=\begin{vmatrix} 1 & 1 \\ m & m' \end{vmatrix}= m'-m=0$, c'est-à-dire $m'=m$.
 
 <div class="remarque">
 Deux droites confondues sont parallèles et elles ont des équations cartésiennes multiples l'une de l'autre.<br>
@@ -212,7 +212,7 @@ $x-2y+1=0$ et $4x-8y+4=0$ sont les équations cartésiennes de 2 droites confond
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 <ul>
-<li>Si deux droites $d$ et $d'$ sont sécantes, alors les coordonnées de leur point d'intersection est l'unique couple solution du système formé par une équation de $d$ et une équation de $d'$.</li>
+<li>Si deux droites $d$ et $d'$ sont sécantes, alors les coordonnées de leur point d'intersection forment l'unique couple solution du système formé par une équation de $d$ et une équation de $d'$.</li>
 <li>Résoudre le système $(S)\left\{ \begin{array}{ll} ax+by=c \\ a'x+b'y=c' \end{array} \right.$, revient à étudier l'intersection de deux droites du plan.<br>
 Le système $(S)$ admet soit une unique solution, soit aucune solution, soit une infinité de solutions.</li>
 </ul>

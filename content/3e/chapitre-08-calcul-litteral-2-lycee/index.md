@@ -136,10 +136,10 @@ On reconnaît une équation produit-nul, donc on applique la propriété :<br>
 {{< lycee-exo num="6" source="Résoudre les équations suivantes." >}}
 ---INTRO---
 ---Q---
-($-2x-6)( -9x+4)+(-2x-6)(-6x+5)=0$
+$(-2x-6)( -9x+4)+(-2x-6)(-6x+5)=0$
 ---CORR---
 $(-2x-6)( -9x+4)+(-2x-6)(-6x+5)=0$<br> On observe que $(-2x-6)$ est un facteur commun dans les deux termes :<br> <br>
-$(\underline{-2x-6})( -9x+4)+(\underline{-2x-6)}( -6x+5)=0$<br>
+$(\underline{-2x-6})( -9x+4)+(\underline{-2x-6})( -6x+5)=0$<br>
  $(\underline{-2x-6})\Big(( -9x+4)+(-6x+5)\Big)=0$<br>
   $ (-2x-6)( -15x+9)=0$<br><br>
   On reconnaît une équation produit-nul, donc on applique la propriété :<br>
@@ -149,26 +149,26 @@ $(\underline{-2x-6})( -9x+4)+(\underline{-2x-6)}( -6x+5)=0$<br>
    
                        On en déduit :  $S=\left\{{\color{#C5607A}\boldsymbol{-3}}~;~{\color{#C5607A}\boldsymbol{\dfrac{3}{5}}}\right\}$.
 ---Q---
-($5x+8)( -8x-9)-
+$(5x+8)( -8x-9)-
                     ( 5x+8)( -3x+7)=0$
 ---CORR---
 $(5x+8)( -8x-9)-
                     ( 5x+8)( -3x+7)=0$<br> On observe que $(5x+8)$ est un facteur commun dans les deux termes :<br><br>
-                     $ (\underline{5x+8})( -8x-9)- (\underline{5x+8)}( -3x+7)=0$<br> $ (\underline{5x+8})\Big(( -8x-9)-( -3x+7)\Big)=0$<br> $ (5x+8)( -8x-9+3x-7)=0$<br> $ (5x+8)( -5x-16)=0$<br><br>
+                     $ (\underline{5x+8})( -8x-9)- (\underline{5x+8})( -3x+7)=0$<br> $ (\underline{5x+8})\Big(( -8x-9)-( -3x+7)\Big)=0$<br> $ (5x+8)( -8x-9+3x-7)=0$<br> $ (5x+8)( -5x-16)=0$<br><br>
                      On reconnaît une équation produit-nul, donc on applique la propriété :<br>Un produit est nul si et seulement si au moins un de ses facteurs est nul.<br><br> $ 5x+8=0\quad$ ou bien $\quad -5x-16=0$<br>$ x=-\dfrac{8}{5}\quad$ ou $\quad x=-\dfrac{16}{5}$<br><br>
                    On en déduit :  $S=\left\{{\color{#C5607A}\boldsymbol{-\dfrac{16}{5}}}~;~{\color{#C5607A}\boldsymbol{-\dfrac{8}{5}}}\right\}$.
 ---Q---
-($-9x-1)^{2}+(-9x-1)(-x+5)=0$
+$(-9x-1)^{2}+(-9x-1)(-x+5)=0$
 ---CORR---
 $(-9x-1)^{2}+(-9x-1)(-x+5)=0$<br> $(-9x-1)(-9x-1)+(-9x-1)(-x+5)=0$<br><br> On observe que $(-9x-1)$ est un facteur commun dans les deux termes :<br><br>
- $ (\underline{-9x-1})(-9x-1)+(\underline{-9x-1)}( -x+5)=0$<br> $ (\underline{-9x-1})\Big((-9x-1)+(-x+5)\Big)=0$<br> $ (-9x-1)( -9x-1)-x+5)=0$<br> $ (-9x-1)( -10x+4)=0$<br><br>
+ $ (\underline{-9x-1})(-9x-1)+(\underline{-9x-1)}( -x+5)=0$<br> $ (\underline{-9x-1})\Big((-9x-1)+(-x+5)\Big)=0$<br> $ (-9x-1)( -9x-1-x+5)=0$<br> $ (-9x-1)( -10x+4)=0$<br><br>
  On reconnaît une équation produit-nul, donc on applique la propriété :<br>Un produit est nul si et seulement si au moins un de ses facteurs est nul.<br><br>
   $ -9x-1=0\quad$ ou bien $\quad -10x+4=0$<br>$ x=-\dfrac{1}{9}\quad$ ou $\quad x=\dfrac{4}{10}$<br><br>
                On en déduit :  $S=\left\{{\color{#C5607A}\boldsymbol{-\dfrac{1}{9}}}~;~{\color{#C5607A}\boldsymbol{\dfrac{2}{5}}}\right\}$.
 ---Q---
-($-9x+7)( 6x+9)-(-9x+7)^{2}=0$
+$(-9x+7)( 6x+9)-(-9x+7)^{2}=0$
 ---CORR---
-($-9x+7)( 6x+9)-(-9x+7)^{2}=0$<br> ($-9x+7)( 6x+9)-(-9x+7)( -9x+7)=0$<br><br> On observe que $(-9x+7)$ est un facteur commun dans les deux termes :<br><br> $(\underline{-9x+7})( 6x+9)-(\underline{-9x+7)}( -9x+7)=0$<br> $ (\underline{-9x+7})\Big(( 6x+9)-( -9x+7)\Big)=0$<br> $(-9x+7)( 6x+9+9x-7))=0$<br> $ (-9x+7)( 15x+2)=0$<br><br>
+$(-9x+7)( 6x+9)-(-9x+7)^{2}=0$<br> $(-9x+7)( 6x+9)-(-9x+7)( -9x+7)=0$<br><br> On observe que $(-9x+7)$ est un facteur commun dans les deux termes :<br><br> $(\underline{-9x+7})( 6x+9)-(\underline{-9x+7})( -9x+7)=0$<br> $ (\underline{-9x+7})\Big(( 6x+9)-( -9x+7)\Big)=0$<br> $(-9x+7)( 6x+9+9x-7)=0$<br> $ (-9x+7)( 15x+2)=0$<br><br>
 On reconnaît une équation produit-nul, donc on applique la propriété :<br>Un produit est nul si et seulement si au moins un de ses facteurs est nul.<br><br> $ -9x+7=0\quad$ ou bien $\quad 15x+2=0$<br>$ x=\dfrac{7}{9}\quad$ ou $\quad x=-\dfrac{2}{15}$<br><br>
            On en déduit :  $S=\left\{{\color{#C5607A}\boldsymbol{\dfrac{7}{9}}}~;~{\color{#C5607A}\boldsymbol{-\dfrac{2}{15}}}\right\}$.
 ---Q---
@@ -202,11 +202,11 @@ On commence par isoler le terme en $x^2$ : $$x^2=-\dfrac{78}{51}.$$ On réduit p
 Résoudre :&thinsp;&thinsp;
               $x^2+8x+16=0$.
 ---CORR---
-On reconnaît dans le premier membre de l'équation le développement d'une égalité remarquable :  $(x+4)=x^2+8x+16$.
+On reconnaît dans le premier membre de l'équation le développement d'une égalité remarquable :  $(x+4)^2=x^2+8x+16$.
            <br>
             L'équation s'écrit alors : $(x+4)^2=0$.<br>
             Posons $X=x+4$, l'équation devient : $X^2=0$<br>
-            Ce qui reveint à $X=0$ c'est-à-dire à $x+4=0$<br>
+            Ce qui revient à $X=0$ c'est-à-dire à $x+4=0$<br>
            Elle a pour unique solution $x=-4$.<br>
            
             Ainsi, $S=\left\{-4\right\}$.
@@ -315,9 +315,9 @@ On remarque que $35$ est la constante de la forme développée.<br>
   Calculer $f(0)$ et  $f(5)$.
 
 ---SUB-CORR---
-    $\bullet$ Pour déterminer $f(0)$, les calculs à partir de la forme développée sont plus rapides : <br>$f(0)= 0^2-12\times 0-12+35=35$ <br>
+    $\bullet$ Pour déterminer $f(0)$, les calculs à partir de la forme développée sont plus rapides : <br>$f(0)= 0^2-12\times 0+35=35$ <br>
     $\bullet$ Pour déterminer $f(5)$, les calculs à partir de la forme factorisée sont plus rapides : <br>$f(5)= (5-5)(5-7)
-    = \times 0\times (-2)=0$
+    = 0\times (-2)=0$
 {{< /lycee-exo >}}
 
 {{< lycee-exo num="11" >}}
@@ -395,7 +395,7 @@ Les coordonnées des points d'intersection entre $\mathscr{C}_f$ et la droite d'
     On remarque que $-8$ est la constante de la forme développée.<br>
     On utilise donc  la forme développée pour résoudre cette équation :<br> 
 $$\begin{aligned}f(x) &= -8 \\
- x^2+2x-8 &= -8
+x^2+2x-8 &= -8 \\
 x^2 +2x &= 0 \\
 x \left(x +2\right) &= 0 \\
 x = 0 \text{ ou }& x +2 = 0 \\

@@ -32,9 +32,9 @@ Un nombre est divisible par ...
 <li>$2$ si son chiffre des unités est $0$, $2$, $4$, $6$ ou $8$</li>
 <li>$3$ si la somme de ses chiffres est divisible par $3$</li>
 <li>$4$ si le nombre formé par ses deux derniers chiffres est un multiple de $4$</li>
-<li>$5$ si son chiffre des unités est $5$</li>
+<li>$5$ si son chiffre des unités est $0$ ou $5$</li>
 <li>$9$ si la somme de ses chiffres est divisible par $9$</li>
-<li>$10$ si son chiffre des unités est $0$ ou $5$</li>
+<li>$10$ si son chiffre des unités est $0$</li>
 </ul>
 </div>
 </div>
@@ -44,7 +44,7 @@ Un nombre est divisible par ...
 <div class="environment definition coeur">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
-Un nombre est premier s'il possède exactement deux diviseurs qui sont 1 et lui même.
+Un nombre est premier s'il possède exactement deux diviseurs qui sont 1 et lui-même.
 </div>
 </div>
 
@@ -126,7 +126,7 @@ $$324 = 2 \times 2 \times 3 \times 3 \times 3 \times 3=2^2 \times 3^4$$
 <ol>
 <li><strong>Décompose</strong> chaque nombre en facteurs premiers.</li>
 <li><strong>Garde</strong> tous les facteurs communs.</li>
-<li><strong>Multiplie</strong> les entre eux.</li>
+<li><strong>Multiplie</strong>-les entre eux.</li>
 </ol>
 </div>
 </div>
@@ -157,7 +157,7 @@ Donc le plus grand diviseur commun de $72$ et $48$ est $24$.
 <ol>
 <li><strong>Décompose</strong> chaque nombre en facteurs premiers.</li>
 <li><strong>Garde</strong> tous les facteurs premiers qui apparaissent, <strong>avec leur plus grand exposant</strong>.</li>
-<li><strong>Multiplie</strong> les entre eux.</li>
+<li><strong>Multiplie</strong>-les entre eux.</li>
 </ol>
 </div>
 </div>

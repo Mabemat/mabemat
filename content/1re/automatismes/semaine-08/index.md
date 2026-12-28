@@ -96,9 +96,13 @@ Le taux réciproque est donc $\dfrac{-0{,}47}{1{,}47}$.
 Résoudre dans $\mathbb{R}$ l'équation $(x+2)^2=13$.
 ---CORR---
 L'équation est de la forme $X^2=k$ avec $X=(x+2)$ et $k=13$.<br>
-Comme $k>0$, les solutions de $(x+2)^2=13$ sont données par les solutions de chacune des équations :         $x+2=-\sqrt{13}$ et $x+2=\sqrt{13}$.<br>
-$x+2=-\sqrt{13}$ a pour solution $-\sqrt{13}-2$ et
-$x+2=\sqrt{13}$ a pour solution $\sqrt{13}-2$.<br>
+Comme $k>0$, l'équation a deux solutions :
+
+$$\begin{alignedat}{2}
+x+2 &= -\sqrt{13} &\qquad\text{ou}\qquad x+2 &= \sqrt{13} \\
+x &= -\sqrt{13}-2 & x &= \sqrt{13}-2
+\end{alignedat}$$
+
 Ainsi, l'ensemble des solutions de l'équation est $S=\boldsymbol{\{-\sqrt{13}-2\,;\,\sqrt{13}-2\}}$.
 {{< /auto1-exo >}}
 

@@ -256,7 +256,7 @@ La probabilité d'obtenir deux fois le même résultat est donc de $\dfrac{2}{4}
 
 <div>
 
-<strong>Tableaux à doubles entrées</strong><br><br>
+<strong>Tableaux à double entrée</strong><br><br>
 
 On jette deux dés à quatre faces (tétraèdre régulier) et on regarde le résultat obtenu :<br><br>
 
@@ -271,13 +271,13 @@ On jette deux dés à quatre faces (tétraèdre régulier) et on regarde le rés
 <tr>
 <td><strong>1</strong></td>
 <td>$\left\lbrace 1; 1 \right\rbrace$</td>
-<td>$\left\lbrace 2 ; 1 \right\rbrace$</td>
-<td>$\left\lbrace 3 ; 1 \right\rbrace$</td>
-<td>$\left\lbrace 4 ; 1 \right\rbrace$</td>
+<td>$\left\lbrace 1 ; 2 \right\rbrace$</td>
+<td>$\left\lbrace 1 ; 3 \right\rbrace$</td>
+<td>$\left\lbrace 1 ; 4 \right\rbrace$</td>
 </tr>
 <tr>
 <td><strong>2</strong></td>
-<td>$\left\lbrace 1; 2 \right\rbrace$</td>
+<td>$\left\lbrace 2 ; 1 \right\rbrace$</td>
 <td>$\left\lbrace 2 ; 2 \right\rbrace$</td>
 <td>$\left\lbrace 2 ; 3 \right\rbrace$</td>
 <td>$\left\lbrace 2 ; 4 \right\rbrace$</td>

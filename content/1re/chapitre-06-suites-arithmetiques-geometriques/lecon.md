@@ -57,7 +57,7 @@ $u_n=u_0+nr$
 <div class="remarque">
 
 <ul>
-<li>Si le premier terme de la suite est $u_1$, on a pour tout entier naturel $n$, on a :
+<li>Si le premier terme de la suite est $u_1$, pour tout entier naturel $n$ non nul, on a :
 $u_n=u_1+(n-1)r$.</li>
 <li>Plus généralement, pour tous entiers naturels $n$ et $p$, on a : $u_n=u_p+(n-p)r$.</li>
 </ul>
@@ -189,7 +189,7 @@ Soit $(u_n)$ une suite géométrique de raison $q$ et de premier terme $u_0$. Po
 <div class="remarque">
 
 <ul>
-<li>Si le premier terme de la suite est $u_1$, on a pour tout entier naturel $n$, on a : $u_n=u_1\times q^{(n-1)}$.</li>
+<li>Si le premier terme de la suite est $u_1$, pour tout entier naturel $n$ non nul, on a : $u_n=u_1\times q^{(n-1)}$.</li>
 <li>Plus généralement, pour tous entiers naturels $n$ et $p$, on a : $u_n=u_p\times q^{(n-p)}$.</li>
 </ul>
 </div>

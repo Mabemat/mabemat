@@ -1,5 +1,5 @@
 ---
-title: "Semaine 21 - Repère orthonormé et fonction carrée"
+title: "Semaine 21 - Repère orthonormé et fonction carré"
 layout: "automatismes-2nde"
 auto_number: 21
 weight: 21
@@ -32,7 +32,7 @@ D'après la réciproque du théorème de Pythagore, le triangle $ABC$ est ${\col
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-Soit $f$ la fonction carrée, définie sur $\mathbb{R}$ par $f(x)=x^2$.
+Soit $f$ la fonction carré, définie sur $\mathbb{R}$ par $f(x)=x^2$.
 
 **a.** Calculer $f(-7)$ et $f(0{,}5)$.
 
@@ -76,7 +76,7 @@ On range ensuite les résultats :
 
 $${\color{#4A5D7A}(-1{,}5)^2<2^2<(-3)^2}$$
 
-On remarque que l'ordre des carrés n'est pas celui des nombres de départ : la fonction carrée n'est pas croissante sur $\mathbb{R}$ tout entier. Elle est décroissante sur $\left]-\infty\,;\,0\right]$ et croissante sur $\left[0\,;\,+\infty\right[$.
+On remarque que l'ordre des carrés n'est pas celui des nombres de départ : la fonction carré n'est pas croissante sur $\mathbb{R}$ tout entier. Elle est décroissante sur $\left]-\infty\,;\,0\right]$ et croissante sur $\left[0\,;\,+\infty\right[$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}
@@ -171,7 +171,7 @@ D'après la réciproque du théorème de Pythagore, le triangle est aussi ${\col
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="02" >}}
-Soit $f$ la fonction carrée, définie sur $\mathbb{R}$ par $f(x)=x^2$.
+Soit $f$ la fonction carré, définie sur $\mathbb{R}$ par $f(x)=x^2$.
 
 **a.** Calculer $f(-1{,}5)$ et $f(6)$.
 
@@ -215,7 +215,7 @@ On range ensuite les résultats :
 
 $${\color{#4A5D7A}(-2{,}5)^2<3^2<(-4)^2}$$
 
-On remarque que l'ordre des carrés n'est pas celui des nombres de départ : la fonction carrée n'est pas croissante sur $\mathbb{R}$ tout entier. Elle est décroissante sur $\left]-\infty\,;\,0\right]$ et croissante sur $\left[0\,;\,+\infty\right[$.
+On remarque que l'ordre des carrés n'est pas celui des nombres de départ : la fonction carré n'est pas croissante sur $\mathbb{R}$ tout entier. Elle est décroissante sur $\left]-\infty\,;\,0\right]$ et croissante sur $\left[0\,;\,+\infty\right[$.
 {{< /auto2-exo >}}
 
 {{< auto2-exo numero="04" >}}

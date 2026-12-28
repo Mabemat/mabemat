@@ -58,7 +58,7 @@ La bonne formule est :<br>$\text{cosinus}(\widehat{HXU}) = \dfrac{\text{longueur
 
 {{< auto3-exo num="Exercice 1" >}}1
 ---Q---
-Voici deux séries de valeurs :<br>série A : $17$ ; $5$ ; $12$<br>série B : $32{,}5$ ; $2$ ; $0{,}5$<br>Laquelle des ces 4 propositions est vraie ?<br><br>A. Les deux séries ont la même moyenne et la même médiane.<br>B. Les deux séries ont la même médiane mais pas la même moyenne.<br>C. Les deux séries n'ont ni la même moyenne, ni la même médiane.<br>D. Les deux séries ont la même moyenne mais pas la même médiane.
+Voici deux séries de valeurs :<br>série A : $17$ ; $5$ ; $12$<br>série B : $32{,}5$ ; $2$ ; $0{,}5$<br>Laquelle de ces 4 propositions est vraie ?<br><br>A. Les deux séries ont la même moyenne et la même médiane.<br>B. Les deux séries ont la même médiane mais pas la même moyenne.<br>C. Les deux séries n'ont ni la même moyenne, ni la même médiane.<br>D. Les deux séries ont la même moyenne mais pas la même médiane.
 ---CORR---
 Moyenne A : $\dfrac{5+12+17}{3}=\dfrac{34}{3}$ ; médiane A : $12$.<br>Moyenne B : $\dfrac{0{,}5+2+32{,}5}{3}=\dfrac{35}{3}$ ; médiane B : $2$.<br>Les deux séries n'ont ni la même moyenne, ni la même médiane.<br>La bonne réponse est la réponse <span class="rep">C</span>.
 {{< /auto3-exo >}}

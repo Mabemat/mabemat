@@ -186,7 +186,7 @@ $$
 </div>
 
 Or, $\underset{h\rightarrow 0}{\lim}\left( \dfrac{u(a+h)-u(a)}{h}\right)=u'(a)$ et $\underset{h\rightarrow 0}{\lim}\left( \dfrac{v(a+h)-v(a)}{h}\right)=v'(a)$. De plus, on admet que $\underset{h\rightarrow 0}{\lim} v(a+h)=v(a)$.<br>
-On obtient alors $\tau(h)=u'(a)v(a)+u(a)v'(a)$, d'où pour tout $x$ de $D$ : $f'(x)=u'(x)v(x)+u(x)v'(x)$.
+On obtient alors $\lim\limits_{h\to 0}\tau(h)=u'(a)v(a)+u(a)v'(a)$, d'où pour tout $x$ de $D$ : $f'(x)=u'(x)v(x)+u(x)v'(x)$.
 
  
 

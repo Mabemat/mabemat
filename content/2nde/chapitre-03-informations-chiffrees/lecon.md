@@ -117,7 +117,7 @@ La population active représente $70 \%$ de la population en âge de travailler.
 </div>
 La proportion de $A$ dans $F$ est donc égale à :
 $$70 \% \times 66 \% = 0,7 \times 0,66 = 0,462 = 46,2 \%$$
-Ainsi, $46,2 \%$ des français sont actifs.</li>
+Ainsi, $46,2 \%$ des Français sont actifs.</li>
 <li>Combien de français compte la population active ?<br><br>
 Comme $46,2 \% \text{ de } 67 = 0,462 \times 67 = 30,954$, la France compte environ $31$ millions d'actifs.</li>
 </ol>

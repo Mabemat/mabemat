@@ -29,8 +29,8 @@ On a relevé le temps de trajet (en minutes) domicile-collège des 30 élèves d
 </table>
 
 Quel est le temps de trajet moyen d'un élève de cette classe ?
-$$\overline{x} = \dfrac{4\times 5 + 8\times 10 + 10\times 15 + 5\times 20 + 2\times 30 + 1\times 45}{30} = \dfrac{415}{30} \approx 13{,}8 \text{ min}$$
-Donc en moyenne, les élèves mettent environ 14 minutes pour venir au collège.
+$$\overline{x} = \dfrac{4\times 5 + 8\times 10 + 10\times 15 + 5\times 20 + 2\times 30 + 1\times 45}{30} = \dfrac{455}{30} \approx 15{,}2 \text{ min}$$
+Donc en moyenne, les élèves mettent environ 15 minutes pour venir au collège.
 </div>
 </div>
 
@@ -100,7 +100,7 @@ Pour les 30 élèves, la médiane se trouve entre la 15e et la 16e valeur.<br>
 D'après le tableau, la 15e et la 16e valeur sont dans la colonne « 15 min ».<br>
 Donc $M = 15$ minutes.<br><br>
 <strong>Interprétation :</strong> Au moins la moitié des élèves mettent au plus 15 minutes pour venir au collège.<br>
-Autrement dit : au moins 50&nbsp;% des élèves habitent à moins de 15 minutes.
+Autrement dit : au moins 50&nbsp;% des élèves habitent à 15 minutes ou moins.
 </div>
 </div>
 
@@ -166,7 +166,7 @@ Répondre aux questions suivantes en justifiant à l'aide des diagrammes :
 <ol>
 <li>Tracer le diagramme en boîte de la classe de 3e.</li>
 <li>Quelle classe a le trajet médian le plus long ? Interpréter.<br>
-La 4ème a le trajet médian le plus long : $M_{4e} = 20$ min contre $M_{3e} = 15$ min. Au moins la moitié des élèves de 4ème mettent plus de 20 minutes pour venir au collège, contre 15 minutes pour les élèves de 3ème.</li>
+La 4ème a le trajet médian le plus long : $M_{4e} = 20$ min contre $M_{3e} = 15$ min. Au moins la moitié des élèves de 4ème mettent 20 minutes ou plus pour venir au collège, contre 15 minutes ou plus pour les élèves de 3ème.</li>
 <li>Comparer les étendues des deux séries. Qu'en déduire ?<br>
 Étendue 3ème : $45 - 5 = 40$ min. Étendue 4ème : $40 - 5 = 35$ min. Les trajets de la 3ème sont légèrement plus dispersés dans l'ensemble.</li>
 <li>Calculer l'écart interquartile de chaque classe. Les trajets sont-ils plus dispersés en 3ème ou en 4ème pour les 50&nbsp;% du milieu ?<br>

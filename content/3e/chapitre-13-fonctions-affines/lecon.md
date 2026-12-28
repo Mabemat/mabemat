@@ -101,7 +101,7 @@ L'ordonnée à l'origine est l'ordonnée du point d'abscisse $0$. Ainsi, $b = 1$
 <li>Détermination de $a$ : coefficient directeur.
 <ul>
 <li>Placer deux points de la droite aux coordonnées faciles à lire.</li>
-<li>Compter le nombre de carreau pour le déplacement vertical, puis horizontal pour pour aller d'un de ces deux points à l'autre.</li>
+<li>Compter le nombre de carreaux pour le déplacement vertical, puis horizontal pour aller d'un de ces deux points à l'autre.</li>
 <li>$a = \dfrac{\text{déplacement vertical}}{\text{déplacement horizontal}}$</li>
 </ul>
 Ainsi, $a =\dfrac{+2}{+1} =2$.</li>

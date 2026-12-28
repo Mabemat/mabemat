@@ -207,7 +207,6 @@ D'autre part on a $\dfrac{FO}{FV}=\dfrac{5}{2}$.<br>
 On a donc $\dfrac{FP}{FE}=\dfrac{FO}{FV}$ et on a $E$,$F$,$P$ et $V$,$F$,$O$ qui sont alignés dans le même ordre.<br>
 Donc d'après la réciproque du théorème de Thalès, les droites $(PO)$ et $(EV)$ sont parallèles.<br>
 </div>
-</div>
 
 <div class="remarque">
 

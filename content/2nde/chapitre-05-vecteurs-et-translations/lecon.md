@@ -43,7 +43,7 @@ Cette longueur est appelée <strong>norme</strong> du vecteur $\overrightarrow{A
 <div class="environment methode">
 <div class="environment-title">Méthode - Construire l'image d'une figure par une translation</div>
 <div class="environment-content">
-Construire l'image $M'N'O'P'$ du trapèze $MNOP$ la translation de vecteur $\overrightarrow{AA'}$. <br>
+Construire l'image $M'N'O'P'$ du trapèze $MNOP$ par la translation de vecteur $\overrightarrow{AA'}$. <br>
 <div style="text-align:center;">
 <img src="/mabemat/figures/2nde/chapitre-06/fig2.svg" alt="figure 2" style="max-height:300px; max-width:100%;">
 </div>

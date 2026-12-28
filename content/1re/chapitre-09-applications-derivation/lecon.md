@@ -112,7 +112,7 @@ Soit $f$ une fonction dérivable sur un intervalle $I$.
 
 <ol>
 <li>Soit sur $\R$, la fonction $f(x) = x^2$. Retrouver ses variations.
-<br> On a $f'(x) = 2x$. On retrouve grâce au signe de la dérivée, le sens de variation de la fonction carrée.<br>
+<br> On a $f'(x) = 2x$. On retrouve grâce au signe de la dérivée, le sens de variation de la fonction carré.<br>
 
 <div style="text-align:center;">
 <img src="/mabemat/figures/1re/chapitre-09/1.png" alt="figure 1" style="max-height:150px; max-width:100%;">
@@ -155,9 +155,9 @@ Cherchons ses racines. $\Delta=b^2-4ac=16-4\times 3 \times 1=4$.
 
 Ainsi, $x_1=\dfrac{-b-\sqrt{\Delta}}{2a}=\dfrac{-4-2}{6}=-1$ et $x_2=\dfrac{-b+\sqrt{\Delta}}{2a}=\dfrac{-4+2}{6}=\dfrac{-2}{6}=-\dfrac{1}{3}$.
 <div style="text-align:center;">
-<img src="/mabemat/figures/1re/chapitre-09/2.png" alt="figure 2" style="max-height:150px; max-width:100%;">
+<img src="/mabemat/figures/1re/chapitre-09/2.svg" alt="figure 2" style="max-height:150px; max-width:100%;">
 </div>
-Ainsi, $f\left(-\dfrac{1}{3}\right)=-\dfrac{130}{27}$ est le minimum de la fonction $f$ sur $[-2;2]$ et ce minimum est atteint en $x = -\dfrac{1}{3}$.
+Or $-7 < -\dfrac{139}{27}$, donc le minimum de la fonction $f$ sur $[-2;2]$ est $f(-2)=-7$ et ce minimum est atteint en $x = -2$.
 
 Le maximum de $f$ sur $[-2;2]$ est atteint en $x=2$, et il vaut $f(2) = 13$.
 </div>

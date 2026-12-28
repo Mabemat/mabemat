@@ -65,8 +65,28 @@ En utilisant le centre de chaque classe, calculer la taille moyenne, en cm, des 
 ---CORR---
 Pour calculer la moyenne d'une série rangée en classes, on calcule d'abord le centre de chaque classe :
 
-- Centre de $[3\,;\,7[$ : $\dfrac{3+7}{2}=5$ cm
-- Centre de $[7\,;\,11[$ : $\dfrac{7+11}{2}=9$ cm
+<div class="corr-colonnes">
+<div>
+
+Centre de $[3\,;\,7[$ :
+
+$$\begin{aligned}
+\dfrac{3+7}{2} &= \dfrac{10}{2} \\
+&= 5\ \text{cm}
+\end{aligned}$$
+
+</div>
+<div>
+
+Centre de $[7\,;\,11[$ :
+
+$$\begin{aligned}
+\dfrac{7+11}{2} &= \dfrac{18}{2} \\
+&= 9\ \text{cm}
+\end{aligned}$$
+
+</div>
+</div>
 
 On calcule ensuite la moyenne pondérée :
 
@@ -162,8 +182,29 @@ $$\begin{array}{|c|c|c|}
 En utilisant le centre de chaque classe, calculer la taille moyenne, en cm, des plants de cette serre.
 ---CORR---
 Pour calculer la taille d'une série rangée en classes, on calcule d'abord la valeur centrale de chaque classe :<br>
-La première classe a pour centre $\dfrac{2 + 6}{2} = 4\text{ cm}$.<br>
-La seconde classe a pour centre $\dfrac{6 + 10}{2} = 8\text{ cm}$.<br>
+<div class="corr-colonnes">
+<div>
+
+Centre de la première classe :
+
+$$\begin{aligned}
+\dfrac{2+6}{2} &= \dfrac{8}{2} \\
+&= 4\ \text{cm}
+\end{aligned}$$
+
+</div>
+<div>
+
+Centre de la seconde classe :
+
+$$\begin{aligned}
+\dfrac{6+10}{2} &= \dfrac{16}{2} \\
+&= 8\ \text{cm}
+\end{aligned}$$
+
+</div>
+</div>
+
 On calcule ensuite la moyenne pondérée des tailles, en multipliant chaque centre de classe par l'effectif de la classe correspondante, puis en divisant par la somme des effectifs :<br>
 
 $$\begin{aligned}

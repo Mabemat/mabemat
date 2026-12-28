@@ -35,11 +35,11 @@ Un restaurant propose cinq variétés de pizzas, voici leur carte :
 ---Q---
 Je commande une pizza au hasard, quelle est la probabilité qu'il y ait des champignons dedans ?
 ---CORR---
-Sur les cinq variétés trois contiennent des champignons, la probabilité est donc égale à $$\dfrac{3}{5} = \dfrac{6}{10} = 0,6$$.
+Sur les cinq variétés trois contiennent des champignons, la probabilité est donc égale à $\dfrac{3}{5} = \dfrac{6}{10} = 0,6$.
 ---Q---
 J'ai commandé une pizza à la crème, quelle est la probabilité d'avoir du jambon?
 ---CORR---
-Sur les trois variété à la crème, une seule contient du jambon : la probabilité est donc égale à $\dfrac{1}{3}$.
+Sur les trois variétés à la crème, une seule contient du jambon : la probabilité est donc égale à $\dfrac{1}{3}$.
 ---Q---
 Il est possible de commander une grande pizza composée à moitié d'une variété et à moitié d'une autre. Quelle est la probabilité d'avoir des champignons sur toute la pizza ? On pourra s'aider d'un arbre des possibles.
 ---CORR---
@@ -344,9 +344,9 @@ Madjid tire les deux étiquettes suivantes : <br>
 Julie affirme que la figure obtenue est toujours un carré. Madjid a des doutes. <br>
 Qui a raison ? Justifier la réponse.
 ---SUB-CORR---
-Les diagonales sont perpendiculaires en leur milieu, chacune est donc la médiatrice de l'autre, on a donc un losange. <br>
-Comme les diagonales ont la même longueur c'est aussi un rectangle. <br>
-C'est donc un carré : Julie a raison.
+Les étiquettes n'indiquent pas que les diagonales se coupent en leur milieu. <br>
+Or un quadrilatère peut avoir des diagonales perpendiculaires et de même longueur sans qu'elles se coupent en leur milieu : ce n'est alors pas un parallélogramme, donc pas un carré. <br>
+La figure obtenue n'est donc pas toujours un carré : Madjid a raison.
 ---SUB-Q---
 Julie tire les deux étiquettes suivantes : <br>
 		 
@@ -452,7 +452,7 @@ On exécute le script 2.
 ---SUB-Q---
 Quelle est la probabilité que le premier élément tracé soit un carré ?
 ---SUB-CORR---
-En exécutant le script 2, le premier élément tracé est un carré si le nombre aléatoire prend l'un des deux valeurs possible. La probabilité est $0,5$.
+En exécutant le script 2, le premier élément tracé est un carré si le nombre aléatoire prend l'une des deux valeurs possibles. La probabilité est $0,5$.
 ---SUB-Q---
 Quelle est la probabilité que les deux premiers éléments soient des carrés ?
 ---SUB-CORR---

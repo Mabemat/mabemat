@@ -21,7 +21,7 @@ Leur participation équilibrée doit être de $\dfrac{1}{2}D$ chacun.
 
 Alice doit donc donner à Louis la somme de $\dfrac{1}{2}D - \dfrac{2}{9}D = \dfrac{5}{18}D$.
 
-La fraction de la dépense totale que Alice doit donner à Louis est donc $\boldsymbol{\dfrac{5}{18}}$.
+La fraction de la dépense totale qu'Alice doit donner à Louis est donc $\boldsymbol{\dfrac{5}{18}}$.
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="02" >}}
@@ -119,7 +119,7 @@ Quelle fraction de la dépense totale Alice doit-elle donner à Louis ?
 En notant $D$ la dépense totale, Alice a dépensé $\dfrac{3}{10}D$ et Louis, $\dfrac{7}{10}D$.<br>
 Leur participation équilibrée doit être de $\dfrac{1}{2}D$ chacun.<br>
 Alice doit donc donner à Louis la somme de $\dfrac{1}{2}D - \dfrac{3}{10}D = \dfrac{2}{10}D$.<br>
-La fraction de la dépense totale que Alice doit donner à Louis est donc $\boldsymbol{\dfrac{2}{10}}$.
+La fraction de la dépense totale qu'Alice doit donner à Louis est donc $\dfrac{2}{10}=\boldsymbol{\dfrac{1}{5}}$.
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="02" >}}

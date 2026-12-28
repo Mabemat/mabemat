@@ -57,7 +57,7 @@ On appelle loi de probabilité de $X$ la donnée des probabilités de chaque val
 Autrement dit, définir la loi de probabilité de $X$, c'est :
 <ul>
 <li>faire une partition de l'univers $\Omega$ avec les événements constitués par les différentes issues possibles de l'expérience : $x_1, x_2, ..., x_n$</li>
-<li>déterminer les probabilités de chacun de ses événements : $p_1, p_2, ... , p_n$
+<li>déterminer les probabilités de chacun de ces événements : $p_1, p_2, ... , p_n$
 et récapituler ces résultats dans un tableau tel que celui-ci :<table>
 <tr>
 <th>$x$</th>
@@ -134,7 +134,7 @@ Elle détermine la valeur moyenne prise par $X$ sur un grand nombre d'expérienc
 
 
 <div class="remarque">
-L'espérance permet ainsi de savoir si un jeu fera gagner ou perdre de l'argent à un joueur sur long terme.
+L'espérance permet ainsi de savoir si un jeu fera gagner ou perdre de l'argent à un joueur sur le long terme.
 </div>
 
 <div class="environment exemple">

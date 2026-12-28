@@ -19,7 +19,7 @@ f(-3)&=2\times(-3)^2+2\times (-3)+2\\
 &=2\times 9-6+2\\
 &=18-6+2\\
 &=14
-\end{aligned}$$.
+\end{aligned}$$
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="02" >}}

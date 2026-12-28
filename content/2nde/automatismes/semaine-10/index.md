@@ -92,7 +92,7 @@ On considère la fonction $f$ définie par $f(x)=3x^2+2x-1$.
 L'image de $-2$ par la fonction $f$ est égale à :
 
 <div class="qcm-choix">
-<span><strong>A.</strong> $-9$</span>
+<span><strong>A.</strong> $-17$</span>
 <span><strong>B.</strong> $15$</span>
 <span><strong>C.</strong> $7$</span>
 <span><strong>D.</strong> $-1$</span>

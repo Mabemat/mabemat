@@ -197,7 +197,7 @@ Résoudre dans $\R$ les équations suivantes :
 <ol>
 <li>Calculons le discriminant $\Delta=b^2-4ac=(-1)^2-4\times 2\times (-6)=1+48=49 >0$, l'équation $2x^2 -x-6=0$ a donc deux solutions : $$x_1=\dfrac{-b-\sqrt{\Delta}}{2a}=\dfrac{1-\sqrt{49}}{2\times 2}=\dfrac{1-7}{4}=\dfrac{-6}{4}=\dfrac{-3}{2} \text{ et } x_2=\dfrac{-b+\sqrt{\Delta}}{2a}=\dfrac{1+\sqrt{49}}{2\times 2}=\dfrac{1+7}{4}=\dfrac{8}{4}=2$$
 Donc $S=\left\{\dfrac{-3}{2};2\right\}$. On peut écrire $2x^2 -x-6=2\left(x+\dfrac{3}{2}\right)(x-2)$.</li>
-<li>Calculons le discriminant $\Delta=b^2-4ac=(-3)^2-4\times 2\times \dfrac{9}{8}=9-9=0$, l'équation $2x^2 -3x+\dfrac{9}{8} =0$ a donc une unique : <br> solution $x_0=-\dfrac{b}{2a}=-\dfrac{-3}{2\times 2}=\dfrac{3}{4}$. <br>
+<li>Calculons le discriminant $\Delta=b^2-4ac=(-3)^2-4\times 2\times \dfrac{9}{8}=9-9=0$, l'équation $2x^2 -3x+\dfrac{9}{8} =0$ a donc une unique solution $x_0=-\dfrac{b}{2a}=-\dfrac{-3}{2\times 2}=\dfrac{3}{4}$. <br>
 Donc $S=\left\{\dfrac{3}{4}\right\}$. On peut écrire $2x^2 -3x+\dfrac{9}{8}=2\left(x-\dfrac{3}{4}\right)^2$.</li>
 <li>Calculons le discriminant $\Delta=b^2-4ac=3^2-4\times 1\times 10=9-40=-31<0$. <br>Donc l'équation $x^2 +3x+10=0$ n'a pas de solution réelle.</li>
 </ol>
@@ -286,7 +286,7 @@ $x_2=\dfrac{-1+\sqrt{81}}{8}=1$. <br>
 Donc $D_g=\left]-\infty;\dfrac{-5}{4}\right]\cup [1;+\infty[$.
 </div>
 
-<h3 class="subsubsection-title">1.3.2 Position relatives de deux paraboles</h3>
+<h3 class="subsubsection-title">1.3.2 Positions relatives de deux paraboles</h3>
 
 <strong> Rappel </strong> : Déterminer la position relative de $C_f$ et $C_g$, c'est dire <ul>
 <li>pour quelles valeurs de $x$ $C_f$ est au dessus de $C_g$</li>
@@ -352,14 +352,14 @@ x \times y & =-6
 \right.$
 <br>
 On considère le polynôme $P(x)=x^2-5x-6$ alors $x$ et $y$ sont les racines de $P$ d'après le théorème avec $a=1$, $-b=5$, $c=-6$. <br>
-$\Delta=(-5)^2-4\times 1\times (-6)=49>0$ et $x_1=\dfrac{5-\sqrt{49}}{2}=\dfrac{5-7}{2}=-1=x$ et $x_2=\dfrac{5+\sqrt{49}}{2}=\dfrac{5+7}{2}=6=y$.<br>
+$\Delta=(-5)^2-4\times 1\times (-6)=49>0$ et $x_1=\dfrac{5-\sqrt{49}}{2}=\dfrac{5-7}{2}=-1$ et $x_2=\dfrac{5+\sqrt{49}}{2}=\dfrac{5+7}{2}=6$.<br>
 Vérification : $\left\{
 \begin{array}{lll}
 x+y &=-1+6&=5 \\
 x \times y &= (-1)\times 6&=-6 
 \end{array}
 \right.$. <br>
-Donc $S=(x,y)=(-1,6)$.
+Les rôles de $x$ et $y$ peuvent être échangés, donc $S=\{(-1\,;\,6)\,;\,(6\,;\,-1)\}$.
 </div>
 </div>
 

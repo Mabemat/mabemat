@@ -32,7 +32,7 @@ Trouver l'ensemble de définition $D$ d'une fonction $f$ revient à chercher tou
 
 <div class="remarque">
 Les valeurs de $x$ qui n'appartiennent pas à $D$ sont appelées les <strong>valeurs interdites</strong> de la fonction $f$.<br>
-En classe de 2nde, vous devez savoir qu'il est interdit de diviser par 0 et de mettre un nombre négatif dans une racine carré.
+En classe de 2nde, vous devez savoir qu'il est interdit de diviser par 0 et de mettre un nombre négatif dans une racine carrée.
 </div>
 
 <div class="environment exemple">
@@ -117,7 +117,7 @@ On trace la représentation graphique d'une certaine fonction $h$.
 <li>Donner le domaine de définition de $h$.<br>
 Le domaine de définition de $h$ est $] -4, 8]$.</li>
 <li>Le point de coordonnées $(-1, -2)$ est-il sur la courbe ? Quelle égalité peut-on en déduire ?<br>
-Comme point de coordonnées $(-1, -2)$ est sur la courbe, on peut écrire que $h(-1) = -2$.</li>
+Comme le point de coordonnées $(-1, -2)$ est sur la courbe, on peut écrire que $h(-1) = -2$.</li>
 <li>Lire graphiquement l'image de $1$ par $h$.<br>
 $h(1)=3$</li>
 <li>Quels sont les antécédents de $-2$ par $h$ ? De $6$ ?<br>
@@ -169,13 +169,13 @@ On donne la courbe représentative de $f$ ci-contre.
 
 Pour résoudre l'équation $f(x) = 2$ sur $I$, c'est-à-dire déterminer les antécédents de $2$ par $f$, on regarde les points de la courbe dont l'ordonnée vaut $2$. Les antécédents de $2$ par $f$ sont $-3$ et $1$. Les solutions de $x^2 + 2x - 1 = 2$ sur $I$ sont donc $-3$ et $1$.
 
-Résoudre l'inéquation $f(x) > 2$ sur $I$ revient à déterminer l'ensemble des abscisses des points de la courbe représentative de $f$ dont l'ordonnée est supérieure ou égale à $2$. Dans notre cas, l'ensemble des solutions est $S = [-4, -3] \cup [1, 2]$.
+Résoudre l'inéquation $f(x) > 2$ sur $I$ revient à déterminer l'ensemble des abscisses des points de la courbe représentative de $f$ dont l'ordonnée est strictement supérieure à $2$. Dans notre cas, l'ensemble des solutions est $S = [-4, -3[\,\cup\,]1, 2]$.
 </div>
 </div>
 </div>
 </div>
 
-<strong>Équation $f(x) = g(x)$ ou inéquation $f(x) \leq g(x)$</strong>
+<strong>Équation $f(x) = g(x)$ ou inéquation $f(x) > g(x)$</strong>
 
 <div class="environment methode">
 <div class="environment-title">Méthode</div>
@@ -183,15 +183,15 @@ Résoudre l'inéquation $f(x) > 2$ sur $I$ revient à déterminer l'ensemble des
 <div style="display:flex; align-items:center; gap:20px;">
 <img src="/mabemat/figures/2nde/chapitre-02/Ex7.png" alt="Ex7" style="width:40%; max-width:200px; height:auto;">
 <div style="width:60%;">
-Soit $f$ et $g$ définies sur $I = [-2; 6]$ par $f(x) = x^2 - 5x - 3$ et $g(x) = -2x - 1$. On donne les courbes représentatives de $f$ et $g$ ci-contre.
+Soit $f$ et $g$ définies sur $I = [-2; 6]$ par $f(x) = x^2 - 5x - 3$ et $g(x) = -2x + 1$. On donne les courbes représentatives de $f$ et $g$ ci-contre.
 
 Pour résoudre l'équation $f(x) = g(x)$ sur $I$, on cherche les $x$ correspondants aux points d'intersection des courbes représentatives de ces deux fonctions.
 
-Ici, les courbes se croisent pour $x = -1$ et $x = 4$. Les solutions de $f(x) = g(x)$, c'est-à-dire $x^2 - 5x - 3 = -2x - 1$ sur $I$ sont donc $-1$ et $4$.
+Ici, les courbes se croisent pour $x = -1$ et $x = 4$. Les solutions de $f(x) = g(x)$, c'est-à-dire $x^2 - 5x - 3 = -2x + 1$ sur $I$ sont donc $-1$ et $4$.
 
 Résoudre l'inéquation $f(x) > g(x)$ sur $I$ revient à déterminer l'ensemble des abscisses pour lesquelles la courbe de $f$ est au-dessus de celle de $g$.
 
-Dans notre cas, l'ensemble des solutions est $S = [-2; -1] \cup [4; 6]$.
+Dans notre cas, l'ensemble des solutions est $S = [-2; -1[\,\cup\,]4; 6]$.
 </div>
 </div>
 </div>

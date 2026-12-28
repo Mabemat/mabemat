@@ -54,7 +54,7 @@ Factoriser ces expressions à l'aide d'une identité remarquable.
 <div class="environment propriete coeur">
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
-Un produit de facteur est nul si et seulement si l'un des facteurs est nul. Autrement dit,
+Un produit de facteurs est nul si et seulement si l'un des facteurs est nul. Autrement dit,
 
 <ul style="column-count:2; column-gap:2rem;">
 <li>Si $A \times B = 0$, alors $A = 0$ ou $B = 0$.</li>
@@ -81,7 +81,7 @@ $$
 
 <strong>Vérification :</strong>
 <ul>
-<li>Si $x = -2$, alors $(x + 2)(x - 3) = (-2 + 2) \times (-2 - 3) = 0 \times -5 = 0$.</li>
+<li>Si $x = -2$, alors $(x + 2)(x - 3) = (-2 + 2) \times (-2 - 3) = 0 \times (-5) = 0$.</li>
 <li>Si $x = 3$, alors $(x + 2)(x - 3) = (3 + 2) \times (3 - 3) = 5 \times 0 = 0$.</li>
 </ul>
 </div>

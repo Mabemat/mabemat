@@ -29,7 +29,7 @@ Voici la représentation graphique d'une fonction $f$ définie sur $[-6\ ;\ 4]$.
 <img src="graphe_f04-1_1.svg" alt="Graphique" style="display:block;margin:1rem auto;max-width:360px">
 Une seule affirmation est correcte :
 
-- La somme des solutions de l'équation $f(x)=0$ est égal à $-20$.
+- La somme des solutions de l'équation $f(x)=0$ est égale à $-20$.
 - Soit $k\in[-1\ ;\ 0]$. L'équation $f(x)=k$ admet exactement trois solutions.
 - Soit $k\in\mathbb{R}$. Il n'existe que deux valeurs de $k$ pour lesquelles l'équation $f(x)=k$ ait exactement trois solutions.
 - Soit $k\in]1\ ;\ 2[$. L'équation $f(x)=k$ admet exactement trois solutions.
@@ -43,13 +43,13 @@ $\bullet$ Soit $k\in[-1\ ;\ 0]$.
 
 Si $k\in[-1\ ;\ 0]$ la droite d'équation $y=k$ coupe bien trois fois la courbe.
 
-$\bullet$ La somme des solutions de l'équation $f(x)=0$ est égal à $-20$.
+$\bullet$ La somme des solutions de l'équation $f(x)=0$ est égale à $-20$.
 
  Cette affirmation est fausse : 
 
-L'équation $f(x)=0$ a deux solutions : $-5$ et $4$.
+L'équation $f(x)=0$ a trois solutions : $-5$, $0$ et $4$.
 
- La somme de ces solutions est $-5+ 4= -1$.
+ La somme de ces solutions est $-5+0+4= -1$.
 
 $\bullet$ Soit $k\in\mathbb{R}$. 
 
@@ -87,33 +87,48 @@ Quelle planète a la masse la plus importante ?
 ---CORR---
 On écrit les masses en écriture scientifique pour les comparer :
 
-• Planète 1 :
+<div class="corr-colonnes">
+<div>
+
+Planète 1 :
 
 $$\begin{aligned}
 36{,}19\times 10^{22} &= 3{,}619\times 10^{1}\times 10^{22} \\
 &= 3{,}619\times 10^{23}\ \text{kg}
 \end{aligned}$$
 
-• Planète 2 :
+</div>
+<div>
+
+Planète 2 :
 
 $$\begin{aligned}
 51{,}59\times 10^{20} &= 5{,}159\times 10^{1}\times 10^{20} \\
 &= 5{,}159\times 10^{21}\ \text{kg}
 \end{aligned}$$
 
-• Planète 3 :
+</div>
+<div>
+
+Planète 3 :
 
 $$\begin{aligned}
 655{,}46\times 10^{24} &= 6{,}554\ 6\times 10^{2}\times 10^{24} \\
 &= 6{,}554\ 6\times 10^{26}\ \text{kg}
 \end{aligned}$$
 
-• Planète 4 :
+</div>
+<div>
+
+Planète 4 :
 
 $$\begin{aligned}
 18{,}98\times 10^{25} &= 1{,}898\times 10^{1}\times 10^{25} \\
 &= 1{,}898\times 10^{26}\ \text{kg}
 \end{aligned}$$
+
+</div>
+</div>
 
 On a donc : $6{,}554\ 6\times 10^{26}$ $>$ $1{,}898\times 10^{26}$ $>$ $3{,}619\times 10^{23}$ $>$ $5{,}159\times 10^{21}$
 
@@ -192,7 +207,7 @@ Voici la représentation graphique d'une fonction $f$ définie sur $[-3\ ;\ 7]$.
 
 Une seule affirmation est correcte :
 
-- La somme des solutions de l'équation $f(x)=3$ est égal à $0$.
+- La somme des solutions de l'équation $f(x)=3$ est égale à $0$.
 - Soit $k\in\mathbb{R}$. L'équation $f(x)=k$ a au plus $4$ solutions.
 - Soit $k\in]0\ ;\ 1[$. L'équation $f(x)=k$ admet exactement trois solutions.
 - Le produit des solutions de l'équation $f(x)=1$ est égal à $15$.
@@ -206,7 +221,7 @@ $\bullet$ Soit $k\in\mathbb{R}$. <br>
 L'équation $f(x)=k$ a au plus $4$ solutions.<br>
 Cette affirmation est fausse : <br>
 Une droite horizontale coupe au plus trois fois la courbe, donc le nombre maximal de solutions est $3$.<br>
-$\bullet$ La somme des solutions de l'équation $f(x)=3$ est égal à $0$.<br>
+$\bullet$ La somme des solutions de l'équation $f(x)=3$ est égale à $0$.<br>
 Cette affirmation est fausse : <br>
 L'équation $f(x)=3$ a trois solutions : $-2$, $0$ et $7$.<br>
 La somme de ces solutions est $-2+ 0+7= 5$.<br>
@@ -235,28 +250,45 @@ Quelle cellule a la plus grande taille ?
 ---CORR---
 On écrit les tailles en écriture scientifique pour les comparer :
 
-• Cellule 1 :
+<div class="corr-colonnes">
+<div>
+
+Cellule 1 :
 
 $$\begin{aligned}
 31{,}96\times 10^{-6} &= 3{,}196\times 10^{1}\times 10^{-6} \\
 &= 3{,}196\times 10^{-5}\ \text{mm}
 \end{aligned}$$
 
-• Cellule 2 :
+</div>
+<div>
+
+Cellule 2 :
 
 $$\begin{aligned}
 367\,540\times 10^{-10} &= 3{,}675\,4\times 10^{5}\times 10^{-10} \\
 &= 3{,}675\,4\times 10^{-5}\ \text{mm}
 \end{aligned}$$
 
-• Cellule 3 : $3{,}17\times 10^{-6}$  mm<br>
+</div>
+<div>
 
-• Cellule 4 :
+Cellule 3 :
+
+$$3{,}17\times 10^{-6}\ \text{mm}$$
+
+</div>
+<div>
+
+Cellule 4 :
 
 $$\begin{aligned}
 44{,}63\times 10^{-10} &= 4{,}463\times 10^{1}\times 10^{-10} \\
 &= 4{,}463\times 10^{-9}\ \text{mm}
 \end{aligned}$$
+
+</div>
+</div>
 
 On a donc : $3{,}675\,4\times 10^{-5}$ $>$ $3{,}196\times 10^{-5}$ $>$ $3{,}17\times 10^{-6}$ $>$ $4{,}463\times 10^{-9}$
 

@@ -39,11 +39,11 @@ Le produit de la somme de $x$ et $3$ par la somme de $3$ et $y$ s'écrit : ${\co
 
 {{< auto3-exo num="Exercice 5" >}}5
 ---Q---
-Sachant que les droites roses sont parallèles, en déduire la mesure de l'angle violet. Justifier.
+Sachant que les droites roses sont parallèles, en déduire la mesure de l'angle colorié en bas à gauche. Justifier.
 <br>
 <img src="3auto_s67_q1.svg" alt="figure" style="display:block;margin:0.8rem auto;max-width:100%">
 ---CORR---
-Les angles rouge et vert sont correspondants et formés par des droites parallèles, donc ils sont de même mesure.<br>De plus, $180°-{\color{#C5607A}\boldsymbol{34°}} = {\color{#C5607A}\boldsymbol{146°}}$.<br>L'angle bleu mesure donc ${\color{#EB7F73}\boldsymbol{146°}}$.
+En bas à gauche, l'angle qui forme un angle plat avec l'angle cherché est correspondant à l'angle de $34°$. Les droites roses étant parallèles, ces deux angles ont la même mesure : $34°$.<br>De plus, $180°-{\color{#C5607A}\boldsymbol{34°}} = {\color{#C5607A}\boldsymbol{146°}}$.<br>L'angle cherché mesure donc ${\color{#EB7F73}\boldsymbol{146°}}$.
 {{< /auto3-exo >}}
 
 {{< /auto3-seance >}}
@@ -68,7 +68,7 @@ En convertissant tout en cm : $0{,}6~\text{dm}=6~\text{cm}$ et $40~\text{mm}=4~\
 ---Q---
 Calculer : $\dfrac{2}{4}- \Big(\dfrac{4}{16} + \dfrac{3}{4}\Big)$
 ---CORR---
-$\dfrac{2}{4}- \Big(\dfrac{4}{16} + \dfrac{3}{4}\Big)=\dfrac{2}{4} - \Big(\dfrac{4}{16} + \dfrac{12}{16}\Big)=\dfrac{2}{4} - \dfrac{16}{16}=\dfrac{8}{16} - \dfrac{16}{16}= {\color{#EB7F73}\boldsymbol{-\dfrac{8}{16}}}$
+$\dfrac{2}{4}- \Big(\dfrac{4}{16} + \dfrac{3}{4}\Big)=\dfrac{2}{4} - \Big(\dfrac{4}{16} + \dfrac{12}{16}\Big)=\dfrac{2}{4} - \dfrac{16}{16}=\dfrac{8}{16} - \dfrac{16}{16}= -\dfrac{8}{16} = {\color{#EB7F73}\boldsymbol{-\dfrac{1}{2}}}$
 {{< /auto3-exo >}}
 
 {{< auto3-exo num="Exercice 4" >}}4
@@ -109,14 +109,14 @@ Effectif total : $1+8+4+4+3=20$ élèves.<br>Élèves ayant la note 4 : $8$.<br>
 
 {{< auto3-exo num="Exercice 3" >}}3
 ---Q---
-Donner la formule de l'aire d'un rectangle de longueur $L$ et la largeur $l$.
+Donner la formule de l'aire d'un rectangle de longueur $L$ et de largeur $l$.
 ---CORR---
 Aire d'un rectangle $= {\color{#EB7F73}\boldsymbol{L \times l}}$
 {{< /auto3-exo >}}
 
 {{< auto3-exo num="Exercice 4" >}}4
 ---Q---
-51 est-il un nombre premier.
+51 est-il un nombre premier ?
 ---CORR---
 Comme $5 + 1 = 6$ est un multiple de $3$, donc $51$ aussi. $51$ admet au moins trois diviseurs : $1$, $3$ et lui-même.<br><span class="rep">$51$ n'est donc pas premier</span>.
 {{< /auto3-exo >}}

@@ -174,7 +174,7 @@ $$0\leq P(E)\leq 1 \quad\quad\quad\quad\quad P(\Omega)=1 \quad\quad\quad\quad\qu
 <div class="environment-title">Exemple</div>
 <div class="environment-content">
 On lance un dé truqué à 4 faces numérotées de 1 à 4.<br>
-On donne la loi de portabilité suivante, quelle est la valeur manquante ?
+On donne la loi de probabilité suivante, quelle est la valeur manquante ?
 <table>
 <tr>
 <th>Issues</th>
@@ -212,12 +212,12 @@ Les expressions « dé équilibré », « pièce équilibrée », « boule tiré
 <div class="environment-content">
 Parmi les situations suivantes, laquelle ou lesquelles peuvent être modélisées par une situation d'équiprobabilité ?
 <ol>
-<li>On choisit au hasard une famille ayant un enfant. On s'intéresse au sexe de l'entant.</li>
+<li>On choisit au hasard une famille ayant un enfant. On s'intéresse au sexe de l'enfant.</li>
 <li>On choisit au hasard une ampoule neuve et on observe si elle tombe en panne dans l'heure qui suit.</li>
-<li>Un tire au nasard une boule dans une urne contenant 3 boules vertes et 2 boules rouges et on s'intéresse à la couleur de la boule tirée.</li>
+<li>On tire au hasard une boule dans une urne contenant 3 boules vertes et 2 boules rouges et on s'intéresse à la couleur de la boule tirée.</li>
 <li>On tire au hasard une boule dans une urne contenant 15 boules numérotées de 1 à 15 et on s'intéresse au numéro de la boule tirée.</li>
 </ol>
-Les situations d'équiprobabilité sont des situations ou chaque issue a autant de chance de se produire qu'une autre.<br>
+Les situations d'équiprobabilité sont des situations où chaque issue a autant de chance de se produire qu'une autre.<br>
 C'est le cas pour les situations 1. et 4.<br>
 Pour la situation 2, il y a plus de chance que l'ampoule ne tombe pas en panne (elle est neuve).<br>
 Pour la situation 3, on a plus de chance de tirer une boule verte qu'une rouge car il y en a plus.
@@ -349,7 +349,7 @@ Calculer cette probabilité.<br>
 Cette probabilité se note $P_F(B)$.<br>
 $$P_F(B)=\dfrac{P(F\cap B)}{P(F)}=\dfrac{60}{140}=\dfrac{\dfrac{3}{11}}{\dfrac{7}{11}}=\dfrac{3}{7}\approx 0,429$$</li>
 <li>Calculer $P_B(F)$ et comparer avec $P_F(B)$.<br>
-$$P_B(F)=\dfrac{P(F\cap B)}{P(B)}==\dfrac{\dfrac{3}{11}}{\dfrac{1}{2}}=\dfrac{6}{11}\approx 0,545$$
+$$P_B(F)=\dfrac{P(F\cap B)}{P(B)}=\dfrac{\dfrac{3}{11}}{\dfrac{1}{2}}=\dfrac{6}{11}\approx 0,545$$
 On constate que $P_F(B)\approx 0,429$ et $P_B(F)\approx 0,545$ sont bien différentes : la probabilité qu'une femme pratique le badminton n'est pas la même chose que la probabilité qu'un adhérent qui pratique le badminton soit une femme.</li>
 </ol>
 </div>
@@ -373,7 +373,7 @@ Un nœud est l'intersection entre plusieurs branches.
 
 <div class="remarque">
 <ul>
-<li>Les probabilités conditionnelles se lisent sur les branches de second niveau : on y indique la probabilité de l'événement à l'extrémité de la branche conditionnée par l'événement au nœud de la branche (ici A ou A).</li>
+<li>Les probabilités conditionnelles se lisent sur les branches de second niveau : on y indique la probabilité de l'événement à l'extrémité de la branche conditionnée par l'événement au nœud de la branche (ici $A$ ou $\overline{A}$).</li>
 <li>La somme des probabilités des branches issues d'un même nœud est toujours égale à 1.</li>
 </ul>
 </div>

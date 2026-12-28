@@ -31,9 +31,9 @@ $0{,}01~\text{dm}^2 = 0{,}01\div10\,000~\text{dam}^2 = {\color{#EB7F73}\boldsymb
 
 {{< auto3-exo num="Exercice 4" >}}
 ---Q---
-Le prix d'un article coûtant $10$ euros augmente de $1$ euros.<br>Quel est le pourcentage d'augmentation de ce prix ?
+Le prix d'un article coûtant $10$ euros augmente de $1$ euro.<br>Quel est le pourcentage d'augmentation de ce prix ?
 ---CORR---
-L'augmentation est de $1$ euros sur un total de $10$ euros.<br>Le pourcentage d'augmentation est donné par le quotient : $\dfrac{1}{10}=0{,}1= {\color{#EB7F73}\boldsymbol{10}}\,\%$.<br>Mentalement : Calculez $10\,\%$ du prix. L'augmentation est un multiple de $10\,\%$.
+L'augmentation est de $1$ euro sur un total de $10$ euros.<br>Le pourcentage d'augmentation est donné par le quotient : $\dfrac{1}{10}=0{,}1= {\color{#EB7F73}\boldsymbol{10}}\,\%$.<br>Mentalement : Calculez $10\,\%$ du prix. L'augmentation est un multiple de $10\,\%$.
 {{< /auto3-exo >}}
 
 {{< auto3-exo num="Exercice 5" >}}
@@ -86,7 +86,7 @@ Placer les points suivants, dans le repère de la séance 10 : $C(2\,;\,0)$ et $
 
 {{< auto3-exo num="Exercice 5" >}}
 ---Q---
-Wendy rapporte $1{,}5$ kg de coings, $0{,}7$ kg de kiwis et $2{,}7$ kg de melons.<br>Karine rapporte $3{,}6$ kg de coings, $3{,}8$ kg de kiwis, $7{,}8$ kg de melons et $5{,}5$ kg de poires.<br><br>a. Quelle est la masse totale de fruits achetés par les amis ?<br>b. Qui a rapporté le plus de fruits ?<br>c. Quel fruit a été rapporté en la plus grosse quantité ?
+Wendy rapporte $1{,}5$ kg de coings, $0{,}7$ kg de kiwis et $2{,}7$ kg de melons.<br>Karine rapporte $3{,}6$ kg de coings, $3{,}8$ kg de kiwis, $7{,}8$ kg de melons et $5{,}5$ kg de poires.<br><br>a. Quelle est la masse totale de fruits rapportés par les amis ?<br>b. Qui a rapporté le plus de fruits ?<br>c. Quel fruit a été rapporté en la plus grosse quantité ?
 <table style="border-collapse:collapse;margin:0.8rem auto;font-size:0.9rem">
 <tr><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">Amis \ fruits</th><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">Kiwi</th><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">Poire</th><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">Melon</th><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">Coing</th><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">TOTAL</th></tr>
 <tr><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">Wendy</th><td style="border:1px solid #ddb8c0;padding:6px 12px;color:#2D2226"></td><td style="border:1px solid #ddb8c0;padding:6px 12px;color:#2D2226"></td><td style="border:1px solid #ddb8c0;padding:6px 12px;color:#2D2226"></td><td style="border:1px solid #ddb8c0;padding:6px 12px;color:#2D2226"></td><td style="border:1px solid #ddb8c0;padding:6px 12px;color:#2D2226"></td></tr>
@@ -94,14 +94,14 @@ Wendy rapporte $1{,}5$ kg de coings, $0{,}7$ kg de kiwis et $2{,}7$ kg de melons
 <tr><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">TOTAL</th><td style="border:1px solid #ddb8c0;padding:6px 12px;color:#2D2226"></td><td style="border:1px solid #ddb8c0;padding:6px 12px;color:#2D2226"></td><td style="border:1px solid #ddb8c0;padding:6px 12px;color:#2D2226"></td><td style="border:1px solid #ddb8c0;padding:6px 12px;color:#2D2226"></td><td style="border:1px solid #ddb8c0;padding:6px 12px;color:#2D2226"></td></tr>
 </table>
 ---CORR---
-a. Voici le tableau complet.
+Voici le tableau complet.
 <table style="border-collapse:collapse;margin:0.8rem auto;font-size:0.9rem">
 <tr><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">Amis \ fruits</th><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">Kiwi</th><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">Poire</th><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">Melon</th><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">Coing</th><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">TOTAL</th></tr>
 <tr><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">Wendy</th><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$0{,}7$</td><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$0$</td><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$2{,}7$</td><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$1{,}5$</td><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$4{,}9$</td></tr>
 <tr><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">Karine</th><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$3{,}8$</td><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$5{,}5$</td><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$7{,}8$</td><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$3{,}6$</td><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$20{,}7$</td></tr>
 <tr><th style="background:#FDF2F4;color:#8B3C52;border:1px solid #ddb8c0;padding:6px 12px;font-weight:600">TOTAL</th><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$4{,}5$</td><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$5{,}5$</td><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$10{,}5$</td><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$5{,}1$</td><td style="border:1px solid #ddb8c0;padding:6px 12px;text-align:center;color:#2D2226">$25{,}6$</td></tr>
 </table>
-b. La masse totale de fruits est : $25{,}6$ kg.<br>c. On regarde la dernière colonne du tableau. La personne qui a rapporté le plus de fruits est Karine. Cette masse maximale est de $20{,}7$ kg.<br>d. On regarde la dernière ligne du tableau. Il y a plus de melons que d'autres fruits. Il y en a $10{,}5$ kg.
+a. La masse totale de fruits est : $25{,}6$ kg.<br>b. On regarde la dernière colonne du tableau. La personne qui a rapporté le plus de fruits est Karine. Cette masse maximale est de $20{,}7$ kg.<br>c. On regarde la dernière ligne du tableau. Il y a plus de melons que d'autres fruits. Il y en a $10{,}5$ kg.
 {{< /auto3-exo >}}
 
 {{< /auto3-seance >}}

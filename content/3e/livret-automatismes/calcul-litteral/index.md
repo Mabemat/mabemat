@@ -76,7 +76,7 @@ ${\color{#EB7F73}\boldsymbol{9y+\dfrac{12}{x}}}$
 ---Q---
 Le produit du tiers de la différence de $10$ et $y$ par le double de la somme de $x$ et $2$.
 ---CORR---
-${\color{#EB7F73}\boldsymbol{\dfrac{10-y}{3}\times 2(x+y)}}$
+${\color{#EB7F73}\boldsymbol{\dfrac{10-y}{3}\times 2(x+2)}}$
 {{< /livret-exo >}}
 
 {{< livret-exo num="3" >}}

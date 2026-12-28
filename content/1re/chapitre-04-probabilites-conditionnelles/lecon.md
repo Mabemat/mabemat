@@ -250,7 +250,7 @@ Pour tout événement $A$ de probabilité non nulle et différent de $\Omega$, l
 <div class="environment-title">Propriété :</div>
 <div class="environment-content">
 Si $A_1$, $A_2$, ..., $A_n$ forment une partition de $\Omega$, alors la probabilité d'un événement quelconque $B$ est donnée par
-$$P(B)=P(A_1\cap B)+P(A_2\cap B)+\ldots+P(A_n\cap B)=P(A_1)\times P_{A_1}(B) + P(A_2)\times P_{A_2}(B)+\ldots+P(A_n)\times P_{A_n}(B).$$
+$$\begin{align*}P(B)&=P(A_1\cap B)+P(A_2\cap B)+\ldots+P(A_n\cap B)\\&=P(A_1)\times P_{A_1}(B) + P(A_2)\times P_{A_2}(B)+\ldots+P(A_n)\times P_{A_n}(B).\end{align*}$$
 C'est la <strong>formule des probabilités totales</strong>.
 </div>
 </div>

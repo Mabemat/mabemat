@@ -19,7 +19,7 @@ $$\begin{aligned}
 &= 200
 \end{aligned}$$
 
-Donc $200$ élèves étudient l'Espagnol.
+Donc $200$ élèves étudient l'espagnol.
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="02" >}}
@@ -39,13 +39,28 @@ $$32\times 10^{-2}\ ;\quad \dfrac{3}{10}\ ;\quad \dfrac{28}{100}\ ;\quad 0{,}31$
 ---CORR---
 Pour comparer ces quatre nombres, on les écrit sous forme décimale :
 
-$\dfrac{3}{10} = 0{,}3$
+<div class="corr-colonnes">
+<div>
 
-$\dfrac{28}{100} = 0{,}28$
+$$\dfrac{3}{10} = 0{,}3$$
 
-$32 \times 10^{-2} = 0{,}32$
+</div>
+<div>
 
-$0{,}31$
+$$\dfrac{28}{100} = 0{,}28$$
+
+</div>
+<div>
+
+$$32 \times 10^{-2} = 0{,}32$$
+
+</div>
+<div>
+
+$$0{,}31$$
+
+</div>
+</div>
 
 On a donc : $0{,}28 < 0{,}3 < 0{,}31 < 0{,}32$.
 
@@ -115,7 +130,7 @@ $$\begin{aligned}
 &= \boldsymbol{80}
 \end{aligned}$$
 
-Donc $\boldsymbol{80}$ élèves étudient l'Espagnol.
+Donc $\boldsymbol{80}$ élèves étudient l'espagnol.
 {{< /auto1-exo >}}
 
 {{< auto1-exo numero="02" >}}
@@ -142,13 +157,28 @@ $$\dfrac{4}{5}\ ;\quad \dfrac{85}{100}\ ;\quad 9\times 10^{-1}\ ;\quad 0{,}88$$
 ---CORR---
 Pour comparer ces quatre nombres, on les écrit sous forme décimale :
 
-$\dfrac{4}{5} = 0{,}8$
+<div class="corr-colonnes">
+<div>
 
-$\dfrac{85}{100} = 0{,}85$
+$$\dfrac{4}{5} = 0{,}8$$
 
-$9 \times 10^{-1} = 0{,}9$
+</div>
+<div>
 
-$0{,}88$
+$$\dfrac{85}{100} = 0{,}85$$
+
+</div>
+<div>
+
+$$9 \times 10^{-1} = 0{,}9$$
+
+</div>
+<div>
+
+$$0{,}88$$
+
+</div>
+</div>
 
 On a donc : $0{,}8 < 0{,}85 < 0{,}88 < 0{,}9$.<br>
 Dans l'ordre croissant : $\boldsymbol{\dfrac{4}{5}<\dfrac{85}{100}<0{,}88<9\times 10^{-1}}$.

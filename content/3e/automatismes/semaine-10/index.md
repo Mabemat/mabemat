@@ -50,11 +50,11 @@ Le triangle $MNO$ est rectangle en $M$.<br>D'après le théorème de Pythagore, 
 
 {{< auto3-exo num="Exercice 5" >}}5
 ---Q---
-Les points $R$, $O$ et $D$ sont les symétriques respectifs de $S$, $V$ et $Z$ par rapport à $O$.<br>Les points $S$, $V$ et $Z$ sont alignés.<br>Les points $R$, $O$ et $D$ le sont-ils ? Justifier.
+Les points $R$, $E$ et $D$ sont les symétriques respectifs de $S$, $V$ et $Z$ par rapport à $O$.<br>Les points $S$, $V$ et $Z$ sont alignés.<br>Les points $R$, $E$ et $D$ le sont-ils ? Justifier.
 <br>
 <img src="3auto_s28_q2.svg" alt="figure" style="display:block;margin:0.8rem auto;max-width:100%">
 ---CORR---
-Les points $R$, $O$ et $D$ sont les symétriques respectifs de $S$, $V$ et $Z$ par rapport à $O$ et sont alignés.<br>Or, la symétrie axiale conserve l'alignement.<br>Donc les points ${\color{#EB7F73}\boldsymbol{R}}$, ${\color{#EB7F73}\boldsymbol{O}}$ et ${\color{#EB7F73}\boldsymbol{D}}$ sont <span class="rep">alignés</span> également.
+Les points $R$, $E$ et $D$ sont les symétriques respectifs de $S$, $V$ et $Z$ par rapport à $O$, et $S$, $V$ et $Z$ sont alignés.<br>Or, la symétrie centrale conserve l'alignement.<br>Donc les points ${\color{#EB7F73}\boldsymbol{R}}$, ${\color{#EB7F73}\boldsymbol{O}}$ et ${\color{#EB7F73}\boldsymbol{D}}$ sont <span class="rep">alignés</span> également.
 {{< /auto3-exo >}}
 
 {{< /auto3-seance >}}

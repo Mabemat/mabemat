@@ -54,7 +54,7 @@ EF$^2 = 3,6^2 = 12,96$ ;
 <br>
 CE$^2 = 4,5^2 = 20,25$.<br>
 
-Or $7,29 + 12,96 = 20,25$ ou encore $\text{EF}^2 + \text{CE}^2 = \text{CE}^2$.<br>
+Or $7,29 + 12,96 = 20,25$ ou encore $\text{EF}^2 + \text{CF}^2 = \text{CE}^2$.<br>
 D'après la réciproque du théorème de Pythagore, cette égalité montre que EFC est un triangle rectangle en F.
 ---Q---
 
@@ -68,7 +68,7 @@ La calculatrice donne $\widehat{\text{BCA}} \approx 53,12$&nbsp;°, soit environ
 Les triangles ABC et CEF sont-ils semblables ?
 
 ---SUB-CORR---
-Les triangles ABC et EFC ont deux angles de même mesure : les angles droits en B et respectivement et l'angle $\widehat{\text{C}}$.<br>
+Les triangles ABC et EFC ont deux angles de même mesure : les angles droits, en B et en F respectivement, et l'angle $\widehat{\text{C}}$.<br>
 Leurs troisièmes angles ont donc même mesure et ces deux triangles sont semblables.
 
 
@@ -172,21 +172,21 @@ Arrondir le résultat au mètre près.
 ---SUB-CORR---
 Dans le triangle ABC rectangle en C, le théorème de Pythagore permet d'obtenir :<br>
 $AB^2 =  AC^2 +  CB^2 = 15^2 + 27^2 = 225 + 729 = 954$, <br>
-D'où QB $= \sqrt{954} = \sqrt{9 \times 106} = \sqrt{6} \times \sqrt{106} = 3\sqrt{6} \approx 30,9$&nbsp;m soit 31&nbsp;m au mètre près.
+D'où AB $= \sqrt{954} = \sqrt{9 \times 106} = \sqrt{9} \times \sqrt{106} = 3\sqrt{106} \approx 30,9$&nbsp;m soit 31&nbsp;m au mètre près.
 ---SUB-Q---
 Vérifier que la distance entre Jules et le bord de la piscine, c'est-à-dire la longueur JD, est de $24$&nbsp;m, arrondie au mètre près.
 ---SUB-CORR---
 D'après la figure les droites (JH) et (DE) toutes deux perpendiculaires à la droite (EF) sont parallèles.<br>
 		
-Avec l'alignement respectif des points F, J D d'une part et F, H et E de l'autre nous avons don une configuration de Thalès qui permet d'écrire en particulier :<br>
+Avec l'alignement respectif des points F, J, D d'une part et F, H et E de l'autre nous avons donc une configuration de Thalès qui permet d'écrire en particulier :<br>
 
 $\dfrac{\text{FJ}}{\text{FD}} = \dfrac{\text{FH}}{\text{FE}}$ <br>
 On a : $\dfrac{15}{\text{FD}} = \dfrac{7}{18}$ <br>
 D'où $15 \times 18 = 7 \text{FD}$ <br>
-On a donc $\text{FD} : \dfrac{15 \times 18}{7}$.<br>
+On a donc $\text{FD} = \dfrac{15 \times 18}{7}$.<br>
 
 On en déduit que JD $ = \text{FD} - \text{FJ}$<br>
-Soit JD $= \dfrac{15 \times 18}{7} - 15 = \dfrac{15 \times 18 - 15 \times 7}{7} = \dfrac{15 \times, 11}{7} \approx 23,6$, soit environ 24&nbsp;m.
+Soit JD $= \dfrac{15 \times 18}{7} - 15 = \dfrac{15 \times 18 - 15 \times 7}{7} = \dfrac{15 \times 11}{7} \approx 23,6$, soit environ 24&nbsp;m.
 ---SUB-Q---
 En déduire lequel des deux amis est le plus proche d'un bord de la piscine.
 ---SUB-CORR---
@@ -220,16 +220,16 @@ Un panneau a une aire de 1,7&nbsp;m$^2$, donc  $\dfrac{4\,678{,}4}{1,7}  = 2\,75
 
 Ces 2&thinsp;752 panneaux produiront $2\,752 \times 350 = 963\,200$&nbsp;kWh par an.
 ---Q---
-La température règlementaire de l'eau contenue dans la piscine lors des jeux Olympiques doit être comprise entre 25°s et 28°s. Pour respecter cette réglementation, on souhaite que l'eau contenue dans la piscine olympique de Saint-Denis soit à une température de 26°s. <br>
+La température règlementaire de l'eau contenue dans la piscine lors des jeux Olympiques doit être comprise entre 25&nbsp;°C et 28&nbsp;°C. Pour respecter cette réglementation, on souhaite que l'eau contenue dans la piscine olympique de Saint-Denis soit à une température de 26&nbsp;°C. <br>
 On admet que l'eau contenue dans cette piscine occupe un pavé droit dont les dimensions sont :<br>
 
 <ul style="margin:0.5rem 0 0.5rem 1.2rem;"><li>Longueur : 50 m</li><li>Largeur: 25 m</li><li>Profondeur: 3 m</li></ul>
 
-On suppose qu'avant la première mise en chauffe de la piscine olympique, l'eau est à 18°s.<br>
+On suppose qu'avant la première mise en chauffe de la piscine olympique, l'eau est à 18&nbsp;°C.<br>
 
-On estime qu'il faut environ $9,3$ kWh pour chauffer 1 m$^3$ d'eau de 18°s jusqu'à 26°s.<br>
+On estime qu'il faut environ $9,3$ kWh pour chauffer 1 m$^3$ d'eau de 18&nbsp;°C jusqu'à 26&nbsp;°C.<br>
 
-Quelle quantité d'énergie, en kWh, sera nécessaire pour chauffer toute l'eau de la piscine olympique jusqu'à 26°s ?
+Quelle quantité d'énergie, en kWh, sera nécessaire pour chauffer toute l'eau de la piscine olympique jusqu'à 26&nbsp;°C ?
 
 
 ---CORR---

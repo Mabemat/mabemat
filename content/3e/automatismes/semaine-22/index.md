@@ -45,7 +45,7 @@ Les droites roses sont-elles parallèles ?
 <br>
 <img src="3auto_s64_q2.svg" alt="figure" style="display:block;margin:0.8rem auto;max-width:100%">
 ---CORR---
-$180°-{\color{#C5607A}\boldsymbol{112°}} = {\color{#C5607A}\boldsymbol{68°}}$<br>Les angles rouge et vert sont correspondants mais pas de même mesure.<br>Donc les droites rouges <span class="rep">ne sont pas parallèles</span>.
+À gauche, l'angle situé juste sous l'angle de $112°$ mesure $180°-{\color{#C5607A}\boldsymbol{112°}} = {\color{#C5607A}\boldsymbol{68°}}$.<br>Cet angle et l'angle de $66°$ sont correspondants mais n'ont pas la même mesure.<br>Donc les droites roses <span class="rep">ne sont pas parallèles</span>.
 
 {{< /auto3-exo >}}
 

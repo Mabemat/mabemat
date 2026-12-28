@@ -145,7 +145,7 @@ Les points $P$, $Z$ et $F$ sont les symétriques respectifs de $Y$, $H$ et $O$ p
 <br>
 <img src="3auto_s21_q2.svg" alt="figure" style="display:block;margin:0.8rem auto;max-width:100%">
 ---CORR---
-Les points $P$, $Z$ et $F$ sont les symétriques respectifs de $Y$, $H$ et $O$ par rapport à $(d)$ et sont alignés.<br>Or, la symétrie axiale conserve l'alignement.<br>Donc les points ${\color{#EB7F73}\boldsymbol{P}}$, ${\color{#EB7F73}\boldsymbol{Z}}$ et ${\color{#EB7F73}\boldsymbol{F}}$ sont <span class="rep">alignés</span> également.
+Les points $P$, $Z$ et $F$ sont les symétriques respectifs de $Y$, $H$ et $O$ par rapport à $(d)$ et $Y$, $H$ et $O$ sont alignés.<br>Or, la symétrie axiale conserve l'alignement.<br>Donc les points ${\color{#EB7F73}\boldsymbol{P}}$, ${\color{#EB7F73}\boldsymbol{Z}}$ et ${\color{#EB7F73}\boldsymbol{F}}$ sont <span class="rep">alignés</span> également.
 
 {{< /auto3-exo >}}
 

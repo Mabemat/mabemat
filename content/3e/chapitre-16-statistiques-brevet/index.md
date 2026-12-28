@@ -219,7 +219,7 @@ Soit $ 440 $ euros.
 Quelle est la moyenne des prix facturés pour une nuit ? Arrondir à l'euro près.
 ---CORR---
 On calcule la moyenne de la série :<br>
-		$\displaystyle \dfrac{60\times 1\,200 + 80 \times 1\,350 + 85\times 1\,000 + 90\times 1\,100 + 110\times 1\,200 + 120\times 1\,300 + 350 \times 900 + 500 \times 300}{8\,350} \approx 134$.<br>
+		$$\begin{align*}&\dfrac{\begin{array}{l}60\times 1\,200 + 80 \times 1\,350 + 85\times 1\,000 + 90\times 1\,100 \\ {}+ 110\times 1\,200 + 120\times 1\,300 + 350 \times 900 + 500 \times 300\end{array}}{8\,350} \\ &\approx 134\end{align*}$$
 
 La moyenne des prix facturés pour une nuit est donc de $134$&nbsp;euros.
 ---Q---

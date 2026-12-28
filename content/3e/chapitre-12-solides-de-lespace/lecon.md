@@ -64,7 +64,7 @@ $$D(30°S;60°O)$$
 <div class="environment definition">
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
-Lorsque un solide est coupé par un plan, la surface plane obtenue est appelée section.
+Lorsqu'un solide est coupé par un plan, la surface plane obtenue est appelée section.
 </div>
 </div>
 
@@ -143,7 +143,7 @@ Lorsque un solide est coupé par un plan, la surface plane obtenue est appelée 
 <div style="width:50%; text-align:center;">
 <img src="/mabemat/figures/3e/chapitre-11/5.png" alt="5" style="height:200px; width:auto;"><br>
 La section par ce plan parallèle à la base est le disque de centre I et de rayon IJ. <br>
-Le cône de sommet A et de rayon [IJ] est une réduction du cône de sommet A et de rayon [OA]. <br>
+Le cône de sommet A et de rayon [IJ] est une réduction du cône de sommet A et de rayon [BC]. <br>
 Rapport de réduction : $ \dfrac{AI}{AB} = \dfrac{AJ}{AC} = \dfrac{IJ}{BC} $
 
 </div>
@@ -171,7 +171,7 @@ Rapport de réduction : $ \dfrac{AI}{AB} = \dfrac{AJ}{AE} = \dfrac{AK}{AD} = ...
 <div class="environment-content">
 <ul>
 <li>Calculer le volume, arrondi au $\,\text{m}^3$ près, d'un cylindre de $20\,\text{m}$ de diamètre et de $5\,\text{m}$ de hauteur. <br>
-$R = diametre \div 2 = 20\,\text{m} \div 2 = 10\,\text{m}$<br>$\mathcal{V}=\pi \times R ^2 \times h =\pi\times\left(10\,\text{m}\right)^2\times5\,\text{m}=500\pi\,\text{m}^3\approx{\color{#EB7F73}\boldsymbol{1\,571\,\text{m}^3}}$</li>
+$R = \text{diamètre} \div 2 = 20\,\text{m} \div 2 = 10\,\text{m}$<br>$\mathcal{V}=\pi \times R ^2 \times h =\pi\times\left(10\,\text{m}\right)^2\times5\,\text{m}=500\pi\,\text{m}^3\approx{\color{#EB7F73}\boldsymbol{1\,571\,\text{m}^3}}$</li>
 <li>Calculer le volume, arrondi au $\,\text{m}^3$ près, d'une pyramide de hauteur $2\,\text{m}$ et dont la base est un triangle rectangle dont les côtés de l'angle droit mesurent respectivement $5{,}7\,\text{m}$ et $8{,}3\,\text{m}$.<br>
 $\mathcal{V}=\dfrac{1}{3} \times \mathcal{B} \times h=\dfrac{1}{3}\times\dfrac{5{,}7\,\text{m} \times 8{,}3\,\text{m}}{2}\times2\,\text{m}=\dfrac{5{,}7 \times 8{,}3 \times 2}{6}\,\text{m}^3\approx{\color{#EB7F73}\boldsymbol{16\,\text{m}^3}}$</li>
 <li>Calculer le volume, arrondi au $\,\text{dm}^3$ près, d'une boule de $3\,\text{dm}$ de rayon.<br>

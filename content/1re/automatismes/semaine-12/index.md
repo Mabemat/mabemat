@@ -103,7 +103,7 @@ Donner la médiane de cette série.
 ---CORR---
 La médiane est la valeur qui partage la série statistique en deux parties égales.<br>
 
-D'après le diagramme en boite, on a $Q_1=10$ et $Q_3=40$. La médiane se trouve au niveau du trait intermédiaire.<br>
+D'après le diagramme en boîte, on a $Q_1=10$ et $Q_3=40$. La médiane se trouve au niveau du trait intermédiaire.<br>
 
 La médiane de la série est donc : $\boldsymbol{30}$.
 {{< /auto1-exo >}}
@@ -200,7 +200,7 @@ Une série statistique est résumée par le diagramme en boîte ci-dessous.
 Donner la médiane de cette série.
 ---CORR---
 La médiane est la valeur qui partage la série statistique en deux parties égales.<br>
-D'après le diagramme en boite, on a $Q_1=15$ et $Q_3=60$. La médiane se trouve au niveau du trait intermédiaire.<br>
+D'après le diagramme en boîte, on a $Q_1=15$ et $Q_3=60$. La médiane se trouve au niveau du trait intermédiaire.<br>
 La médiane de la série est donc : $\boldsymbol{35}$.
 {{< /auto1-exo >}}
 

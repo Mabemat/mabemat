@@ -50,7 +50,7 @@ produit $n\times m$ sont aussi des multiples de $a$.
 
 Démonstration :
 <div class="environment-content">
-Pour la somme : $n$ et $m$ sont des multiples de $a$. Donc il existe $k$ et $q$ des entiers relatifs tel que $m=k\times a$ et $n=q\times a$. <br>Alors $m+n=k\times a+q\times a=(k+q)\times a$. Or, $k+q\in \mathbb{Z}$, donc $m+n$ est un multiple de $a$.
+Pour la somme : $n$ et $m$ sont des multiples de $a$. Donc il existe $k$ et $q$ des entiers relatifs tels que $m=k\times a$ et $n=q\times a$. <br>Alors $m+n=k\times a+q\times a=(k+q)\times a$. Or, $k+q\in \mathbb{Z}$, donc $m+n$ est un multiple de $a$.
 </div>
 
 <div class="environment exemple">
@@ -111,7 +111,7 @@ La somme (ou la différence) de deux nombres impairs est un nombre pair.
 <div class="environment exemple">
 <div class="environment-title">Exemple</div>
 <div class="environment-content">
-$46$ et $28$ sont des nombres pairs et $46+28=64$ et $46-28=18$ sont aussi des nombres pairs.<br>
+$46$ et $28$ sont des nombres pairs et $46+28=74$ et $46-28=18$ sont aussi des nombres pairs.<br>
 $15$ et $37$ sont des nombres impairs et $37+15=52$ et $15-37=-22$ sont des nombres pairs.
 </div>
 </div>

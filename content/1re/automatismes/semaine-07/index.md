@@ -13,11 +13,20 @@ On considère la fonction $f$ définie sur $\mathbb{R}$ par $f(x)=(-4x+24)(8x+56
 
 Dresser le tableau de signes de $f$.
 ---CORR---
-L'équation $-4x+24=0$ a pour solution $x=6$.
+On cherche d'abord les valeurs de $x$ qui annulent le produit. On reconnaît une équation produit nul :
 
-L'équation $8x+56=0$ a pour solution $x=-7$.
+$$(-4x+24)(8x+56)=0$$
 
-Le tableau de signe du produit $(-4x+24)(8x+56)$ est :
+Un produit de facteurs est nul, si et seulement si l'un au moins de ses facteurs est nul.
+
+$$\begin{alignedat}{2}
+-4x+24 &= 0 &\qquad\text{ou}\qquad 8x+56 &= 0 \\
+-4x &= -24 & 8x &= -56 \\
+x &= \dfrac{-24}{-4} & x &= \dfrac{-56}{8} \\
+x &= 6 & x &= -7
+\end{alignedat}$$
+
+Le tableau de signes du produit $(-4x+24)(8x+56)$ est :
 
 {{< tableau >}}
 x : -\infty -7 6 +\infty
@@ -81,7 +90,7 @@ Donner l'écart interquartile de cette série.
 ---CORR---
 L'écart interquartile est la différence entre le troisième quartile et le premier quartile.
 
-D'après le diagramme en boite, on a $Q_3 = 55$ et $Q_1 = 30$.
+D'après le diagramme en boîte, on a $Q_3 = 55$ et $Q_1 = 30$.
 
 Donc l'écart interquartile est :
 
@@ -127,9 +136,20 @@ On considère la fonction $f$ définie sur $\mathbb{R}$ par $f(x)=(5x-20)(-5x+5)
 
 Dresser le tableau de signes de $f$.
 ---CORR---
-L'équation $5x-20=0$ a pour solution $x=4$.<br>
-L'équation $-5x+5=0$ a pour solution $x=1$.<br>
-Le tableau de signe du produit $(5x-20)(-5x+5)$ est : <br>
+On cherche d'abord les valeurs de $x$ qui annulent le produit. On reconnaît une équation produit nul :
+
+$$(5x-20)(-5x+5)=0$$
+
+Un produit de facteurs est nul, si et seulement si l'un au moins de ses facteurs est nul.
+
+$$\begin{alignedat}{2}
+5x-20 &= 0 &\qquad\text{ou}\qquad -5x+5 &= 0 \\
+5x &= 20 & -5x &= -5 \\
+x &= \dfrac{20}{5} & x &= \dfrac{-5}{-5} \\
+x &= 4 & x &= 1
+\end{alignedat}$$
+
+Le tableau de signes du produit $(5x-20)(-5x+5)$ est : <br>
 
 {{< tableau >}}
 x : -\infty 1 4 +\infty
@@ -184,7 +204,7 @@ Une série statistique est résumée par le diagramme en boîte ci-dessous.
 Donner l'écart interquartile de cette série.
 ---CORR---
 L'écart interquartile est la différence entre le troisième quartile et le premier quartile.<br>
-D'après le diagramme en boite, on a $Q_3 = 60$ et $Q_1 = 25$.<br>
+D'après le diagramme en boîte, on a $Q_3 = 60$ et $Q_1 = 25$.<br>
 
 Donc l'écart interquartile est :
 

@@ -28,7 +28,7 @@ On considère la droite graduée $d$ comme la droite des réels avec pour origin
 À tout réel de la droite $d$, on fait correspondre un point sur le cercle trigonométrique en « enroulant » la droite sur le cercle (comme une bobine de fil).
 Les réels positifs s'enroulent dans le sens de rotation direct et les réels négatifs dans le sens indirect. L'association entre $x$ et $M$ s'exprime en disant : 
 <ul>
-<li>le réel $x$ repère le point</li>
+<li>le réel $x$ repère le point $M$</li>
 <li>$M$ est l'image de $x$ par enroulement de la droite réelle sur le cercle trigonométrique</li>
 </ul>
 </div><img src="/mabemat/figures/1re/chapitre-12/fig2.svg" alt="figure 2" style="display:inline-block; vertical-align:middle; width:calc(35%); max-height:400px; max-width:100%;">
@@ -38,7 +38,7 @@ Les réels positifs s'enroulent dans le sens de rotation direct et les réels n�
 <div class="environment-title">Définition :</div>
 <div class="environment-content">
 Dans un cercle trigonométrique, la <strong>mesure d'un angle en radian</strong> est donnée par la longueur de l'arc qu'il intercepte.<br>
-En particulier, 1 radian est la mesure de l'angle $\widehat{IOM}$ si la longueur de l'arc $\overset{\frown}{IM}$ est égal à $1$ (dans le sens direct).
+En particulier, 1 radian est la mesure de l'angle $\widehat{IOM}$ si la longueur de l'arc $\overset{\frown}{IM}$ est égale à $1$ (dans le sens direct).
 </div>
 </div><img src="/mabemat/figures/1re/chapitre-12/fig3.svg" alt="figure 3" style="display:inline-block; vertical-align:middle; width:calc(25% - 12px); max-height:200px;min-height:200px; max-width:100%;">
 </div>

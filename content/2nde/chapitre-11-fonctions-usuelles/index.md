@@ -9,7 +9,7 @@ has_exercices: true
 has_qcm: false
 competences:
   - "Connaître les propriétés et la représentation graphique de $f(x)=x^2$"
-  - "Étudier les variations de la fonction carrée"
+  - "Étudier les variations de la fonction carré"
   - "Résoudre les équations et inéquations du type $x^2 = a$"
   - "Comparer des réels par leurs carrés"
   - "Connaître les propriétés et la représentation graphique de $f(x)=\\dfrac{1}{x}$"

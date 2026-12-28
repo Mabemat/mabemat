@@ -107,13 +107,13 @@ Enfin, $4\overrightarrow{AB}-3\overrightarrow{CD}\begin{pmatrix} 16-(-6) \\ 12-1
 <div class="environment methode">
 <div class="environment-title">Méthode - Calculer les coordonnées d'un point défini par une égalité vectorielle.</div>
 <div class="environment-content">
-Dans un repère, soit les points $A(-1;2)$, $B(3;-4)$ et $C(-3,2)$.<br>
+Dans un repère, soit les points $A(-1;2)$, $B(3;-4)$ et $C(-3;2)$.<br>
 Déterminer les coordonnées du point $D$ tel que $ABCD$ soit un parallélogramme.
 <br>
 $ABCD$ est un parallélogramme si et seulement si $\overrightarrow{AB}=\overrightarrow{DC}$. <br>
-On a $\overrightarrow{AB}\begin{pmatrix} -3-(-1) \\ -4-2 \end{pmatrix}=\begin{pmatrix} -2 \\ -6 \end{pmatrix}$ et $\overrightarrow{DC}\begin{pmatrix} -3-x_D \\ 2-y_D \end{pmatrix}$. <br>
-Donc $-3-x_D=-2$ et $2-y_D=-6$.<br>
-Soit $x_D=-1$ et $y_D=8$.
+On a $\overrightarrow{AB}\begin{pmatrix} 3-(-1) \\ -4-2 \end{pmatrix}=\begin{pmatrix} 4 \\ -6 \end{pmatrix}$ et $\overrightarrow{DC}\begin{pmatrix} -3-x_D \\ 2-y_D \end{pmatrix}$. <br>
+Donc $-3-x_D=4$ et $2-y_D=-6$.<br>
+Soit $x_D=-7$ et $y_D=8$.
 </div>
 </div>
 
