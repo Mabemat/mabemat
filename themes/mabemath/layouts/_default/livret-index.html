@@ -30,7 +30,9 @@
       {{- range $d := $domaines }}{{ if gt (len (where $fiches "Params.domaine" $d)) 1 }}
       <button type="button" class="ch-filtre" data-lv="{{ $d }}" aria-pressed="false">{{ replace $d " et fonctions" ", fonctions" }}</button>
       {{- end }}{{ end }}
+      {{- if lt (len (where $fiches "Params.has_livretCorr" true)) (len $fiches) }}
       <button type="button" class="ch-filtre" data-lv="corr" aria-pressed="false">Corrigées</button>
+      {{- end }}
     </div>
   </div>
   <ol class="rf-large ch-liste">

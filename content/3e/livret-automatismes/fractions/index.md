@@ -7,7 +7,7 @@ domaine: "Nombres et calculs"
 niveau_origine: "6e · 5e · 4e"
 nb_exercices: 20
 has_livretCorr: true
-corrections_actives: [1, 2, 3, 4, 5, 6,7,8,11,12]
+corrections_actives: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
 fiche_pdf: "fiche_fractions.pdf"
 coming_soon: false
 coopmaths: "https://coopmaths.fr/alea/?uuid=bf6e6&id=can6C22&n=8&d=10&qcm=0&cd=1&cols=4&uuid=06633&id=6N3H&n=6&d=10&s=11&s2=3&cd=1&cols=3&uuid=87514&id=6N3I&n=8&d=10&s=3&cd=1&cols=4&uuid=d7e11&id=4C20&n=8&d=10&s=11&s2=true&cd=1&cols=4&uuid=16c8e&id=can6C44&n=8&d=10&cd=1&cols=4&uuid=f8f4e&id=5N13&n=8&d=10&s=11&s2=false&cd=1&cols=4&uuid=d5ee3&id=5N20&n=6&d=10&s=11&s2=3&s3=true&s4=true&s5=0&cd=1&cols=3&uuid=6074b&id=5N20-1&n=6&d=10&s=11&s2=3&s3=true&s4=true&s5=50&cd=1&cols=3&uuid=5f429&id=4C21&n=6&d=10&s=2&s2=true&s3=true&s4=false&cd=1&cols=3&uuid=5f429&id=4C21&n=6&d=10&s=2&s2=false&s3=true&s4=false&cd=1&cols=3&uuid=29919&id=2N30-3&n=6&d=10&s=5&s2=true&s3=true&s4=1&cd=1&cols=3&uuid=29919&id=2N30-3&n=6&d=10&s=5&s2=true&s3=true&s4=2&cd=1&cols=3&uuid=1cd63&id=5C12-5&n=3&d=10&cd=1&cols=3&uuid=f7f49&id=4C23-11&n=4&d=10&s=7&cd=1&cols=2&uuid=1252f&id=1A-C2-3&n=3&d=10&qcm=0&cd=1&cols=3&uuid=2cb9a&id=2N41-9&n=6&d=10&s=5&cd=1&cols=3&uuid=641bc&id=2N41-8&n=2&d=10&s=1&cd=1&cols=2&uuid=641bc&id=2N41-8&n=2&d=10&s=2&cd=1&cols=2&uuid=daaa3&id=can6C17&n=6&d=10&qcm=0&cd=1&cols=3&uuid=2ce71&id=can6C28&n=2&d=10&qcm=0&cd=1&v=eleve&es=1111001&title=Fractions"
@@ -142,35 +142,35 @@ Compléter avec $>$ ou $<$.
 ---Q---
 $\dfrac{27}{14}$ $\ldots$ $\dfrac{27}{17}$
 ---CORR---
-Les deux fractions ont le même numérateur, la plus grande est celle qui a le plus petit dénominateur.<br>Ainsi, $\dfrac{27}{14} {\color{#EB7F73}\boldsymbol{\gt}} \dfrac{27}{17}$.
+Les deux fractions ont le même numérateur, la plus grande est celle qui a le plus petit dénominateur.<br>Ainsi, $\dfrac{27}{14} \mathrel{\color{#EB7F73}\boldsymbol{\gt}} \dfrac{27}{17}$.
 ---Q---
 $\dfrac{13}{22}$ $\ldots$ $\dfrac{15}{22}$
 ---CORR---
-Les deux fractions ont le même dénominateur, la plus grande est celle qui a le plus grand numérateur.<br>Ainsi, $\dfrac{13}{22} {\color{#EB7F73}\boldsymbol{\lt}} \dfrac{15}{22}$.
+Les deux fractions ont le même dénominateur, la plus grande est celle qui a le plus grand numérateur.<br>Ainsi, $\dfrac{13}{22} \mathrel{\color{#EB7F73}\boldsymbol{\lt}} \dfrac{15}{22}$.
 ---Q---
 $\dfrac{3}{25}$ $\ldots$ $\dfrac{3}{19}$
 ---CORR---
-Les deux fractions ont le même numérateur, la plus grande est celle qui a le plus petit dénominateur.<br>Ainsi, $\dfrac{3}{25} {\color{#EB7F73}\boldsymbol{\lt}} \dfrac{3}{19}$.
+Les deux fractions ont le même numérateur, la plus grande est celle qui a le plus petit dénominateur.<br>Ainsi, $\dfrac{3}{25} \mathrel{\color{#EB7F73}\boldsymbol{\lt}} \dfrac{3}{19}$.
 ---Q---
 $\dfrac{17}{33}$ $\ldots$ $\dfrac{14}{33}$
 ---CORR---
-Les deux fractions ont le même dénominateur, la plus grande est celle qui a le plus grand numérateur.<br>Ainsi, $\dfrac{17}{33} {\color{#EB7F73}\boldsymbol{\gt}} \dfrac{14}{33}$.
+Les deux fractions ont le même dénominateur, la plus grande est celle qui a le plus grand numérateur.<br>Ainsi, $\dfrac{17}{33} \mathrel{\color{#EB7F73}\boldsymbol{\gt}} \dfrac{14}{33}$.
 ---Q---
 $\dfrac{11}{26}$ $\ldots$ $\dfrac{15}{26}$
 ---CORR---
-Les deux fractions ont le même dénominateur, la plus grande est celle qui a le plus grand numérateur.<br>Ainsi, $\dfrac{11}{26} {\color{#EB7F73}\boldsymbol{\lt}} \dfrac{15}{26}$.
+Les deux fractions ont le même dénominateur, la plus grande est celle qui a le plus grand numérateur.<br>Ainsi, $\dfrac{11}{26} \mathrel{\color{#EB7F73}\boldsymbol{\lt}} \dfrac{15}{26}$.
 ---Q---
 $\dfrac{11}{2}$ $\ldots$ $\dfrac{11}{10}$
 ---CORR---
-Les deux fractions ont le même numérateur, la plus grande est celle qui a le plus petit dénominateur.<br>Ainsi, $\dfrac{11}{2} {\color{#EB7F73}\boldsymbol{\gt}} \dfrac{11}{10}$.
+Les deux fractions ont le même numérateur, la plus grande est celle qui a le plus petit dénominateur.<br>Ainsi, $\dfrac{11}{2} \mathrel{\color{#EB7F73}\boldsymbol{\gt}} \dfrac{11}{10}$.
 ---Q---
 $\dfrac{2}{11}$ $\ldots$ $\dfrac{10}{11}$
 ---CORR---
-Les deux fractions ont le même dénominateur, la plus grande est celle qui a le plus grand numérateur.<br>Ainsi, $\dfrac{2}{11} {\color{#EB7F73}\boldsymbol{\lt}} \dfrac{10}{11}$.
+Les deux fractions ont le même dénominateur, la plus grande est celle qui a le plus grand numérateur.<br>Ainsi, $\dfrac{2}{11} \mathrel{\color{#EB7F73}\boldsymbol{\lt}} \dfrac{10}{11}$.
 ---Q---
 $\dfrac{40}{27}$ $\ldots$ $\dfrac{40}{21}$
 ---CORR---
-Les deux fractions ont le même numérateur, la plus grande est celle qui a le plus petit dénominateur.<br>Ainsi, $\dfrac{40}{27} {\color{#EB7F73}\boldsymbol{\lt}} \dfrac{40}{21}$.
+Les deux fractions ont le même numérateur, la plus grande est celle qui a le plus petit dénominateur.<br>Ainsi, $\dfrac{40}{27} \mathrel{\color{#EB7F73}\boldsymbol{\lt}} \dfrac{40}{21}$.
 {{< /livret-exo >}}
 
 {{< livret-exo num="5" cols="4" >}}
@@ -179,35 +179,35 @@ Comparer les fractions suivantes.
 ---Q---
 $-\dfrac{5}{9}\ldots-\dfrac{12}{18}$
 ---CORR---
-$$\begin{aligned}-\dfrac{5}{9} &= -\dfrac{5{\color{#C5607A}\boldsymbol{\times 2}}}{9{\color{#C5607A}\boldsymbol{\times 2}}} = -\dfrac{10}{18} \\\text{or } -\dfrac{10}{18} &\gt -\dfrac{12}{18} \\\text{donc } -\dfrac{5}{9} &{\color{#EB7F73}\boldsymbol{\gt}} -\dfrac{12}{18}\end{aligned}$$
+$$\begin{aligned}-\dfrac{5}{9} &= -\dfrac{5{\color{#C5607A}\boldsymbol{\times 2}}}{9{\color{#C5607A}\boldsymbol{\times 2}}} = -\dfrac{10}{18} \\\text{or } -\dfrac{10}{18} &\gt -\dfrac{12}{18} \\\text{donc } -\dfrac{5}{9} &\mathrel{\color{#EB7F73}\boldsymbol{\gt}} -\dfrac{12}{18}\end{aligned}$$
 ---Q---
 $\dfrac{28}{80}\ldots\dfrac{3}{10}$
 ---CORR---
-$$\begin{aligned}\dfrac{3}{10} &= \dfrac{3{\color{#C5607A}\boldsymbol{\times 8}}}{10{\color{#C5607A}\boldsymbol{\times 8}}} = \dfrac{24}{80} \\ \text{or } \dfrac{28}{80} &\gt \dfrac{24}{80} \\ \text{donc } \dfrac{28}{80} &{\color{#EB7F73}\boldsymbol{\gt}} \dfrac{3}{10}\end{aligned}$$
+$$\begin{aligned}\dfrac{3}{10} &= \dfrac{3{\color{#C5607A}\boldsymbol{\times 8}}}{10{\color{#C5607A}\boldsymbol{\times 8}}} = \dfrac{24}{80} \\ \text{or } \dfrac{28}{80} &\gt \dfrac{24}{80} \\ \text{donc } \dfrac{28}{80} &\mathrel{\color{#EB7F73}\boldsymbol{\gt}} \dfrac{3}{10}\end{aligned}$$
 ---Q---
 $-\dfrac{8}{20}\ldots-\dfrac{1}{2}$
 ---CORR---
-$$\begin{aligned}-\dfrac{1}{2} &= -\dfrac{1{\color{#C5607A}\boldsymbol{\times 10}}}{2{\color{#C5607A}\boldsymbol{\times 10}}} = -\dfrac{10}{20} \\ \text{or } -\dfrac{8}{20} &\gt -\dfrac{10}{20} \\ \text{donc } -\dfrac{8}{20} &{\color{#EB7F73}\boldsymbol{\gt}} -\dfrac{1}{2}\end{aligned}$$
+$$\begin{aligned}-\dfrac{1}{2} &= -\dfrac{1{\color{#C5607A}\boldsymbol{\times 10}}}{2{\color{#C5607A}\boldsymbol{\times 10}}} = -\dfrac{10}{20} \\ \text{or } -\dfrac{8}{20} &\gt -\dfrac{10}{20} \\ \text{donc } -\dfrac{8}{20} &\mathrel{\color{#EB7F73}\boldsymbol{\gt}} -\dfrac{1}{2}\end{aligned}$$
 ---Q---
 $\dfrac{6}{7}\ldots\dfrac{57}{63}$
 ---CORR---
-$$\begin{aligned}\dfrac{6}{7} &= \dfrac{6{\color{#C5607A}\boldsymbol{\times 9}}}{7{\color{#C5607A}\boldsymbol{\times 9}}} = \dfrac{54}{63} \\ \text{or } \dfrac{54}{63} &\lt \dfrac{57}{63} \\ \text{donc } \dfrac{6}{7} &{\color{#EB7F73}\boldsymbol{\lt}} \dfrac{57}{63}\end{aligned}$$
+$$\begin{aligned}\dfrac{6}{7} &= \dfrac{6{\color{#C5607A}\boldsymbol{\times 9}}}{7{\color{#C5607A}\boldsymbol{\times 9}}} = \dfrac{54}{63} \\ \text{or } \dfrac{54}{63} &\lt \dfrac{57}{63} \\ \text{donc } \dfrac{6}{7} &\mathrel{\color{#EB7F73}\boldsymbol{\lt}} \dfrac{57}{63}\end{aligned}$$
 ---Q---
 $-\dfrac{5}{7}\ldots-\dfrac{41}{56}$
 ---CORR---
-$$\begin{aligned}-\dfrac{5}{7} &= -\dfrac{5{\color{#C5607A}\boldsymbol{\times 8}}}{7{\color{#C5607A}\boldsymbol{\times 8}}} = -\dfrac{40}{56} \\ \text{or } -\dfrac{40}{56} &\gt -\dfrac{41}{56} \\ \text{donc } -\dfrac{5}{7} &{\color{#EB7F73}\boldsymbol{\gt}} -\dfrac{41}{56}\end{aligned}$$
+$$\begin{aligned}-\dfrac{5}{7} &= -\dfrac{5{\color{#C5607A}\boldsymbol{\times 8}}}{7{\color{#C5607A}\boldsymbol{\times 8}}} = -\dfrac{40}{56} \\ \text{or } -\dfrac{40}{56} &\gt -\dfrac{41}{56} \\ \text{donc } -\dfrac{5}{7} &\mathrel{\color{#EB7F73}\boldsymbol{\gt}} -\dfrac{41}{56}\end{aligned}$$
 ---Q---
 $\dfrac{1}{5}\ldots\dfrac{11}{45}$
 ---CORR---
-$$\begin{aligned}\dfrac{1}{5} &= \dfrac{1{\color{#C5607A}\boldsymbol{\times 9}}}{5{\color{#C5607A}\boldsymbol{\times 9}}} = \dfrac{9}{45} \\ \text{or } \dfrac{9}{45} &\lt \dfrac{11}{45} \\ \text{donc } \dfrac{1}{5} &{\color{#EB7F73}\boldsymbol{\lt}} \dfrac{11}{45}\end{aligned}$$
+$$\begin{aligned}\dfrac{1}{5} &= \dfrac{1{\color{#C5607A}\boldsymbol{\times 9}}}{5{\color{#C5607A}\boldsymbol{\times 9}}} = \dfrac{9}{45} \\ \text{or } \dfrac{9}{45} &\lt \dfrac{11}{45} \\ \text{donc } \dfrac{1}{5} &\mathrel{\color{#EB7F73}\boldsymbol{\lt}} \dfrac{11}{45}\end{aligned}$$
 ---Q---
 $-\dfrac{13}{20}\ldots-\dfrac{7}{10}$
 ---CORR---
-$$\begin{aligned}-\dfrac{7}{10} &= -\dfrac{7{\color{#C5607A}\boldsymbol{\times 2}}}{10{\color{#C5607A}\boldsymbol{\times 2}}} = -\dfrac{14}{20} \\ \text{or } -\dfrac{13}{20} &\gt -\dfrac{14}{20} \\ \text{donc } -\dfrac{13}{20} &{\color{#EB7F73}\boldsymbol{\gt}} -\dfrac{7}{10}\end{aligned}$$
+$$\begin{aligned}-\dfrac{7}{10} &= -\dfrac{7{\color{#C5607A}\boldsymbol{\times 2}}}{10{\color{#C5607A}\boldsymbol{\times 2}}} = -\dfrac{14}{20} \\ \text{or } -\dfrac{13}{20} &\gt -\dfrac{14}{20} \\ \text{donc } -\dfrac{13}{20} &\mathrel{\color{#EB7F73}\boldsymbol{\gt}} -\dfrac{7}{10}\end{aligned}$$
 ---Q---
 $\dfrac{4}{9}\ldots\dfrac{40}{99}$
 ---CORR---
-$$\begin{aligned}\dfrac{4}{9} &= \dfrac{4{\color{#C5607A}\boldsymbol{\times 11}}}{9{\color{#C5607A}\boldsymbol{\times 11}}} = \dfrac{44}{99} \\ \text{or } \dfrac{44}{99} &\gt \dfrac{40}{99} \\ \text{donc } \dfrac{4}{9} &{\color{#EB7F73}\boldsymbol{\gt}} \dfrac{40}{99}\end{aligned}$$
+$$\begin{aligned}\dfrac{4}{9} &= \dfrac{4{\color{#C5607A}\boldsymbol{\times 11}}}{9{\color{#C5607A}\boldsymbol{\times 11}}} = \dfrac{44}{99} \\ \text{or } \dfrac{44}{99} &\gt \dfrac{40}{99} \\ \text{donc } \dfrac{4}{9} &\mathrel{\color{#EB7F73}\boldsymbol{\gt}} \dfrac{40}{99}\end{aligned}$$
 {{< /livret-exo >}}
 
 {{< livret-exo num="6" cols="4" >}}
@@ -216,35 +216,35 @@ Compléter avec $>$ ou $<$.
 ---Q---
 $\dfrac{13}{22}$ $\ldots$ $\dfrac{14}{9}$
 ---CORR---
-$\dfrac{13}{22} \lt 1$ et $\dfrac{14}{9} \gt 1$.<br>On en déduit : $\dfrac{13}{22} {\color{#EB7F73}\boldsymbol{\lt}} \dfrac{14}{9}$.
+$\dfrac{13}{22} \lt 1$ et $\dfrac{14}{9} \gt 1$.<br>On en déduit : $\dfrac{13}{22} \mathrel{\color{#EB7F73}\boldsymbol{\lt}} \dfrac{14}{9}$.
 ---Q---
 $\dfrac{16}{35}$ $\ldots$ $\dfrac{50}{41}$
 ---CORR---
-$\dfrac{16}{35} \lt 1$ et $\dfrac{50}{41} \gt 1$.<br>On en déduit : $\dfrac{16}{35} {\color{#EB7F73}\boldsymbol{\lt}} \dfrac{50}{41}$.
+$\dfrac{16}{35} \lt 1$ et $\dfrac{50}{41} \gt 1$.<br>On en déduit : $\dfrac{16}{35} \mathrel{\color{#EB7F73}\boldsymbol{\lt}} \dfrac{50}{41}$.
 ---Q---
 $\dfrac{34}{45}$ $\ldots$ $\dfrac{53}{45}$
 ---CORR---
-$\dfrac{34}{45} \lt 1$ et $\dfrac{53}{45} \gt 1$.<br>On en déduit : $\dfrac{34}{45} {\color{#EB7F73}\boldsymbol{\lt}} \dfrac{53}{45}$.
+$\dfrac{34}{45} \lt 1$ et $\dfrac{53}{45} \gt 1$.<br>On en déduit : $\dfrac{34}{45} \mathrel{\color{#EB7F73}\boldsymbol{\lt}} \dfrac{53}{45}$.
 ---Q---
 $\dfrac{16}{3}$ $\ldots$ $\dfrac{11}{26}$
 ---CORR---
-$\dfrac{16}{3} \gt 1$ et $\dfrac{11}{26} \lt 1$.<br>On en déduit : $\dfrac{16}{3} {\color{#EB7F73}\boldsymbol{\gt}} \dfrac{11}{26}$.
+$\dfrac{16}{3} \gt 1$ et $\dfrac{11}{26} \lt 1$.<br>On en déduit : $\dfrac{16}{3} \mathrel{\color{#EB7F73}\boldsymbol{\gt}} \dfrac{11}{26}$.
 ---Q---
 $\dfrac{2}{11}$ $\ldots$ $\dfrac{18}{7}$
 ---CORR---
-$\dfrac{2}{11} \lt 1$ et $\dfrac{18}{7} \gt 1$.<br>On en déduit : $\dfrac{2}{11} {\color{#EB7F73}\boldsymbol{\lt}} \dfrac{18}{7}$.
+$\dfrac{2}{11} \lt 1$ et $\dfrac{18}{7} \gt 1$.<br>On en déduit : $\dfrac{2}{11} \mathrel{\color{#EB7F73}\boldsymbol{\lt}} \dfrac{18}{7}$.
 ---Q---
 $\dfrac{18}{35}$ $\ldots$ $\dfrac{21}{11}$
 ---CORR---
-$\dfrac{18}{35} \lt 1$ et $\dfrac{21}{11} \gt 1$.<br>On en déduit : $\dfrac{18}{35} {\color{#EB7F73}\boldsymbol{\lt}} \dfrac{21}{11}$.
+$\dfrac{18}{35} \lt 1$ et $\dfrac{21}{11} \gt 1$.<br>On en déduit : $\dfrac{18}{35} \mathrel{\color{#EB7F73}\boldsymbol{\lt}} \dfrac{21}{11}$.
 ---Q---
 $\dfrac{19}{3}$ $\ldots$ $\dfrac{8}{15}$
 ---CORR---
-$\dfrac{19}{3} \gt 1$ et $\dfrac{8}{15} \lt 1$.<br>On en déduit : $\dfrac{19}{3} {\color{#EB7F73}\boldsymbol{\gt}} \dfrac{8}{15}$.
+$\dfrac{19}{3} \gt 1$ et $\dfrac{8}{15} \lt 1$.<br>On en déduit : $\dfrac{19}{3} \mathrel{\color{#EB7F73}\boldsymbol{\gt}} \dfrac{8}{15}$.
 ---Q---
 $\dfrac{14}{33}$ $\ldots$ $\dfrac{7}{3}$
 ---CORR---
-$\dfrac{14}{33} \lt 1$ et $\dfrac{7}{3} \gt 1$.<br>On en déduit : $\dfrac{14}{33} {\color{#EB7F73}\boldsymbol{\lt}} \dfrac{7}{3}$.
+$\dfrac{14}{33} \lt 1$ et $\dfrac{7}{3} \gt 1$.<br>On en déduit : $\dfrac{14}{33} \mathrel{\color{#EB7F73}\boldsymbol{\lt}} \dfrac{7}{3}$.
 {{< /livret-exo >}}
 
 {{< livret-rappel titre="Opérations sur les fractions" >}}

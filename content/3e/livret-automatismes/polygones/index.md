@@ -6,7 +6,8 @@ weight: 11
 domaine: "Espace et géométrie"
 niveau_origine: "6e · 5e"
 nb_exercices: 4
-has_livretCorr: false
+has_livretCorr: true
+corrections_actives: [1, 2, 3, 4]
 fiche_pdf: "fiche_polygones.pdf"
 coming_soon: false
 coopmaths: "https://coopmaths.fr/alea/?uuid=60b02&id=CM2G3C-1&n=8&d=10&s=2&cd=1&uuid=4e52e&id=5G10-5&n=8&d=10&s=4&cd=1&uuid=588fe&id=5G40-2&n=8&d=10&cd=1&cols=2&uuid=dc8c9&id=6G6D&n=14&d=10&s=1-2-3-4-5-6-7-8-9-10-11-12-13-14&s2=false&s3=true&s4=1&cd=1&v=eleve&es=1111001&title=Polygones"
@@ -28,35 +29,35 @@ Qui est-ce ?
 ---Q---
 Comment s'appelle un quadrilatère qui a quatre angles droits ?
 ---CORR---
-C'est un ${\color{#EB7F73}\boldsymbol{rectangle}}$.
+C'est un <strong class="lv-mot">rectangle</strong>.
 ---Q---
 Comment s'appelle un polygone qui a trois côtés ?
 ---CORR---
-C'est un ${\color{#EB7F73}\boldsymbol{triangle}}$.
+C'est un <strong class="lv-mot">triangle</strong>.
 ---Q---
 Comment s'appelle un triangle qui a deux côtés de la même longueur ?
 ---CORR---
-C'est un ${\color{#EB7F73}\boldsymbol{triangle isocèle}}$.
+C'est un <strong class="lv-mot">triangle isocèle</strong>.
 ---Q---
 Comment s'appelle un triangle qui a trois côtés de la même longueur ?
 ---CORR---
-C'est un ${\color{#EB7F73}\boldsymbol{triangle équilatéral}}$.
+C'est un <strong class="lv-mot">triangle équilatéral</strong>.
 ---Q---
 Comment s'appelle un quadrilatère qui a quatre côtés de la même longueur et quatre angles droits ?
 ---CORR---
-C'est un ${\color{#EB7F73}\boldsymbol{carré}}$.
+C'est un <strong class="lv-mot">carré</strong>.
 ---Q---
 Comment s'appelle un triangle qui possède un angle droit ?
 ---CORR---
-C'est un ${\color{#EB7F73}\boldsymbol{triangle rectangle}}$.
+C'est un <strong class="lv-mot">triangle rectangle</strong>.
 ---Q---
 Comment s'appelle un polygone qui a quatre côtés ?
 ---CORR---
-C'est un ${\color{#EB7F73}\boldsymbol{quadrilatère}}$.
+C'est un <strong class="lv-mot">quadrilatère</strong>.
 ---Q---
 Comment s'appelle un quadrilatère qui a quatre côtés de la même longueur ?
 ---CORR---
-C'est un ${\color{#EB7F73}\boldsymbol{losange}}$.
+C'est un <strong class="lv-mot">losange</strong>.
 {{< /livret-exo >}}
 
 {{< livret-exo num="2" cols="2" >}}
@@ -65,35 +66,35 @@ Qui est-ce ?
 ---Q---
 Quelle est la nature d'un quadrilatère ayant ses diagonales perpendiculaires et sécantes en leur milieu ?
 ---CORR---
-Des diagonales qui se coupent en leur milieu donnent un parallélogramme ; perpendiculaires, elles en font un losange.<br>C'est un ${\color{#EB7F73}\boldsymbol{losange}}$.
+Des diagonales qui se coupent en leur milieu donnent un parallélogramme ; perpendiculaires, elles en font un losange.<br>C'est un <strong class="lv-mot">losange</strong>.
 ---Q---
 Quelle est la nature d'un quadrilatère ayant ses 4 côtés de même longueur et 4 angles droits ?
 ---CORR---
-C'est un ${\color{#EB7F73}\boldsymbol{carré}}$.
+C'est un <strong class="lv-mot">carré</strong>.
 ---Q---
 Quelle est la nature d'un quadrilatère ayant ses diagonales de même longueur et sécantes en leur milieu ?
 ---CORR---
-Des diagonales qui se coupent en leur milieu donnent un parallélogramme ; de même longueur, elles en font un rectangle.<br>C'est un ${\color{#EB7F73}\boldsymbol{rectangle}}$.
+Des diagonales qui se coupent en leur milieu donnent un parallélogramme ; de même longueur, elles en font un rectangle.<br>C'est un <strong class="lv-mot">rectangle</strong>.
 ---Q---
 Quelle est la nature d'un quadrilatère ayant 4 côtés de même longueur ?
 ---CORR---
-C'est un ${\color{#EB7F73}\boldsymbol{losange}}$.
+C'est un <strong class="lv-mot">losange</strong>.
 ---Q---
 Quelle est la nature d'un quadrilatère ayant ses 4 côtés de même longueur et un angle droit ?
 ---CORR---
-Quatre côtés de même longueur en font un losange ; un angle droit en fait un carré.<br>C'est un ${\color{#EB7F73}\boldsymbol{carré}}$.
+Quatre côtés de même longueur en font un losange ; un angle droit en fait un carré.<br>C'est un <strong class="lv-mot">carré</strong>.
 ---Q---
 Quelle est la nature d'un quadrilatère ayant 4 angles droits ?
 ---CORR---
-C'est un ${\color{#EB7F73}\boldsymbol{rectangle}}$.
+C'est un <strong class="lv-mot">rectangle</strong>.
 ---Q---
 Quelle est la nature d'un quadrilatère ayant ses diagonales perpendiculaires, de même longueur et sécantes en leur milieu ?
 ---CORR---
-Les diagonales se coupent en leur milieu et sont de même longueur : c'est un rectangle ; perpendiculaires, elles en font un carré.<br>C'est un ${\color{#EB7F73}\boldsymbol{carré}}$.
+Les diagonales se coupent en leur milieu et sont de même longueur : c'est un rectangle ; perpendiculaires, elles en font un carré.<br>C'est un <strong class="lv-mot">carré</strong>.
 ---Q---
 Quelle est la nature d'un quadrilatère ayant 3 angles droits ?
 ---CORR---
-Si trois angles sont droits, le quatrième l'est aussi car la somme des angles d'un quadrilatère vaut $360^\circ$.<br>C'est un ${\color{#EB7F73}\boldsymbol{rectangle}}$.
+Si trois angles sont droits, le quatrième l'est aussi car la somme des angles d'un quadrilatère vaut $360^\circ$.<br>C'est un <strong class="lv-mot">rectangle</strong>.
 {{< /livret-exo >}}
 
 {{< livret-rappel titre="Le parallélogramme" >}}
@@ -109,35 +110,35 @@ Pour chacune des figures suivantes, tracées à main levée, préciser s'il s'ag
 ---Q---
 <img src="polygones-01.svg" alt="figure 1" class="livret-fig">
 ---CORR---
-Les angles opposés sont codés deux à deux de la même mesure : $\widehat{V} = \widehat{X}$ et $\widehat{W} = \widehat{Y}$.<br>${\color{#EB7F73}\boldsymbol{C'est un parallélogramme.}}$
+Les angles opposés sont codés deux à deux de la même mesure : $\widehat{V} = \widehat{X}$ et $\widehat{W} = \widehat{Y}$.<br><strong class="lv-mot">C'est un parallélogramme.</strong>
 ---Q---
 <img src="polygones-02.svg" alt="figure 2" class="livret-fig"><br> $(GH) // (IJ)$
 ---CORR---
-On sait seulement que $(GH)$ et $(IJ)$ sont parallèles. Rien n'indique qu'elles ont la même longueur : ce pourrait être un simple trapèze.<br>${\color{#EB7F73}\boldsymbol{On ne peut pas conclure.}}$
+On sait seulement que $(GH)$ et $(IJ)$ sont parallèles. Rien n'indique qu'elles ont la même longueur : ce pourrait être un simple trapèze.<br><strong class="lv-mot">On ne peut pas conclure.</strong>
 ---Q---
 <img src="polygones-03.svg" alt="figure 3" class="livret-fig"><br> $(LM) // (KN)$
 ---CORR---
-$(LM)$ et $(KN)$ sont parallèles, et le codage indique qu'elles ont la même longueur.<br>${\color{#EB7F73}\boldsymbol{C'est un parallélogramme.}}$
+$(LM)$ et $(KN)$ sont parallèles, et le codage indique qu'elles ont la même longueur.<br><strong class="lv-mot">C'est un parallélogramme.</strong>
 ---Q---
 <img src="polygones-04.svg" alt="figure 4" class="livret-fig">
 ---CORR---
-Le codage montre que les diagonales se coupent en leur milieu.<br>${\color{#EB7F73}\boldsymbol{C'est un parallélogramme.}}$
+Le codage montre que les diagonales se coupent en leur milieu.<br><strong class="lv-mot">C'est un parallélogramme.</strong>
 ---Q---
 <img src="polygones-05.svg" alt="figure 5" class="livret-fig"><br> $(KL) // (MN)$
 ---CORR---
-$(KL)$ et $(MN)$ sont parallèles, et le codage indique qu'elles ont la même longueur.<br>${\color{#EB7F73}\boldsymbol{C'est un parallélogramme.}}$
+$(KL)$ et $(MN)$ sont parallèles, et le codage indique qu'elles ont la même longueur.<br><strong class="lv-mot">C'est un parallélogramme.</strong>
 ---Q---
 <img src="polygones-06.svg" alt="figure 6" class="livret-fig">
 ---CORR---
-Deux côtés opposés sont codés de la même longueur, mais rien n'indique qu'ils sont parallèles.<br>${\color{#EB7F73}\boldsymbol{On ne peut pas conclure.}}$
+Deux côtés opposés sont codés de la même longueur, mais rien n'indique qu'ils sont parallèles.<br><strong class="lv-mot">On ne peut pas conclure.</strong>
 ---Q---
 <img src="polygones-07.svg" alt="figure 7" class="livret-fig">
 ---CORR---
-Ce sont des côtés **consécutifs** qui sont codés égaux deux à deux, pas des côtés opposés : c'est un cerf-volant.<br>${\color{#EB7F73}\boldsymbol{On ne peut pas conclure.}}$
+Ce sont des côtés <strong>consécutifs</strong> qui sont codés égaux deux à deux, pas des côtés opposés : c'est un cerf-volant.<br><strong class="lv-mot">On ne peut pas conclure.</strong>
 ---Q---
 <img src="polygones-08.svg" alt="figure 8" class="livret-fig">
 ---CORR---
-Les côtés opposés sont codés deux à deux de la même longueur.<br>${\color{#EB7F73}\boldsymbol{C'est un parallélogramme.}}$
+Les côtés opposés sont codés deux à deux de la même longueur.<br><strong class="lv-mot">C'est un parallélogramme.</strong>
 {{< /livret-exo >}}
 
 {{< livret-rappel titre="Somme des angles d'un triangle" >}}

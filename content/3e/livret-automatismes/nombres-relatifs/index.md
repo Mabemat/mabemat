@@ -6,7 +6,8 @@ weight: 3
 domaine: "Nombres et calculs"
 niveau_origine: "5e · 4e"
 nb_exercices: 19
-has_livretCorr: false
+has_livretCorr: true
+corrections_actives: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
 fiche_pdf: "fiche_nombres-relatifs.pdf"
 coming_soon: false
 coopmaths: "https://coopmaths.fr/alea/?uuid=19060&id=5R13&n=9&d=10&s=1-2&cd=1&cols=3&uuid=cab80&id=5R10&n=1&d=10&s=true&s2=false&cd=1&uuid=cbc26&id=5R20&n=6&d=10&s=20&s2=2&s3=false&s4=false&cd=1&cols=2&uuid=cbc26&id=5R20&n=6&d=10&s=20&s2=2&s3=false&s4=true&cd=1&cols=2&uuid=f2db1&id=5R21-1&n=6&d=10&s=20&s2=true&s3=false&cd=1&cols=2&uuid=b6982&id=5R21&n=6&d=10&s=20&s2=true&s3=false&cd=1&cols=2&uuid=ce842&id=5R20-2&n=6&d=10&s=10&s2=true&s3=false&cd=1&cols=2&uuid=ce842&id=5R20-2&n=6&d=10&s=10&s2=true&s3=true&cd=1&cols=2&uuid=f6ea7&id=5R22&n=4&d=10&s=20&s2=2&s3=false&cd=1&cols=2&uuid=4fd42&id=4C10-1&uuid=745ba&id=4C10&n=4&d=10&s=1&s2=1&cd=1&cols=4&uuid=745ba&id=4C10&n=4&d=10&s=1&s2=3&cd=1&cols=4&uuid=aa4f9&id=4C10-2&n=4&d=10&s=1&cd=1&uuid=745ba&id=4C10&n=4&d=10&s=2&s2=1&cd=1&cols=4&uuid=745ba&id=4C10&n=4&d=10&s=2&s2=3&cd=1&cols=4&uuid=aa4f9&id=4C10-2&n=4&d=10&s=4&cd=1&uuid=73187&id=4C10-6&n=3&d=10&s=3&cd=1&uuid=62f66&id=4C11&n=6&d=10&s=3&s2=true&cd=1&cols=2&uuid=1bf3b&id=4C11-0&n=6&d=10&s=1-2-4-5-12-7&s2=true&cd=1&cols=2&v=eleve&es=1111001&title=Nombres+relatifs"
@@ -26,39 +27,39 @@ Compléter avec le signe < ou >.
 ---Q---
 $1{,}62$<span class="pointilles"></span>$1{,}9$
 ---CORR---
-$1{,}62 {\color{#EB7F73}\boldsymbol{\lt}} 1{,}9$<br><span class="corr-mental">Mentalement : les deux sont positifs, on compare directement.</span>
+$1{,}62 \mathrel{\color{#EB7F73}\boldsymbol{\lt}} 1{,}9$<br><span class="corr-mental">Mentalement : les deux sont positifs, on compare directement.</span>
 ---Q---
 $-2{,}11$<span class="pointilles"></span>$-2{,}44$
 ---CORR---
-$-2{,}11 {\color{#EB7F73}\boldsymbol{\gt}} -2{,}44$<br><span class="corr-mental">Mentalement : les deux sont négatifs, le plus grand est celui dont la distance à zéro est la plus petite : $2{,}11 \lt 2{,}44$.</span>
+$-2{,}11 \mathrel{\color{#EB7F73}\boldsymbol{\gt}} -2{,}44$<br><span class="corr-mental">Mentalement : les deux sont négatifs, le plus grand est celui dont la distance à zéro est la plus petite : $2{,}11 \lt 2{,}44$.</span>
 ---Q---
 $-5{,}1$<span class="pointilles"></span>$-5$
 ---CORR---
-$-5{,}1 {\color{#EB7F73}\boldsymbol{\lt}} -5$<br><span class="corr-mental">Mentalement : les deux sont négatifs, le plus grand est celui dont la distance à zéro est la plus petite : $5 \lt 5{,}1$.</span>
+$-5{,}1 \mathrel{\color{#EB7F73}\boldsymbol{\lt}} -5$<br><span class="corr-mental">Mentalement : les deux sont négatifs, le plus grand est celui dont la distance à zéro est la plus petite : $5 \lt 5{,}1$.</span>
 ---Q---
 $-0{,}2$<span class="pointilles"></span>$-0{,}8$
 ---CORR---
-$-0{,}2 {\color{#EB7F73}\boldsymbol{\gt}} -0{,}8$<br><span class="corr-mental">Mentalement : les deux sont négatifs, le plus grand est celui dont la distance à zéro est la plus petite : $0{,}2 \lt 0{,}8$.</span>
+$-0{,}2 \mathrel{\color{#EB7F73}\boldsymbol{\gt}} -0{,}8$<br><span class="corr-mental">Mentalement : les deux sont négatifs, le plus grand est celui dont la distance à zéro est la plus petite : $0{,}2 \lt 0{,}8$.</span>
 ---Q---
 $0{,}7$<span class="pointilles"></span>$0{,}5$
 ---CORR---
-$0{,}7 {\color{#EB7F73}\boldsymbol{\gt}} 0{,}5$<br><span class="corr-mental">Mentalement : les deux sont positifs, on compare directement.</span>
+$0{,}7 \mathrel{\color{#EB7F73}\boldsymbol{\gt}} 0{,}5$<br><span class="corr-mental">Mentalement : les deux sont positifs, on compare directement.</span>
 ---Q---
 $-9{,}88$<span class="pointilles"></span>$9{,}77$
 ---CORR---
-$-9{,}88 {\color{#EB7F73}\boldsymbol{\lt}} 9{,}77$<br><span class="corr-mental">Mentalement : un nombre négatif est toujours plus petit qu'un nombre positif.</span>
+$-9{,}88 \mathrel{\color{#EB7F73}\boldsymbol{\lt}} 9{,}77$<br><span class="corr-mental">Mentalement : un nombre négatif est toujours plus petit qu'un nombre positif.</span>
 ---Q---
 $1{,}77$<span class="pointilles"></span>$1{,}22$
 ---CORR---
-$1{,}77 {\color{#EB7F73}\boldsymbol{\gt}} 1{,}22$<br><span class="corr-mental">Mentalement : les deux sont positifs, on compare directement.</span>
+$1{,}77 \mathrel{\color{#EB7F73}\boldsymbol{\gt}} 1{,}22$<br><span class="corr-mental">Mentalement : les deux sont positifs, on compare directement.</span>
 ---Q---
 $1{,}8$<span class="pointilles"></span>$-1{,}4$
 ---CORR---
-$1{,}8 {\color{#EB7F73}\boldsymbol{\gt}} -1{,}4$<br><span class="corr-mental">Mentalement : un nombre positif est toujours plus grand qu'un nombre négatif.</span>
+$1{,}8 \mathrel{\color{#EB7F73}\boldsymbol{\gt}} -1{,}4$<br><span class="corr-mental">Mentalement : un nombre positif est toujours plus grand qu'un nombre négatif.</span>
 ---Q---
 $5{,}12$<span class="pointilles"></span>$-5{,}19$
 ---CORR---
-$5{,}12 {\color{#EB7F73}\boldsymbol{\gt}} -5{,}19$<br><span class="corr-mental">Mentalement : un nombre positif est toujours plus grand qu'un nombre négatif.</span>
+$5{,}12 \mathrel{\color{#EB7F73}\boldsymbol{\gt}} -5{,}19$<br><span class="corr-mental">Mentalement : un nombre positif est toujours plus grand qu'un nombre négatif.</span>
 {{< /livret-exo >}}
 
 {{< livret-rappel titre="Nombres opposés" >}}
@@ -305,15 +306,15 @@ Donner le signe de l'expression numérique.
 ---Q---
 $ (-2) \times (-8) $<br> <br>$\square\;$ négatif $\square\;$ nul $\square\;$ positif
 ---CORR---
-Il y a 2 facteurs négatifs, un nombre pair.<br>L'expression est ${\color{#EB7F73}\boldsymbol{positive}}$.
+Il y a 2 facteurs négatifs, un nombre pair.<br>L'expression est <strong class="lv-mot">positive</strong>.
 ---Q---
 $ (+10) \times (-16) \times (+10) $<br> <br>$\square\;$ négatif $\square\;$ nul $\square\;$ positif
 ---CORR---
-Il y a 1 facteur négatif, un nombre impair.<br>L'expression est ${\color{#EB7F73}\boldsymbol{négative}}$.
+Il y a 1 facteur négatif, un nombre impair.<br>L'expression est <strong class="lv-mot">négative</strong>.
 ---Q---
 $ (-5) \times (+7) \times (-6) \times (-13) $<br> <br>$\square\;$ négatif $\square\;$ nul $\square\;$ positif
 ---CORR---
-Il y a 3 facteurs négatifs, un nombre impair.<br>L'expression est ${\color{#EB7F73}\boldsymbol{négative}}$.
+Il y a 3 facteurs négatifs, un nombre impair.<br>L'expression est <strong class="lv-mot">négative</strong>.
 {{< /livret-exo >}}
 
 {{< livret-exo num="11" cols="2" >}}
@@ -370,19 +371,19 @@ Donner le signe de l'expression numérique.
 ---Q---
 $ \dfrac{(+6)}{(+7)} $ est $\square\;$ négatif &emsp;&emsp; $\square\;$ nul &emsp;&emsp; $\square\;$ positif
 ---CORR---
-Aucun facteur négatif.<br>L'expression est ${\color{#EB7F73}\boldsymbol{positive}}$.
+Aucun facteur négatif.<br>L'expression est <strong class="lv-mot">positive</strong>.
 ---Q---
 $ \dfrac{(+11)}{(+7)} $ est $\square\;$ négatif &emsp;&emsp; $\square\;$ nul &emsp;&emsp; $\square\;$ positif
 ---CORR---
-Aucun facteur négatif.<br>L'expression est ${\color{#EB7F73}\boldsymbol{positive}}$.
+Aucun facteur négatif.<br>L'expression est <strong class="lv-mot">positive</strong>.
 ---Q---
 $ \dfrac{(-19)}{(+15)} $ est $\square\;$ négatif &emsp;&emsp; $\square\;$ nul &emsp;&emsp; $\square\;$ positif
 ---CORR---
-Il y a 1 facteur négatif, un nombre impair.<br>L'expression est ${\color{#EB7F73}\boldsymbol{négative}}$.
+Il y a 1 facteur négatif, un nombre impair.<br>L'expression est <strong class="lv-mot">négative</strong>.
 ---Q---
 $ \dfrac{(-16)}{(+4)} $ est $\square\;$ négatif &emsp;&emsp; $\square\;$ nul &emsp;&emsp; $\square\;$ positif
 ---CORR---
-Il y a 1 facteur négatif, un nombre impair.<br>L'expression est ${\color{#EB7F73}\boldsymbol{négative}}$.
+Il y a 1 facteur négatif, un nombre impair.<br>L'expression est <strong class="lv-mot">négative</strong>.
 {{< /livret-exo >}}
 
 {{< livret-exo num="14" cols="2" >}}
@@ -433,19 +434,19 @@ Donner le signe de l'expression numérique.
 ---Q---
 $ \dfrac{(+19) \times (-12)}{(+12) \times (+9)} $ est $\square\;$ négatif $\square\;$ nul $\square\;$ positif
 ---CORR---
-Il y a 1 facteur négatif, un nombre impair.<br>L'expression est ${\color{#EB7F73}\boldsymbol{négative}}$.
+Il y a 1 facteur négatif, un nombre impair.<br>L'expression est <strong class="lv-mot">négative</strong>.
 ---Q---
 $ \dfrac{(-9) \times (+16)}{(+16) \times (-12)} $ est $\square\;$ négatif $\square\;$ nul $\square\;$ positif
 ---CORR---
-Il y a 2 facteurs négatifs, un nombre pair.<br>L'expression est ${\color{#EB7F73}\boldsymbol{positive}}$.
+Il y a 2 facteurs négatifs, un nombre pair.<br>L'expression est <strong class="lv-mot">positive</strong>.
 ---Q---
 $ \dfrac{(+10) \times (+5)}{(+3) \times (+16)} $ est $\square\;$ négatif $\square\;$ nul $\square\;$ positif
 ---CORR---
-Aucun facteur négatif.<br>L'expression est ${\color{#EB7F73}\boldsymbol{positive}}$.
+Aucun facteur négatif.<br>L'expression est <strong class="lv-mot">positive</strong>.
 ---Q---
 $ \dfrac{(-8) \times (+15)}{(-5) \times (-16)} $ est $\square\;$ négatif $\square\;$ nul $\square\;$ positif
 ---CORR---
-Il y a 3 facteurs négatifs, un nombre impair.<br>L'expression est ${\color{#EB7F73}\boldsymbol{négative}}$.
+Il y a 3 facteurs négatifs, un nombre impair.<br>L'expression est <strong class="lv-mot">négative</strong>.
 {{< /livret-exo >}}
 
 {{< livret-exo num="17" cols="3" >}}
@@ -454,15 +455,15 @@ Il y a 3 facteurs négatifs, un nombre impair.<br>L'expression est ${\color{#EB7
 ---Q---
 Donner le signe de $n$ pour que <br> $A$ soit positif. <br>$ A = (+10) \times (+17)\times n $ <br> <br>$\square\;$ négatif &emsp;&emsp; $\square\;$ positif
 ---CORR---
-Sans $n$, l'expression compte 0 facteur négatif, elle est donc positive.<br>Pour que le résultat soit positif, $n$ doit être ${\color{#EB7F73}\boldsymbol{positif}}$.
+Sans $n$, l'expression compte 0 facteur négatif, elle est donc positive.<br>Pour que le résultat soit positif, $n$ doit être <strong class="lv-mot">positif</strong>.
 ---Q---
 Donner le signe de $n$ pour que <br> $B$ soit positif. <br>$ B = \dfrac {(-4)\times n\times (+19)\times (+8)}{(+7)\times (+16)} $ <br> <br>$\square\;$ négatif &emsp;&emsp; $\square\;$ positif
 ---CORR---
-Sans $n$, l'expression compte 1 facteur négatif, elle est donc négative.<br>Pour que le résultat soit positif, $n$ doit être ${\color{#EB7F73}\boldsymbol{négatif}}$.
+Sans $n$, l'expression compte 1 facteur négatif, elle est donc négative.<br>Pour que le résultat soit positif, $n$ doit être <strong class="lv-mot">négatif</strong>.
 ---Q---
 Donner le signe de $n$ pour que <br> $C$ soit positif. <br>$ C = (+4) \times (+7)\times (-12)\times n $ <br> <br>$\square\;$ négatif &emsp;&emsp; $\square\;$ positif
 ---CORR---
-Sans $n$, l'expression compte 1 facteur négatif, elle est donc négative.<br>Pour que le résultat soit positif, $n$ doit être ${\color{#EB7F73}\boldsymbol{négatif}}$.
+Sans $n$, l'expression compte 1 facteur négatif, elle est donc négative.<br>Pour que le résultat soit positif, $n$ doit être <strong class="lv-mot">négatif</strong>.
 {{< /livret-exo >}}
 
 {{< livret-exo num="18" cols="2" >}}

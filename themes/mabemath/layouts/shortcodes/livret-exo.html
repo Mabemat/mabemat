@@ -161,7 +161,7 @@
   <button type="button" class="rf-pill xo-voir" data-corr="{{ $id }}" aria-expanded="false" aria-controls="{{ $id }}">Voir la correction</button>
   <div class="corr-box" id="{{ $id }}">
     <span class="xo-corr-titre">Correction · exercice {{ $num }}</span>
-    <div class="corr-list{{ if ne $cols "1" }} corr-cols corr-cols-{{ $cols }}{{ end }}{{ if $nonum }} corr-nonum{{ end }}">
+    <div class="corr-list{{ if ne $cols "1" }} corr-cols corr-cols-{{ $cols }}{{ end }}{{ if or $nonum (eq (len $questions) 1) }} corr-nonum{{ end }}">
       {{ range $q := $questions }}
       {{ if eq $q.type "part" }}
       <div class="corr-partie">{{ $q.label | safeHTML }}</div>

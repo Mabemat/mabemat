@@ -34,9 +34,20 @@
   </div>
 </section>
 <section class="rf-bloc{{ if .Content }} rf-exos{{ end }} lv-bloc">
-  <div class="rf-moyen">
+  <div class="rf-moyen{{ if in .Content "lv-rappel" }} lv-marge{{ end }}">
     {{- if .Content }}
-    {{ .Content }}
+    {{- /* Le rappel se place dans la marge, à gauche des exercices qui le suivent */ -}}
+    {{- $marque := `<aside class="lv-rappel">` }}
+    {{- range $i, $bout := split (replaceRE ` ([:?!;])` "\u00a0$1" .Content) $marque }}
+    {{- if eq $i 0 }}{{ $bout | safeHTML }}
+    {{- else }}
+    {{- $p := split $bout "</aside>" }}
+    <div class="lv-groupe">
+      {{ print $marque (index $p 0) "</aside>" | safeHTML }}
+      <div class="lv-groupe-exos">{{ delimit (after 1 $p) "</aside>" | safeHTML }}</div>
+    </div>
+    {{- end }}
+    {{- end }}
     {{- else }}
     <div class="rf-prune">
       {{ partial "mascotte.html" "baille" }}
@@ -62,5 +73,15 @@
     </nav>
   </div>
 </section>
+<script>
+/* Rappel plus haut que l'écran : on le cale sur son bas pour qu'il se lise en entier */
+(function () {
+  var r = [].slice.call(document.querySelectorAll('.lv-groupe > .lv-rappel'));
+  function cale() { r.forEach(function (e) { e.style.setProperty('--lv-haut', Math.min(24, window.innerHeight - e.offsetHeight - 24) + 'px'); }); }
+  if (!r.length) return;
+  cale(); window.addEventListener('resize', cale); window.addEventListener('load', cale);
+  if (window.ResizeObserver) { var o = new ResizeObserver(cale); r.forEach(function (e) { o.observe(e); }); }
+})();
+</script>
 <script src="{{ "js/exercices.js" | relURL }}?v={{ now.Unix }}"></script>
 {{ end }}

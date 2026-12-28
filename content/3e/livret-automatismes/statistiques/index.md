@@ -6,7 +6,8 @@ weight: 17
 domaine: "Données et probabilités"
 niveau_origine: "6e · 5e · 4e"
 nb_exercices: 12
-has_livretCorr: false
+has_livretCorr: true
+corrections_actives: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
 fiche_pdf: "fiche_statistiques.pdf"
 coming_soon: false
 coopmaths: "https://coopmaths.fr/alea/?uuid=f4b95&id=3S12&uuid=c9d15&id=can3S05&uuid=debe7&id=can3C02&uuid=8490c&id=can3S07&uuid=8490c&id=can3S07&uuid=87ceb&id=can3S06&uuid=9aef1&id=3AutoP04-1&n=1&d=10&s=false&s2=false&s4=true&cd=1&uuid=b8afd&id=3S14&n=1&d=10&s=2&s2=1-2&s3=true&cd=1&uuid=b8afd&id=3S14&n=1&d=10&s=3&s2=1-2&s3=true&cd=1&uuid=b8afd&id=3S14&n=1&d=10&s=4&s2=1-2&s3=true&cd=1&uuid=b8afd&id=3S14&n=1&d=10&s=5&s2=1-2&s3=true&cd=1&uuid=b8afd&id=3S14&n=1&d=10&s=1&s2=1-2&s3=true&cd=1&v=eleve&es=1111001&title=Statistiques"
@@ -26,7 +27,7 @@ Dans le parc naturel de Kinecardine, il y a des animaux. Certains sont des quadr
 ---Q---
 
 ---CORR---
-**a.** On lit la hauteur de la barre des gnous : ${\color{#EB7F73}\boldsymbol{4}}$.<br><br>**b.** $\dfrac{7}{27} \approx 0{,}259$, soit ${\color{#EB7F73}\boldsymbol{25{,}9~\%}}$.<br><br>**c.** Les quadrupèdes sont les gnous, les crocodiles et les phacochères : $4+7+5 = {\color{#EB7F73}\boldsymbol{16}}$.<br><br>**d.** Les oiseaux sont les vautours et les hérons, soit $2+9 = 11$ individus. $\dfrac{11}{27} \approx 0{,}407$, soit ${\color{#EB7F73}\boldsymbol{40{,}7~\%}}$.
+<strong>a.</strong> On lit la hauteur de la barre des gnous : ${\color{#EB7F73}\boldsymbol{4}}$.<br><br><strong>b.</strong> $\dfrac{7}{27} \approx 0{,}259$, soit ${\color{#EB7F73}\boldsymbol{25{,}9~\%}}$.<br><br><strong>c.</strong> Les quadrupèdes sont les gnous, les crocodiles et les phacochères : $4+7+5 = {\color{#EB7F73}\boldsymbol{16}}$.<br><br><strong>d.</strong> Les oiseaux sont les vautours et les hérons, soit $2+9 = 11$ individus. $\dfrac{11}{27} \approx 0{,}407$, soit ${\color{#EB7F73}\boldsymbol{40{,}7~\%}}$.
 {{< /livret-exo >}}
 
 {{< livret-rappel titre="Moyenne" >}}
@@ -102,7 +103,7 @@ Lisa a obtenu ces notes ce trimestre-ci en mathématiques :<br>$13$; $7$ ; $18$ 
 ---Q---
 
 ---CORR---
-**a.** La somme des 11 valeurs vaut $141$.<br>$\dfrac{141}{11} = 12{,}818\ldots$<br>La moyenne est $\approx {\color{#EB7F73}\boldsymbol{12{,}8}}$.<br><br>**b.** On range les 11 valeurs dans l'ordre croissant. La médiane est le rang $6$.<br>La médiane est ${\color{#EB7F73}\boldsymbol{11}}$.
+<strong>a.</strong> La somme des 11 valeurs vaut $141$.<br>$\dfrac{141}{11} = 12{,}818\ldots$<br>La moyenne est $\approx {\color{#EB7F73}\boldsymbol{12{,}8}}$.<br><br><strong>b.</strong> On range les 11 valeurs dans l'ordre croissant. La médiane est le rang $6$.<br>La médiane est ${\color{#EB7F73}\boldsymbol{11}}$.
 {{< /livret-exo >}}
 
 {{< livret-exo num="9" >}}
@@ -111,7 +112,7 @@ En septembre 2003, à Moscou, on a relevé les températures suivantes : <br><ta
 ---Q---
 
 ---CORR---
-**a.** La somme des 30 valeurs vaut $649$.<br>$\dfrac{649}{30} = 21{,}633\ldots$<br>La moyenne est $\approx {\color{#EB7F73}\boldsymbol{21{,}6~^\circ\text{C}}}$.<br><br>**b.** On range les 30 valeurs dans l'ordre croissant. La médiane est la moyenne des rangs $15$ et $16$.<br>La médiane est ${\color{#EB7F73}\boldsymbol{22~^\circ\text{C}}}$.
+<strong>a.</strong> La somme des 30 valeurs vaut $649$.<br>$\dfrac{649}{30} = 21{,}633\ldots$<br>La moyenne est $\approx {\color{#EB7F73}\boldsymbol{21{,}6~^\circ\text{C}}}$.<br><br><strong>b.</strong> On range les 30 valeurs dans l'ordre croissant. La médiane est la moyenne des rangs $15$ et $16$.<br>La médiane est ${\color{#EB7F73}\boldsymbol{22~^\circ\text{C}}}$.
 {{< /livret-exo >}}
 
 {{< livret-exo num="10" >}}
@@ -120,7 +121,7 @@ La grille des salaires des employés d'une PME est donnée par le tableau ci-des
 ---Q---
 
 ---CORR---
-**a.** L'effectif total est $22+17+15+31+1 = 86$, un nombre pair : la médiane est la moyenne des salaires de rangs $43$ et $44$.<br>Les rangs $1$ à $22$ valent $1\,320$, les rangs $23$ à $39$ valent $1\,500$, les rangs $40$ à $54$ valent $1\,740$.<br>Les rangs $43$ et $44$ valent donc tous deux $1\,740$ : le salaire médian est ${\color{#EB7F73}\boldsymbol{1\,740~€}}$.<br><br>**b.** $$\begin{aligned}\text{moyenne} &= \dfrac{1320\times 22 + 1500\times 17 + 1740\times 15 + 3530\times 31 + 8300\times 1}{22 + 17 + 15 + 31 + 1} \\ &= \dfrac{198\,370}{86} \\ &\approx {\color{#EB7F73}\boldsymbol{2306{,}6~€}}\end{aligned}$$
+<strong>a.</strong> L'effectif total est $22+17+15+31+1 = 86$, un nombre pair : la médiane est la moyenne des salaires de rangs $43$ et $44$.<br>Les rangs $1$ à $22$ valent $1\,320$, les rangs $23$ à $39$ valent $1\,500$, les rangs $40$ à $54$ valent $1\,740$.<br>Les rangs $43$ et $44$ valent donc tous deux $1\,740$ : le salaire médian est ${\color{#EB7F73}\boldsymbol{1\,740~€}}$.<br><br><strong>b.</strong> $$\begin{aligned}\text{moyenne} &= \dfrac{1320\times 22 + 1500\times 17 + 1740\times 15 + 3530\times 31 + 8300\times 1}{22 + 17 + 15 + 31 + 1} \\ &= \dfrac{198\,370}{86} \\ &\approx {\color{#EB7F73}\boldsymbol{2306{,}6~€}}\end{aligned}$$
 {{< /livret-exo >}}
 
 {{< livret-exo num="11" >}}
@@ -129,7 +130,7 @@ Pour passer une commande de chaussures de foot, Madeleine a noté les pointures 
 ---Q---
 
 ---CORR---
-**a.** L'effectif total est $7+2+7+3+7+2+2 = 30$, un nombre pair : la médiane est la moyenne des pointures de rangs $15$ et $16$.<br>Les rangs $1$ à $7$ valent $34$, les rangs $8$ et $9$ valent $36$, les rangs $10$ à $16$ valent $37$.<br>Les rangs $15$ et $16$ valent donc tous deux $37$ : la médiane est ${\color{#EB7F73}\boldsymbol{37}}$.<br><br>**b.** $$\begin{aligned}\text{moyenne} &= \dfrac{34\times 7 + 36\times 2 + 37\times 7 + 38\times 3 + 39\times 7 + 41\times 2 + 42\times 2}{7 + 2 + 7 + 3 + 7 + 2 + 2} \\ &= \dfrac{1\,122}{30} \\ &\approx {\color{#EB7F73}\boldsymbol{37{,}4}}\end{aligned}$$
+<strong>a.</strong> L'effectif total est $7+2+7+3+7+2+2 = 30$, un nombre pair : la médiane est la moyenne des pointures de rangs $15$ et $16$.<br>Les rangs $1$ à $7$ valent $34$, les rangs $8$ et $9$ valent $36$, les rangs $10$ à $16$ valent $37$.<br>Les rangs $15$ et $16$ valent donc tous deux $37$ : la médiane est ${\color{#EB7F73}\boldsymbol{37}}$.<br><br><strong>b.</strong> $$\begin{aligned}\text{moyenne} &= \dfrac{34\times 7 + 36\times 2 + 37\times 7 + 38\times 3 + 39\times 7 + 41\times 2 + 42\times 2}{7 + 2 + 7 + 3 + 7 + 2 + 2} \\ &= \dfrac{1\,122}{30} \\ &\approx {\color{#EB7F73}\boldsymbol{37{,}4}}\end{aligned}$$
 {{< /livret-exo >}}
 
 {{< livret-exo num="12" >}}
@@ -138,6 +139,6 @@ On a réalisé $99$ lancers d'un dé à $8$ faces.<br>Les résultats sont inscri
 ---Q---
 
 ---CORR---
-**a.** $$\begin{aligned}\text{moyenne} &= \dfrac{1\times 18 + 2\times 13 + 3\times 10 + 4\times 8 + 5\times 10 + 6\times 17 + 7\times 12 + 8\times 11}{18 + 13 + 10 + 8 + 10 + 17 + 12 + 11} \\ &= \dfrac{430}{99} \\ &\approx {\color{#EB7F73}\boldsymbol{4{,}3}}\end{aligned}$$<br>**b.** L'effectif total est $99$, un nombre impair : la médiane est la valeur de rang $\dfrac{99+1}{2} = 50$.<br>Les rangs $1$ à $18$ valent $1$, les rangs $19$ à $31$ valent $2$, les rangs $32$ à $41$ valent $3$, les rangs $42$ à $49$ valent $4$, les rangs $50$ à $59$ valent $5$.<br>La médiane est ${\color{#EB7F73}\boldsymbol{5}}$.
+<strong>a.</strong> $$\begin{aligned}\text{moyenne} &= \dfrac{1\times 18 + 2\times 13 + 3\times 10 + 4\times 8 + 5\times 10 + 6\times 17 + 7\times 12 + 8\times 11}{18 + 13 + 10 + 8 + 10 + 17 + 12 + 11} \\ &= \dfrac{430}{99} \\ &\approx {\color{#EB7F73}\boldsymbol{4{,}3}}\end{aligned}$$<br><strong>b.</strong> L'effectif total est $99$, un nombre impair : la médiane est la valeur de rang $\dfrac{99+1}{2} = 50$.<br>Les rangs $1$ à $18$ valent $1$, les rangs $19$ à $31$ valent $2$, les rangs $32$ à $41$ valent $3$, les rangs $42$ à $49$ valent $4$, les rangs $50$ à $59$ valent $5$.<br>La médiane est ${\color{#EB7F73}\boldsymbol{5}}$.
 {{< /livret-exo >}}
 

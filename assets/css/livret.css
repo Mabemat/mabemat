@@ -30,6 +30,7 @@
 .xo-livret .sub-letter { font-family: var(--font-mono); font-style: normal; font-size: 14px; line-height: 2.2; color: var(--niv-fonce); }
 .xo-livret .partie-header { border-top: 0; font-family: var(--font-sans); font-weight: 500; font-size: 20px; letter-spacing: -.01em; text-transform: none; color: var(--niv-fonce); }
 .xo-livret .pointilles { border-bottom-color: var(--ink-3); min-width: 60px; }
+.lv-groupe .xo-livret .q-cols .pointilles { min-width: 42px; }
 .xo-livret .livret-tab { font-size: 17px; }
 .xo-livret .livret-tab, .lv-rappel .livret-tab { border-collapse: collapse; }
 .xo-livret .livret-tab th, .xo-livret .livret-tab td, .lv-rappel .livret-tab th, .lv-rappel .livret-tab td { border: 1px solid var(--niv-fonce); }
@@ -46,12 +47,53 @@
 .xo-livret .corr-box .livret-tab th { background: rgba(254, 253, 251, .12); color: var(--paper); }
 .xo-livret .corr-box .livret-tab th, .xo-livret .corr-box .livret-tab td { border-color: rgba(254, 253, 251, .45); }
 
-/* ── Rappels : les blocs de la leçon ── */
-.lv-rappel { background: #FFF; border-radius: 32px; padding: 28px 38px; font-size: 18px; line-height: 1.6; color: var(--ink); }
-.lv-rappel-tag { display: inline-block; margin: 0 0 12px; padding: 6px 14px; border-radius: var(--r-pill); background: var(--niv-fonce); color: #FFF; font-family: var(--font-mono); font-weight: 500; font-size: 12px; line-height: 1.5; letter-spacing: .08em; text-transform: uppercase; }
-.lv-rappel h2 { margin: 0 0 16px; font-family: var(--font-titre); font-weight: 400; font-size: 32px; line-height: 1.1; letter-spacing: -.01em; }
-.lv-rappel .livret-rappel-body { font-size: 18px; line-height: 1.6; color: var(--ink); position: relative; }
+/* ── Rappels : sans cadre, dans la marge, à gauche des exercices ── */
+.rf-moyen.lv-marge { max-width: 1240px; gap: 40px; }
+.lv-groupe { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: 36px; align-items: start; }
+.lv-groupe-exos { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.lv-groupe-exos:not(:has(*)) { display: none; }
+.lv-groupe:not(:has(.xo)) { grid-template-columns: minmax(0, 1fr); }
+.lv-rappel { border-top: 3px solid var(--niv-fonce); padding: 14px 0 0; color: var(--ink); min-width: 0; }
+.lv-groupe .lv-rappel { position: sticky; top: var(--lv-haut, 24px); }
+.lv-rappel-tag { display: inline-block; margin: 0 0 12px; padding: 6px 14px; border-radius: var(--r-pill); background: var(--citron); color: var(--ink); font-family: var(--font-mono); font-weight: 500; font-size: 12px; line-height: 1.5; letter-spacing: .08em; text-transform: uppercase; }
+.lv-rappel h2 { margin: 0 0 14px; font-family: var(--font-titre); font-weight: 400; font-size: 34px; line-height: 1.1; letter-spacing: -.01em; color: var(--niv-fonce); text-wrap: balance; }
+.lv-rappel .livret-rappel-body { font-size: 17px; line-height: 1.6; color: var(--ink); position: relative; }
 .lv-rappel .livret-rappel-body li::marker { color: var(--niv-fonce); }
+.lv-rappel .katex-display { margin: .5em 0; }
+.lv-groupe .lv-rappel .rappel-cols { display: block; }
+.lv-groupe .xo-livret .q-list.q-cols-3, .lv-groupe .xo-livret .q-list.q-cols-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+/* Une formule ne tient pas en colonnes : la liste repasse sur une seule colonne (mode-projection.js) */
+.xo-livret .q-list.q-cols.une-col, .xo-livret .corr-list.corr-cols.une-col { grid-template-columns: minmax(0, 1fr) !important; }
+.xo-livret .corr-sub > div, .xo-livret .sub-q > div { min-width: 0; }
+.xo-livret .corr-sub, .xo-livret .sub-q { grid-template-columns: auto minmax(0, 1fr); }
+.lv-mot { color: #EB7F73; font-weight: 600; }
+.lv-nb { white-space: nowrap; }
+
+/* Rappel fait d'un grand tableau (conversions) : au-dessus des exercices, en pleine largeur */
+.lv-groupe:has(.lv-rappel .livret-fig) { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+.lv-groupe:has(.lv-rappel .livret-fig) .lv-rappel { position: static; }
+.lv-groupe:has(.lv-rappel .livret-fig) .rappel-centre p { margin: 0; }
+.lv-rappel .livret-fig { background: #FFF; border-radius: 16px; padding: 14px; box-sizing: border-box; width: 100%; max-width: 980px; margin: 0; }
+
+/* Solides usuels dans la marge */
+.lv-solides { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 10px; }
+.lv-solides figure { margin: 0; padding: 12px 6px 8px; background: #FFF; border-radius: 16px; text-align: center; }
+.lv-solides img { display: block; height: 74px; width: 100%; object-fit: contain; }
+.lv-solides figcaption { margin-top: 6px; font-size: 14px; line-height: 1.3; color: var(--ink); }
+
+/* Algorithmique : le programme à gauche, les figures à droite */
+.lv-algo { display: grid; grid-template-columns: minmax(0, auto) minmax(0, 1fr); gap: 20px 40px; align-items: center; }
+.lv-script { display: block; max-width: 100%; height: auto; }
+.lv-figs { display: flex; flex-wrap: wrap; gap: 22px 28px; justify-content: center; align-items: flex-end; }
+.lv-figs figure { margin: 0; text-align: center; }
+.lv-figs img { display: block; margin: 0 auto; max-width: 100%; height: auto; }
+.lv-figs figcaption { margin-top: 6px; font-size: 16px; }
+.lv-legende { margin: 18px 0 0; font-size: 17px; }
+.lv-op { display: block; height: 38px; width: auto; max-width: none; margin: 0 auto; }
+.xo-livret .corr-box .livret-fig { background: #FFF; border-radius: 12px; }
+.xo-livret .corr-box .lv-op { padding: 0; background: none; border-radius: 0; max-width: none; }
+.xo-livret .corr-item:last-child { border-bottom: 0; }
 
 .lv-plus .rf-mascotte { width: 88px; }
 .lv-plus { padding: 24px 34px; }
@@ -77,9 +119,13 @@
 .ps-detail { font-size: 15px; line-height: 1.4; color: var(--ink-2); }
 
 @media (max-width: 1000px) { .xo-livret .q-list.q-cols-3, .xo-livret .q-list.q-cols-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 1000px) {
+  .lv-groupe { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .lv-groupe .lv-rappel { position: static; padding: 14px 12px 0; }
+}
 @media (max-width: 700px) {
   .ps-blocs { grid-template-columns: minmax(0, 1fr); }
-  .ps-carte, .lv-rappel { padding: 24px 20px; border-radius: 26px; }
+  .ps-carte { padding: 24px 20px; border-radius: 26px; }
   .xo-livret .xo-num { min-width: 0; }
   .xo-livret .xo-tete { align-items: flex-start; }
   .rf .lv-hero h1 { font-size: 26px; }
@@ -88,18 +134,23 @@
   .xo-livret .q-list.q-cols { gap: 0 14px; }
   .xo-livret .q-list.q-cols-2, .xo-livret .q-list.q-cols-3 { grid-template-columns: minmax(0, 1fr); }
   .xo-livret .q-list .q-enonce { overflow-x: auto; overflow-y: hidden; }
-  .lv-rappel .livret-rappel-body, .lv-rappel { font-size: 17px; }
-  .lv-rappel h2, .ps-carte h2 { font-size: 28px; }
+  /* un long calcul passe à la ligne au signe = au lieu d'être coupé */
+  .lv-rappel .katex-display > .katex { white-space: normal !important; }
+  .lv-rappel .katex-display > .katex > .katex-html > .base { margin-block: 5px; }
+  .xo-livret .corr-box .katex:not(.katex-display > .katex) { white-space: normal !important; overflow: visible !important; }
+  .xo-livret .corr-box .katex:not(.katex-display > .katex) .katex-html > .base { margin-block: 3px; max-width: none; }
+    .lv-rappel h2, .ps-carte h2 { font-size: 28px; }
 }
+
+@media (max-width: 600px) { .lv-algo { grid-template-columns: minmax(0, 1fr); } .lv-script { margin: 0 auto; } .lv-op { height: 30px; } }
 
 /* ── Projection ── */
 html[data-mp="on"] .rf-exos .rf-suite, html[data-mp="on"] .lv-plus { display: none !important; }
 html[data-mp="on"] .xo-livret .xo-consigne { font-size: 18px; }
 html[data-mp="on"] .xo-livret .q-enonce, html[data-mp="on"] .xo-livret .sub-enonce { font-size: 17px; }
 html[data-mp="on"] .lv-rappel, html[data-mp="on"] .lv-rappel .livret-rappel-body { font-size: 16px; }
-html[data-mp="on"] .lv-rappel { padding: 20px 26px; border-radius: 22px; }
 html[data-mp="on"] .lv-rappel h2 { font-size: 26px; }
-html[data-mp-contrast="on"] .lv-rappel { border: 2px solid #000; }
-html[data-mp-contrast="on"] .lv-rappel-tag { background: #000; }
+html[data-mp-contrast="on"] .lv-rappel { border-color: #000; }
+html[data-mp-contrast="on"] .lv-rappel h2 { color: #000; }
 html[data-mp-contrast="on"] .xo-livret .corr-mental { color: #FFF; }
-@media print { .lv-plus { display: none !important; } .lv-rappel, .ps-carte { break-inside: avoid; border: 1px solid var(--niv-filet); } }
+@media print { .lv-groupe { display: block; } .lv-plus { display: none !important; } .lv-groupe .lv-rappel { position: static; margin-bottom: 16px; } .lv-rappel, .ps-carte { break-inside: avoid; } .ps-carte { border: 1px solid var(--niv-filet); } }

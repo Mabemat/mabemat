@@ -6,7 +6,8 @@ weight: 16
 domaine: "Données et probabilités"
 niveau_origine: "6e · 5e · 4e"
 nb_exercices: 7
-has_livretCorr: false
+has_livretCorr: true
+corrections_actives: [1, 2, 3, 4, 5, 6, 7]
 fiche_pdf: "fiche_probabilites.pdf"
 coming_soon: false
 coopmaths: "https://coopmaths.fr/alea/?uuid=2b600&id=6P2A&n=1&d=10&s=3&cd=1&uuid=4703c&id=4S20-1&uuid=69e1f&id=6P2B-1&n=1&d=10&cd=1&uuid=850b0&id=5S21-1&n=1&d=10&cd=1&uuid=24db8&id=4S20-4&uuid=7ba64&id=4S20&n=1&d=10&cd=1&uuid=76231&id=3S22&v=eleve&es=1111001&title=Probabilit%C3%A9s"
@@ -18,7 +19,7 @@ Placer la lettre correspondant à chaque évènement sur l'axe des probabilités
 ---Q---
 
 ---CORR---
-**A** : sur $52$ cartes, $26$ sont rouges, donc $P(A) = \dfrac{26}{52} = {\color{#EB7F73}\boldsymbol{0{,}5}}$. On place **A** au milieu de l'axe.<br><br>**B** : un dé à $100$ faces porte une seule fois le nombre $54$ : $P(B) = \dfrac{1}{100} = {\color{#EB7F73}\boldsymbol{0{,}01}}$, **B** se place tout près de $0$.<br><br>**C** : « pierre qui roule n'amasse pas mousse », l'événement est impossible, $P(C) = {\color{#EB7F73}\boldsymbol{0}}$, **C** se place sur $0$.<br><br>**D** : la Constitution impose $18$ ans au minimum, mais aucun président n'a jamais eu moins de $40$ ans ; l'événement est très probable sans être certain, **D** se place près de $1$.
+<strong>A</strong> : sur $52$ cartes, $26$ sont rouges, donc $P(A) = \dfrac{26}{52} = {\color{#EB7F73}\boldsymbol{0{,}5}}$. On place <strong>A</strong> au milieu de l'axe.<br><br><strong>B</strong> : un dé à $100$ faces porte une seule fois le nombre $54$ : $P(B) = \dfrac{1}{100} = {\color{#EB7F73}\boldsymbol{0{,}01}}$, <strong>B</strong> se place tout près de $0$.<br><br><strong>C</strong> : « pierre qui roule n'amasse pas mousse », l'événement est impossible, $P(C) = {\color{#EB7F73}\boldsymbol{0}}$, <strong>C</strong> se place sur $0$.<br><br><strong>D</strong> : la Constitution impose $18$ ans au minimum, mais aucun président n'a jamais eu moins de $40$ ans ; l'événement est très probable sans être certain, <strong>D</strong> se place près de $1$.
 {{< /livret-exo >}}
 
 {{< livret-exo num="2" >}}
@@ -27,23 +28,23 @@ Compléter avec les mots : issues, impossible, équiprobabilité, aléatoire, ce
 ---Q---
 Les résultats possibles d'une expérience aléatoire s'appellent les ...
 ---CORR---
-Les résultats possibles d'une expérience aléatoire s'appellent les ${\color{#EB7F73}\boldsymbol{issues}}$.
+Les résultats possibles d'une expérience aléatoire s'appellent les <strong class="lv-mot">issues</strong>.
 ---Q---
 Une expérience liée au hasard est une expérience …
 ---CORR---
-Une expérience liée au hasard est une expérience ${\color{#EB7F73}\boldsymbol{aléatoire}}$.
+Une expérience liée au hasard est une expérience <strong class="lv-mot">aléatoire</strong>.
 ---Q---
 Un événement qui ne se réalise jamais est un événement ...
 ---CORR---
-Un événement qui ne se réalise jamais est un événement ${\color{#EB7F73}\boldsymbol{impossible}}$.
+Un événement qui ne se réalise jamais est un événement <strong class="lv-mot">impossible</strong>.
 ---Q---
 Lorsque toutes les issues ont la même probabilité de se produire, on dit qu'il y a …
 ---CORR---
-Lorsque toutes les issues ont la même probabilité, on dit qu'il y a ${\color{#EB7F73}\boldsymbol{équiprobabilité}}$.
+Lorsque toutes les issues ont la même probabilité, on dit qu'il y a <strong class="lv-mot">équiprobabilité</strong>.
 ---Q---
 Un événement qui se réalise quelle que soit l'issue est un événement …
 ---CORR---
-Un événement qui se réalise quelle que soit l'issue est un événement ${\color{#EB7F73}\boldsymbol{certain}}$.
+Un événement qui se réalise quelle que soit l'issue est un événement <strong class="lv-mot">certain</strong>.
 {{< /livret-exo >}}
 
 {{< livret-exo num="3" >}}
@@ -52,7 +53,7 @@ Dans un paquet de bonbons, il y a 13 nounours. 4 sont rouges, 2 sont verts, 2 so
 ---Q---
 
 ---CORR---
-Il y a $13$ nounours en tout.<br><br>**a.** $2$ sont bleus : ${\color{#EB7F73}\boldsymbol{\dfrac{2}{13}}}$<br><br>**b.** $4$ sont rouges : ${\color{#EB7F73}\boldsymbol{\dfrac{4}{13}}}$<br><br>**c.** $2$ sont jaunes, donc $13 - 2 = 11$ ne le sont pas : ${\color{#EB7F73}\boldsymbol{\dfrac{11}{13}}}$<br><br>**d.** $2 + 4 = 6$ sont bleus ou rouges : ${\color{#EB7F73}\boldsymbol{\dfrac{6}{13}}}$
+Il y a $13$ nounours en tout.<br><br><strong>a.</strong> $2$ sont bleus : ${\color{#EB7F73}\boldsymbol{\dfrac{2}{13}}}$<br><br><strong>b.</strong> $4$ sont rouges : ${\color{#EB7F73}\boldsymbol{\dfrac{4}{13}}}$<br><br><strong>c.</strong> $2$ sont jaunes, donc $13 - 2 = 11$ ne le sont pas : ${\color{#EB7F73}\boldsymbol{\dfrac{11}{13}}}$<br><br><strong>d.</strong> $2 + 4 = 6$ sont bleus ou rouges : ${\color{#EB7F73}\boldsymbol{\dfrac{6}{13}}}$
 {{< /livret-exo >}}
 
 {{< livret-exo num="4" >}}
@@ -61,7 +62,7 @@ Lors d'un match de rugby, l'équipe qui reçoit un adversaire a une probabilité
 ---Q---
 
 ---CORR---
-**a.** Ne pas perdre, c'est gagner ou faire match nul :<br>$0{,}23 + 0{,}16 = {\color{#EB7F73}\boldsymbol{0{,}39}}$<br><br>**b.** Perdre est l'événement contraire :<br>$1 - 0{,}39 = {\color{#EB7F73}\boldsymbol{0{,}61}}$
+<strong>a.</strong> Ne pas perdre, c'est gagner ou faire match nul :<br>$0{,}23 + 0{,}16 = {\color{#EB7F73}\boldsymbol{0{,}39}}$<br><br><strong>b.</strong> Perdre est l'événement contraire :<br>$1 - 0{,}39 = {\color{#EB7F73}\boldsymbol{0{,}61}}$
 {{< /livret-exo >}}
 
 {{< livret-exo num="5" >}}
@@ -95,7 +96,7 @@ Dans une urne, il y a 18 boules. 3 sont rouges, 3 sont vertes, 4 sont bleues, 5 
 ---Q---
 
 ---CORR---
-**a.** Oui, c'est une ${\color{#EB7F73}\boldsymbol{expérience aléatoire}}$ : on ne peut pas prévoir la couleur de la boule tirée.<br><br>**b.** Les issues sont les cinq couleurs possibles : ${\color{#EB7F73}\boldsymbol{rouge, verte, bleue, noire, blanche}}$.<br><br>**c.** Les issues favorables sont ${\color{#EB7F73}\boldsymbol{« noire » et « blanche »}}$, soit $5 + 3 = 8$ boules sur $18$.<br><br>**d.** L'événement contraire est ${\color{#EB7F73}\boldsymbol{« Tomber sur une boule qui n'est ni noire ni blanche »}}$.
+<strong>a.</strong> Oui, c'est une <strong class="lv-mot">expérience aléatoire</strong> : on ne peut pas prévoir la couleur de la boule tirée.<br><br><strong>b.</strong> Les issues sont les cinq couleurs possibles : <strong class="lv-mot">rouge, verte, bleue, noire, blanche</strong>.<br><br><strong>c.</strong> Les issues favorables sont <strong class="lv-mot">« noire » et « blanche »</strong>, soit $5 + 3 = 8$ boules sur $18$.<br><br><strong>d.</strong> L'événement contraire est <strong class="lv-mot">« Tomber sur une boule qui n'est ni noire ni blanche »</strong>.
 {{< /livret-exo >}}
 
 {{< livret-exo num="7" >}}

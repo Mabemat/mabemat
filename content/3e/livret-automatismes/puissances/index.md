@@ -7,7 +7,7 @@ domaine: "Nombres et calculs"
 niveau_origine: "4e"
 nb_exercices: 17
 has_livretCorr: true
-corrections_actives: [7,8,9,10,11]
+corrections_actives: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
 fiche_pdf: "fiche_puissances.pdf"
 
 coopmaths: "https://coopmaths.fr/alea/?uuid=31bd7&id=3C10-3&n=4&d=10&s=2&s2=3&s3=3&s4=3&cd=1&cols=2&uuid=31bd7&id=3C10-3&n=4&d=10&s=1&s2=3&s3=3&s4=3&cd=1&cols=2&uuid=36f8b&id=4C30-3&n=8&d=10&s=1&cd=1&cols=2&uuid=eb865&id=3C10-1&n=8&d=10&s=2&cd=1&cols=2&uuid=93df9&id=4C30-2&n=8&d=10&s=1&cd=1&cols=2&uuid=93df9&id=4C30-2&n=8&d=10&s=2&cd=1&cols=2&uuid=379cd&id=3C10-2&n=8&d=10&s=1&s2=1&cd=1&cols=2&uuid=379cd&id=3C10-2&n=8&d=10&s=2&s2=1&cd=1&cols=2&uuid=379cd&id=3C10-2&n=8&d=10&s=3&s2=1&cd=1&cols=2&uuid=379cd&id=3C10-2&n=8&d=10&s=4&s2=1&cd=1&cols=2&uuid=379cd&id=3C10-2&n=8&d=10&s=5&s2=1&cd=1&cols=2&uuid=fc2e8&id=2N31-10&n=8&d=10&cd=1&cols=4&uuid=67432&id=4C37&n=6&d=10&cd=1&cols=2&uuid=a0d16&id=4C32&n=6&d=10&s=1&s2=3&cd=1&cols=2&uuid=a0d16&id=4C32&n=6&d=10&s=2&s2=3&cd=1&cols=2&uuid=762fe&id=4C32-1&n=4&d=10&s=1&s2=3&s3=3&cd=1&cols=2&uuid=762fe&id=4C32-1&n=4&d=10&s=3&s2=3&s3=3&cd=1&cols=2&v=eleve&es=1111001&title=Puissances"
@@ -453,27 +453,27 @@ Déterminer le signe des expressions suivantes.
 ---Q---
 $-(-4)^{3}$ <br>$\square\;$ Positif&emsp;&emsp; $\square\;$ Négatif&emsp;&emsp;
 ---CORR---
-$3$ est impair donc $(-4)^{3}$ est négatif, et le signe moins devant change ce signe.<br>L'expression est ${\color{#EB7F73}\boldsymbol{positive}}$.
+$3$ est impair donc $(-4)^{3}$ est négatif, et le signe moins devant change ce signe.<br>L'expression est <strong class="lv-mot">positive</strong>.
 ---Q---
 $(-5)^{-7}$ <br>$\square\;$ Positif&emsp;&emsp; $\square\;$ Négatif&emsp;&emsp;
 ---CORR---
-$(-5)^{-7}=\dfrac{1}{(-5)^{7}}$ ; $7$ est impair donc $(-5)^{7}$ est négatif.<br>L'expression est ${\color{#EB7F73}\boldsymbol{négative}}$.
+$(-5)^{-7}=\dfrac{1}{(-5)^{7}}$ ; $7$ est impair donc $(-5)^{7}$ est négatif.<br>L'expression est <strong class="lv-mot">négative</strong>.
 ---Q---
 $-8^{8}$ <br>$\square\;$ Positif&emsp;&emsp; $\square\;$ Négatif&emsp;&emsp;
 ---CORR---
-La puissance ne porte pas sur le signe : $8^{8}$ est positif, et le signe moins est devant.<br>L'expression est ${\color{#EB7F73}\boldsymbol{négative}}$.
+La puissance ne porte pas sur le signe : $8^{8}$ est positif, et le signe moins est devant.<br>L'expression est <strong class="lv-mot">négative</strong>.
 ---Q---
 $2^{-6}$ <br>$\square\;$ Positif&emsp;&emsp; $\square\;$ Négatif&emsp;&emsp;
 ---CORR---
-$2^{-6}=\dfrac{1}{2^{6}}$, quotient de deux nombres positifs.<br>L'expression est ${\color{#EB7F73}\boldsymbol{positive}}$.
+$2^{-6}=\dfrac{1}{2^{6}}$, quotient de deux nombres positifs.<br>L'expression est <strong class="lv-mot">positive</strong>.
 ---Q---
 $(-7)^{-3}$ <br>$\square\;$ Positif&emsp;&emsp; $\square\;$ Négatif&emsp;&emsp;
 ---CORR---
-$(-7)^{-3}=\dfrac{1}{(-7)^{3}}$ ; $3$ est impair donc $(-7)^{3}$ est négatif.<br>L'expression est ${\color{#EB7F73}\boldsymbol{négative}}$.
+$(-7)^{-3}=\dfrac{1}{(-7)^{3}}$ ; $3$ est impair donc $(-7)^{3}$ est négatif.<br>L'expression est <strong class="lv-mot">négative</strong>.
 ---Q---
 $9^{2}$ <br>$\square\;$ Positif&emsp;&emsp; $\square\;$ Négatif&emsp;&emsp;
 ---CORR---
-$9$ est positif, donc toutes ses puissances le sont.<br>L'expression est ${\color{#EB7F73}\boldsymbol{positive}}$.
+$9$ est positif, donc toutes ses puissances le sont.<br>L'expression est <strong class="lv-mot">positive</strong>.
 {{< /livret-exo >}}
 
 {{< livret-rappel titre="Notation scientifique" >}}

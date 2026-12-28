@@ -136,11 +136,36 @@
     var s = getComputedStyle(e), z = e.offsetWidth ? e.getBoundingClientRect().width / e.offsetWidth : 1;   /* z : grossissement de la projection */
     return (e.clientWidth - parseFloat(s.paddingLeft) - parseFloat(s.paddingRight)) * z;
   }
+  /* Livret : une liste en colonnes dont une formule ne tient pas repasse sur une seule colonne, au lieu de rétrécir la formule */
+  function uneColonne(zone) {
+    [].forEach.call(zone.querySelectorAll('.xo-livret .corr-cols, .xo-livret .q-cols'), function (l) {
+      if (!l.offsetWidth) return;
+      l.classList.remove('une-col');
+      var trop = [].some.call(l.querySelectorAll('.katex'), function (k) {
+        var h = k.querySelector('.katex-html'), b = k.closest('.katex-display') || k.parentElement, g = Infinity, d = -Infinity;
+        if (!h || k.closest('.livret-tab')) return false;
+        k.style.fontSize = '';
+        while (b && /^(inline|contents)/.test(getComputedStyle(b).display) && b.parentElement) b = b.parentElement;
+        [].forEach.call(h.children, function (x) { var r = x.getBoundingClientRect(); if (r.width) { g = Math.min(g, r.left); d = Math.max(d, r.right); } });
+        return d - g > largeurUtile(b) + 1;
+      });
+      if (trop) l.classList.add('une-col');
+    });
+  }
+  /* Livret : un tableau trop large pour sa carte est réduit juste ce qu'il faut (sur téléphone, il défile au doigt) */
+  function tableauxLivret(zone) {
+    [].forEach.call(zone.querySelectorAll('.xo-livret .livret-tab, .lv-rappel .livret-tab'), function (t) {
+      t.style.zoom = '';
+      if (window.innerWidth < 700 || !t.clientWidth || t.scrollWidth <= t.clientWidth + 1) return;
+      t.style.zoom = Math.max(0.6, t.clientWidth / t.scrollWidth * 0.99).toFixed(3);
+    });
+  }
   function ajusterFormules() {
     var zone = zoneEl || document.querySelector('main') || document.body;
     var L = [].slice.call(zone.querySelectorAll('.katex')).filter(function (k) { return !k.closest('.pj'); });
     L.forEach(function (k) { if (k.hasAttribute('data-reduite')) { k.style.fontSize = ''; k.removeAttribute('data-reduite'); } });
-    if (window.innerWidth < 900) return;
+    uneColonne(zone); tableauxLivret(zone);
+    if (window.innerWidth < 700) return;
     var A = [];
     L.forEach(function (k) {
       var h = k.querySelector('.katex-html'), b = k.closest('.katex-display') || k.parentElement;
