@@ -29,6 +29,10 @@
 {{- $chapitres := resources.Get "css/chapitres.css" | resources.Fingerprint "sha256" }}
 <link rel="stylesheet" href="{{ $chapitres.RelPermalink }}" integrity="{{ $chapitres.Data.Integrity }}" crossorigin="anonymous">
 {{- end }}
+{{- if or (hasPrefix .Layout "livret") (in (slice "/liens" "/credits" "/mentions-legales") .Path) }}
+{{- $livret := resources.Get "css/livret.css" | resources.Fingerprint "sha256" }}
+<link rel="stylesheet" href="{{ $livret.RelPermalink }}" integrity="{{ $livret.Data.Integrity }}" crossorigin="anonymous">
+{{- end }}
 {{- if hasPrefix .Layout "automatismes" }}
 {{- $auto := resources.Get "css/automatismes.css" | resources.Fingerprint "sha256" }}
 <link rel="stylesheet" href="{{ $auto.RelPermalink }}" integrity="{{ $auto.Data.Integrity }}" crossorigin="anonymous">

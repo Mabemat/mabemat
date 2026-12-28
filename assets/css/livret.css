@@ -1,0 +1,105 @@
+/* ============================================
+   MABÉMAT - Refonte : livret d'automatismes, liens, crédits, mentions légales
+   S'ajoute à chapitres.css (mêmes blocs que le brevet).
+   ============================================ */
+
+/* ── Liste des fiches ── */
+.lv-tag-corr, .ch-ligne:hover span.lv-tag-corr { background: var(--niv-fonce); color: #FFF; }
+
+@media (min-width: 861px) {
+  .lv-filtres { border-radius: 30px; }
+  .lv-filtres .ch-filtres-themes { flex-wrap: wrap; }
+}
+
+/* ── Exercices ── */
+.xo-livret:hover { transform: none; }
+.xo-livret .q-enonce, .xo-livret .sub-enonce, .xo-livret .corr-item, .xo-livret .corr-texte { position: relative; }   /* le texte caché des formules reste dans son bloc */
+.xo-livret .xo-tete { align-items: center; flex-wrap: nowrap; }
+.xo-livret .xo-num { flex: none; min-width: 60px; }
+.xo-livret .xo-consigne { flex: 1; min-width: 0; font-size: 22px; line-height: 1.45; }
+.xo-livret .q-list { border-top: 1.5px dashed var(--niv-filet); padding-top: 12px; }
+.xo-livret .q-list.q-cols { gap: 0 32px; }
+.xo-livret .q-item { grid-template-columns: 30px minmax(0, 1fr); gap: 8px; padding: 14px 0; border-bottom: 1.5px dashed var(--niv-filet); }
+.xo-livret .q-list.q-cols .q-item, .xo-livret .q-item:last-child { border-bottom: 0; }
+.xo-livret .q-enonce .katex, .xo-livret .xo-consigne .katex { white-space: nowrap; }
+.xo-livret .q-list.q-nonum .q-item { grid-template-columns: minmax(0, 1fr); }
+.xo-livret .q-item::before { font-family: var(--font-mono); font-size: 14px; line-height: 1.6; color: var(--niv-fonce); }
+.xo-livret .q-enonce, .xo-livret .sub-enonce { font-size: 20px; line-height: 1.6; color: var(--ink); }
+.xo-livret .q-cols-4 .q-enonce, .xo-livret .q-cols-3 .q-enonce { font-size: 19px; }
+.xo-livret .sub-list { border-left: 0; padding-left: 0; }
+.xo-livret .sub-letter { font-family: var(--font-mono); font-style: normal; font-size: 14px; line-height: 2.2; color: var(--niv-fonce); }
+.xo-livret .partie-header { border-top: 0; font-family: var(--font-sans); font-weight: 500; font-size: 20px; letter-spacing: -.01em; text-transform: none; color: var(--niv-fonce); }
+.xo-livret .pointilles { border-bottom-color: var(--ink-3); min-width: 60px; }
+.xo-livret .livret-tab { font-size: 17px; }
+.xo-livret .livret-tab, .lv-rappel .livret-tab { border-collapse: collapse; }
+.xo-livret .livret-tab th, .xo-livret .livret-tab td, .lv-rappel .livret-tab th, .lv-rappel .livret-tab td { border: 1px solid var(--niv-fonce); }
+.xo-livret .livret-tab th, .lv-rappel .livret-tab th { background: var(--lvl-tint); color: var(--ink); }
+
+/* Correction : une seule pour tout l'exercice, sur fond prune */
+.xo-livret .corr-item { grid-template-columns: 30px minmax(0, 1fr); gap: 8px; border-bottom: 1px solid rgba(254, 253, 251, .18); }
+.xo-livret .corr-list.corr-cols .corr-item { border-bottom: 0; }
+@media (min-width: 701px) { .xo-livret .corr-list.corr-cols-3, .xo-livret .corr-list.corr-cols-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.xo-livret .corr-list.corr-nonum .corr-item { grid-template-columns: minmax(0, 1fr); }
+.xo-livret .corr-item::before { font-family: var(--font-mono); font-size: 14px; color: var(--citron); }
+.xo-livret .corr-partie, .xo-livret .corr-box .sub-letter { color: var(--citron); }
+.xo-livret .corr-mental { color: #E9DCE5; border-left-color: rgba(238, 247, 115, .5); }
+.xo-livret .corr-box .livret-tab th { background: rgba(254, 253, 251, .12); color: var(--paper); }
+.xo-livret .corr-box .livret-tab th, .xo-livret .corr-box .livret-tab td { border-color: rgba(254, 253, 251, .45); }
+
+/* ── Rappels : les blocs de la leçon ── */
+.lv-rappel { background: #FFF; border-radius: 32px; padding: 28px 38px; font-size: 18px; line-height: 1.6; color: var(--ink); }
+.lv-rappel-tag { display: inline-block; margin: 0 0 12px; padding: 6px 14px; border-radius: var(--r-pill); background: var(--niv-fonce); color: #FFF; font-family: var(--font-mono); font-weight: 500; font-size: 12px; line-height: 1.5; letter-spacing: .08em; text-transform: uppercase; }
+.lv-rappel h2 { margin: 0 0 16px; font-family: var(--font-titre); font-weight: 400; font-size: 32px; line-height: 1.1; letter-spacing: -.01em; }
+.lv-rappel .livret-rappel-body { font-size: 18px; line-height: 1.6; color: var(--ink); position: relative; }
+.lv-rappel .livret-rappel-body li::marker { color: var(--niv-fonce); }
+
+.lv-plus .rf-mascotte { width: 88px; }
+.lv-plus { padding: 24px 34px; }
+.rf-page .lv-plus a.rf-pill-citron { flex: none; color: var(--ink); }
+
+/* ── Liens, crédits, mentions légales ── */
+.ps-hero, .ps-bloc { --lvl-tint: #EDE8FB; --lvl-ink: #46022F; --niv-fonce: #46022F; --niv-filet: #D9CFF7; }
+.ps-hero .rf-tete { margin-top: 40px; }
+.ps-hero h1 { font-family: var(--font-titre); font-weight: 400; }
+.ps-bloc { background: #EDE8FB; }
+.rf:has(.ps-bloc) footer.mb-footer { background: #EDE8FB; }
+.ps-blocs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+.ps-carte { background: #FFF; border-radius: 32px; padding: 32px 36px; font-size: 18px; line-height: 1.6; }
+.ps-carte h2 { margin: 0 0 14px; font-family: var(--font-titre); font-weight: 400; font-size: 32px; line-height: 1.1; letter-spacing: -.01em; }
+.ps-carte p { margin: 0; }
+.ps-carte p a { text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
+.ps-liens { list-style: none; margin: 0 -16px; padding: 0; }
+.ps-liens li { margin: 0; }
+.ps-liens a, .ps-fixe { display: flex; flex-direction: column; gap: 4px; padding: 12px 16px; border-radius: 18px; transition: background .2s ease; }
+.ps-liens a:hover { background: var(--citron); }
+.ps-nom { font-size: 21px; line-height: 1.25; letter-spacing: -.015em; }
+.ps-liens a .ps-nom::after { content: " ↗"; font-size: .8em; }
+.ps-detail { font-size: 15px; line-height: 1.4; color: var(--ink-2); }
+
+@media (max-width: 1000px) { .xo-livret .q-list.q-cols-3, .xo-livret .q-list.q-cols-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 700px) {
+  .ps-blocs { grid-template-columns: minmax(0, 1fr); }
+  .ps-carte, .lv-rappel { padding: 24px 20px; border-radius: 26px; }
+  .xo-livret .xo-num { min-width: 0; }
+  .xo-livret .xo-tete { align-items: flex-start; }
+  .rf .lv-hero h1 { font-size: 26px; }
+  .xo-livret .xo-consigne { font-size: 19px; }
+  .xo-livret .q-enonce, .xo-livret .sub-enonce, .xo-livret .q-cols-3 .q-enonce, .xo-livret .q-cols-4 .q-enonce { font-size: 17.5px; }
+  .xo-livret .q-list.q-cols { gap: 0 14px; }
+  .xo-livret .q-list.q-cols-2, .xo-livret .q-list.q-cols-3 { grid-template-columns: minmax(0, 1fr); }
+  .xo-livret .q-list .q-enonce { overflow-x: auto; overflow-y: hidden; }
+  .lv-rappel .livret-rappel-body, .lv-rappel { font-size: 17px; }
+  .lv-rappel h2, .ps-carte h2 { font-size: 28px; }
+}
+
+/* ── Projection ── */
+html[data-mp="on"] .rf-exos .rf-suite, html[data-mp="on"] .lv-plus { display: none !important; }
+html[data-mp="on"] .xo-livret .xo-consigne { font-size: 18px; }
+html[data-mp="on"] .xo-livret .q-enonce, html[data-mp="on"] .xo-livret .sub-enonce { font-size: 17px; }
+html[data-mp="on"] .lv-rappel, html[data-mp="on"] .lv-rappel .livret-rappel-body { font-size: 16px; }
+html[data-mp="on"] .lv-rappel { padding: 20px 26px; border-radius: 22px; }
+html[data-mp="on"] .lv-rappel h2 { font-size: 26px; }
+html[data-mp-contrast="on"] .lv-rappel { border: 2px solid #000; }
+html[data-mp-contrast="on"] .lv-rappel-tag { background: #000; }
+html[data-mp-contrast="on"] .xo-livret .corr-mental { color: #FFF; }
+@media print { .lv-plus { display: none !important; } .lv-rappel, .ps-carte { break-inside: avoid; border: 1px solid var(--niv-filet); } }

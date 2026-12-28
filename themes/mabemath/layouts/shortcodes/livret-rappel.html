@@ -1,10 +1,8 @@
-{{/* Encadre "Rappel" du livret d'automatismes */}}
-{{ $titre := .Get "titre" | default "Rappel" }}
-<aside class="livret-rappel">
-  <div class="livret-rappel-head">
-    <span class="livret-rappel-tag">Rappel</span>
-    <span class="livret-rappel-titre">{{ $titre }}</span>
-  </div>
+{{/* Encadré « Rappel » du livret d'automatismes */}}
+{{- $titre := .Get "titre" | default "" -}}
+<aside class="lv-rappel">
+  <span class="lv-rappel-tag">Rappel</span>
+  {{ with $titre }}<h2>{{ . | safeHTML }}</h2>{{ end }}
   <div class="livret-rappel-body">
     {{ .Inner | .Page.RenderString }}
   </div>

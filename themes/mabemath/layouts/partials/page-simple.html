@@ -1,0 +1,13 @@
+{{/* Liens, crédits, mentions légales : le titre, une phrase, puis des blocs blancs sur fond lilas */}}
+<section class="rf-hero ps-hero">
+  <p class="rf-fil"><a href="{{ "" | relURL }}">Accueil</a> / {{ .Title }}</p>
+  <div class="rf-tete">
+    <div class="rf-tete-texte">
+      <h1>{{ .Params.titre_html | default .Title | safeHTML }}</h1>
+      {{- with .Params.sous }}<p class="rf-sous rf-sous-petit">{{ . }}</p>{{ end }}
+    </div>
+  </div>
+</section>
+<section class="rf-bloc ps-bloc">
+  <div class="rf-moyen ps-blocs">{{ .Content }}</div>
+</section>

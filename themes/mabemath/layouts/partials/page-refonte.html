@@ -3,9 +3,10 @@
 {{- $r := eq .Kind "404" -}}
 {{- if index site.Params.levels .Section -}}
   {{- if and .IsSection .FirstSection (eq .RelPermalink .FirstSection.RelPermalink) -}}{{- $r = true -}}
-  {{- else if in (slice "brevet" "lycee" "courses") .Layout -}}{{- $r = true -}}
+  {{- else if in (slice "brevet" "lycee" "courses" "livret" "livret-index") .Layout -}}{{- $r = true -}}
   {{- else if hasPrefix .Layout "automatismes" -}}{{- $r = true -}}
   {{- else if and .IsPage (not .Layout) .Params.chapter_number -}}{{- $r = true -}}
   {{- end -}}
 {{- end -}}
+{{- if in (slice "/liens" "/credits" "/mentions-legales") .Path -}}{{- $r = true -}}{{- end -}}
 {{- return $r -}}

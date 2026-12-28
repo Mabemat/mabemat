@@ -1,169 +1,75 @@
 {{ define "main" }}
-{{ $section   := .Section }}
-{{ $levelData := index .Site.Params.levels $section }}
-{{ $fiches    := .Pages.ByWeight }}
-{{ $nbCorr    := len (where $fiches "Params.has_livretCorr" true) }}
-
-<div class="crumbs fade-up">
-  <a href="{{ .Site.BaseURL }}">Accueil</a>
-  <span class="sep">/</span>
-  {{ if $levelData }}
-  <a href="{{ $section | relURL }}/">{{ $levelData.name }}</a>
-  <span class="sep">/</span>
-  {{ end }}
-  <span>Livret d'automatismes</span>
-</div>
-
-<section class="auto-hero fade-up d1">
-  <div class="auto-hero-grid">
-    <div>
+{{/* Livret d'automatismes : liste des fiches, même présentation que la page « Chapitres » */}}
+{{- $s := .Section -}}
+{{- $lv := index site.Params.levels $s -}}
+{{- $fiches := .Pages.ByWeight -}}
+<section class="rf-hero rf-hero-niv lv-hero">
+  <p class="rf-fil"><a href="{{ "" | relURL }}">Accueil</a> / <a href="{{ printf "%s/" $s | relURL }}">{{ $s }}</a> / Livret d'automatismes</p>
+  <div class="rf-tete rf-tete-niveau">
+    <span class="rf-grand" aria-hidden="true">{{ $s }}</span>
+    <div class="rf-tete-texte">
       <h1>Livret d'<em>automatismes</em></h1>
-    </div>
-    <div class="auto-tag">
-      <div class="auto-swatch">
-        <span style="background:var(--accent);"></span>
-        <span style="background:var(--accent-2);"></span>
-      </div>
-      <div>{{ len $fiches }} fiches</div>
+      <p class="rf-sous">{{ len $fiches }} fiches pour reprendre les réflexes du collège&nbsp;: le rappel de cours, puis des exercices courts.</p>
     </div>
   </div>
-  <div class="auto-sub livret-index-sub">
-    <div class="col">
-      <h4>À quoi ça sert</h4>
-      <p>Reprendre, thème par thème, les réflexes du collège attendus au brevet. Chaque fiche rappelle l'essentiel du cours puis enchaîne des exercices courts.</p>
-    </div>
-    <div class="col">
-      <h4>Comment ça marche</h4>
-      <p>On travaille la fiche sur papier, puis on vérifie. Les corrections sont publiées au fur et à mesure de l'année, fiche par fiche.</p>
-    </div>
-    {{ with .Params.livret_pdf }}
-    <div class="col">
-      <h4>Tout le livret</h4>
-      <p>Les 18 fiches en un seul document à imprimer.<br>
-      <a href="{{ $.RelPermalink }}{{ . }}" target="_blank" rel="noopener" style="color:var(--accent);">Télécharger le PDF →</a></p>
-    </div>
-    {{ end }}
+  <div class="rf-boutons">
+    <a class="rf-pill" href="{{ printf "%s/" $s | relURL }}">Chapitres {{ partial "fleche.html" . }}</a>
+    <a class="rf-pill" href="{{ printf "%s/automatismes/" $s | relURL }}">Automatismes {{ partial "fleche.html" . }}</a>
+    <a class="rf-pill rf-pill-plein" href="{{ .RelPermalink }}" aria-current="page">Livret d'automatismes</a>
+    {{- with .Params.livret_pdf }}{{ with $.Resources.GetMatch . }}
+    <a class="rf-pill" href="{{ (. | fingerprint "md5").RelPermalink }}" target="_blank" rel="noopener">Tout le livret (PDF) ↓</a>
+    {{- end }}{{ end }}
   </div>
 </section>
-
-{{ if $fiches }}
-<div class="filter-bar livret-filter fade-up d2">
-  <div class="tabs" role="tablist">
-    <button class="active" data-filter="*">Toutes</button>
-    <button data-filter="corr">Avec correction</button>
-    <button data-filter="todo">Sans correction</button>
+{{- $domaines := slice -}}
+{{- range $fiches }}{{ with .Params.domaine }}{{ if not (in $domaines .) }}{{ $domaines = $domaines | append . }}{{ end }}{{ end }}{{ end -}}
+<section class="rf-bloc rf-bloc-liste">
+  <div class="rf-large ch-filtres lv-filtres">
+    <div class="ch-filtres-themes" role="group" aria-label="Filtrer les fiches">
+      <button type="button" class="ch-filtre" data-lv="" aria-pressed="true">Toutes</button>
+      {{- range $d := $domaines }}{{ if gt (len (where $fiches "Params.domaine" $d)) 1 }}
+      <button type="button" class="ch-filtre" data-lv="{{ $d }}" aria-pressed="false">{{ replace $d " et fonctions" ", fonctions" }}</button>
+      {{- end }}{{ end }}
+      <button type="button" class="ch-filtre" data-lv="corr" aria-pressed="false">Corrigées</button>
+    </div>
   </div>
-  <div class="count-inline"><strong>{{ $nbCorr }}</strong> / {{ len $fiches }} corrigées</div>
-</div>
-
-{{ $domaines := slice "Nombres et calculs" "Proportionnalité et fonctions" "Grandeurs et mesures" "Espace et géométrie" "Données et probabilités" "Algorithmique" }}
-<div class="livret-grid-wrap fade-up d3" id="livret-list">
-  {{ range $d := $domaines }}
-  {{ $duDomaine := where $fiches "Params.domaine" $d }}
-  {{ if $duDomaine }}
-  <section class="livret-domaine" data-domaine="{{ $d }}">
-    <h2 class="livret-domaine-titre">{{ $d }}</h2>
-    <div class="livret-grid">
-      {{ range $duDomaine }}
-      {{ $corr := .Params.has_livretCorr | default false }}
-      {{ if .Params.coming_soon }}
-      <div class="livret-card locked" data-state="todo">
-        <div class="livret-card-num">{{ printf "%02d" .Params.weight }}</div>
-        <div class="livret-card-titre">{{ .Title }}</div>
-        <div class="livret-card-meta">{{ with .Params.niveau_origine }}{{ . }}{{ end }}</div>
-        <div class="livret-card-foot"><span class="tag-todo">Bientôt en ligne</span></div>
-      </div>
-      {{ else }}
-      <a class="livret-card" href="{{ .RelPermalink }}" data-state="{{ if $corr }}corr{{ else }}todo{{ end }}">
-        <div class="livret-card-num">{{ printf "%02d" .Params.weight }}</div>
-        <div class="livret-card-titre">{{ .Title }}</div>
-        <div class="livret-card-meta">
-          {{ with .Params.niveau_origine }}{{ . }}{{ end }}
-          {{ with .Params.nb_exercices }} &middot; {{ . }} exos{{ end }}
-        </div>
-        <div class="livret-card-foot">
-          {{ if $corr }}
-            {{ with .Params.corrections_actives }}
-            <span class="tag-partiel">{{ len . }} exo{{ if gt (len .) 1 }}s{{ end }} corrigé{{ if gt (len .) 1 }}s{{ end }}</span>
-            {{ else }}
-            <span class="tag-done">Corrigée</span>
-            {{ end }}
-          {{ else }}<span class="tag-todo">Correction à venir</span>{{ end }}
-          <span class="livret-card-arrow">→</span>
-        </div>
-      </a>
-      {{ end }}
-      {{ end }}
-    </div>
-  </section>
-  {{ end }}
-  {{ end }}
-
-  {{/* Filet de securite : les fiches dont le domaine n'est pas dans la liste ci-dessus */}}
-  {{ $orphelines := slice }}
-  {{ range $fiches }}
-    {{ if not (in $domaines (.Params.domaine | default "")) }}{{ $orphelines = $orphelines | append . }}{{ end }}
-  {{ end }}
-  {{ if $orphelines }}
-  <section class="livret-domaine" data-domaine="Autres">
-    <h2 class="livret-domaine-titre">Autres fiches</h2>
-    <div class="livret-grid">
-      {{ range $orphelines }}
-      <a class="livret-card" href="{{ .RelPermalink }}" data-state="{{ if .Params.has_livretCorr }}corr{{ else }}todo{{ end }}">
-        <div class="livret-card-num">{{ printf "%02d" .Params.weight }}</div>
-        <div class="livret-card-titre">{{ .Title }}</div>
-        <div class="livret-card-meta">{{ with .Params.niveau_origine }}{{ . }}{{ end }}</div>
-        <div class="livret-card-foot">
-          {{ if .Params.has_livretCorr }}
-            {{ with .Params.corrections_actives }}<span class="tag-partiel">{{ len . }} exo{{ if gt (len .) 1 }}s{{ end }} corrigé{{ if gt (len .) 1 }}s{{ end }}</span>
-            {{ else }}<span class="tag-done">Corrigée</span>{{ end }}
-          {{ else }}<span class="tag-todo">Correction à venir</span>{{ end }}
-          <span class="livret-card-arrow">→</span>
-        </div>
-      </a>
-      {{ end }}
-    </div>
-  </section>
-  {{ end }}
-</div>
-
-<div class="empty-state" id="livret-empty" style="display:none;">
-  <div class="glyph">~</div>
-  <p>Aucune fiche pour ce filtre.</p>
-</div>
-{{ else }}
-<div class="empty-state"><p>Les fiches seront disponibles prochainement.</p></div>
-{{ end }}
-
+  <ol class="rf-large ch-liste">
+    {{- range $fiches }}
+    {{- $pdf := .Params.fiche_pdf | default "" }}
+    {{- $corr := and .Params.has_livretCorr (not .Params.coming_soon) }}
+    <li class="ch-ligne ouvert" data-domaine="{{ .Params.domaine }}"{{ if $corr }} data-corr="1"{{ end }}>
+      <span class="ch-num" aria-hidden="true">{{ printf "%02d" .Weight }}</span>
+      <span class="ch-texte">
+        <a class="ch-lien" href="{{ if and .Params.coming_soon $pdf }}{{ .RelPermalink }}{{ $pdf }}{{ else }}{{ .RelPermalink }}{{ end }}"{{ if .Params.coming_soon }} target="_blank" rel="noopener"{{ end }}><span class="rf-sr">Fiche {{ .Weight }} : </span>{{ .Title }}</a>
+        <span class="ch-theme">{{ .Params.domaine }}{{ with .Params.niveau_origine }} · {{ . }}{{ end }}{{ with .Params.nb_exercices }} · {{ . }} exercice{{ if gt . 1 }}s{{ end }}{{ end }}</span>
+      </span>
+      <span class="ch-tags">
+        {{- if .Params.coming_soon }}
+        <span class="ch-tag">À imprimer (PDF)</span>
+        {{- else if $corr }}
+        {{- with .Params.corrections_actives }}
+        <span class="ch-tag lv-tag-corr">{{ len . }} exercice{{ if gt (len .) 1 }}s{{ end }} corrigé{{ if gt (len .) 1 }}s{{ end }}</span>
+        {{- else }}
+        <span class="ch-tag lv-tag-corr">Corrigée</span>
+        {{- end }}
+        {{- end }}
+        {{- if and $pdf (not .Params.coming_soon) }}
+        <a class="ch-tag" href="{{ .RelPermalink }}{{ $pdf }}" target="_blank" rel="noopener">PDF</a>
+        {{- end }}
+      </span>
+      <span class="ch-fleche">{{ if .Params.coming_soon }}<span aria-hidden="true">↓</span>{{ else }}{{ partial "fleche.html" . }}{{ end }}</span>
+    </li>
+    {{- end }}
+  </ol>
+</section>
 <script>
-(function(){
-  var tabs  = document.querySelectorAll('.filter-bar .tabs button');
-  var cards = document.querySelectorAll('#livret-list .livret-card');
-  var blocs = document.querySelectorAll('#livret-list .livret-domaine');
-  var empty = document.getElementById('livret-empty');
-  if (!tabs.length) return;
-
-  function apply(filter) {
-    cards.forEach(function(c){
-      c.style.display = (filter === '*' || c.dataset.state === filter) ? '' : 'none';
-    });
-    var total = 0;
-    blocs.forEach(function(b){
-      var visibles = 0;
-      b.querySelectorAll('.livret-card').forEach(function(c){
-        if (c.style.display !== 'none') visibles++;
-      });
-      b.style.display = visibles ? '' : 'none';
-      total += visibles;
-    });
-    if (empty) empty.style.display = total === 0 ? 'block' : 'none';
-  }
-
-  tabs.forEach(function(btn){
-    btn.addEventListener('click', function(){
-      tabs.forEach(function(b){ b.classList.remove('active'); });
-      btn.classList.add('active');
-      apply(btn.dataset.filter);
+(function () {
+  var b = [].slice.call(document.querySelectorAll('[data-lv]')), l = [].slice.call(document.querySelectorAll('.ch-ligne'));
+  b.forEach(function (x) {
+    x.addEventListener('click', function () {
+      var f = x.dataset.lv;
+      b.forEach(function (y) { y.setAttribute('aria-pressed', y === x); });
+      l.forEach(function (li) { li.hidden = !(!f || (f === 'corr' ? li.dataset.corr : li.dataset.domaine === f)); });
     });
   });
 })();

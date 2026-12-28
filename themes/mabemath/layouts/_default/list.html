@@ -9,11 +9,7 @@
 {{ end }}
 
 {{ if $isRessources }}
-  <div class="level-header" style="--lc:#9A8D91;">
-    <div class="bar" style="background:#9A8D91;"></div>
-    <div><h1>Ressources</h1><p>Liens et outils utiles pour les maths</p></div>
-  </div>
-  <div class="ressources-content">{{ .Content }}</div>
+  {{ partial "page-simple.html" . }}
 
 {{ else if $isSNT }}
 

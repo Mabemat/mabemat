@@ -433,6 +433,9 @@ async function runPython() {
 }
 </script>
 
+{{ else if in (slice "/credits" "/mentions-legales") .Path }}
+{{ partial "page-simple.html" . }}
+
 {{ else if partial "page-refonte.html" . }}
 {{ partial "chapitre.html" . }}
 

@@ -1,66 +1,66 @@
 {{ define "main" }}
-{{ $section   := .Section }}
-{{ $levelData := index .Site.Params.levels $section }}
-{{ $livretIdx := .Parent }}
-
-<div class="crumbs fade-up">
-  <a href="{{ .Site.BaseURL }}">Accueil</a>
-  <span class="sep">/</span>
-  {{ if $levelData }}
-  <a href="{{ $section | relURL }}/">{{ $levelData.name }}</a>
-  <span class="sep">/</span>
-  {{ end }}
-  {{ if $livretIdx }}
-  <a href="{{ $livretIdx.RelPermalink }}">Livret d'automatismes</a>
-  <span class="sep">/</span>
-  {{ end }}
-  <span>{{ .Title }}</span>
-</div>
-
-<section class="br-hero fade-up d1">
-  {{ with .Params.domaine }}<div class="eyebrow">{{ . }}</div>{{ end }}
-  <h1>{{ .Title }}</h1>
-  <div class="br-meta">
-    {{ with .Params.niveau_origine }}<span><span class="dot"></span>{{ . }}</span>{{ end }}
-    {{ with .Params.nb_exercices }}<span><span class="dot"></span>{{ . }} exercices</span>{{ end }}
-    {{ if .Params.has_livretCorr }}
-      {{ with .Params.corrections_actives }}
-      <span><span class="dot"></span>{{ len . }} exercice{{ if gt (len .) 1 }}s{{ end }} corrigé{{ if gt (len .) 1 }}s{{ end }}</span>
-      {{ else }}
-      <span><span class="dot"></span>Corrections disponibles</span>
-      {{ end }}
-    {{ else }}
-    <span class="meta-muted"><span class="dot"></span>Corrections à venir</span>
-    {{ end }}
-    {{ with .Params.fiche_pdf }}
-    <a href="{{ $.RelPermalink }}{{ . }}" target="_blank" rel="noopener" class="br-print-link"><span class="dot"></span>Fiche imprimable</a>
-    {{ end }}
+{{/* Une fiche du livret d'automatismes : même présentation que les exercices type brevet */}}
+{{- $s := .Section -}}
+{{- $n := printf "%02d" .Weight -}}
+{{- $corr := and .Params.has_livretCorr (not .Params.coming_soon) -}}
+<section class="rf-hero rf-hero-chap">
+  <p class="rf-fil"><a href="{{ "" | relURL }}">Accueil</a> / <a href="{{ printf "%s/" $s | relURL }}">{{ $s }}</a> / <a href="{{ .Parent.RelPermalink }}">Livret d'automatismes</a> / Fiche {{ $n }}</p>
+  <div class="rf-tete">
+    <span class="rf-grand" aria-hidden="true">{{ $n }}</span>
+    <div class="rf-tete-texte">
+      <div class="rf-tags">
+        <span class="rf-tag rf-tag-plein">Livret d'automatismes</span>
+        {{- with .Params.domaine }}<span class="rf-tag">{{ . }}</span>{{ end }}
+        {{- with .Params.nb_exercices }}<span class="rf-tag">{{ . }} exercice{{ if gt . 1 }}s{{ end }}{{ if $corr }}{{ with $.Params.corrections_actives }} · {{ len . }} corrigé{{ if gt (len .) 1 }}s{{ end }}{{ else }} · corrections{{ end }}{{ end }}</span>{{ end }}
+      </div>
+      <h1>{{ .Title }}</h1>
+    </div>
+  </div>
+  <div class="rf-barre">
+    <div class="rf-boutons">
+      <a class="rf-pill" href="{{ .Parent.RelPermalink }}">Toutes les fiches {{ partial "fleche.html" . }}</a>
+      {{- with .Params.fiche_pdf }}
+      <a class="rf-pill" href="{{ $.RelPermalink }}{{ . }}" target="_blank" rel="noopener">Fiche imprimable ↓</a>
+      {{- end }}
+      {{- with .Params.coopmaths }}
+      <a class="rf-pill" href="{{ . }}" target="_blank" rel="noopener">S'entraîner sur Coopmaths {{ partial "fleche.html" . }}</a>
+      {{- end }}
+    </div>
+    <div class="rf-boutons rf-boutons-droite" data-mp-ici>
+      {{- if $corr }}
+      <button type="button" class="rf-pill rf-pill-doux" data-toutes aria-pressed="false">Afficher toutes les corrections</button>
+      {{- end }}
+    </div>
   </div>
 </section>
-
-<div class="exercices-brevet fade-up d2">
-  {{ .Content }}
-</div>
-
-{{ with .Params.coopmaths }}
-<div class="livret-plus fade-up">
-  <div>
-    <div class="livret-plus-tag">Plus d'entraînement</div>
-    <p>Des exercices supplémentaires générés au hasard, avec leur correction, sur Coopmaths.</p>
+<section class="rf-bloc{{ if .Content }} rf-exos{{ end }} lv-bloc">
+  <div class="rf-moyen">
+    {{- if .Content }}
+    {{ .Content }}
+    {{- else }}
+    <div class="rf-prune">
+      {{ partial "mascotte.html" "baille" }}
+      <p class="rf-prune-texte"><span class="rf-prune-sur">Pas encore en ligne</span>Les exercices de cette fiche sont à imprimer, en attendant.</p>
+    </div>
+    {{- end }}
+    {{- with .Params.coopmaths }}
+    <div class="rf-prune lv-plus">
+      {{ partial "mascotte.html" "sourit" }}
+      <p class="rf-prune-texte"><span class="rf-prune-sur">Plus d'entraînement</span>D'autres exercices, tirés au hasard et corrigés.</p>
+      <a class="rf-pill rf-pill-citron" href="{{ . }}" target="_blank" rel="noopener">S'entraîner {{ partial "fleche.html" . }}</a>
+    </div>
+    {{- end }}
+    <nav class="rf-suite" aria-label="Autres fiches">
+      {{- $en := where .Parent.Pages.ByWeight "Params.coming_soon" "ne" true }}
+      {{- $av := last 1 (where $en "Weight" "lt" .Weight) }}{{ $ap := first 1 (where $en "Weight" "gt" .Weight) }}
+      {{- range $av }}
+      <a href="{{ .RelPermalink }}"><span class="rf-suite-sens">← Fiche précédente</span><span class="rf-suite-titre"><b>{{ printf "%02d" .Weight }}</b> {{ .Title }}</span></a>
+      {{- end }}
+      {{- range $ap }}
+      <a class="rf-suite-apres" href="{{ .RelPermalink }}"><span class="rf-suite-sens">Fiche suivante →</span><span class="rf-suite-titre"><b>{{ printf "%02d" .Weight }}</b> {{ .Title }}</span></a>
+      {{- end }}
+    </nav>
   </div>
-  <a class="livret-plus-btn" href="{{ . }}" target="_blank" rel="noopener">S'entraîner →</a>
-</div>
-{{ end }}
-
-<div class="br-adjacent fade-up livret-adjacent">
-  <div>
-    {{ with .NextInSection }}<a class="adj-link" href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ end }}
-  </div>
-  <div>
-    {{ if $livretIdx }}<a class="adj-link" href="{{ $livretIdx.RelPermalink }}">Toutes les fiches</a>{{ end }}
-  </div>
-  <div>
-    {{ with .PrevInSection }}<a class="adj-link" href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}
-  </div>
-</div>
+</section>
+<script src="{{ "js/exercices.js" | relURL }}?v={{ now.Unix }}"></script>
 {{ end }}
